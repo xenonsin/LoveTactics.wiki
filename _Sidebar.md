@@ -4,6 +4,7 @@
 - [Adding-Content](Adding-Content)
 - [Architecture](Architecture)
 - [Art-Assets](Art-Assets)
+- [Audio-Assets](Audio-Assets)
 - [Bestiary](Bestiary)
 - [Classes](Classes)
 - [Credits-Icons](Credits-Icons)
