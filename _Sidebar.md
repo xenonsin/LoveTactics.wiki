@@ -14,4 +14,6 @@
 - [Multiplayer](Multiplayer)
 - [Roadmap](Roadmap)
 - [Story](Story)
+- [Ui-Style](Ui-Style)
+- [Vulnerability](Vulnerability)
 - [Weapons](Weapons)
