@@ -8,6 +8,7 @@
 - [Audio-Commission](Audio-Commission)
 - [Bestiary](Bestiary)
 - [Classes](Classes)
+- [Commission-Board-Sprites](Commission-Board-Sprites)
 - [Commission-Portraits](Commission-Portraits)
 - [Commission-Terrain-Tileset](Commission-Terrain-Tileset)
 - [Credits-Icons](Credits-Icons)
