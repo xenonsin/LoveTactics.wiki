@@ -174,7 +174,7 @@ The objection was only ever about spending, and the fix is the one FFT's JP alre
 
 | field | what it is |
 |---|---|
-| `char.technique[key]` | earned, never decremented. The career title (`Growth.dominantClass`) and the numerator of everything below |
+| `char.technique[key]` | earned, never decremented. The numerator of everything below |
 | `char.techniqueSpent[key]` | what the Forge has billed. Available to spend is the difference |
 | `char.techniqueAtLevel[key]` | a checkpoint taken when the last level landed, so the level-up reads the delta since |
 
@@ -213,9 +213,12 @@ Three properties hold it up, each pinned by a spec:
 - **Stats only ever rise.** Unchanged, and still why history is never re-apportioned: doing so would let
   a character that changed direction *lose* max health on a level-up.
 
-The career title stays winner-take-all, because a title is singular — "Growing as Knight and a bit of
-Mage" is not a title. `growthBy` is booked in shares instead, so the ledger of levels agrees with the
-stats it summarizes.
+`growthBy` is booked in shares to match, so the ledger of levels agrees with the stats it summarizes.
+
+The one thing a blend cannot be is a **title**, because a title is singular — "Growing as Knight and a
+bit of Mage" is not a title. That tension was first settled by keeping the sheet's title winner-take-all
+over the *career* ledger (`Growth.dominantClass`), and that turned out to be the wrong half to keep: see
+"The sheet says one thing" below.
 
 ## The plan, in dependency order
 
@@ -404,12 +407,48 @@ actually bills (see "The bill, and what caps it"). What that buys, felt in order
   technique, and its refusal names the verb that earns it.
 - **done** — the character sheet reads the ledger back (`ui/panels/party.lua`) as the two things a
   player acts on: each house's **claim on the coming level**, and what it has **to spend**. The career
-  total is deliberately *not* shown. Nothing reads it — the title above already names its leader, and a
-  level-up reads only the delta since the last one — so printing it would put the one figure nothing
-  acts on beside the two that are acted on. The claim is a **percentage** because the fraction is all
-  the model reads: a level arrives on prestige, so twenty casts and two hundred in the same proportions
-  grow the identical character and a magnitude would imply a rate that does not exist. It is the same
-  number the advancement panel reports when the level lands, so the sheet predicts that screen exactly.
+  total is deliberately *not* shown. Nothing reads it — a level-up reads only the delta since the last
+  one, and the Forge bills the bank — so printing it would put the one figure nothing acts on beside the
+  two that are acted on. The claim is a **percentage** because the fraction is all the model reads: a
+  level arrives on prestige, so twenty casts and two hundred in the same proportions grow the identical
+  character and a magnitude would imply a rate that does not exist. It is the same number the
+  advancement panel reports when the level lands, so the sheet predicts that screen exactly.
+- **done** — *the sheet says one thing.* Those two readings first shipped as **two right-aligned columns
+  of one table** (`of next lv` / `to spend`) under a title naming `Growth.dominantClass`, and that sheet
+  did not survive contact: it read `Growing as Hunter` directly above `Alchemist 33% · Hunter 25%`. Both
+  statements were true and they described **different windows of time** — the title the whole career, the
+  column the delta since the last level-up — and nothing on screen said so. Two fixes, one cause:
+  - The title is the **present** now. "Growing" is present-progressive, so it takes its name from the
+    leader of the same reading printed beneath it (`Party.growthShares`), and the full split follows on
+    its own line in the advancement panel's exact idiom — `33% Alchemist · 25% Hunter · 25% Knight`. When
+    nothing has been cast since the last level the clause is **dropped** rather than falling back to the
+    innate class, which would print a claim the player never earned.
+  - The table is **one column**. A fraction of a future level and a currency balance are unlike kinds;
+    side by side and right-aligned, they invited being read as one number each way. The wallet keeps the
+    section alone, and the caption carries its unit — `TECHNIQUE` never said what 44 was 44 *of*.
+  The career leader is now shown nowhere, and is not missed: it named a thing no decision reads.
+- **done** — *the sheet shows what the level buys.* The percentages answer "which houses", and raised a
+  question they could not settle: **33% Alchemist of what**. Until this landed, the only way to find out
+  what a level was worth was to take it and compare. Every stat now carries the points the coming level
+  will add (`Growth.previewLevel`), annotated onto the number it will move, in the equip-preview green a
+  rung dimmer — the same claim, *this number goes up*, about something that has not happened yet. The
+  two annotations share one slot and never contend: an item in hand is the question the player is
+  actively asking, so it takes the slot, and the forecast holds it the rest of the time.
+
+  Two properties make it worth the pixels rather than merely decorative:
+  - **It is not an estimate.** `Growth.applyLevelBlend` and the forecast are one function (`blendGains`,
+    pure), run against the same shares and the same carry. A separate preview implementation would be
+    free to drift from the outcome; there is no second implementation to drift. Being pure is also what
+    makes it safe to call every frame — a forecast that banked its remainder as it went would advance a
+    character *by being looked at*.
+  - **It is honest about the carry**, which is why this cannot be eyeballed off a growth table. A stat
+    earning half a point a level arrives as +1 every *other* level, so the forecast legitimately differs
+    between two levels that grew identically. That is the carry becoming visible for the first time —
+    `char.growthCarry` was previously a number the player could feel and never see.
+
+  A member who has cast nothing shows no split but still shows the figures: prestige hands them a level
+  off the innate table regardless. That is why the caption is **"Next level"** and survives the split's
+  absence — it names the green figures below it as much as the percentages beside it.
 - **reverted** — a "Growing as **Mage**" line briefly sat under the actions grid, reading
   `Growth.creditClass` live (the class the *next* level-up will apply, moving as you cast). It was
   removed: the growth floaters over the bodies already say the vote is being counted, and a second
