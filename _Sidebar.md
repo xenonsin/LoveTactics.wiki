@@ -17,6 +17,7 @@
 - [Disciplines-Plan](Disciplines-Plan)
 - [Item-Text](Item-Text)
 - [Localization](Localization)
+- [Meals](Meals)
 - [Multiplayer](Multiplayer)
 - [Progression](Progression)
 - [Roadmap](Roadmap)
