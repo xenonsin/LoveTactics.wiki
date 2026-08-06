@@ -6,6 +6,7 @@
 - [Art-Assets](Art-Assets)
 - [Audio-Assets](Audio-Assets)
 - [Audio-Commission](Audio-Commission)
+- [Balance](Balance)
 - [Bestiary](Bestiary)
 - [Classes](Classes)
 - [Commission-Board-Sprites](Commission-Board-Sprites)
