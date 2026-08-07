@@ -21,6 +21,7 @@
 - [Multiplayer](Multiplayer)
 - [Progression](Progression)
 - [Roadmap](Roadmap)
+- [Shelf](Shelf)
 - [Story](Story)
 - [Ui-Style](Ui-Style)
 - [Vulnerability](Vulnerability)
