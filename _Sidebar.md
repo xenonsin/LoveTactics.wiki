@@ -23,6 +23,7 @@
 - [Roadmap](Roadmap)
 - [Shelf](Shelf)
 - [Story](Story)
+- [Temptation](Temptation)
 - [Ui-Style](Ui-Style)
 - [Vulnerability](Vulnerability)
 - [Weapons](Weapons)
