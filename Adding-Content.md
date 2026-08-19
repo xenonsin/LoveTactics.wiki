@@ -358,8 +358,11 @@ return {
     panel = nil,           -- module name under ui/panels/, or nil for the placeholder
     state = nil,           -- module name under states/, for a door that opens a whole screen
     vendor = nil,          -- vendor id, for shop buildings (panel = "party", store mode)
-    unlockCircle = true,   -- opens when this house's own circle falls; a vendor id names somebody else's
-    unlockPrestige = 3,    -- locked (dimmed, non-clickable) until prestige >= 3
+    unlockErrand = true,   -- opens on this house's own first errand; a vendor id names somebody else's
+    unlockAnyErrand = nil, -- ...or on ANY house's first errand (the Markets)
+    unlockDepth = nil,     -- ...or once the company has stood on floor N
+    unlockWound = nil,     -- ...or once anybody has been carried up broken (the Inn)
+    unlockPrestige = 1,    -- the campaign's own ladder, parked at 1 -- see below
 }
 ```
 
@@ -373,15 +376,29 @@ rather than to the title screen. Set one or the other, never both.
 (`Player.standing`) and the Quest Board is retired, so it is parked at 1 for the life of a save — a
 building gated above that is a card that never opens. It is also a number the player is never shown
 anywhere in the city, which is why a locked card that quoted it (`? (prestige 3)`) told them nothing
-they could act on. `unlockCircle` is the gate the descent feeds: `true` opens the door when the
-house's own circle falls, and a vendor id opens it on somebody else's (`data/buildings/dueling_grounds.lua`
-waits on Wrath's). The field stays for the campaign's sake and is honoured if the board comes back.
+they could act on. The field stays for the campaign's sake and is honoured if the board comes back.
 
-A locked card draws `?` over the sentence `Building.requirement` composes from whichever gate is
-asked — "Beat the circle of Lust". That line is the **whole** of what the city ever says about a shut
-door: there is no tooltip behind one and no screen listing the requirements elsewhere, so a new gate
-must be one `Building.requirement` can name as an action. `tests/hub_spec.lua` fails a shut door that
-says nothing.
+The gates the descent actually feeds are the other four, ANDed, and each names a different deed
+(`models/building.lua` holds the authoritative list):
+
+| field | opens when | who uses it |
+| --- | --- | --- |
+| `unlockErrand` | this house's first errand is run — `true` means its own line, a vendor id somebody else's | the seven shops; the Dueling Grounds waits on the Colosseum's |
+| `unlockAnyErrand` | *any* house's first errand is run | the Markets |
+| `unlockDepth = N` | the company has stood on floor N (`Descent.deepest`) | the Cafe at 2, the Forge at 4 |
+| `unlockWound` | anybody has been carried up broken (`Wound.everWounded`) | the Inn |
+
+Pick the one that names the deed the door is *for*. A building whose only job is setting a bone opens
+on a bone being broken; a bench that spends salvaged materials opens once there is salvage to spend.
+The point of staging them is that the plaza opens on three cards rather than eight, and the player
+learns each building at the moment it becomes useful — so a gate that is merely *a* deed, rather than
+*this door's* deed, is a card arriving for no reason the player can feel.
+
+**A shut card says nothing.** It draws `???` and no sentence at all. That is a decision rather than an
+omission: every shut door in the market has the same answer (go down, walk the floors, the work is
+lying on one of them), so a per-card requirement line was seven copies of one instruction — and naming
+the house in it gave away the shop the card exists to withhold. `tests/hub_spec.lua` fails a shut door
+that carries a requirement string for something to draw.
 
 Positions are in the 1280×720 logical
 coordinate space (see `scale.lua`), which is letterbox-scaled to the real window; place them
