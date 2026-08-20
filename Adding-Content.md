@@ -216,6 +216,19 @@ return {
 - Player controls are automatic across mouse + keyboard + gamepad (advance: Enter / Space / click;
   choose: up/down; skip: Esc / B).
 
+**Editing the scene you are looking at.** In a development build (`Debug.enabled`) every conversation
+carries its own file in the footer of the text box: click it, or press **F2**, and the blueprint opens
+at the line being spoken — no hunting through `data/conversations/`'s folders for the id. It also
+prints `<path>:<line>` to the console, so a `lovec` run tells you where to look even if nothing opens.
+Which editor gets it, in order:
+
+1. `$LOVETACTICS_EDITOR`, a command template — `{file}` and `{line}` are substituted, and a template
+   naming neither gets the quoted path appended (`LOVETACTICS_EDITOR=code -g {file}:{line}`).
+2. VS Code, if `code` answers on PATH — `code -g` lands the caret on the line.
+3. Otherwise the OS opens the file with whatever `.lua` is associated with, at the top.
+
+Remember that `extract-strings` **rewrites the file from the data**, so edit the lines, not the `tag`s.
+
 ### Gating a scene on progress
 
 Write the scene for the whole story, then let it pare itself down to fit the save it plays in. A cast
@@ -355,6 +368,7 @@ return {
     name = "Guild Hall",
     order = 5,             -- sort + keyboard/gamepad nav order
     x = 980, y = 340, w = 270, h = 140,  -- clickable hotspot in the 1280x720 logical space
+    description = "...", -- what the room is FOR, in one short sentence -- see below
     panel = nil,           -- module name under ui/panels/, or nil for the placeholder
     state = nil,           -- module name under states/, for a door that opens a whole screen
     vendor = nil,          -- vendor id, for shop buildings (panel = "party", store mode)
@@ -393,6 +407,31 @@ on a bone being broken; a bench that spends salvaged materials opens once there 
 The point of staging them is that the plaza opens on three cards rather than eight, and the player
 learns each building at the moment it becomes useful — so a gate that is merely *a* deed, rather than
 *this door's* deed, is a card arriving for no reason the player can feel.
+
+**An opened card coaches the player into it.** A card that quietly stops being locked is a feature
+delivered by not being mentioned — the one moment a door is interesting is the moment it appears, and by
+the next visit it is furniture. So the hub pins a coach bubble to it, exactly as the first visit does
+for the Crossing and the Rift, and while that bubble is up **that card is the only one that opens**.
+Walking in is what spends it; reading the bubble is not, for the same reason the first visit's hire
+stage is spent by the hire and not by the door. The ledger behind it is `player.seenDoors`
+(`models/building.lua`), seeded on the first look at the city so nothing that was already standing is
+ever coached.
+
+Note there is deliberately **no pop-up**. One was built and cut: the city already has a grammar for
+"press this, and here is why", and a modal in front of it covers the plate it is naming, has to be
+dismissed before the thing it points at can be reached, and makes a new counter a bigger event than the
+stair the whole game is about.
+
+The bubble reads the blueprint's **`description`** after the card's name, which is why it is required on
+every city card and is not flavour: it is the whole of what the player is told about a building before
+they walk into it. Write **one short sentence** saying what the room *does for them* — "Every upgrade to
+every piece of gear is bought at this bench." — not what it looks like, and keep it under ~90 characters
+so it fits the bubble beside the name. `tests/hub_doors_spec.lua` fails a city card without one, one
+shorter than a sentence, and one too long to fit.
+
+The seven market shopfronts are deliberately outside this: they are on their own board
+(`states/markets.lua`) and each already introduces itself in its keeper's own voice the first time it is
+opened (`models/vendor_visit.lua`).
 
 **A shut card says nothing.** It draws `???` and no sentence at all. That is a decision rather than an
 omission: every shut door in the market has the same answer (go down, walk the floors, the work is
