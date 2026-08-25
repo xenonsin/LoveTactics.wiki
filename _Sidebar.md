@@ -10,6 +10,7 @@
 - [Bestiary](Bestiary)
 - [Classes](Classes)
 - [Commission-Board-Sprites](Commission-Board-Sprites)
+- [Commission-Item-Icons](Commission-Item-Icons)
 - [Commission-Portraits](Commission-Portraits)
 - [Commission-Terrain-Tileset](Commission-Terrain-Tileset)
 - [Credits-Icons](Credits-Icons)
