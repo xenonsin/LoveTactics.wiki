@@ -24,7 +24,7 @@ because they answer different questions and were rewritten at different times.
 
 > **And the houses that posted the work are classes now.** The seven vendors — the Bastion, the Arcanum,
 > the Cathedral, the Colosseum, the Crucible, the Hunter's Lodge, the Undercroft — are the seven base
-> classes of a forty-five job ladder, and a class is something a BODY climbs by playing its gear rather
+> classes of a forty-five class ladder, and a class is something a BODY climbs by playing its gear rather
 > than a room a company unlocks. Nobody posts errands; nobody runs a line. **Anything below that reads
 > *a house's line*, *an errand*, *the shelf climbs a quest at a time* or *standing is a quest count* is
 > describing a system that no longer ships.** [docs/shelf.md](Shelf) is rewritten against what does;
