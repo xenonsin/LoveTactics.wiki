@@ -18,6 +18,7 @@
 - [Credits-Icons](Credits-Icons)
 - [Deployment](Deployment)
 - [Disciplines-Plan](Disciplines-Plan)
+- [Economy](Economy)
 - [Identification](Identification)
 - [Item-Text](Item-Text)
 - [Localization](Localization)
