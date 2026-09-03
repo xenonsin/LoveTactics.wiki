@@ -1,6 +1,7 @@
 ### LoveTactics
 
 - [Home](Home)
+- [Accuracy](Accuracy)
 - [Adding-Content](Adding-Content)
 - [Architecture](Architecture)
 - [Art-Assets](Art-Assets)
