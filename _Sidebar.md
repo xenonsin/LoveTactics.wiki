@@ -9,6 +9,7 @@
 - [Audio-Commission](Audio-Commission)
 - [Balance](Balance)
 - [Bestiary](Bestiary)
+- [Class-Fold](Class-Fold)
 - [Classes](Classes)
 - [Commission-Board-Sprites](Commission-Board-Sprites)
 - [Commission-Item-Icons](Commission-Item-Icons)
