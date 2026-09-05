@@ -120,23 +120,37 @@ The seven-general arc above is the middle of a three-act shape, not the whole of
   keep, a market row, a household of a dozen. The rank is deliberately low. A duke's seat falling is
   a national event, heralds and mourning and a court hunting for surviving heirs, and that fights
   everything Act 1 needs; a baron's holding falling is a line in a dispatch, so nobody is looking for
-  you at all. The family dies with the town — the father, **Ellis** the sibling, and **Odo** the
-  steward at the bell. Nothing is carried out of it. A small holding's seal and papers lived in its
+  you at all. The family dies with the town — the father and **Bryn** the sibling. Nothing is carried
+  out of it. A small holding's seal and papers lived in its
   keep and the keep burned in a night, so the avatar reaches the capital with no way to prove who
   they are and no household left to say it for them. *Nobody at the gate disbelieves the claim.
   Nobody bothers to check it* — see
   `data/conversations/prologue/conversation_prologue_arrival.lua`, where the guard acknowledges the
   town and walks straight past the claim, and the party gets through on the Bastion plate instead.
 
-  **Ellis is the body the player did not choose.** Character creation offers two bodies and only one
+  **Bryn is the body the player did not choose.** Character creation offers two bodies and only one
   of them is you; the other is standing in the house when it burns. It costs no art — the portrait is
   resolved in `Conversation.speaker`, beside the avatar's own runtime override — and it turns a menu
-  choice made before the first line of dialogue into something the player loses. Ellis is addressed
+  choice made before the first line of dialogue into something the player loses. Bryn is addressed
   by name and never by relation: a body is a sprite set and never a gender label, so *sister* and
   *brother* are both wrong here by construction.
 
-  The steward **cannot reach the capital**. A surviving member of the household is a witness, and
-  every scene where the city turns the avatar away becomes a scene the player argues with.
+  **Bryn is also the alarm, and the scene has no third body.** The household kept a steward, Odo, who
+  carried the fire in and then died off screen at the bell. He is cut. He cost an entrance, a name, a
+  line in the ash afterwards and a cast slot to say something the person already in the room can say
+  by turning round — and the one the player loses should be the one who spent the whole scene on
+  stage. Bryn names the rift too; nobody glosses it, because a hole standing open over your own ricks
+  is not arcane knowledge. What one *is* gets sold to the player by Iselle, two scenes later.
+
+  **No member of the household reaches the capital.** A survivor is a witness, and every scene where
+  the city turns the avatar away becomes a scene the player argues with.
+
+  **What burns Bellmere is a rift, not an army.** It tears open in the holding's own east field and
+  what walks out of it comes up the lane. This is why the prologue turns on a *lane* and never a wall:
+  the east wall is on the wrong side of the thing from the first line, and the lane is the board the
+  first fight is played on. The scene shows the player *that* a rift opened; Iselle supplies *why* one
+  did — an unpruned deep floor, which is her own trade's failure — and the Rift tally scene later tells
+  them straight out that they watched it happen.
 
   The one thing this owes the rest of the game: the avatar wants the name back, and that is **never a
   quest line**. The spine is seven generals. It is paid off exactly once, on the Colosseum's sand,
