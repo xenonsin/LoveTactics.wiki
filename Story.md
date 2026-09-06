@@ -135,12 +135,17 @@ The seven-general arc above is the middle of a three-act shape, not the whole of
   by name and never by relation: a body is a sprite set and never a gender label, so *sister* and
   *brother* are both wrong here by construction.
 
-  **Bryn is also the alarm, and the scene has no third body.** The household kept a steward, Odo, who
-  carried the fire in and then died off screen at the bell. He is cut. He cost an entrance, a name, a
-  line in the ash afterwards and a cast slot to say something the person already in the room can say
-  by turning round — and the one the player loses should be the one who spent the whole scene on
-  stage. Bryn names the rift too; nobody glosses it, because a hole standing open over your own ricks
-  is not arcane knowledge. What one *is* gets sold to the player by Iselle, two scenes later.
+  **The opening scene starts already burning.** Five lines, no domestic beat, and the avatar does not
+  speak in it. Bryn is the alarm and names the rift; the steward Odo, who used to carry the fire in and
+  die off screen at the bell, is cut. Rowan enters to the report and gives one order each — Bryn away
+  to the bell and the west road, the avatar kept at her shoulder — which is how the sibling leaves the
+  stage alive and is dead by the next scene without the player watching. It ends on the order that
+  keeps them.
+
+  Two things this costs. The dead no longer stand on screen doing anything ordinary first, so the loss
+  is carried by the portrait and by the ash scene. And **one word** now establishes the family: Rowan's
+  *"get **father** onto the west road,"* said to Bryn in front of the avatar. It must survive any later
+  trim.
 
   **No member of the household reaches the capital.** A survivor is a witness, and every scene where
   the city turns the avatar away becomes a scene the player argues with.
@@ -368,17 +373,24 @@ her. "Hold until relieved" reads as procedure, because that is what it is — an
 to tell a regulation from a vow *is* the sin. Rowan recites it flat at slot 1, the way you recite
 something you were handed.
 
-Her own is two words, sworn in the ash of Bellmere
+Her own is three, sworn in the ash of Bellmere
 (`data/conversations/prologue/conversation_prologue_flee.lua`):
 
-> **We shall hold.**
+> **We go on.**
 
 **The scene exists to strip her of every order she has, and then let her speak.** She arrives in the
 ash carrying two things issued to her by institutions — the Bastion's *hold until relieved*, and the
 posting that made a baron's child her duty. The baron is dead, the house that paid the Order is ash,
 and the assignment has nobody standing behind it any more. She has no orders for the first time in
-fifteen years, and *We shall hold* lands in that gap. It is the first thing she has ever said
+fifteen years, and *We go on* lands in that gap. It is the first thing she has ever said
 uncommanded, which is the entire reason it is hers and *hold until relieved* is not.
+
+> It used to be **We shall hold**, and the rift premise killed that. You cannot hold ground against a
+> hole that is still open behind you, and the scene says so two lines later — *"Go on where? The field
+> is still open."* The Bastion's own sentence is still *hold*, carved over the cells
+> (`data/items/ability/ability_closed_ring.lua`), and it now cuts the right way round: the Order's word
+> is **hold**, and the first thing she says without them is not. Nothing else moved — the load was
+> never on the verb.
 
 The whole load is on the **we**. She does not promise to protect the player; she promises they are not
 holding alone — the order's grammar, made plural. Its flaw is inside it: **she decided you were a "we"
@@ -387,7 +399,7 @@ been treating a duty roster as a bond for fifteen years and has never once had t
 It is also an apology aimed at the wrong person — she failed to reach Greywatch, so she is early for
 you forever.
 
-Oath two is **the same two words, meant at someone**. The wording never changes; what changes is that
+Oath two is **the same words, meant at someone**. The wording never changes; what changes is that
 she now *names* who she means by it, every fight — the first time she chooses rather than reflexes.
 When she eventually names someone other than the player, that is the arc closing, not a betrayal.
 

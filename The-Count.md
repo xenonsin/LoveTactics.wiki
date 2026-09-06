@@ -82,16 +82,24 @@ view:
 That play is back by construction. What is left holding the shape of a campaign is this number, so
 the next pass over the descent should treat it as load-bearing rather than incidental.
 
-## The fiction, which was already written
+## The fiction, which is no longer spoken
 
-Iselle, in the first conversation of the game
-(`data/conversations/prologue/conversation_prologue_sponsor.lua`):
+The premise this number measures:
 
-> Nothing down there is born. It forms. That is the other half of the trade, and the Crown pays by the
-> floor to keep the count down. We call it pruning.
+> Nothing down there is born. It forms. The Crown pays by the floor to keep the count down, and the
+> trade calls it pruning. Leave the deep floors unpruned and the count climbs, and what is down there
+> comes up the stair and out into the country.
+
+> **Nothing in the game says this any more.** It lived in two Iselle scenes — one at the top of the stair
+> before the first descent (`conversation_prologue_sponsor`) and one the first time a company came back
+> up early (`conversation_rift_tally`). Both are deleted, and each is replaced by a coach bubble on the
+> control it existed to explain: the descend row, and this meter. What the player is now told is the
+> *mechanic* — it climbs when you come up early and falls when you go deeper — and not what the number
+> means in the fiction.
 >
-> So the deep floors go unpruned. Then the count climbs, and what is down there comes up the stair and
-> out into the country.
+> That is a deliberate trade of premise for pace, and it leaves the campaign's central idea unstated.
+> If it should be said somewhere, the surviving candidates are the city guard's arrival scene (which
+> already explains that the Rift must be kept clear) or a general's own dialogue underground.
 >
 > Bellmere, four nights ago. That did not come over the hills, it came up out of this ground.
 
@@ -177,10 +185,10 @@ the ledger, or the readout comes off the plaza the morning after it was earned.
 
 Two one-way marks, and they are deliberately not one:
 
-- `player.climbedOut` — set the instant the stair is taken, because the marks have to be on screen while
-  Iselle points at them. Gates the readout and the Way Up transition.
-- `player.tallyTaught` — set when her scene has finished. Gates the scene, and survives a player quitting
-  in the middle of it, which a flag passed through the state switch would not.
+- `player.climbedOut` — set the instant the stair is taken, because the marks have to be on screen before
+  anything can point at them. Gates the readout and the Way Up transition.
+- `player.tallyTaught` — spent by the next descent (`states/gate.lua`). Gates the coach bubble that
+  explains the meter, and survives a quit, which a flag passed through the state switch would not.
 
 ### The bands
 
