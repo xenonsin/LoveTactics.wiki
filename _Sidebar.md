@@ -1,4 +1,4 @@
-### LoveTactics
+### Project Tactics
 
 - [Home](Home)
 - [Accuracy](Accuracy)

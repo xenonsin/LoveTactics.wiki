@@ -90,16 +90,16 @@ The premise this number measures:
 > trade calls it pruning. Leave the deep floors unpruned and the count climbs, and what is down there
 > comes up the stair and out into the country.
 
-> **Nothing in the game says this any more.** It lived in two Iselle scenes — one at the top of the stair
-> before the first descent (`conversation_prologue_sponsor`) and one the first time a company came back
-> up early (`conversation_rift_tally`). Both are deleted, and each is replaced by a coach bubble on the
-> control it existed to explain: the descend row, and this meter. What the player is now told is the
-> *mechanic* — it climbs when you come up early and falls when you go deeper — and not what the number
-> means in the fiction.
+> **Nobody says it any more; the tutorial window states it.** It used to live in two Iselle scenes — one
+> at the top of the stair before the first descent (`conversation_prologue_sponsor`) and one the first
+> time a company came back up early (`conversation_rift_tally`). Both are deleted. The descend row got a
+> coach bubble, and this meter got a tutorial window (`ui/panels/tutorial_note.lua`) which carries the
+> rates, the ceiling, what filling it costs, *and* the two sentences of premise above — "nothing down
+> there is born, it forms", and that a full tally is what happened to Bellmere.
 >
-> That is a deliberate trade of premise for pace, and it leaves the campaign's central idea unstated.
-> If it should be said somewhere, the surviving candidates are the city guard's arrival scene (which
-> already explains that the Rift must be kept clear) or a general's own dialogue underground.
+> So the idea survives, in the player's own register rather than a shopkeeper's. What is genuinely gone
+> is the TRADE around it: four houses competing for the stair, who stakes an expedition, and why the
+> Crown pays. None of that is stated anywhere now.
 >
 > Bellmere, four nights ago. That did not come over the hills, it came up out of this ground.
 

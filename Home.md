@@ -1,6 +1,6 @@
 <!-- GENERATED from docs/(generated index) by tools/wiki-sync.sh. Edit the source doc, not this page. -->
 
-# LoveTactics
+# Project Tactics
 
 A 2D tactics game built with [LÖVE2D](https://love2d.org/) (Lua). Seven vendors,
 seven deadly sins, and a party you assemble one companion at a time.
