@@ -183,6 +183,29 @@ Coup de Grace, Charm and Polymorph, so the assassinate win is earned by fighting
 by a finisher (`character_demon_champion.lua`). Outside an assassinate objective the flag protects
 nothing and only removes verbs from the player's kit.
 
+### How a boss reads on the board
+
+Until recently, it didn't. A general and a rat were the same red token wearing the same 5px sliver of
+health bar, separated by an outline half a pixel heavier — while `conversation_flight_champion` opened
+the Demon Champion fight promising the opposite: *every fight before this has been a horde; this one
+has a NAME*. `ui/battle_map.lua` answers that in three places, all off one predicate
+(`BattleMap:isBoss`), so the board makes the claim once rather than three times:
+
+- a **nameplate over its head** — the only body on the field that says what it is without being
+  pointed at, since every other name lives in a tooltip or the turn strip;
+- a **heavier health bar, notched at its phase thresholds** — the `at` values read off the relic's own
+  `phases` table, so a notch is the stage `trait_boss_phases` actually fires on and cannot drift from
+  it. A notch still ahead of the drain stands in bone; one already crossed goes dark and stays drawn;
+- the **thick token border**, which used to key off `char.boss` and therefore framed half the Elite rung.
+
+The predicate is **the `assassinate` mark, or `tier == 4`** — which is the rule this section asks for
+above, enforced at the one place it can be. `char.boss` is deliberately not consulted: until the flag
+narrows to the marks, keying presentation off it would plate every discipline exemplar and four
+companions. The mark clause is fight-scoped on purpose, so `character_champion` fielded as one body in
+a pack stays an ordinary red token while the same blueprint standing as a quest's mark does not; the
+`tier` clause covers a general fielded under some other win type, and the wrath general's second body,
+whose `transform` swaps the `char.id` the mark test matches. Pinned by `tests/boss_framing_spec.lua`.
+
 Across all 94 quests, `assassinate` is already the commonest objective (43), so the marks the wider
 game needs outnumber the discipline gates by three to one. Bosses are cheapest when a **line** shares
 one recurring antagonist across its ten slots rather than each slot minting a new body.
