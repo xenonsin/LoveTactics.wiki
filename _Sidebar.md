@@ -28,6 +28,7 @@
 - [Multiplayer](Multiplayer)
 - [Overworld](Overworld)
 - [Progression](Progression)
+- [Relics](Relics)
 - [Roadmap](Roadmap)
 - [Shelf](Shelf)
 - [Story](Story)

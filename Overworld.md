@@ -617,8 +617,9 @@ may clear none — so extraction moved to **leaving**, whichever way you leave. 
 past: the caches' ore was banked by `Quest.complete`, so walking out with a full pack paid nothing,
 which said the exact opposite of the line above it. The ore and the Cafe's supper are the day's rather
 than any one quest's, and both settle at the exit (`game:bankHaul`). Clearing one piece of work pays
-*that* work — its gold, its relic, its house's standing — and leaves you on the map with the rest still
-out there.
+*that* work — its gold, its found piece, its house's standing — and leaves you on the map with the rest
+still out there. (It read *its relic* until 2026-09-17; the relic shelf is parked and what a piece of
+work hands over is gear — [relics.md](Relics).)
 
 It stopped being correct when the day became the unit. With a voluntary exit keeping everything, a total
 wipe penalty turns the last fight before you turn back into an all-or-nothing coin flip, and the

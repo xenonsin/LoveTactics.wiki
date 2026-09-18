@@ -286,15 +286,18 @@ only the party ever had a bench.
 
 ## The front line
 
-A `frontRow`-scoped relic (the Martyr's Bell) and Rowan's Vigil both resolve against *the line you
-actually put forward* — the deployed units standing nearest the enemy — which does not exist until the
-phase commits. `states/game.lua` hands battle a `resolveOpening(deployed, front)` callback instead of
-pre-computed traits and boons, and battle calls it at the commit. `models/relic.lua` and
-`models/overworld_ability.lua` take the front line as `ctx.frontRow`, falling back to everyone deployed
-where no line has formed (a test, a dispatch with no board).
+Rowan's Vigil resolves against *the line you actually put forward* — the deployed units standing
+nearest the enemy — which does not exist until the phase commits. `states/game.lua` hands battle a
+`resolveOpening(deployed, front)` callback instead of pre-computed traits and boons, and battle calls
+it at the commit. `models/overworld_ability.lua` takes the front line as `ctx.frontRow`, falling back
+to everyone deployed where no line has formed (a test, a dispatch with no board).
 
-Relic traits are resolved over the **whole company**, bench included: a party-scope relic is worn by
-everyone who marched, and a benched member has to arrive already wearing it.
+> **The relic half of this is parked** (2026-09-17, [relics.md](Relics)). A `frontRow`-scoped relic
+> — the Martyr's Bell — used to resolve here too, and relic traits were resolved over the **whole
+> company**, bench included, because a party-scope relic was worn by everyone who marched.
+> `models/relic.lua` still takes `ctx.frontRow` and the callback still carries the relic fields; they
+> are simply never populated. The four items that now open a fight with a boon read off the **bearer's
+> own grid** in `states/battle.lua` instead, so they need no line and no callback at all.
 
 ## Where it lives
 
