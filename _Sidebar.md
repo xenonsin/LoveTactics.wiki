@@ -32,6 +32,7 @@
 - [Roadmap](Roadmap)
 - [Shelf](Shelf)
 - [Story](Story)
+- [Terrain](Terrain)
 - [The-Count](The-Count)
 - [Ui-Style](Ui-Style)
 - [Vulnerability](Vulnerability)
