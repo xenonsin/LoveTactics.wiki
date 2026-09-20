@@ -17,6 +17,7 @@
 - [Commission-Portraits](Commission-Portraits)
 - [Commission-Terrain-Tileset](Commission-Terrain-Tileset)
 - [Credits-Icons](Credits-Icons)
+- [Curses](Curses)
 - [Deployment](Deployment)
 - [Disciplines-Plan](Disciplines-Plan)
 - [Drops](Drops)
