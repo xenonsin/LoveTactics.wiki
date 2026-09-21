@@ -6,7 +6,7 @@ Every one of the **852 items** in the game, split by the class that owns it and 
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
-**Rank** is the 1–9 ladder every piece is placed on. A priced item is sold once the roster's best holder of its class has climbed that far; an unpriced one falls out of the rift at that depth. **Source** is `120g` for something a counter deals, *Found* for something the rift gives up, *Rift only* for a body's own trophy that is shown on the rack and never sold, and *Monster kit* for what is not a player's at all.
+**Rank** is the 0–15 ladder every piece is placed on. A priced item is sold once the roster's best holder of its class has climbed that far; an unpriced one falls out of the rift at that depth. **Source** is `120g` for something a counter deals, *Found* for something the rift gives up, *Rift only* for a body's own trophy that is shown on the rack and never sold, and *Monster kit* for what is not a player's at all.
 
 ## Root classes
 

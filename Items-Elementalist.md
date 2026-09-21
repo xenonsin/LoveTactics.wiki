@@ -8,28 +8,28 @@ An **earned subclass**, opened by Mage 3.
 
 **13 items** — [Utility](#utility) 8 · [Abilities](#abilities) 5
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **Careful Sigil**<br>Adjacent magic spares your own side. Though not the ground it leaves behind.<br>`utility_careful_sigil` | Skill 2 | — | `arcane` `sigil` | 3 | Found | — |
-| **Cinderstride Boots**<br>Sets the tile you step off alight.<br>`utility_cinderstride_boots` | Movement 1 | — | `boots` `fire` | 3 | Found | — |
-| **Distant Sigil**<br>Adjacent magic reaches further.<br>`utility_distant_sigil` | Aura Range 1 → 3<br>Magic Damage 1 | — | `arcane` `sigil` | 3 | Found | — |
-| **Quickened Sigil**<br>Adjacent magic costs less time. The caster comes back around sooner.<br>`utility_quickened_sigil` | Aura Tempo -1 → -4<br>Speed 2 | — | `arcane` `sigil` | 3 | Found | — |
+| **Careful Sigil**<br>Adjacent magic spares your own side. Though not the ground it leaves behind.<br>`utility_careful_sigil` | Skill 2 | — | `arcane` `sigil` | 4 | Found | — |
+| **Cinderstride Boots**<br>Sets the tile you step off alight.<br>`utility_cinderstride_boots` | Movement 1 | — | `boots` `fire` | 4 | Found | — |
+| **Distant Sigil**<br>Adjacent magic reaches further.<br>`utility_distant_sigil` | Aura Range 1 → 3<br>Magic Damage 1 | — | `arcane` `sigil` | 4 | Found | — |
+| **Quickened Sigil**<br>Adjacent magic costs less time. The caster comes back around sooner.<br>`utility_quickened_sigil` | Aura Tempo -1 → -4<br>Speed 2 | — | `arcane` `sigil` | 4 | Found | — |
 | **The Ninth Sigil**<br>Copies every working you have laid beneath every foe on the field.<br>`utility_ninth_sigil` | Magic Damage 3 | Yourself · 14 mana · speed 6 | `signature` `arcane` | 3 | Signature relic | — |
-| **The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | `charm` | 6 | Found | rewrites a rule: manaSurcharge |
-| **Tidewalker Boots**<br>Leaves Rain on every tile you step off; crossers are left Wet.<br>`utility_tidewalker_boots` | Movement 1 | — | `boots` `water` | 3 | Found | — |
-| **Twinned Sigil**<br>Adjacent single-target magic also strikes one foe beside its target.<br>`utility_twinned_sigil` | Magic Damage 2 | — | `arcane` `sigil` | 4 | Found | — |
+| **The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | `charm` | 10 | Found | rewrites a rule: manaSurcharge |
+| **Tidewalker Boots**<br>Leaves Rain on every tile you step off; crossers are left Wet.<br>`utility_tidewalker_boots` | Movement 1 | — | `boots` `water` | 4 | Found | — |
+| **Twinned Sigil**<br>Adjacent single-target magic also strikes one foe beside its target.<br>`utility_twinned_sigil` | Magic Damage 2 | — | `arcane` `sigil` | 6 | Found | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Blizzard**<br>Inflicts Frozen in area.<br>`ability_blizzard` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `ice` `magical` | 8 | 660g |
+| **Blizzard**<br>Inflicts Frozen in area.<br>`ability_blizzard` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `ice` `magical` | 14 | 660g |
 | **Graven Circle**<br>Cuts sigils around you. While you stand within, your abilities and steps cost less time.<br>`ability_graven_circle` | — | Centred on you · square 1 · 10 mana · speed 5 | `magical` `arcane` | 3 | 165g |
-| **Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 14 → 24 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | `fire` `magical` | 8 | 660g |
-| **The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 16 → 26 | Centred on you · square 2 · 16 mana · speed 4 | `earth` `impact` `magical` | 8 | 660g |
-| **Thunder Storm**<br>Inflicts Stun in area.<br>`ability_thunder_storm` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `lightning` `magical` | 8 | 660g |
+| **Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 14 → 24 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | `fire` `magical` | 13 | 660g |
+| **The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 16 → 26 | Centred on you · square 2 · 16 mana · speed 4 | `earth` `impact` `magical` | 14 | 660g |
+| **Thunder Storm**<br>Inflicts Stun in area.<br>`ability_thunder_storm` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `lightning` `magical` | 14 | 660g |
 

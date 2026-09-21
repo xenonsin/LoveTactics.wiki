@@ -2,33 +2,33 @@
 
 # Saboteur items
 
-An **earned crossing**, opened by Alchemist 8 and Rogue 8.
+An **earned crossing**, opened by Alchemist 14 and Rogue 14.
 
 > Plants charges and picks the moment. Explosives are placed on tiles unseen and set off on your own signal rather than on a timer.
 
 **7 items** — [Utility](#utility) 2 · [Abilities](#abilities) 4 · [Consumables](#consumables) 1
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 8 | Found | rewrites a rule: burstActions, initiativeCost |
-| **The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | `signature` `impact` | 8 | Signature relic | — |
+| **The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 14 | Found | rewrites a rule: burstActions, initiativeCost |
+| **The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | `signature` `impact` | 14 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 8 | 410g |
-| **Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 8 | 165g |
-| **Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 16 → 26 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 9 | 740g |
-| **Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 8 | 245g |
+| **Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 410g |
+| **Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 165g |
+| **Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 16 → 26 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 15 | 740g |
+| **Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 245g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 8 | 195g |
+| **Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 14 | 195g |
 

@@ -2,28 +2,28 @@
 
 # Poisoner items
 
-An **earned subclass**, opened by Alchemist 4.
+An **earned subclass**, opened by Alchemist 5.
 
 > Coats the blade before the swing. A weapon infusion adds its own damage and status to every hit, and is used up as it goes.
 
 **7 items** — [Utility](#utility) 4 · [Consumables](#consumables) 3
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Spiteful Ichor**<br>Melee attackers are Poisoned by the blood they draw.<br>`utility_spiteful_ichor` | Defense 2 | — | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | `charm` `poison` | 5 | Found | — |
-| **The Miasma Flask**<br>Carries Choking Fumes with you, its wearer included.<br>`utility_miasma_flask` | Incense 4 → 14<br>Defense -1<br>Magic Damage 3 | — | — | `poison` | 5 | Found | — |
-| **The Mother Vat**<br>Every poisoned body on the field pays its whole remaining debt at once.<br>`utility_mother_vat` | Magic Damage 2 | Yourself · 10 stamina · speed 6 | — | `signature` `poison` | 4 | Signature relic | — |
-| **The Open Wound**<br>Statuses on you never expire, including Burn, Poison and curses.<br>`utility_open_wound` | — | — | — | `charm` | 8 | Found | rewrites a rule: statusesPersist |
+| **Spiteful Ichor**<br>Melee attackers are Poisoned by the blood they draw.<br>`utility_spiteful_ichor` | Defense 2 | — | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | `charm` `poison` | 8 | Found | — |
+| **The Miasma Flask**<br>Carries Choking Fumes with you, its wearer included.<br>`utility_miasma_flask` | Incense 4 → 14<br>Defense -1<br>Magic Damage 3 | — | — | `poison` | 7 | Found | — |
+| **The Mother Vat**<br>Every poisoned body on the field pays its whole remaining debt at once.<br>`utility_mother_vat` | Magic Damage 2 | Yourself · 10 stamina · speed 6 | — | `signature` `poison` | 5 | Signature relic | — |
+| **The Open Wound**<br>Statuses on you never expire, including Burn, Poison and curses.<br>`utility_open_wound` | — | — | — | `charm` | 14 | Found | rewrites a rule: statusesPersist |
 
 ## Consumables
 
 | Item | Stats | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | 9 | `poison` `coating` | 4 | 130g |
-| **Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | 9 | `poison` `coating` | 4 | 130g |
-| **Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | 4 | `coating` `ice` | 4 | 130g |
+| **Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | 9 | `poison` `coating` | 5 | 130g |
+| **Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | 9 | `poison` `coating` | 5 | 130g |
+| **Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | 4 | `coating` `ice` | 5 | 130g |
 

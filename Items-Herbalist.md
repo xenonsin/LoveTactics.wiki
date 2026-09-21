@@ -2,34 +2,34 @@
 
 # Herbalist items
 
-An **earned crossing**, opened by Alchemist 8 and Hunter 8.
+An **earned crossing**, opened by Alchemist 12 and Hunter 12.
 
 > Brews from the ground it stands on. Harvests hazards and growth on the board into consumables mid-fight, and the same stem makes a poison or a cure.
 
 **8 items** — [Utility](#utility) 3 · [Abilities](#abilities) 2 · [Consumables](#consumables) 3
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Culler's Kit**<br>Every enemy you fell leaves a field reagent in your satchel.<br>`utility_cullers_kit` | Skill 2 | — | **Culler's Kit** — A foe you fell leaves a reagent in your satchel. | `charm` | 8 | Found | — |
-| **The Culler's Basket**<br>Consumes every hazard on the field. Each one heals your side and lifts one affliction.<br>`utility_cullers_basket` | Magic Defense 2 | Yourself · 9 stamina · speed 6 | — | `signature` `alchemy` | 8 | Signature relic | — |
-| **The Long Watch**<br>Start each battle with Regen.<br>`utility_long_watch` | — | — | — | `charm` | 8 | Found | opens the fight with a boon |
+| **Culler's Kit**<br>Every enemy you fell leaves a field reagent in your satchel.<br>`utility_cullers_kit` | Skill 2 | — | **Culler's Kit** — A foe you fell leaves a reagent in your satchel. | `charm` | 12 | Found | — |
+| **The Culler's Basket**<br>Consumes every hazard on the field. Each one heals your side and lifts one affliction.<br>`utility_cullers_basket` | Magic Defense 2 | Yourself · 9 stamina · speed 6 | — | `signature` `alchemy` | 12 | Signature relic | — |
+| **The Long Watch**<br>Start each battle with Regen.<br>`utility_long_watch` | — | — | — | `charm` | 12 | Found | opens the fight with a boon |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Distil**<br>Consumes a hazard on a nearby tile and brews it into a reagent in your grid.<br>`ability_distil` | Tile · reach 2 · 8 mana · speed 4 | `utility` | 8 | 410g |
-| **Field Brew**<br>Brews a 3x3 of restorative ground from the field: allies standing on it recover.<br>`ability_field_brew` | Tile · reach 3 · square 1 · 8 stamina · speed 4 | `restorative` | 8 | 245g |
+| **Distil**<br>Consumes a hazard on a nearby tile and brews it into a reagent in your grid.<br>`ability_distil` | Tile · reach 2 · 8 mana · speed 4 | `utility` | 12 | 410g |
+| **Field Brew**<br>Brews a 3x3 of restorative ground from the field: allies standing on it recover.<br>`ability_field_brew` | Tile · reach 3 · square 1 · 8 stamina · speed 4 | `restorative` | 12 | 245g |
 
 ## Consumables
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Bitterroot Draught**<br>Cleanses your afflictions and proofs you against hazards.<br>`consumable_bitterroot_draught` | — | Yourself · speed 2 | 3 | `draught` `restorative` | 8 | 230g |
-| **Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | 9 | `restorative` | 8 | 230g |
-| **Wildcraft Reagent**<br>Heals an ally and cleanses their afflictions.<br>`consumable_wildcraft_reagent` | Healing 18 → 28 | Ally · reach 1 · speed 2 | 5 | `draught` `restorative` | 8 | Crafted in the field |
+| **Bitterroot Draught**<br>Cleanses your afflictions and proofs you against hazards.<br>`consumable_bitterroot_draught` | — | Yourself · speed 2 | 3 | `draught` `restorative` | 12 | 230g |
+| **Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | 9 | `restorative` | 12 | 230g |
+| **Wildcraft Reagent**<br>Heals an ally and cleanses their afflictions.<br>`consumable_wildcraft_reagent` | Healing 18 → 28 | Ally · reach 1 · speed 2 | 5 | `draught` `restorative` | 15 | Found |
 

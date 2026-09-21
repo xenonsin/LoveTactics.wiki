@@ -2,36 +2,36 @@
 
 # Theurge items
 
-An **earned crossing**, opened by Mage 8 and Priest 8.
+An **earned crossing**, opened by Mage 15 and Priest 15.
 
 > Holds a holy spell and lets it grow. A wind-up gains power for every turn you keep channelling, and leaves blessed ground where it lands.
 
 **10 items** — [Weapons](#weapons) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Weapons
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 10 → 20<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 8 | Found |
+| **Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 8 → 18<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 15 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Pilgrim's Sandals**<br>Leaves Sanctuary on every tile you step off, and the walking heals you.<br>`utility_pilgrims_sandals` | Movement 1 | — | — | `boots` `holy` | 8 | Found | — |
-| **Second Utterance**<br>When one of your channels resolves, your next channeled spell needs no wind-up.<br>`utility_second_utterance` | Magic Damage 1<br>Speed 1 | — | **Second Utterance** — When a channel of yours resolves, your next channeled spell needs no wind-up. | `charm` | 8 | Found | — |
-| **The Kept Vigil**<br>Start each battle Blessed. Recover 4 mana after every fight you clear on an expedition.<br>`utility_kept_vigil` | — | — | — | `charm` | 8 | Found | opens the fight with a boon<br>acts between fights |
-| **The Unbroken Vigil**<br>Channeled: heals your side and burns theirs, scaled by how long you hold it.<br>`utility_unbroken_vigil` | Damage 8 → 20<br>Luck 2 | Centred on you · square 3 · 14 mana · speed 6 · wind-up 1–6 | — | `signature` `holy` | 8 | Signature relic | — |
-| **Vigil Beads**<br>Channelled spells cannot be interrupted, by anything.<br>`utility_vigil_beads` | Magic Defense 2 | — | **Vigil Beads** — Your channels cannot be interrupted, by anything. | `charm` `holy` | 8 | Found | — |
+| **Pilgrim's Sandals**<br>Leaves Sanctuary on every tile you step off, and the walking heals you.<br>`utility_pilgrims_sandals` | Movement 1 | — | — | `boots` `holy` | 15 | Found | — |
+| **Second Utterance**<br>When one of your channels resolves, your next channeled spell needs no wind-up.<br>`utility_second_utterance` | Magic Damage 1<br>Speed 1 | — | **Second Utterance** — When a channel of yours resolves, your next channeled spell needs no wind-up. | `charm` | 15 | Found | — |
+| **The Kept Vigil**<br>Start each battle Blessed. Recover 4 mana after every fight you clear on an expedition.<br>`utility_kept_vigil` | — | — | — | `charm` | 15 | Found | opens the fight with a boon<br>acts between fights |
+| **The Unbroken Vigil**<br>Channeled: heals your side and burns theirs, scaled by how long you hold it.<br>`utility_unbroken_vigil` | Damage 8 → 20<br>Luck 2 | Centred on you · square 3 · 14 mana · speed 6 · wind-up 1–6 | — | `signature` `holy` | 15 | Signature relic | — |
+| **Vigil Beads**<br>Channelled spells cannot be interrupted, by anything.<br>`utility_vigil_beads` | Magic Defense 2 | — | **Vigil Beads** — Your channels cannot be interrupted, by anything. | `charm` `holy` | 15 | Found | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 8 | 410g |
-| **Invocation**<br>Channeled: sears enemies in area.<br>`ability_invocation` | Damage 12 → 22 | Tile · reach 4 · diamond 1 · 14 mana · speed 5 · wind-up 4 | `holy` `magical` | 8 | 575g |
-| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 8 | 165g |
-| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 8 | 245g |
+| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 15 | 410g |
+| **Invocation**<br>Channeled: sears enemies in area.<br>`ability_invocation` | Damage 12 → 22 | Tile · reach 4 · diamond 1 · 14 mana · speed 5 · wind-up 4 | `holy` `magical` | 15 | 575g |
+| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 15 | 165g |
+| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 15 | 245g |
 

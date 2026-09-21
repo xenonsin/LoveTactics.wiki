@@ -2,33 +2,33 @@
 
 # Trapper items
 
-An **earned subclass**, opened by Hunter 5.
+An **earned subclass**, opened by Hunter 7.
 
 > Prepares the ground before the fight reaches it. Traps are placed on tiles in advance and inflict Root or damage on whoever walks in.
 
 **7 items** — [Utility](#utility) 3 · [Abilities](#abilities) 3 · [Consumables](#consumables) 1
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | `boots` | 5 | Found |
-| **The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | `signature` `primal` | 5 | Signature relic |
-| **Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | `detect traps` | 5 | Found |
+| **Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | `boots` | 7 | Found |
+| **The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | `signature` `primal` | 7 | Signature relic |
+| **Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | `detect traps` | 7 | Found |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 5 | 165g |
-| **The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 9 | 740g |
-| **The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 5 | 245g |
+| **Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 165g |
+| **The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 15 | 740g |
+| **The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 7 | 245g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 5 | 100g |
+| **Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 7 | 100g |
 

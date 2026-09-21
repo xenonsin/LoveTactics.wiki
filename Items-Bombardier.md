@@ -8,13 +8,13 @@ An **earned subclass**, opened by Alchemist 3.
 
 **8 items** — [Utility](#utility) 2 · [Abilities](#abilities) 3 · [Consumables](#consumables) 3
 
-Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 6 | Found | rewrites a rule: abilityRange, contactPenalty |
+| **The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 10 | Found | rewrites a rule: abilityRange, contactPenalty |
 | **The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | `signature` `impact` | 3 | Signature relic | — |
 
 ## Abilities
@@ -23,13 +23,13 @@ Rank is the 1–9 ladder a piece sits on: how deep in the rift it falls, or how 
 | --- | --- | --- | --- | :--: | --- |
 | **Blast Charge**<br>Buries powder on a tile. The first foe across it sets off damage in area.<br>`ability_blast_charge` | — | Tile · reach 3 · 12 mana · speed 4 | `trap` `fire` | 3 | 245g |
 | **Powder Keg**<br>Sets down an explosive barrel. Anything that hits it sets off a blast around it.<br>`ability_powder_keg` | — | Tile · reach 3 · 12 mana · speed 5 | `fire` `explosive` | 3 | 165g |
-| **The Held Reaction**<br>Channeled: increase damage the longer it is held; past the safe window it bursts on you.<br>`ability_held_reaction` | Damage 14 → 24 | Tile · reach 4 · square 1 · 12 mana · speed 4 · wind-up 2–6 | `fire` `explosive` | 8 | 660g |
+| **The Held Reaction**<br>Channeled: increase damage the longer it is held; past the safe window it bursts on you.<br>`ability_held_reaction` | Damage 14 → 24 | Tile · reach 4 · square 1 · 12 mana · speed 4 · wind-up 2–6 | `fire` `explosive` | 13 | 660g |
 
 ## Consumables
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 9 | 295g |
-| **Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 8 | 265g |
-| **Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `lightning` | 8 | 265g |
+| **Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 15 | 295g |
+| **Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 14 | 265g |
+| **Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `lightning` | 13 | 265g |
 
