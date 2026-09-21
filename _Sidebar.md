@@ -27,6 +27,7 @@
 - [Localization](Localization)
 - [Meals](Meals)
 - [Multiplayer](Multiplayer)
+- [Nagas](Nagas)
 - [Overworld](Overworld)
 - [Progression](Progression)
 - [Relics](Relics)
