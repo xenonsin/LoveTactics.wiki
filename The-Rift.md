@@ -38,14 +38,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Drift | Bloom-Wraith, Petal-Drift ×3 | 5 |
 | The Choir | Chorister, Bloom-Wraith, Petal-Drift | 4 |
-| The Unanswered | Monk, Priest ×2 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Hartwood Bride | The Hartwood Bride, Petal-Drift ×3 | 10 |
-| Phoenix | Champion, Bandit | 1.5 |
 | The Beloved | The Beloved, Chorister, Bloom-Wraith | 1.5 |
 
 ## Floor 2 — Lust
@@ -62,15 +60,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Drift | Bloom-Wraith, Petal-Drift ×3 | 5 |
 | The Choir | Chorister, Bloom-Wraith, Petal-Drift | 4 |
-| The Unanswered | Monk, Priest ×2 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Beloved | The Beloved, Chorister, Bloom-Wraith | 10 |
-| Phoenix | Champion, Bandit ×2 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×3 | 1.5 |
 | The Hartwood Bride | The Hartwood Bride, Petal-Drift ×3 | 1.5 |
 
 ## Floor 3 — Gluttony
@@ -88,8 +83,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Fen Swarm | Tallow Hound, Gorge-Fly ×3 | 5 |
 | Wolf Pack | Alpha Wolf, Wolf ×3 | 5 |
 | Carrion Flight | Carrion Crawler, Hawk ×3 | 4 |
-| Ogre | Ogre, Bandit ×4 | 4 |
-| The Overstayed | Druid, Archer ×2, Herbalist ×2 | 4 |
 | The Sounder | Wild Boar ×3 | 4 |
 | Bear | Bear ×3 | 3 |
 | Carrion Swarm | Carrion Crawler ×4 | 3 |
@@ -101,8 +94,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Fen Mouth | Grendlemaw, Bogswallow ×3 | 10 |
-| Phoenix | Champion, Bandit ×3 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×4 | 1.5 |
 | The Meandering Stag | Meandering Stag, Wolf ×2, Wild Boar | 1.5 |
 | The Sated | The Sated, Gorge-Fly ×2 | 1.5 |
 | The Sow | The Sow, Bear | 1.5 |
@@ -125,8 +116,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Wolf Pack | Alpha Wolf, Wolf ×4 | 5 |
 | Ancient Stag | Ancient Stag ×2 | 4 |
 | Carrion Flight | Carrion Crawler, Hawk ×3 | 4 |
-| Ogre | Ogre, Bandit ×5 | 4 |
-| The Overstayed | Druid, Archer ×2, Herbalist ×2 | 4 |
 | The Sounder | Wild Boar ×3 | 4 |
 | Bear | Bear ×4 | 3 |
 | Carrion Swarm | Carrion Crawler ×5 | 3 |
@@ -138,9 +127,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Sated | The Sated, Gorge-Fly ×3 | 10 |
-| Phoenix | Champion, Bandit ×4 | 1.5 |
 | The Fen Mouth | Grendlemaw, Bogswallow ×3 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×5 | 1.5 |
 | The Meandering Stag | Meandering Stag, Wolf ×2, Wild Boar | 1.5 |
 | The Sow | The Sow, Bear | 1.5 |
 | The Unseeing | The Unseeing, Wild Boar ×3 | 1.5 |
@@ -158,7 +145,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Chitters | Coffer-Crawler, Coin-Chitter ×4 | 5 |
 | The Assay | Assayer, Coffer-Crawler, Coin-Chitter | 4 |
-| The Undercut | Duelist, Rogue ×3 | 4 |
 | The Shoal | Fen Lancer, Shoalkin ×3 | 3 |
 
 **Elite**
@@ -166,9 +152,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Gilt Wyrm | The Gilt Wyrm, Coffer-Crawler ×2 | 10 |
-| Phoenix | Champion, Bandit ×5 | 1.5 |
 | The Fen Ooze | Slime ×3 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×6 | 1.5 |
 | The Hoard | The Hoard, Coin-Chitter ×2 | 1.5 |
 | The King Slime | King Slime, Slime ×2 | 1.5 |
 | The Undertow | The Undertow, Tidecaller, Fen Lancer ×2 | 1.5 |
@@ -185,7 +169,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Chitters | Coffer-Crawler, Coin-Chitter ×4 | 5 |
 | The Assay | Assayer, Coffer-Crawler, Coin-Chitter ×2 | 4 |
-| The Undercut | Duelist, Rogue ×3 | 4 |
 | The Shoal | Fen Lancer, Shoalkin ×3 | 3 |
 
 **Elite**
@@ -193,9 +176,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Hoard | The Hoard, Coin-Chitter ×3 | 10 |
-| Phoenix | Champion, Bandit ×6 | 1.5 |
 | The Fen Ooze | Slime ×3 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×7 | 1.5 |
 | The Gilt Wyrm | The Gilt Wyrm, Coffer-Crawler ×3 | 1.5 |
 | The King Slime | King Slime, Slime ×2 | 1.5 |
 | The Undertow | The Undertow, Tidecaller, Fen Lancer ×3 | 1.5 |
@@ -212,16 +193,13 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Ember Line | Cinder-Kin, Ember-Spit ×4 | 5 |
 | The Forge Pit | Forge-Wretch ×3, Cinder-Kin | 4 |
-| The Grudge | Fighter ×4 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unquenched | The Unquenched, Ember-Spit ×4 | 10 |
-| Phoenix | Champion, Bandit ×7 | 1.5 |
 | Rift-Born | Rift-Born, Cinder-Kin ×2 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×8 | 1.5 |
 
 ## Floor 8 — Wrath
 
@@ -235,15 +213,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Ember Line | Cinder-Kin, Ember-Spit ×4 | 5 |
 | The Forge Pit | Forge-Wretch ×3, Cinder-Kin | 4 |
-| The Grudge | Fighter ×4 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Rift-Born | Rift-Born, Cinder-Kin ×2 | 10 |
-| Phoenix | Champion, Bandit ×8 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×9 | 1.5 |
 | The Unquenched | The Unquenched, Ember-Spit ×4 | 1.5 |
 
 ## Floor 9 — Sloth
@@ -258,15 +233,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Drift Line | Drift-Thing, Rime-Gnat ×4 | 5 |
 | The Sleepers | Hollow Sleeper, Drift-Thing, Rime-Gnat ×2 | 4 |
-| The Standing Watch | Bulwark, Sworn of the Bastion ×3, Knight in Grey ×3 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Winter Hart | The Winter Hart, Rime-Gnat ×4 | 10 |
-| Phoenix | Champion, Bandit ×9 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×10 | 1.5 |
 | The Long Winter | The Long Winter, Hollow Sleeper ×2 | 1.5 |
 
 ## Floor 10 — Sloth
@@ -281,15 +253,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Drift Line | Drift-Thing, Rime-Gnat ×5 | 5 |
 | The Sleepers | Hollow Sleeper, Drift-Thing, Rime-Gnat ×2 | 4 |
-| The Standing Watch | Bulwark, Sworn of the Bastion ×4, Knight in Grey ×4 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Long Winter | The Long Winter, Hollow Sleeper ×2 | 10 |
-| Phoenix | Champion, Bandit ×10 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×11 | 1.5 |
 | The Winter Hart | The Winter Hart, Rime-Gnat ×4 | 1.5 |
 
 ## Floor 11 — Envy
@@ -303,15 +272,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Glass Field | Glass-Eater, Glass-Mote ×5 | 5 |
-| The Second Draught | Apothecary ×2, Alchemist ×4 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unwanted | The Unwanted, Glass-Eater ×2 | 10 |
-| Phoenix | Champion, Bandit ×11 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×12 | 1.5 |
 | The Second Self | The Second Self, Mimic-of-Ash, Glass-Mote ×3 | 1.5 |
 
 ## Floor 12 — Envy
@@ -325,15 +291,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Glass Field | Glass-Eater, Glass-Mote ×5 | 5 |
-| The Second Draught | Apothecary ×2, Alchemist ×5 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Second Self | The Second Self, Mimic-of-Ash, Glass-Mote ×4 | 10 |
-| Phoenix | Champion, Bandit ×12 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×13 | 1.5 |
 | The Unwanted | The Unwanted, Glass-Eater ×3 | 1.5 |
 
 ## Floor 13 — Pride
@@ -347,7 +310,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Rank | Gilded Sworn, Gilded Page ×5 | 5 |
-| The Cited | Elementalist, Mage ×4 | 4 |
 | The Colours | Standard-Bearer, Gilded Sworn, Gilded Page ×3 | 4 |
 
 **Elite**
@@ -355,9 +317,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Gallery | The Gallery, Standard-Bearer, Gilded Page ×4 | 10 |
-| Phoenix | Champion, Bandit ×13 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×14 | 1.5 |
-| The Peerless | The Peerless, Gilded Sworn ×3 | 1.5 |
 
 ## Floor 14 — Pride
 
@@ -370,17 +329,13 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Rank | Gilded Sworn, Gilded Page ×5 | 5 |
-| The Cited | Elementalist, Mage ×4 | 4 |
 | The Colours | Standard-Bearer, Gilded Sworn, Gilded Page ×3 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Peerless | The Peerless, Gilded Sworn ×3 | 10 |
-| Phoenix | Champion, Bandit ×14 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×15 | 1.5 |
-| The Gallery | The Gallery, Standard-Bearer, Gilded Page ×4 | 1.5 |
+| The Gallery | The Gallery, Standard-Bearer, Gilded Page ×4 | 10 |
 
 ## Floor 15 — The Hollow Crown
 
@@ -398,8 +353,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| Phoenix | Champion, Bandit ×15 | 1.5 |
 | The Barrow Lord | Barrow Lord, Skeleton Knight ×2 | 1.5 |
-| The Forsworn | Forsworn Captain, Forsworn Knight ×16 | 1.5 |
 | The Skeleton King | The Skeleton King, Skeleton Knight ×2, Skeleton Archer | 1.5 |
 
