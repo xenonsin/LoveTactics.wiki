@@ -19,7 +19,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Humanoid](Bestiary-Humanoid) — 81
   - [Object](Bestiary-Object) — 7
   - [Undead](Bestiary-Undead) — 10
-- **[Items](Items)** — all 857 items, by class and type.
+- **[Items](Items)** — all 858 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 7
   - [Artificer](Items-Artificer) — 6
@@ -58,7 +58,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Skirmisher](Items-Skirmisher) — 9
   - [Spellbreaker](Items-Spellbreaker) — 13
   - [Summoner](Items-Summoner) — 9
-  - [Theurge](Items-Theurge) — 10
+  - [Theurge](Items-Theurge) — 11
   - [Thief](Items-Thief) — 6
   - [Totemist](Items-Totemist) — 6
   - [Trapper](Items-Trapper) — 7
