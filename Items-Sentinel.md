@@ -8,7 +8,7 @@ An **earned subclass**, opened by Knight 5.
 
 **10 items** — [Armor](#armor) 2 · [Utility](#utility) 4 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -19,12 +19,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `charm` `nature` | 5 | Rift only |
-| **The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | `trinket` | 12 | Found |
-| **The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | `structure` | 5 | Found |
-| **Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `charm` | 5 | Found |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `charm` `nature` | 5 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) |
+| **The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | `trinket` | 12 | Found | — |
+| **The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | `structure` | 5 | Found | — |
+| **Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `charm` | 5 | Found | — |
 
 ## Abilities
 

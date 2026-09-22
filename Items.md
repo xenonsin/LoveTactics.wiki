@@ -8,6 +8,8 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 **Rank** is the 0–15 ladder every piece is placed on. A priced item is sold once the roster's best holder of its class has climbed that far; an unpriced one falls out of the rift at that depth. **Source** is `120g` for something a counter deals, *Found* for something the rift gives up, *Rift only* for a body's own trophy that is shown on the rack and never sold, and *Monster kit* for what is not a player's at all.
 
+**Dropped by** answers the question *Source* cannot: which body actually hands the piece over, and **every name there is a link into the [Bestiary](Bestiary)** — to that body's stat block, the rest of its kit, and the floors it stands on. A name there is a body some encounter really seats, measured rather than read off the blueprints — an authored list on a body nothing ever fields is not a way in. A body marked *(carried)* is holding one rather than being known for it, and a circle's lieutenant or general names its place in a queue that is walked unowned-first, so *#7* is seven complete descents to that circle. **A blank is a real answer**: most of the catalogue comes off no particular body and falls out of the depth-banded draw, which is by design — not everything is meant to be farmable.
+
 ## Root classes
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |

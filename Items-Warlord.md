@@ -8,7 +8,7 @@ An **earned subclass**, opened by Fighter 3.
 
 **11 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -18,15 +18,15 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 11 | Found |
-| **Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 12 | Found |
-| **Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | `banner` | 8 | Found |
-| **The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 6 | Found |
-| **The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | `signature` `banner` | 3 | Signature relic |
-| **The Yearling Pelt**<br>Grants Bereft.<br>`utility_the_yearling_pelt` | — | — | **Bereft** — The first ally to fall permanently raises your Damage this battle. | `trophy` `beast` | 13 | Rift only |
-| **Veteran's Resolve**<br>On first dropping below 40% health: raise a barrier and gain +4 Damage this battle.<br>`utility_veterans_resolve` | Defense 2 | — | **Last Stand** — Falling below 40% health once: raise a barrier and gain +4 damage for the battle. | `charm` | 8 | Found |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 11 | Found | — |
+| **Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 12 | Found | — |
+| **Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | `banner` | 8 | Found | — |
+| **The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 6 | Found | — |
+| **The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | `signature` `banner` | 3 | Signature relic | — |
+| **The Yearling Pelt**<br>Grants Bereft.<br>`utility_the_yearling_pelt` | — | — | **Bereft** — The first ally to fall permanently raises your Damage this battle. | `trophy` `beast` | 13 | Rift only | [The Sow](Bestiary-Beast#the-sow)<br>[The Undertow](Bestiary-Humanoid#the-undertow) |
+| **Veteran's Resolve**<br>On first dropping below 40% health: raise a barrier and gain +4 Damage this battle.<br>`utility_veterans_resolve` | Defense 2 | — | **Last Stand** — Falling below 40% health once: raise a barrier and gain +4 damage for the battle. | `charm` | 8 | Found | — |
 
 ## Abilities
 

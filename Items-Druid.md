@@ -8,7 +8,7 @@ An **earned subclass**, opened by Hunter 5.
 
 **8 items** — [Armor](#armor) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -18,11 +18,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| **Swailing Brand**<br>Sets off the ground on a tile: whatever it does, it does to everything beside it, once.<br>`utility_swailing_brand` | Damage 10 → 20 | Tile · reach 4 · square 1 · 12 mana · speed 6 | `charm` `nature` `zone` | 14 | Rift only |
-| **The Borrowed Pelt**<br>Turns you into a wyrm, gaining Wyrm Shape. Reserves mana while worn.<br>`utility_borrowed_pelt` | Damage 2 | Yourself · speed 5 | `signature` `primal` `illusion` | 5 | Signature relic |
-| **Trackless Boots**<br>Crosses forest, sand, snow and rubble at the cost of open field.<br>`utility_trackless_boots` | Movement 1 | — | `boots` | 5 | Found |
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| **Swailing Brand**<br>Sets off the ground on a tile: whatever it does, it does to everything beside it, once.<br>`utility_swailing_brand` | Damage 10 → 20 | Tile · reach 4 · square 1 · 12 mana · speed 6 | `charm` `nature` `zone` | 14 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) |
+| **The Borrowed Pelt**<br>Turns you into a wyrm, gaining Wyrm Shape. Reserves mana while worn.<br>`utility_borrowed_pelt` | Damage 2 | Yourself · speed 5 | `signature` `primal` `illusion` | 5 | Signature relic | — |
+| **Trackless Boots**<br>Crosses forest, sand, snow and rubble at the cost of open field.<br>`utility_trackless_boots` | Movement 1 | — | `boots` | 5 | Found | — |
 
 ## Abilities
 

@@ -8,7 +8,7 @@ A **root** class: every body holds it from the first morning.
 
 **44 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 10 · [Abilities](#abilities) 7 · [Consumables](#consumables) 14
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -20,33 +20,33 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| **Choking Apron**<br>Inflicts Poison on adjacent foes.<br>`armor_choking_apron` | Defense 3 → 13<br>Movement -1<br>Resist poison 3 | — | `leather` `poison` | 10 | Found |
-| **Everdraught Bandolier**<br>On hit taken: drink a healing potion, no turn spent.<br>`armor_everdraught_bandolier` | Defense 3 → 13<br>Movement -1 | **Survivor's Reflex** — Bloodied by a blow, you drink a healing potion at once. No turn spent. | `leather` | 11 | Found |
-| **Ichor Coat**<br>Melee attackers are Poisoned by the blood they draw.<br>`armor_ichor_coat` | Defense 5 → 15<br>Movement -1<br>Resist poison 3 | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | `leather` `poison` | 11 | Found |
-| **Leaden Ward**<br>Drinks fire and lightning; does little against a blade.<br>`armor_leaden_ward` | Defense 2 → 12<br>Magic Defense 4 → 14<br>Movement -1<br>Resist fire 5<br>Resist lightning 5<br>Resist magical 2 | — | — | 5 | Found |
-| **Quicksilver Mantle**<br>On elemental damage taken: become proof against that element for a turn, and strike with it.<br>`armor_quicksilver_mantle` | Defense 1 → 11<br>Movement -1 | **Adaptive** — Takes an element into itself: proof against it, and striking with it. | `cloth` | 9 | Rift only |
-| **Rimecloth**<br>Drinks cold, and shortens the frostbitten afflictions that come with it.<br>`armor_rimecloth` | Magic Defense 3 → 13<br>Movement -1<br>Status Resist 3<br>Resist ice 6 | — | `cloth` `ice` | 3 | Found |
-| **Salamander Hide**<br>Drinks fire. Does nothing whatever about anything else.<br>`armor_salamander_hide` | Defense 3 → 13<br>Movement -1<br>Resist fire 6 | — | `hide` `fire` | 1 | Found |
-| **Stormcloth**<br>Drinks lightning. Does nothing whatever about anything else.<br>`armor_stormcloth` | Magic Defense 3 → 13<br>Movement -1<br>Resist lightning 6 | — | `cloth` `lightning` | 2 | Found |
-| **The Reagent Vest**<br>Increases the amount every adjacent consumable deals or heals, and gives each the poison tag.<br>`armor_reagent_vest` | Defense 2 → 12<br>Movement -1<br>Aura Amount 3 | — | `leather` `poison` | 9 | Found |
-| **Volatile Carapace**<br>On death: deals damage in area, allies included.<br>`armor_volatile_carapace` | Defense 4 → 14<br>Movement -1<br>Resist fire 2 | **Volatile** — When it falls, it bursts. Everything nearby takes the blast. | `leather` `explosive` | 14 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| **Choking Apron**<br>Inflicts Poison on adjacent foes.<br>`armor_choking_apron` | Defense 3 → 13<br>Movement -1<br>Resist poison 3 | — | `leather` `poison` | 10 | Found | — |
+| **Everdraught Bandolier**<br>On hit taken: drink a healing potion, no turn spent.<br>`armor_everdraught_bandolier` | Defense 3 → 13<br>Movement -1 | **Survivor's Reflex** — Bloodied by a blow, you drink a healing potion at once. No turn spent. | `leather` | 11 | Found | — |
+| **Ichor Coat**<br>Melee attackers are Poisoned by the blood they draw.<br>`armor_ichor_coat` | Defense 5 → 15<br>Movement -1<br>Resist poison 3 | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | `leather` `poison` | 11 | Found | — |
+| **Leaden Ward**<br>Drinks fire and lightning; does little against a blade.<br>`armor_leaden_ward` | Defense 2 → 12<br>Magic Defense 4 → 14<br>Movement -1<br>Resist fire 5<br>Resist lightning 5<br>Resist magical 2 | — | — | 5 | Found | — |
+| **Quicksilver Mantle**<br>On elemental damage taken: become proof against that element for a turn, and strike with it.<br>`armor_quicksilver_mantle` | Defense 1 → 11<br>Movement -1 | **Adaptive** — Takes an element into itself: proof against it, and striking with it. | `cloth` | 9 | Rift only | [King Slime](Bestiary-Beast#king-slime) |
+| **Rimecloth**<br>Drinks cold, and shortens the frostbitten afflictions that come with it.<br>`armor_rimecloth` | Magic Defense 3 → 13<br>Movement -1<br>Status Resist 3<br>Resist ice 6 | — | `cloth` `ice` | 3 | Found | [Slime](Bestiary-Beast#slime) |
+| **Salamander Hide**<br>Drinks fire. Does nothing whatever about anything else.<br>`armor_salamander_hide` | Defense 3 → 13<br>Movement -1<br>Resist fire 6 | — | `hide` `fire` | 1 | Found | [Slime](Bestiary-Beast#slime) |
+| **Stormcloth**<br>Drinks lightning. Does nothing whatever about anything else.<br>`armor_stormcloth` | Magic Defense 3 → 13<br>Movement -1<br>Resist lightning 6 | — | `cloth` `lightning` | 2 | Found | [Slime](Bestiary-Beast#slime) |
+| **The Reagent Vest**<br>Increases the amount every adjacent consumable deals or heals, and gives each the poison tag.<br>`armor_reagent_vest` | Defense 2 → 12<br>Movement -1<br>Aura Amount 3 | — | `leather` `poison` | 9 | Found | — |
+| **Volatile Carapace**<br>On death: deals damage in area, allies included.<br>`armor_volatile_carapace` | Defense 4 → 14<br>Movement -1<br>Resist fire 2 | **Volatile** — When it falls, it bursts. Everything nearby takes the blast. | `leather` `explosive` | 14 | Found | — |
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Alchemic Mastery**<br>Increases the amount every adjacent consumable deals or heals.<br>`utility_alchemic_mastery` | Aura Amount 5 → 15<br>Skill 2 | — | — | `arcane` | 6 | Found | — |
-| **Aqua Vitae**<br>Heals three times, then grants the party a copy of your strongest.<br>`utility_aqua_vitae` | Magic Damage 2 → 12 | Yourself · 20 mana · speed 6 | — | `signature` `arcane` | 0 | Signature relic | bound to its bearer |
-| **Everflask**<br>Adjacent consumables are not spent when used.<br>`utility_everflask` | Magic Damage 1 | — | — | `arcane` | 7 | Found | — |
-| **Jealous Resin**<br>Blocks any attempt to steal an item from you.<br>`utility_jealous_resin` | Defense 2 | — | **Jealous Resin** — Nothing can be stolen from the bearer's grid. | `charm` `ward` | 4 | Found | — |
-| **Long-Fuse Reagent**<br>Adjacent consumables can be thrown one tile further.<br>`utility_long_fuse_reagent` | Aura Range 1 → 2<br>Magic Damage 1 | — | — | `arcane` | 8 | Found | — |
-| **Philosopher's Stone**<br>Summons a duplicate of an enemy that fights for you. It dies to a single hit.<br>`utility_philosophers_stone` | Magic Damage 2 | Enemy · reach 3 · 24 mana · speed 6 | — | `arcane` `illusion` | 15 | Found | — |
-| **Reagent Harness**<br>Pays for a spell beyond your mana out of a Mana Potion instead.<br>`utility_alchemists_reservoir` | Magic Damage 1 | — | **Alchemist's Reservoir** — When a spell outruns your mana, you drink a mana draught to cast it anyway. | `satchel` `arcane` | 12 | Found | — |
-| **Tempered Gut**<br>Immune to Poison and Acid.<br>`utility_tempered_gut` | Magic Defense 3 | — | — | `charm` | 6 | Found | immune to 1, 2 |
-| **The Unbroken Surface**<br>Open each battle proof against blades, points and blows.<br>`utility_unbroken_surface` | — | — | — | `protective` | 2 | Rift only | opens the fight with a boon |
-| **Wellspring Sandals**<br>Every tile you leave fills with mana: the first ally to walk through it drinks 8 back.<br>`utility_wellspring_sandals` | Movement 1 | — | — | `boots` `arcane` | 0 | Rift only | — |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| **Alchemic Mastery**<br>Increases the amount every adjacent consumable deals or heals.<br>`utility_alchemic_mastery` | Aura Amount 5 → 15<br>Skill 2 | — | — | `arcane` | 6 | Found | — | — |
+| **Aqua Vitae**<br>Heals three times, then grants the party a copy of your strongest.<br>`utility_aqua_vitae` | Magic Damage 2 → 12 | Yourself · 20 mana · speed 6 | — | `signature` `arcane` | 0 | Signature relic | — | bound to its bearer |
+| **Everflask**<br>Adjacent consumables are not spent when used.<br>`utility_everflask` | Magic Damage 1 | — | — | `arcane` | 7 | Found | — | — |
+| **Jealous Resin**<br>Blocks any attempt to steal an item from you.<br>`utility_jealous_resin` | Defense 2 | — | **Jealous Resin** — Nothing can be stolen from the bearer's grid. | `charm` `ward` | 4 | Found | — | — |
+| **Long-Fuse Reagent**<br>Adjacent consumables can be thrown one tile further.<br>`utility_long_fuse_reagent` | Aura Range 1 → 2<br>Magic Damage 1 | — | — | `arcane` | 8 | Found | — | — |
+| **Philosopher's Stone**<br>Summons a duplicate of an enemy that fights for you. It dies to a single hit.<br>`utility_philosophers_stone` | Magic Damage 2 | Enemy · reach 3 · 24 mana · speed 6 | — | `arcane` `illusion` | 15 | Found | — | — |
+| **Reagent Harness**<br>Pays for a spell beyond your mana out of a Mana Potion instead.<br>`utility_alchemists_reservoir` | Magic Damage 1 | — | **Alchemist's Reservoir** — When a spell outruns your mana, you drink a mana draught to cast it anyway. | `satchel` `arcane` | 12 | Found | — | — |
+| **Tempered Gut**<br>Immune to Poison and Acid.<br>`utility_tempered_gut` | Magic Defense 3 | — | — | `charm` | 6 | Found | — | immune to 1, 2 |
+| **The Unbroken Surface**<br>Open each battle proof against blades, points and blows.<br>`utility_unbroken_surface` | — | — | — | `protective` | 2 | Rift only | [King Slime](Bestiary-Beast#king-slime) | opens the fight with a boon |
+| **Wellspring Sandals**<br>Every tile you leave fills with mana: the first ally to walk through it drinks 8 back.<br>`utility_wellspring_sandals` | Movement 1 | — | — | `boots` `arcane` | 0 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) | — |
 
 ## Abilities
 

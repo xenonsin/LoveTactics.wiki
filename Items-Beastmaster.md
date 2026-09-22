@@ -8,18 +8,18 @@ An **earned subclass**, opened by Hunter 3.
 
 **7 items** — [Utility](#utility) 6 · [Abilities](#abilities) 1
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **Beastlord's Bond**<br>Each time you act, creatures you have summoned within 3 tiles are healed.<br>`utility_beastlords_bond` | Damage 1 | — | **Beastlord's Bond** — Every action you take heals the creatures you summoned that are standing near you. | `charm` `beast` | 5 | Found |
-| **Companion Whistle**<br>Starts each battle with a wolf at your side.<br>`utility_companion_whistle` | Damage 1 | — | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `beast` | 11 | Found |
-| **Falconer's Glove**<br>Starts each battle with a hawk at your side; it inflicts Mark on the nearest foe at the opening bell.<br>`utility_falconers_glove` | Skill 2 | — | **Falconer's Hawk** — A hawk starts at your side and Marks the nearest foe at the opening bell. | `beast` | 11 | Found |
-| **Hunting Horn**<br>Replaces Wait with Perform: sound the next of three airs for yourself and every ally in earshot.<br>`utility_hunting_horn` | Air Duration 10 → 20<br>Air Amount 5 → 15<br>Magic Defense 1 | — | — | `horn` | 10 | Found |
-| **The Second Leash**<br>Braces every beast you field, and each is emboldened by the others still standing.<br>`utility_second_leash` | Defense 2 | Yourself · 10 stamina · speed 5 | — | `signature` `primal` | 3 | Signature relic |
-| **Treeline Horn**<br>Calls a wild boar. One at a time; reserves a third of your stamina.<br>`utility_treeline_horn` | — | Tile · reach 2 · 8 stamina · speed 5 | — | `horn` `summon` | 12 | Rift only |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **Beastlord's Bond**<br>Each time you act, creatures you have summoned within 3 tiles are healed.<br>`utility_beastlords_bond` | Damage 1 | — | **Beastlord's Bond** — Every action you take heals the creatures you summoned that are standing near you. | `charm` `beast` | 5 | Found | — |
+| **Companion Whistle**<br>Starts each battle with a wolf at your side.<br>`utility_companion_whistle` | Damage 1 | — | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `beast` | 11 | Found | — |
+| **Falconer's Glove**<br>Starts each battle with a hawk at your side; it inflicts Mark on the nearest foe at the opening bell.<br>`utility_falconers_glove` | Skill 2 | — | **Falconer's Hawk** — A hawk starts at your side and Marks the nearest foe at the opening bell. | `beast` | 11 | Found | — |
+| **Hunting Horn**<br>Replaces Wait with Perform: sound the next of three airs for yourself and every ally in earshot.<br>`utility_hunting_horn` | Air Duration 10 → 20<br>Air Amount 5 → 15<br>Magic Defense 1 | — | — | `horn` | 10 | Found | — |
+| **The Second Leash**<br>Braces every beast you field, and each is emboldened by the others still standing.<br>`utility_second_leash` | Defense 2 | Yourself · 10 stamina · speed 5 | — | `signature` `primal` | 3 | Signature relic | — |
+| **Treeline Horn**<br>Calls a wild boar. One at a time; reserves a third of your stamina.<br>`utility_treeline_horn` | — | Tile · reach 2 · 8 stamina · speed 5 | — | `horn` `summon` | 12 | Rift only | [The Unseeing](Bestiary-Beast#the-unseeing) |
 
 ## Abilities
 

@@ -8,48 +8,48 @@ A **root** class: every body holds it from the first morning.
 
 **40 items** — [Weapons](#weapons) 11 · [Armor](#armor) 6 · [Utility](#utility) 9 · [Abilities](#abilities) 10 · [Consumables](#consumables) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
-| Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
-| **Borrowed Time**<br>Increase damage by 0.6% per 1% of the foe's missing health. At three kills collected, grants the party Haste.<br>`weapon_borrowed_time` | Damage 5 → 16 | Enemy · reach 1 · 8 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` `signature` | 0 | Signature relic | bound to its bearer |
-| **Cutpurse Knife**<br>Inflicts Bleed and drains the target's stamina into your own.<br>`weapon_cutpurse_knife` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `guile` `melee` | 12 | Found | — |
-| **Iron Dagger**<br>Inflicts Bleed.<br>`weapon_iron_dagger` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 0 | 80g | — |
-| **Kingsblood Dagger**<br>Inflicts a Bleed of 5. Deal 50% more damage to a foe that already carries Bleed.<br>`weapon_kingsblood_dagger` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 1 | — | — | `dagger` `pierce` `physical` `melee` | 13 | Found | — |
-| **Nightjar**<br>Inflicts Bleed. A kill leaves you Invisible until your next turn.<br>`weapon_nightjar` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 12 | Found | — |
-| **Silt Knife**<br>Bleeds. Deals 4 extra damage to a Wet target.<br>`weapon_silt_knife` | Damage 8 → 18 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 4 | Found | never in a starting kit |
-| **Slipknife**<br>Inflicts Bleed. On hit taken: appear beside the attacker and cut.<br>`weapon_slipknife` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 2 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — |
-| **The Mired Kris**<br>Inflicts Bleed and Mired.<br>`weapon_mired_kris` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — |
-| **The Second Bite**<br>Strikes twice when your Speed exceeds the target's by 2 or more. Inflicts Bleed.<br>`weapon_the_second_bite` | Damage 15 → 25 | Enemy · reach 1 · 5 stamina · speed 2 | — | 1 | `dagger` `pierce` `physical` `melee` | 15 | Rift only | — |
-| **The Thin Place**<br>Inflicts Bleed. The stab is turned by wards, the wound by nothing.<br>`weapon_thin_place` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `magical` `melee` | 11 | Found | — |
-| **The Throughline**<br>Deals 40% damage and inflicts Bleed on the tile behind, +20% per adjacent dagger.<br>`weapon_throughline` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 15 | Found | — |
+| Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | :--: | --- | :--: | --- | --- | --- |
+| **Borrowed Time**<br>Increase damage by 0.6% per 1% of the foe's missing health. At three kills collected, grants the party Haste.<br>`weapon_borrowed_time` | Damage 5 → 16 | Enemy · reach 1 · 8 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` `signature` | 0 | Signature relic | — | bound to its bearer |
+| **Cutpurse Knife**<br>Inflicts Bleed and drains the target's stamina into your own.<br>`weapon_cutpurse_knife` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `guile` `melee` | 12 | Found | — | — |
+| **Iron Dagger**<br>Inflicts Bleed.<br>`weapon_iron_dagger` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 0 | 80g | — | — |
+| **Kingsblood Dagger**<br>Inflicts a Bleed of 5. Deal 50% more damage to a foe that already carries Bleed.<br>`weapon_kingsblood_dagger` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 1 | — | — | `dagger` `pierce` `physical` `melee` | 13 | Found | — | — |
+| **Nightjar**<br>Inflicts Bleed. A kill leaves you Invisible until your next turn.<br>`weapon_nightjar` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 12 | Found | — | — |
+| **Silt Knife**<br>Bleeds. Deals 4 extra damage to a Wet target.<br>`weapon_silt_knife` | Damage 8 → 18 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 4 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) *(carried)* | never in a starting kit |
+| **Slipknife**<br>Inflicts Bleed. On hit taken: appear beside the attacker and cut.<br>`weapon_slipknife` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 2 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — | — |
+| **The Mired Kris**<br>Inflicts Bleed and Mired.<br>`weapon_mired_kris` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — | — |
+| **The Second Bite**<br>Strikes twice when your Speed exceeds the target's by 2 or more. Inflicts Bleed.<br>`weapon_the_second_bite` | Damage 15 → 25 | Enemy · reach 1 · 5 stamina · speed 2 | — | 1 | `dagger` `pierce` `physical` `melee` | 15 | Rift only | [The White Wolf](Bestiary-Beast#the-white-wolf) | — |
+| **The Thin Place**<br>Inflicts Bleed. The stab is turned by wards, the wound by nothing.<br>`weapon_thin_place` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `magical` `melee` | 11 | Found | — | — |
+| **The Throughline**<br>Deals 40% damage and inflicts Bleed on the tile behind, +20% per adjacent dagger.<br>`weapon_throughline` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 15 | Found | — | — |
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| **Leather Armor**<br>Medium armor. Turns aside a glancing blade.<br>`armor_leather_armor` | Defense 2 → 12<br>Movement -1<br>Resist physical 2<br>Resist slash 3 | — | — | 1 | Found |
-| **Opportunist's Harness**<br>On inflicting a debuff: gain Haste, then go on cooldown.<br>`armor_opportunists_harness` | Defense 3 → 13<br>Movement -1 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `leather` | 6 | Found |
-| **Second-Chance Vest**<br>On a physical attack: deflect it, then go on cooldown.<br>`armor_second_chance_vest` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | `leather` | 9 | Found |
-| **Slipstep Leathers**<br>On hit taken: appear beside the attacker and cut, for a swing's stamina.<br>`armor_slipstep_leathers` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | `leather` | 10 | Found |
-| **Smokecloth Wrap**<br>Deflects the first attack that would hit you, and blinks you two tiles clear.<br>`armor_smokecloth_wrap` | Defense 2 → 12<br>Movement -1 | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | `cloth` | 2 | Found |
-| **The Unlit Hood**<br>On surviving a hit: turn Invisible until your next turn.<br>`armor_unlit_hood` | Defense 2 → 12<br>Movement -1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `cloth` | 9 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| **Leather Armor**<br>Medium armor. Turns aside a glancing blade.<br>`armor_leather_armor` | Defense 2 → 12<br>Movement -1<br>Resist physical 2<br>Resist slash 3 | — | — | 1 | Found | — |
+| **Opportunist's Harness**<br>On inflicting a debuff: gain Haste, then go on cooldown.<br>`armor_opportunists_harness` | Defense 3 → 13<br>Movement -1 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `leather` | 6 | Found | — |
+| **Second-Chance Vest**<br>On a physical attack: deflect it, then go on cooldown.<br>`armor_second_chance_vest` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | `leather` | 9 | Found | — |
+| **Slipstep Leathers**<br>On hit taken: appear beside the attacker and cut, for a swing's stamina.<br>`armor_slipstep_leathers` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | `leather` | 10 | Found | — |
+| **Smokecloth Wrap**<br>Deflects the first attack that would hit you, and blinks you two tiles clear.<br>`armor_smokecloth_wrap` | Defense 2 → 12<br>Movement -1 | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | `cloth` | 2 | Found | — |
+| **The Unlit Hood**<br>On surviving a hit: turn Invisible until your next turn.<br>`armor_unlit_hood` | Defense 2 → 12<br>Movement -1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `cloth` | 9 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) |
 
 ## Utility
 
-| Item | Stats | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | :--: | --- | --- |
-| **Boots of Speed**<br>Grants bonus Movement.<br>`utility_boots_of_speed` | Movement 1 → 3 | — | `boots` | 0 | Found | — |
-| **Deadhand Grip**<br>Immune to Disarm.<br>`utility_deadhand_grip` | Defense 1<br>Damage 1 | — | `charm` | 5 | Found | immune to 1 |
-| **Feather Boots**<br>Traps never spring underfoot. Yours or the enemy's.<br>`utility_feather_boots` | Movement 1 | — | `boots` `ignore traps` | 0 | Found | — |
-| **Gillscale Wrap**<br>Water costs one tile to cross and deep water can be entered. You cannot drown.<br>`utility_gillscale_wrap` | — | — | `swim` | 1 | Found | never in a starting kit |
-| **Guttering Lamp**<br>Struck and still standing, the bearer slips out of sight until its next turn.<br>`utility_vanishing_act` | Movement 0 → 1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `charm` | 8 | Found | — |
-| **Opportunist's Charm**<br>When you afflict a foe with a debuff, you gain Hasted. Then it goes on cooldown.<br>`utility_opportunists_charm` | Luck 3 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `charm` | 5 | Found | — |
-| **Sidelong Greaves**<br>Its wearer walks straight through enemy bodies, though never stops on one.<br>`utility_sidelong_greaves` | Movement 0 → 3 | — | `boots` | 3 | Found | — |
-| **Slipchain Charm**<br>Immune to Root and Mired.<br>`utility_slipchain_charm` | Luck 1<br>Movement 1 | — | `charm` | 4 | Found | immune to 1, 2 |
-| **Zephyr Striders**<br>Every tile costs one to cross, and no ground is impassable -- mountains included. Walls still stop you.<br>`utility_zephyr_striders` | Movement 1 | — | `boots` `flying` | 7 | Found | — |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | :--: | --- | --- | --- |
+| **Boots of Speed**<br>Grants bonus Movement.<br>`utility_boots_of_speed` | Movement 1 → 3 | — | `boots` | 0 | Found | — | — |
+| **Deadhand Grip**<br>Immune to Disarm.<br>`utility_deadhand_grip` | Defense 1<br>Damage 1 | — | `charm` | 5 | Found | — | immune to 1 |
+| **Feather Boots**<br>Traps never spring underfoot. Yours or the enemy's.<br>`utility_feather_boots` | Movement 1 | — | `boots` `ignore traps` | 0 | Found | — | — |
+| **Gillscale Wrap**<br>Water costs one tile to cross and deep water can be entered. You cannot drown.<br>`utility_gillscale_wrap` | — | — | `swim` | 1 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) *(carried)* | never in a starting kit |
+| **Guttering Lamp**<br>Struck and still standing, the bearer slips out of sight until its next turn.<br>`utility_vanishing_act` | Movement 0 → 1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `charm` | 8 | Found | — | — |
+| **Opportunist's Charm**<br>When you afflict a foe with a debuff, you gain Hasted. Then it goes on cooldown.<br>`utility_opportunists_charm` | Luck 3 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `charm` | 5 | Found | — | — |
+| **Sidelong Greaves**<br>Its wearer walks straight through enemy bodies, though never stops on one.<br>`utility_sidelong_greaves` | Movement 0 → 3 | — | `boots` | 3 | Found | — | — |
+| **Slipchain Charm**<br>Immune to Root and Mired.<br>`utility_slipchain_charm` | Luck 1<br>Movement 1 | — | `charm` | 4 | Found | — | immune to 1, 2 |
+| **Zephyr Striders**<br>Every tile costs one to cross, and no ground is impassable -- mountains included. Walls still stop you.<br>`utility_zephyr_striders` | Movement 1 | — | `boots` `flying` | 7 | Found | — | — |
 
 ## Abilities
 

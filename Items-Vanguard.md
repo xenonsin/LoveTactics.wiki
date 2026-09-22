@@ -8,23 +8,23 @@ An **earned crossing**, opened by Knight 12 and Rogue 12.
 
 **8 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 2
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| **Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| **Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) |
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | `charm` | 12 | Found | — |
-| **Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | `trinket` | 12 | Found | opens the fight with a boon |
-| **Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | `charm` | 12 | Found | — |
-| **The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | `charm` `nature` | 12 | Rift only | — |
-| **The Wedge**<br>Knockback 2 and inflicts Sunder down the lane ahead of you.<br>`utility_the_wedge` | Damage 2 | Tile · reach 1 · 12 stamina · speed 6 | — | `signature` `impact` `physical` | 12 | Signature relic | — |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| **Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | `charm` | 12 | Found | — | — |
+| **Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | `trinket` | 12 | Found | — | opens the fight with a boon |
+| **Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | `charm` | 12 | Found | — | — |
+| **The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | `charm` `nature` | 12 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) | — |
+| **The Wedge**<br>Knockback 2 and inflicts Sunder down the lane ahead of you.<br>`utility_the_wedge` | Damage 2 | Tile · reach 1 · 12 stamina · speed 6 | — | `signature` `impact` `physical` | 12 | Signature relic | — | — |
 
 ## Abilities
 

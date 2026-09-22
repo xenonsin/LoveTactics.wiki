@@ -8,7 +8,7 @@ An **earned crossing**, opened by Hunter 8 and Rogue 8.
 
 **9 items** — [Weapons](#weapons) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -18,13 +18,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 8 | Rift only |
-| **Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | `charm` | 8 | Found |
-| **Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | `signature` `primal` | 8 | Signature relic |
-| **The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | `charm` `guile` | 8 | Found |
-| **The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | `charm` | 8 | Found |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 8 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
+| **Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | `charm` | 8 | Found | — |
+| **Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | `signature` `primal` | 8 | Signature relic | — |
+| **The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | `charm` `guile` | 8 | Found | — |
+| **The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | `charm` | 8 | Found | — |
 
 ## Abilities
 

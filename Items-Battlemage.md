@@ -8,18 +8,18 @@ An **earned crossing**, opened by Fighter 12 and Mage 12.
 
 **7 items** — [Utility](#utility) 6 · [Abilities](#abilities) 1
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **Arcane Conduit**<br>Grid neighbours deal and heal 50% more, consuming 2 Arcane each time. Casting banks Arcane.<br>`utility_arcane_conduit` | Magic Damage 2 | — | **Arcane Conduit** — Increases what items beside this one in the grid deal or heal by 50%. Consumes 2 Arcane each time. | `charm` `magical` | 12 | Found |
-| **Battle Casting**<br>Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana.<br>`utility_battle_casting` | Spell Discount 30 → 40<br>Strike Refund 3 → 8<br>Defense 1 | — | **Battle Casting** — Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana. | `charm` `magical` | 12 | Found |
-| **Resonant Grip**<br>Weapon strikes carry the element of your last cast.<br>`utility_resonant_grip` | Magic Damage 2 | — | **Resonant Grip** — Your weapon strikes carry the element of whatever you last cast. | `charm` | 12 | Found |
-| **Spellstrike**<br>Adjacent weapons gain magical and inflict Burn.<br>`utility_spellstrike` | Magic Damage 2 | — | — | `charm` `fire` | 12 | Found |
-| **The Bared Head**<br>Raises maximum mana and stamina by 4 each. Lowers maximum health by 8.<br>`utility_bared_head` | Max Health -8<br>Max Mana 4<br>Max Stamina 4 | — | — | `charm` | 12 | Found |
-| **The Folded Word**<br>Grants your next three blows the element of your last spell.<br>`utility_folded_word` | Magic Damage 2 | Yourself · 10 mana · speed 4 | — | `signature` `arcane` | 12 | Signature relic |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **Arcane Conduit**<br>Grid neighbours deal and heal 50% more, consuming 2 Arcane each time. Casting banks Arcane.<br>`utility_arcane_conduit` | Magic Damage 2 | — | **Arcane Conduit** — Increases what items beside this one in the grid deal or heal by 50%. Consumes 2 Arcane each time. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| **Battle Casting**<br>Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana.<br>`utility_battle_casting` | Spell Discount 30 → 40<br>Strike Refund 3 → 8<br>Defense 1 | — | **Battle Casting** — Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| **Resonant Grip**<br>Weapon strikes carry the element of your last cast.<br>`utility_resonant_grip` | Magic Damage 2 | — | **Resonant Grip** — Your weapon strikes carry the element of whatever you last cast. | `charm` | 12 | Found | — |
+| **Spellstrike**<br>Adjacent weapons gain magical and inflict Burn.<br>`utility_spellstrike` | Magic Damage 2 | — | — | `charm` `fire` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| **The Bared Head**<br>Raises maximum mana and stamina by 4 each. Lowers maximum health by 8.<br>`utility_bared_head` | Max Health -8<br>Max Mana 4<br>Max Stamina 4 | — | — | `charm` | 12 | Found | — |
+| **The Folded Word**<br>Grants your next three blows the element of your last spell.<br>`utility_folded_word` | Magic Damage 2 | Yourself · 10 mana · speed 4 | — | `signature` `arcane` | 12 | Signature relic | — |
 
 ## Abilities
 

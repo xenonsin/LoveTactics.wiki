@@ -8,17 +8,17 @@ An **earned crossing**, opened by Alchemist 15 and Fighter 15.
 
 **7 items** — [Utility](#utility) 5 · [Consumables](#consumables) 2
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| **Alchemist's Bandolier**<br>Bloodied by a blow, you drink a healing potion on reflex, spending no turn.<br>`utility_survivors_reflex` | Defense 1<br>Luck 1 | — | **Survivor's Reflex** — Bloodied by a blow, you drink a healing potion at once. No turn spent. | `satchel` | 15 | Found |
-| **Brawler's Bandolier**<br>When you drink a draught, you gain Haste. Nearly buying back the turn it cost.<br>`utility_brawlers_bandolier` | Damage 1<br>Speed 1 | — | **Brawler's Bandolier** — When you drink a draught, you gain Haste. The tempo the drink cost, handed back. | `charm` | 15 | Found |
-| **Field Still**<br>Brews a draught into your grid at the start of each of your turns.<br>`utility_field_still` | Magic Defense 1 | — | **Field Still** — A reagent is brewed into your grid at the top of each of your turns. | `charm` | 15 | Found |
-| **Last Call**<br>Drinks every flask left in your grid at once, and the party gets a share.<br>`utility_last_call` | Magic Defense 1<br>Luck 1 | Centred on you · square 2 · 6 stamina · speed 5 | — | `signature` `alchemy` | 15 | Signature relic |
-| **Round for the House**<br>When you drink anything, allies beside you are restored a share of it.<br>`utility_round_for_the_house` | Magic Defense 1 | — | **Round for the House** — When you drink a draught, the allies standing beside you get a share of it. | `charm` | 15 | Found |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| **Alchemist's Bandolier**<br>Bloodied by a blow, you drink a healing potion on reflex, spending no turn.<br>`utility_survivors_reflex` | Defense 1<br>Luck 1 | — | **Survivor's Reflex** — Bloodied by a blow, you drink a healing potion at once. No turn spent. | `satchel` | 15 | Found | — |
+| **Brawler's Bandolier**<br>When you drink a draught, you gain Haste. Nearly buying back the turn it cost.<br>`utility_brawlers_bandolier` | Damage 1<br>Speed 1 | — | **Brawler's Bandolier** — When you drink a draught, you gain Haste. The tempo the drink cost, handed back. | `charm` | 15 | Found | — |
+| **Field Still**<br>Brews a draught into your grid at the start of each of your turns.<br>`utility_field_still` | Magic Defense 1 | — | **Field Still** — A reagent is brewed into your grid at the top of each of your turns. | `charm` | 15 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| **Last Call**<br>Drinks every flask left in your grid at once, and the party gets a share.<br>`utility_last_call` | Magic Defense 1<br>Luck 1 | Centred on you · square 2 · 6 stamina · speed 5 | — | `signature` `alchemy` | 15 | Signature relic | — |
+| **Round for the House**<br>When you drink anything, allies beside you are restored a share of it.<br>`utility_round_for_the_house` | Magic Defense 1 | — | **Round for the House** — When you drink a draught, the allies standing beside you get a share of it. | `charm` | 15 | Found | — |
 
 ## Consumables
 

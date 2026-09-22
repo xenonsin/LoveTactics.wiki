@@ -8,7 +8,7 @@ An **earned crossing**, opened by Fighter 6 and Priest 6.
 
 **10 items** — [Armor](#armor) 2 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -19,13 +19,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | :--: | --- | --- |
-| **Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 7 | Found | — |
-| **The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 7 | Found | — |
-| **The Savior's Watch**<br>Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3.<br>`utility_saviors_watch` | Magic Defense 1 → 11 | **Savior's Watch** — Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3. | `charm` `holy` | 6 | Found | — |
-| **The Whetted Vow**<br>Deal double damage. Halves your maximum health.<br>`utility_whetted_vow` | — | — | `charm` | 15 | Found | rewrites a rule: damageMultiplier, halveMaxHealth |
-| **Vow of the March**<br>Increase magic defense by 1 per 2 Zeal held. Zeal also banks when any enemy falls, or anyone on your side is healed.<br>`utility_vow_of_the_march` | Defense 2 | **Kept Faith** — Gains magic defense for every two points of Zeal held. | `charm` `holy` | 6 | Found | — |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | :--: | --- | --- | --- |
+| **Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 7 | Found | — | — |
+| **The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 7 | Found | — | — |
+| **The Savior's Watch**<br>Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3.<br>`utility_saviors_watch` | Magic Defense 1 → 11 | **Savior's Watch** — Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3. | `charm` `holy` | 6 | Found | — | — |
+| **The Whetted Vow**<br>Deal double damage. Halves your maximum health.<br>`utility_whetted_vow` | — | — | `charm` | 15 | Found | [Fen Lancer](Bestiary-Humanoid#fen-lancer) | rewrites a rule: damageMultiplier, halveMaxHealth |
+| **Vow of the March**<br>Increase magic defense by 1 per 2 Zeal held. Zeal also banks when any enemy falls, or anyone on your side is healed.<br>`utility_vow_of_the_march` | Defense 2 | **Kept Faith** — Gains magic defense for every two points of Zeal held. | `charm` `holy` | 6 | Found | — | — |
 
 ## Abilities
 
