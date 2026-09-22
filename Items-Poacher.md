@@ -14,23 +14,23 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 13 | Found |
+| <a name="weapon_poachers_kris" id="weapon_poachers_kris"></a>**Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 13 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 8 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
-| **Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | `charm` | 8 | Found | — |
-| **Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | `signature` `primal` | 8 | Signature relic | — |
-| **The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | `charm` `guile` | 8 | Found | — |
-| **The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | `charm` | 8 | Found | — |
+| <a name="utility_knapped_claw" id="utility_knapped_claw"></a>**Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 8 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
+| <a name="utility_quarrys_due" id="utility_quarrys_due"></a>**Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | `charm` | 8 | Found | — |
+| <a name="utility_quarrys_end" id="utility_quarrys_end"></a>**Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | `signature` `primal` | 8 | Signature relic | — |
+| <a name="utility_the_long_wait" id="utility_the_long_wait"></a>**The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | `charm` `guile` | 8 | Found | — |
+| <a name="utility_thrill_of_the_hunt" id="utility_thrill_of_the_hunt"></a>**The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | `charm` | 8 | Found | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Bolas**<br>Inflicts Root.<br>`ability_bolas` | Damage 6 → 16 | Enemy · reach 3 · 7 stamina · speed 4 | `pierce` `physical` | 14 | 695g |
-| **Spike Trap**<br>Places a hidden spike trap on a nearby tile.<br>`ability_spike_trap` | — | Tile · reach 3 · 8 mana · speed 4 | `trap` `utility` | 8 | 345g |
-| **Throatcut**<br>Executes a Rooted or Crippled foe below a third of its health. A kill returns your action.<br>`ability_throatcut` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 4 | `pierce` `physical` `guile` | 11 | 565g |
+| <a name="ability_bolas" id="ability_bolas"></a>**Bolas**<br>Inflicts Root.<br>`ability_bolas` | Damage 6 → 16 | Enemy · reach 3 · 7 stamina · speed 4 | `pierce` `physical` | 14 | 695g |
+| <a name="ability_spike_trap" id="ability_spike_trap"></a>**Spike Trap**<br>Places a hidden spike trap on a nearby tile.<br>`ability_spike_trap` | — | Tile · reach 3 · 8 mana · speed 4 | `trap` `utility` | 8 | 345g |
+| <a name="ability_throatcut" id="ability_throatcut"></a>**Throatcut**<br>Executes a Rooted or Crippled foe below a third of its health. A kill returns your action.<br>`ability_throatcut` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 4 | `pierce` `physical` `guile` | 11 | 565g |
 

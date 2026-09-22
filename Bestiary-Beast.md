@@ -22,7 +22,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Great Claws](Items-Creature#weapons) · [Overpower](Items-Creature#abilities) · [The Same Wound](Items-Creature#utility) · [Feral Instinct](Items-Creature#utility) |
+| **Carries** | [Great Claws](Items-Creature#weapon_great_claws) · [Overpower](Items-Creature#ability_overpower) · [The Same Wound](Items-Creature#utility_the_same_wound) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Pig
@@ -49,7 +49,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +2 · pierce −2 |
-| **Carries** | [Carrion Jaws](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Carrion Jaws](Items-Creature#weapon_carrion_jaws) *(opens with)* |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Carrion Flight · Carrion Swarm |
 
@@ -64,7 +64,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +2 · pierce −2 |
-| **Carries** | [Cutpurse Nip](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Cutpurse Nip](Items-Creature#weapon_cutpurse_nip) *(opens with)* |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Assay · The Chitters · The Hoard |
 
@@ -79,7 +79,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −2 · slash +2 |
-| **Carries** | [Gorge Bite](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Gorge Bite](Items-Creature#weapon_gorge_bite) *(opens with)* |
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) · **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Fen Swarm · The Sated |
 
@@ -94,7 +94,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
-| **Carries** | [Talons](Items-Creature#weapons) |
+| **Carries** | [Talons](Items-Creature#weapon_talons) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Carrion Flight |
 
@@ -109,7 +109,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire −4 · pierce +2 · slash −2 |
-| **Carries** | [Petal Touch](Items-Creature#weapons) *(opens with)* · [Briar Lash](Items-Creature#weapons) |
+| **Carries** | [Petal Touch](Items-Creature#weapon_petal_touch) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) |
 | **Where** | **on the stair** at [floor 1](The-Rift#floor-1--lust) · **warding the stair** at [floor 2](The-Rift#floor-2--lust) · **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
 | **Stands in** | The Choir · The Drift · The Hartwood Bride |
 
@@ -124,7 +124,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
-| **Carries** | [Flung Quills](Items-Creature#weapons) · [Fan of Feathers](Items-Creature#abilities) |
+| **Carries** | [Flung Quills](Items-Creature#weapon_flung_quills) · [Fan of Feathers](Items-Creature#ability_fan_of_feathers) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Wolf
@@ -138,8 +138,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −2 · slash +2 |
-| **Carries** | [Fangs](Items-Creature#weapons) · [Feral Instinct](Items-Creature#utility) |
-| **Drops** | [Endurance](Items-Hunter#utility) · [Runner's Hide](Items-Hunter#armor) |
+| **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Endurance](Items-Hunter#utility_endurance) · [Runner's Hide](Items-Hunter#armor_runners_hide) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Dire Wolf · The Meandering Stag · The White Wolf · Wolf Pack |
 
@@ -154,8 +154,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −3 · slash +3 |
-| **Carries** | [Fangs](Items-Creature#weapons) · [Feral Instinct](Items-Creature#utility) · [Pack Presence](Items-Creature#utility) · [Howl](Items-Creature#abilities) |
-| **Drops** | [Ravener's Hide](Items-Hunter#armor) · [In and Out](Items-Skirmisher#utility) |
+| **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [Pack Presence](Items-Creature#utility_pack_presence) · [Howl](Items-Creature#ability_howl_lesser) |
+| **Drops** | [Ravener's Hide](Items-Hunter#armor_raveners_hide) · [In and Out](Items-Skirmisher#utility_in_and_out) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Wolf Pack |
 
@@ -170,8 +170,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +3 · pierce −3 |
-| **Carries** | [Antlers](Items-Creature#weapons) *(opens with)* · [Herd Warmth](Items-Creature#utility) |
-| **Drops** | [Bellowhide](Items-Hunter#armor) · [The Close Herd](Items-Sentinel#utility) · [The Lowered Crown](Items-Vanguard#utility) |
+| **Carries** | [Antlers](Items-Creature#weapon_stag_antlers) *(opens with)* · [Herd Warmth](Items-Creature#utility_herd_warmth) |
+| **Drops** | [Bellowhide](Items-Hunter#armor_bellowhide) · [The Close Herd](Items-Sentinel#utility_the_close_herd) · [The Lowered Crown](Items-Vanguard#utility_lowered_crown) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Herd |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
@@ -187,7 +187,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce +3 · slash −3 |
-| **Carries** | [Great Claws](Items-Creature#weapons) *(opens with)* · [The Same Wound](Items-Creature#utility) |
+| **Carries** | [Great Claws](Items-Creature#weapon_great_claws) *(opens with)* · [The Same Wound](Items-Creature#utility_the_same_wound) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Bear · The Sow |
 
@@ -202,7 +202,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +3 · lightning −3 · slash −3 |
-| **Carries** | [Swallowing Grip](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Swallowing Grip](Items-Creature#weapon_swallowing_grip) *(opens with)* |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Fen Mouth |
 
@@ -217,8 +217,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | acid +3 · ice −3 |
-| **Carries** | [Corrosive Touch](Items-Creature#abilities) · [Pseudopod](Items-Creature#weapons) *(opens with)* · [Amorphous Body](Items-Creature#utility) |
-| **Drops** | [Salamander Hide](Items-Alchemist#armor) · [Rimecloth](Items-Alchemist#armor) · [Stormcloth](Items-Alchemist#armor) · [Resonance Prism](Items-Mage#utility) · [Spike Mail](Items-Fighter#armor) |
+| **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Amorphous Body](Items-Creature#utility_amorphous_body) |
+| **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
 
@@ -233,7 +233,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire −6 · impact +3 · slash −3 |
-| **Carries** | [Tallow Maw](Items-Creature#weapons) *(opens with)* · [Rendered Hide](Items-Creature#utility) |
+| **Carries** | [Tallow Maw](Items-Creature#weapon_tallow_maw) *(opens with)* · [Rendered Hide](Items-Creature#utility_rendered_hide) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Fen Swarm |
 
@@ -248,8 +248,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −3 · slash +3 |
-| **Carries** | [Tusks](Items-Creature#weapons) *(opens with)* · [Gore](Items-Creature#abilities) · [Feral Instinct](Items-Creature#utility) |
-| **Drops** | [Bristlehide](Items-Hunter#armor) · [Unclosing Spear](Items-Plague-Knight#weapons) |
+| **Carries** | [Tusks](Items-Creature#weapon_tusks) *(opens with)* · [Gore](Items-Creature#ability_gore) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Bristlehide](Items-Hunter#armor_bristlehide) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Meandering Stag · The Unseeing · Wild Boar |
 
@@ -264,7 +264,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire +3 · ice −3 · pierce −3 · slash +3 |
-| **Carries** | [Wyrmling Breath](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Wyrmling Breath](Items-Creature#weapon_wyrmling_breath) *(opens with)* |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Grendlemaw
@@ -278,7 +278,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −4 · slash +4 |
-| **Carries** | [Gullet](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Gullet](Items-Creature#weapon_grendlemaw_gullet) *(opens with)* |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Fen Mouth |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
@@ -294,8 +294,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire −4 · ice +4 · impact −4 · pierce +3 · slash +1 |
-| **Carries** | [What the Wood Owes It](Items-Creature#utility) |
-| **Drops** | [Wellspring Sandals](Items-Alchemist#utility) · [The Second Hound](Items-Skirmisher#utility) · [Swailing Brand](Items-Druid#utility) |
+| **Carries** | [What the Wood Owes It](Items-Creature#utility_what_the_wood_owes_it) |
+| **Drops** | [Wellspring Sandals](Items-Alchemist#utility_wellspring_sandals) · [The Second Hound](Items-Skirmisher#utility_the_second_hound) · [Swailing Brand](Items-Druid#utility_swailing_brand) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Meandering Stag |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles · no natural weapon at all: it cannot strike |
@@ -311,7 +311,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +4 · pierce −4 |
-| **Carries** | [Stone Fists](Items-Creature#weapons) |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | stands on 2×2 tiles |
 
@@ -326,7 +326,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −6 · lightning −4 · pierce +2 · slash +4 |
-| **Carries** | [Gilt Maw](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Gilt Maw](Items-Creature#weapon_gilt_maw) *(opens with)* |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Gilt Wyrm |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -342,7 +342,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +4 · slash −4 |
-| **Carries** | [Glutted Bulk](Items-Creature#weapons) *(opens with)* · [Distended Hide](Items-Creature#utility) |
+| **Carries** | [Glutted Bulk](Items-Creature#weapon_glutted_bulk) *(opens with)* · [Distended Hide](Items-Creature#utility_distended_hide) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Sated |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -358,8 +358,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce +4 · slash −4 |
-| **Carries** | [Great Claws](Items-Creature#weapons) *(opens with)* · [Overpower](Items-Creature#abilities) · [The Same Wound](Items-Creature#utility) · [The Year Behind Her](Items-Creature#utility) |
-| **Drops** | [Winterhide](Items-Hunter#armor) · [Knapped Claw](Items-Poacher#utility) · [The Yearling Pelt](Items-Warlord#utility) |
+| **Carries** | [Great Claws](Items-Creature#weapon_great_claws) *(opens with)* · [Overpower](Items-Creature#ability_overpower) · [The Same Wound](Items-Creature#utility_the_same_wound) · [The Year Behind Her](Items-Creature#utility_the_year_behind_her) |
+| **Drops** | [Winterhide](Items-Hunter#armor_winterhide) · [Knapped Claw](Items-Poacher#utility_knapped_claw) · [The Yearling Pelt](Items-Warlord#utility_the_yearling_pelt) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Sow |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -375,7 +375,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +4 · slash −4 |
-| **Carries** | [Writhing Mass](Items-Creature#weapons) *(opens with)* · [The Taking](Items-Creature#abilities) · [The Turned Hide](Items-Creature#utility) |
+| **Carries** | [Writhing Mass](Items-Creature#weapon_writhing_mass) *(opens with)* · [The Taking](Items-Creature#ability_the_taking) · [The Turned Hide](Items-Creature#utility_the_turned_hide) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -390,7 +390,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire +4 · ice −8 · pierce −4 · slash +4 |
-| **Carries** | [Rift Jaws](Items-Creature#weapons) *(opens with)* · [Quenchless Gut](Items-Creature#utility) |
+| **Carries** | [Rift Jaws](Items-Creature#weapon_rift_jaws) *(opens with)* · [Quenchless Gut](Items-Creature#utility_quenchless_gut) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Unquenched |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -406,8 +406,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −4 · slash +4 |
-| **Carries** | [The Call](Items-Creature#abilities) *(opens with)* · [The Iron in Him](Items-Creature#utility) |
-| **Drops** | [The Wake](Items-Plague-Knight#utility) · [Treeline Horn](Items-Beastmaster#utility) · [The Last Sounder](Items-Necromancer#utility) |
+| **Carries** | [The Call](Items-Creature#ability_the_call) *(opens with)* · [The Iron in Him](Items-Creature#utility_the_iron_in_him) |
+| **Drops** | [The Wake](Items-Plague-Knight#utility_the_wake) · [Treeline Horn](Items-Beastmaster#utility_treeline_horn) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Unseeing |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -423,8 +423,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −4 · slash +4 |
-| **Carries** | [The White Wolf's Teeth](Items-Creature#weapons) *(opens with)* · [The White Wolf's Howl](Items-Creature#abilities) · [The Wood Behind Her](Items-Creature#utility) · [Feral Instinct](Items-Creature#utility) |
-| **Drops** | [Mother's Howl](Items-Hunter#abilities) · [The Wood Remembers](Items-Hunter#utility) · [The Second Bite](Items-Rogue#weapons) |
+| **Carries** | [The White Wolf's Teeth](Items-Creature#weapon_white_wolf_fangs) *(opens with)* · [The White Wolf's Howl](Items-Creature#ability_howl) · [The Wood Behind Her](Items-Creature#utility_the_wood_behind_her) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Mother's Howl](Items-Hunter#ability_mothers_howl) · [The Wood Remembers](Items-Hunter#utility_the_wood_remembers) · [The Second Bite](Items-Rogue#weapon_the_second_bite) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The White Wolf |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -440,7 +440,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire −8 · ice +4 · impact +4 · slash −4 |
-| **Carries** | [Hoarfrost Antlers](Items-Creature#weapons) *(opens with)* · [Hoarfrost Pelt](Items-Creature#utility) |
+| **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [Hoarfrost Pelt](Items-Creature#utility_hoarfrost_pelt) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Winter Hart |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -456,7 +456,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | fire −4 · ice +4 · impact −4 · pierce +3 · slash +1 |
-| **Carries** | [Deadfall](Items-Creature#weapons) *(opens with)* · [Swailing](Items-Creature#abilities) · [The Turned Year](Items-Creature#utility) |
+| **Carries** | [Deadfall](Items-Creature#weapon_deadfall) *(opens with)* · [Swailing](Items-Creature#ability_swailing) · [The Turned Year](Items-Creature#utility_the_turned_year) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -471,7 +471,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −4 · slash +4 |
-| **Carries** | [Underbite](Items-Creature#weapons) *(opens with)* · [Tunnel](Items-Creature#abilities) · [Old Breath](Items-Creature#abilities) |
+| **Carries** | [Underbite](Items-Creature#weapon_underbite) *(opens with)* · [Tunnel](Items-Creature#ability_tunnel) · [Old Breath](Items-Creature#ability_old_breath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## King Slime
@@ -485,8 +485,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | acid +5 · ice −5 |
-| **Carries** | [Corrosive Touch](Items-Creature#abilities) · [Engulf](Items-Creature#abilities) · [Pseudopod](Items-Creature#weapons) *(opens with)* · [Sovereign Mass](Items-Creature#utility) |
-| **Drops** | [The Unbroken Surface](Items-Alchemist#utility) · [Iron Plate](Items-Fighter#armor) · [Quicksilver Mantle](Items-Alchemist#armor) · [Frostfall Hammer](Items-Fighter#weapons) |
+| **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Engulf](Items-Creature#ability_engulf) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Sovereign Mass](Items-Creature#utility_sovereign_mass) |
+| **Drops** | [The Unbroken Surface](Items-Alchemist#utility_unbroken_surface) · [Iron Plate](Items-Fighter#armor_iron_plate) · [Quicksilver Mantle](Items-Alchemist#armor_quicksilver_mantle) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The King Slime |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
@@ -502,8 +502,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +5 · slash −5 |
-| **Carries** | [Tallow Maw](Items-Creature#weapons) *(opens with)* · [Gralloch Hook](Items-Creature#utility) |
-| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility) |
+| **Carries** | [Tallow Maw](Items-Creature#weapon_tallow_maw) *(opens with)* · [Gralloch Hook](Items-Creature#utility_gralloch_hook) |
+| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

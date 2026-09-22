@@ -14,25 +14,25 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Cutpurse's Coat**<br>On damage dealt: gain gold.<br>`armor_cutpurse_coat` | Defense 3 → 13<br>Movement -1 | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `leather` | 7 | Found |
+| <a name="armor_cutpurse_coat" id="armor_cutpurse_coat"></a>**Cutpurse's Coat**<br>On damage dealt: gain gold.<br>`armor_cutpurse_coat` | Defense 3 → 13<br>Movement -1 | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `leather` | 7 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
-| **Glutton's Purse**<br>Doubles the gold from every fight you clear on an expedition, and pays at least 6.<br>`utility_gluttons_purse` | Max Stamina -4 | — | — | `pack` | 9 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | acts between fights |
-| **Skimmer's Cut**<br>On damage dealt: gain gold.<br>`utility_skimmers_cut` | Luck 2 | — | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `charm` | 7 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
-| **Still Hungry**<br>Bites an adjacent foe for more the more your company is carrying, and holds six finds more.<br>`utility_still_hungry` | — | Enemy · reach 1 · 8 stamina · speed 4 | — | `charm` | 7 | Rift only | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
-| **With Interest**<br>One blow for every coin you have spent this fight. The gold does not come back.<br>`utility_with_interest` | Damage 2 | Enemy · reach 4 · 8 stamina · speed 5 | — | `signature` `impact` | 7 | Signature relic | — | — |
+| <a name="utility_gluttons_purse" id="utility_gluttons_purse"></a>**Glutton's Purse**<br>Doubles the gold from every fight you clear on an expedition, and pays at least 6.<br>`utility_gluttons_purse` | Max Stamina -4 | — | — | `pack` | 9 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | acts between fights |
+| <a name="utility_skimmers_cut" id="utility_skimmers_cut"></a>**Skimmer's Cut**<br>On damage dealt: gain gold.<br>`utility_skimmers_cut` | Luck 2 | — | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `charm` | 7 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
+| <a name="utility_still_hungry" id="utility_still_hungry"></a>**Still Hungry**<br>Bites an adjacent foe for more the more your company is carrying, and holds six finds more.<br>`utility_still_hungry` | — | Enemy · reach 1 · 8 stamina · speed 4 | — | `charm` | 7 | Rift only | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
+| <a name="utility_with_interest" id="utility_with_interest"></a>**With Interest**<br>One blow for every coin you have spent this fight. The gold does not come back.<br>`utility_with_interest` | Damage 2 | Enemy · reach 4 · 8 stamina · speed 5 | — | `signature` `impact` | 7 | Signature relic | — | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **A Price on the Head**<br>Inflicts Struck Ledger.<br>`ability_price_on_the_head` | — | Enemy · reach 6 · 5 stamina · speed 2 | `dark` | 7 | 170g |
-| **Blood Money**<br>Consume gold from your purse for the blow: increase damage by 1 per 5 gold spent.<br>`ability_blood_money` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 4 | `physical` `guile` | 8 | 430g |
-| **Grease Palms**<br>Grants Haste, consuming gold from your purse: 1 extra tick per 3 gold spent.<br>`ability_grease_palms` | — | Ally · reach 2 · 3 stamina · speed 3 | `guile` | 13 | 650g |
-| **The Gilded Wound**<br>Pay gold to carve a wound. Ten gold per point of damage, dialed at the swing.<br>`ability_gilded_wound` | Damage 0 | Enemy · reach 3 · 4 stamina · speed 5 | `physical` `guile` | 10 | 520g |
-| **The Ledger's Due**<br>Consume a corpse for gold; nothing can raise or revive it afterwards.<br>`ability_ledgers_due` | — | Tile · reach 1 · 6 stamina · speed 4 | `dark` | 7 | 170g |
-| **The Open Account**<br>Toggle: wounds are paid out of your purse at 5 gold a point, up to a cap per blow.<br>`ability_open_account` | — | Yourself · 3 stamina · speed 2 | `guile` | 11 | 565g |
+| <a name="ability_price_on_the_head" id="ability_price_on_the_head"></a>**A Price on the Head**<br>Inflicts Struck Ledger.<br>`ability_price_on_the_head` | — | Enemy · reach 6 · 5 stamina · speed 2 | `dark` | 7 | 170g |
+| <a name="ability_blood_money" id="ability_blood_money"></a>**Blood Money**<br>Consume gold from your purse for the blow: increase damage by 1 per 5 gold spent.<br>`ability_blood_money` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 4 | `physical` `guile` | 8 | 430g |
+| <a name="ability_grease_palms" id="ability_grease_palms"></a>**Grease Palms**<br>Grants Haste, consuming gold from your purse: 1 extra tick per 3 gold spent.<br>`ability_grease_palms` | — | Ally · reach 2 · 3 stamina · speed 3 | `guile` | 13 | 650g |
+| <a name="ability_gilded_wound" id="ability_gilded_wound"></a>**The Gilded Wound**<br>Pay gold to carve a wound. Ten gold per point of damage, dialed at the swing.<br>`ability_gilded_wound` | Damage 0 | Enemy · reach 3 · 4 stamina · speed 5 | `physical` `guile` | 10 | 520g |
+| <a name="ability_ledgers_due" id="ability_ledgers_due"></a>**The Ledger's Due**<br>Consume a corpse for gold; nothing can raise or revive it afterwards.<br>`ability_ledgers_due` | — | Tile · reach 1 · 6 stamina · speed 4 | `dark` | 7 | 170g |
+| <a name="ability_open_account" id="ability_open_account"></a>**The Open Account**<br>Toggle: wounds are paid out of your purse at 5 gold a point, up to a cap per blow.<br>`ability_open_account` | — | Yourself · 3 stamina · speed 2 | `guile` | 11 | 565g |
 

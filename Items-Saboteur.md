@@ -14,21 +14,21 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 14 | Found | rewrites a rule: burstActions, initiativeCost |
-| **The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | `signature` `impact` | 14 | Signature relic | — |
+| <a name="utility_long_wait" id="utility_long_wait"></a>**The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 14 | Found | rewrites a rule: burstActions, initiativeCost |
+| <a name="utility_the_signal" id="utility_the_signal"></a>**The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | `signature` `impact` | 14 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 255g |
-| **Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 430g |
-| **Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 13 → 23 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 14 | 650g |
-| **Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 565g |
+| <a name="ability_bring_it_down" id="ability_bring_it_down"></a>**Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 255g |
+| <a name="ability_detonator" id="ability_detonator"></a>**Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 430g |
+| <a name="ability_ghost_kit" id="ability_ghost_kit"></a>**Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 13 → 23 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 14 | 650g |
+| <a name="ability_set_charge" id="ability_set_charge"></a>**Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 565g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 14 | 120g |
+| <a name="consumable_sappers_line" id="consumable_sappers_line"></a>**Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 14 | 120g |
 

@@ -23,7 +23,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire +2 · pierce +2 · slash −2 · water −4 |
-| **Carries** | [Ember Spit](Items-Creature#weapons) *(opens with)* · [Ember Husk](Items-Creature#utility) |
+| **Carries** | [Ember Spit](Items-Creature#weapon_ember_spit) *(opens with)* · [Ember Husk](Items-Creature#utility_ember_husk) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Ember Line · The Unquenched |
 
@@ -38,7 +38,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire +2 · ice −4 · impact −2 · slash +2 · water −4 |
-| **Carries** | [Flame Fists](Items-Creature#weapons) |
+| **Carries** | [Flame Fists](Items-Creature#weapon_flame_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Glass-Mote
@@ -52,7 +52,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | impact −2 · slash +2 |
-| **Carries** | [Glass Shard](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Glass Shard](Items-Creature#weapon_glass_shard) *(opens with)* |
 | **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) · **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Glass Field · The Second Self |
 
@@ -67,7 +67,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire −4 · ice +2 · impact −2 · slash +2 |
-| **Carries** | [Frost Fists](Items-Creature#weapons) |
+| **Carries** | [Frost Fists](Items-Creature#weapon_frost_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Lightning Elemental
@@ -81,7 +81,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | impact −2 · lightning +2 · slash +2 · water −4 |
-| **Carries** | [Storm Fists](Items-Creature#weapons) |
+| **Carries** | [Storm Fists](Items-Creature#weapon_storm_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Rime-Gnat
@@ -95,7 +95,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire −4 · ice +2 · impact +2 · slash −2 |
-| **Carries** | [Rime Nip](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Rime Nip](Items-Creature#weapon_rime_nip) *(opens with)* |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Drift Line · The Sleepers · The Winter Hart |
 
@@ -110,7 +110,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | ice −4 · impact +2 · lightning −4 · slash −2 · water +2 |
-| **Carries** | [Tide Fists](Items-Creature#weapons) |
+| **Carries** | [Tide Fists](Items-Creature#weapon_tide_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Wind Elemental
@@ -124,7 +124,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | impact −4 · lightning −4 · pierce +2 · slash +2 |
-| **Carries** | [Gale Fists](Items-Creature#weapons) |
+| **Carries** | [Gale Fists](Items-Creature#weapon_gale_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Drift-Thing
@@ -138,7 +138,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire −6 · ice +3 · pierce +3 · slash −3 |
-| **Carries** | [Drift Touch](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Drift Touch](Items-Creature#weapon_drift_touch) *(opens with)* |
 | **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Drift Line · The Sleepers |
 
@@ -153,7 +153,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | impact −5 · lightning +3 · pierce +2 · slash +3 |
-| **Carries** | [Stone Fists](Items-Creature#weapons) |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Rift-Born
@@ -167,7 +167,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire +4 · ice −8 · impact +4 · slash −4 |
-| **Carries** | [Rift Jaws](Items-Creature#weapons) *(opens with)* · [Riftline](Items-Creature#utility) |
+| **Carries** | [Rift Jaws](Items-Creature#weapon_rift_jaws) *(opens with)* · [Riftline](Items-Creature#utility_riftline) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | Rift-Born |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -183,7 +183,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire −8 · ice +4 · impact −4 · slash +4 |
-| **Carries** | [Hoarfrost Antlers](Items-Creature#weapons) *(opens with)* · [The Long Dark](Items-Creature#utility) |
+| **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [The Long Dark](Items-Creature#utility_long_dark) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Long Winter |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |

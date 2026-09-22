@@ -35,7 +35,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [Rank and File](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Gallery · The Rank |
 
@@ -50,7 +50,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | acid +2 · pierce +2 · slash −2 |
-| **Carries** | [Homunculus Fists](Items-Creature#weapons) |
+| **Carries** | [Homunculus Fists](Items-Creature#weapon_homunculus_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Ordnance Sentry
@@ -64,7 +64,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −2 · lightning −4 · slash +2 |
-| **Carries** | [Sentry Bolt](Items-Creature#weapons) |
+| **Carries** | [Sentry Bolt](Items-Creature#weapon_sentry_bolt) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Coffer-Crawler
@@ -78,7 +78,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −6 · pierce +3 · slash +3 |
-| **Carries** | [Coffer Shell](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Coffer Shell](Items-Creature#weapon_coffer_shell) *(opens with)* |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Assay · The Chitters · The Gilt Wyrm |
 
@@ -93,7 +93,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −3 · poison +3 · slash +3 |
-| **Carries** | [Golem Fists](Items-Creature#weapons) |
+| **Carries** | [Golem Fists](Items-Creature#weapon_golem_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Gilded Sworn
@@ -107,7 +107,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −3 · slash +3 |
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [Rank and File](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Rank |
 
@@ -122,7 +122,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −3 · slash +3 |
-| **Carries** | [Vitreous Bite](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Glass Field · The Unwanted |
 
@@ -137,7 +137,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce +3 · slash −3 |
-| **Carries** | [Ashen Echo](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Ashen Echo](Items-Creature#weapon_ashen_echo) *(opens with)* |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Second Self |
 
@@ -152,7 +152,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −3 · slash +3 |
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [Gilded Standard](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Gilded Standard](Items-Creature#utility_gilded_standard) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Gallery |
 
@@ -167,7 +167,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −7 · pierce +4 · slash +3 |
-| **Carries** | [Mimic's Bite](Items-Creature#weapons) *(opens with)* |
+| **Carries** | [Mimic's Bite](Items-Creature#weapon_mimic_bite) *(opens with)* |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## The Breachward
@@ -181,8 +181,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −6 · pierce +4 · slash +2 |
-| **Carries** | [Stone Fists](Items-Creature#weapons) *(opens with)* |
-| **Signature** | [Stone Fists](Items-Creature#weapons) |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) *(opens with)* |
+| **Signature** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## The Gallery
@@ -196,7 +196,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact +2 · pierce −6 · slash +4 |
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [The Gallery](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [The Gallery](Items-Creature#utility_the_gallery) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Gallery |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
@@ -212,7 +212,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce +4 · slash −4 |
-| **Carries** | [Ashen Echo](Items-Creature#weapons) *(opens with)* · [Envy's Pane](Items-Creature#utility) |
+| **Carries** | [Ashen Echo](Items-Creature#weapon_ashen_echo) *(opens with)* · [Envy's Pane](Items-Creature#utility_envys_pane) |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Second Self |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
@@ -228,7 +228,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −4 · slash +4 |
-| **Carries** | [Vitreous Bite](Items-Creature#weapons) *(opens with)* · [Fracture Line](Items-Creature#utility) |
+| **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* · [Fracture Line](Items-Creature#utility_fracture_line) |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Unwanted |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
@@ -244,8 +244,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −5 · lightning −5 · slash +5 |
-| **Carries** | [Vitreous Bite](Items-Creature#weapons) *(opens with)* · [Second Wash](Items-Creature#utility) |
-| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Creature#utility) |
+| **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* · [Second Wash](Items-Creature#utility_second_wash) |
+| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Creature#utility_second_vessel) |
 | **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

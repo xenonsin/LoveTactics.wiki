@@ -14,16 +14,16 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Arcane Conduit**<br>Grid neighbours deal and heal 50% more, consuming 2 Arcane each time. Casting banks Arcane.<br>`utility_arcane_conduit` | Magic Damage 2 | — | **Arcane Conduit** — Increases what items beside this one in the grid deal or heal by 50%. Consumes 2 Arcane each time. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
-| **Battle Casting**<br>Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana.<br>`utility_battle_casting` | Spell Discount 30 → 40<br>Strike Refund 3 → 8<br>Defense 1 | — | **Battle Casting** — Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
-| **Resonant Grip**<br>Weapon strikes carry the element of your last cast.<br>`utility_resonant_grip` | Magic Damage 2 | — | **Resonant Grip** — Your weapon strikes carry the element of whatever you last cast. | `charm` | 12 | Found | — |
-| **Spellstrike**<br>Adjacent weapons gain magical and inflict Burn.<br>`utility_spellstrike` | Magic Damage 2 | — | — | `charm` `fire` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
-| **The Bared Head**<br>Raises maximum mana and stamina by 4 each. Lowers maximum health by 8.<br>`utility_bared_head` | Max Health -8<br>Max Mana 4<br>Max Stamina 4 | — | — | `charm` | 12 | Found | — |
-| **The Folded Word**<br>Grants your next three blows the element of your last spell.<br>`utility_folded_word` | Magic Damage 2 | Yourself · 10 mana · speed 4 | — | `signature` `arcane` | 12 | Signature relic | — |
+| <a name="utility_arcane_conduit" id="utility_arcane_conduit"></a>**Arcane Conduit**<br>Grid neighbours deal and heal 50% more, consuming 2 Arcane each time. Casting banks Arcane.<br>`utility_arcane_conduit` | Magic Damage 2 | — | **Arcane Conduit** — Increases what items beside this one in the grid deal or heal by 50%. Consumes 2 Arcane each time. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| <a name="utility_battle_casting" id="utility_battle_casting"></a>**Battle Casting**<br>Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana.<br>`utility_battle_casting` | Spell Discount 30 → 40<br>Strike Refund 3 → 8<br>Defense 1 | — | **Battle Casting** — Reduces the mana cost of your spells while a foe is adjacent. On damage dealt with a weapon: restore mana. | `charm` `magical` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| <a name="utility_resonant_grip" id="utility_resonant_grip"></a>**Resonant Grip**<br>Weapon strikes carry the element of your last cast.<br>`utility_resonant_grip` | Magic Damage 2 | — | **Resonant Grip** — Your weapon strikes carry the element of whatever you last cast. | `charm` | 12 | Found | — |
+| <a name="utility_spellstrike" id="utility_spellstrike"></a>**Spellstrike**<br>Adjacent weapons gain magical and inflict Burn.<br>`utility_spellstrike` | Magic Damage 2 | — | — | `charm` `fire` | 12 | Found | [The Undertow](Bestiary-Humanoid#the-undertow) |
+| <a name="utility_bared_head" id="utility_bared_head"></a>**The Bared Head**<br>Raises maximum mana and stamina by 4 each. Lowers maximum health by 8.<br>`utility_bared_head` | Max Health -8<br>Max Mana 4<br>Max Stamina 4 | — | — | `charm` | 12 | Found | — |
+| <a name="utility_folded_word" id="utility_folded_word"></a>**The Folded Word**<br>Grants your next three blows the element of your last spell.<br>`utility_folded_word` | Magic Damage 2 | Yourself · 10 mana · speed 4 | — | `signature` `arcane` | 12 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Arcane Cleave**<br>Inflicts Burn.<br>`ability_arcane_cleave` | Damage 13 → 23 | Enemy · reach 1 · 8 stamina · speed 4 | `magical` `fire` | 12 | 565g |
+| <a name="ability_arcane_cleave" id="ability_arcane_cleave"></a>**Arcane Cleave**<br>Inflicts Burn.<br>`ability_arcane_cleave` | Damage 13 → 23 | Enemy · reach 1 · 8 stamina · speed 4 | `magical` `fire` | 12 | 565g |
 

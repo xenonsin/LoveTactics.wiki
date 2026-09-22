@@ -14,22 +14,22 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Confessor's Needle**<br>Inflicts Bleed. Executes a foe under a tenth of its health, or a Marked one under a third.<br>`weapon_confessors_needle` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `holy` `melee` | 13 | Found |
+| <a name="weapon_confessors_needle" id="weapon_confessors_needle"></a>**Confessor's Needle**<br>Inflicts Bleed. Executes a foe under a tenth of its health, or a Marked one under a third.<br>`weapon_confessors_needle` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `holy` `melee` | 13 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Unpaid Tithe**<br>Deal 50% more damage. You recover nothing between fights.<br>`utility_unpaid_tithe` | — | — | `charm` | 14 | Found | rewrites a rule: noRecovery, damageMultiplier |
-| **The Written Charge**<br>Every Marked foe is judged at once, and each blow grows with the number accused.<br>`utility_written_charge` | Skill 2 | Yourself · 14 mana · speed 6 | `signature` `holy` | 9 | Signature relic | — |
+| <a name="utility_unpaid_tithe" id="utility_unpaid_tithe"></a>**The Unpaid Tithe**<br>Deal 50% more damage. You recover nothing between fights.<br>`utility_unpaid_tithe` | — | — | `charm` | 14 | Found | rewrites a rule: noRecovery, damageMultiplier |
+| <a name="utility_written_charge" id="utility_written_charge"></a>**The Written Charge**<br>Every Marked foe is judged at once, and each blow grows with the number accused.<br>`utility_written_charge` | Skill 2 | Yourself · 14 mana · speed 6 | `signature` `holy` | 9 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Anathema**<br>Inflicts Vulnerable: Holy.<br>`ability_anathema` | — | Enemy · reach 5 · 6 mana · speed 3 | `utility` `holy` | 9 | 430g |
-| **Mark of Heresy**<br>Inflicts Mark.<br>`ability_mark_of_heresy` | — | Enemy · reach 5 · 5 mana · speed 3 | `utility` `holy` | 11 | 565g |
-| **Sentence**<br>Dispels a Marked foe's blessings, then strikes it; executes it under a third health.<br>`ability_sentence` | Damage 14 → 26 | Enemy · reach 2 · 14 mana · speed 5 | `holy` | 15 | 740g |
-| **The Pyre**<br>Every Marked enemy on the field takes holy fire at once.<br>`ability_the_pyre` | Damage 13 → 23 | Yourself · 18 mana · speed 6 | `holy` `fire` | 13 | 650g |
-| **The Question**<br>Takes a blessing from a Marked foe and puts it on yourself.<br>`ability_the_question` | — | Enemy · reach 1 · 6 stamina · speed 3 | `guile` | 9 | 255g |
+| <a name="ability_anathema" id="ability_anathema"></a>**Anathema**<br>Inflicts Vulnerable: Holy.<br>`ability_anathema` | — | Enemy · reach 5 · 6 mana · speed 3 | `utility` `holy` | 9 | 430g |
+| <a name="ability_mark_of_heresy" id="ability_mark_of_heresy"></a>**Mark of Heresy**<br>Inflicts Mark.<br>`ability_mark_of_heresy` | — | Enemy · reach 5 · 5 mana · speed 3 | `utility` `holy` | 11 | 565g |
+| <a name="ability_sentence" id="ability_sentence"></a>**Sentence**<br>Dispels a Marked foe's blessings, then strikes it; executes it under a third health.<br>`ability_sentence` | Damage 14 → 26 | Enemy · reach 2 · 14 mana · speed 5 | `holy` | 15 | 740g |
+| <a name="ability_the_pyre" id="ability_the_pyre"></a>**The Pyre**<br>Every Marked enemy on the field takes holy fire at once.<br>`ability_the_pyre` | Damage 13 → 23 | Yourself · 18 mana · speed 6 | `holy` `fire` | 13 | 650g |
+| <a name="ability_the_question" id="ability_the_question"></a>**The Question**<br>Takes a blessing from a Marked foe and puts it on yourself.<br>`ability_the_question` | — | Enemy · reach 1 · 6 stamina · speed 3 | `guile` | 9 | 255g |
 

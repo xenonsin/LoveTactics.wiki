@@ -14,24 +14,24 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Crusader's Tabard**<br>On kill: heal, more for the Zeal held. Banks Zeal on every kill and heal.<br>`armor_crusaders_tabard` | Defense 4 → 14<br>Movement -1 | — | **Zealot's Mercy** — When a foe falls within 3 tiles, heal 4 plus 1 per point of Zeal held. | `medium` `holy` | 6 | Found |
-| **The Marching Vow**<br>Consume Zeal to leave Sacred Ground around you, healing your side and burning theirs.<br>`armor_marching_vow` | Defense 2 → 12<br>Movement -1 | Centred on you · square 2 · 10 stamina · speed 6 | — | `signature` `holy` | 6 | Signature relic |
+| <a name="armor_crusaders_tabard" id="armor_crusaders_tabard"></a>**Crusader's Tabard**<br>On kill: heal, more for the Zeal held. Banks Zeal on every kill and heal.<br>`armor_crusaders_tabard` | Defense 4 → 14<br>Movement -1 | — | **Zealot's Mercy** — When a foe falls within 3 tiles, heal 4 plus 1 per point of Zeal held. | `medium` `holy` | 6 | Found |
+| <a name="armor_marching_vow" id="armor_marching_vow"></a>**The Marching Vow**<br>Consume Zeal to leave Sacred Ground around you, healing your side and burning theirs.<br>`armor_marching_vow` | Defense 2 → 12<br>Movement -1 | Centred on you · square 2 · 10 stamina · speed 6 | — | `signature` `holy` | 6 | Signature relic |
 
 ## Utility
 
 | Item | Stats | Traits | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | :--: | --- | --- | --- |
-| **Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 7 | Found | — | — |
-| **The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 7 | Found | — | — |
-| **The Savior's Watch**<br>Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3.<br>`utility_saviors_watch` | Magic Defense 1 → 11 | **Savior's Watch** — Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3. | `charm` `holy` | 6 | Found | — | — |
-| **The Whetted Vow**<br>Deal double damage. Halves your maximum health.<br>`utility_whetted_vow` | — | — | `charm` | 15 | Found | [Fen Lancer](Bestiary-Humanoid#fen-lancer) | rewrites a rule: damageMultiplier, halveMaxHealth |
-| **Vow of the March**<br>Increase magic defense by 1 per 2 Zeal held. Zeal also banks when any enemy falls, or anyone on your side is healed.<br>`utility_vow_of_the_march` | Defense 2 | **Kept Faith** — Gains magic defense for every two points of Zeal held. | `charm` `holy` | 6 | Found | — | — |
+| <a name="utility_dawn_chrism" id="utility_dawn_chrism"></a>**Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 7 | Found | — | — |
+| <a name="utility_burning_halo" id="utility_burning_halo"></a>**The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 7 | Found | — | — |
+| <a name="utility_saviors_watch" id="utility_saviors_watch"></a>**The Savior's Watch**<br>Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3.<br>`utility_saviors_watch` | Magic Defense 1 → 11 | **Savior's Watch** — Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3. | `charm` `holy` | 6 | Found | — | — |
+| <a name="utility_whetted_vow" id="utility_whetted_vow"></a>**The Whetted Vow**<br>Deal double damage. Halves your maximum health.<br>`utility_whetted_vow` | — | — | `charm` | 15 | Found | [Fen Lancer](Bestiary-Humanoid#fen-lancer) | rewrites a rule: damageMultiplier, halveMaxHealth |
+| <a name="utility_vow_of_the_march" id="utility_vow_of_the_march"></a>**Vow of the March**<br>Increase magic defense by 1 per 2 Zeal held. Zeal also banks when any enemy falls, or anyone on your side is healed.<br>`utility_vow_of_the_march` | Defense 2 | **Kept Faith** — Gains magic defense for every two points of Zeal held. | `charm` `holy` | 6 | Found | — | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Reckoning**<br>Consume all Zeal: +3 damage per point, healing adjacent allies as much as it dealt.<br>`ability_reckoning` | Damage 10 → 20 | Enemy · reach 1 · 8 stamina · speed 5 | `holy` `impact` | 6 | 345g |
-| **Smite**<br>Leaves Sanctuary where it lands.<br>`ability_smite` | Damage 13 → 23 | Enemy · reach 1 · 10 mana · speed 4 | `holy` `impact` | 14 | 695g |
-| **Zealous Charge**<br>On damage dealt: heal, more for each adjacent enemy.<br>`ability_zealous_charge` | Damage 12 → 22<br>Healing 4 → 14 | Enemy · reach 1 · 9 stamina · speed 4 | `holy` `slash` | 11 | 565g |
+| <a name="ability_reckoning" id="ability_reckoning"></a>**Reckoning**<br>Consume all Zeal: +3 damage per point, healing adjacent allies as much as it dealt.<br>`ability_reckoning` | Damage 10 → 20 | Enemy · reach 1 · 8 stamina · speed 5 | `holy` `impact` | 6 | 345g |
+| <a name="ability_smite" id="ability_smite"></a>**Smite**<br>Leaves Sanctuary where it lands.<br>`ability_smite` | Damage 13 → 23 | Enemy · reach 1 · 10 mana · speed 4 | `holy` `impact` | 14 | 695g |
+| <a name="ability_zealous_charge" id="ability_zealous_charge"></a>**Zealous Charge**<br>On damage dealt: heal, more for each adjacent enemy.<br>`ability_zealous_charge` | Damage 12 → 22<br>Healing 4 → 14 | Enemy · reach 1 · 9 stamina · speed 4 | `holy` `slash` | 11 | 565g |
 

@@ -14,21 +14,21 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | `boots` | 7 | Found |
-| **The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | `signature` `primal` | 7 | Signature relic |
-| **Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | `detect traps` | 7 | Found |
+| <a name="utility_caltrop_greaves" id="utility_caltrop_greaves"></a>**Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | `boots` | 7 | Found |
+| <a name="utility_patient_line" id="utility_patient_line"></a>**The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | `signature` `primal` | 7 | Signature relic |
+| <a name="utility_trap_sense" id="utility_trap_sense"></a>**Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | `detect traps` | 7 | Found |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 300g |
-| **The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 14 | 695g |
-| **The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 12 | 610g |
+| <a name="ability_bear_trap" id="ability_bear_trap"></a>**Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 300g |
+| <a name="ability_blightstake" id="ability_blightstake"></a>**The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 14 | 695g |
+| <a name="ability_snare_stake" id="ability_snare_stake"></a>**The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 12 | 610g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 9 | 190g |
+| <a name="consumable_snare_stake" id="consumable_snare_stake"></a>**Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 9 | 190g |
 

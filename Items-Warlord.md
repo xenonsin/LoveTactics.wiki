@@ -14,30 +14,30 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | `cloth` `banner` | 7 | Found |
+| <a name="armor_rally_coat" id="armor_rally_coat"></a>**Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | `cloth` `banner` | 7 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 11 | Found | — |
-| **Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 12 | Found | — |
-| **Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | `banner` | 8 | Found | — |
-| **The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 6 | Found | — |
-| **The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | `signature` `banner` | 3 | Signature relic | — |
-| **The Yearling Pelt**<br>Grants Bereft.<br>`utility_the_yearling_pelt` | — | — | **Bereft** — The first ally to fall permanently raises your Damage this battle. | `trophy` `beast` | 13 | Rift only | [The Sow](Bestiary-Beast#the-sow)<br>[The Undertow](Bestiary-Humanoid#the-undertow) |
-| **Veteran's Resolve**<br>On first dropping below 40% health: raise a barrier and gain +4 Damage this battle.<br>`utility_veterans_resolve` | Defense 2 | — | **Last Stand** — Falling below 40% health once: raise a barrier and gain +4 damage for the battle. | `charm` | 8 | Found | — |
+| <a name="utility_battleborn" id="utility_battleborn"></a>**Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 11 | Found | — |
+| <a name="utility_closed_ranks" id="utility_closed_ranks"></a>**Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 12 | Found | — |
+| <a name="utility_pincer_banner" id="utility_pincer_banner"></a>**Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | `banner` | 8 | Found | — |
+| <a name="utility_crimson_standard" id="utility_crimson_standard"></a>**The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 6 | Found | — |
+| <a name="utility_last_order" id="utility_last_order"></a>**The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | `signature` `banner` | 3 | Signature relic | — |
+| <a name="utility_the_yearling_pelt" id="utility_the_yearling_pelt"></a>**The Yearling Pelt**<br>Grants Bereft.<br>`utility_the_yearling_pelt` | — | — | **Bereft** — The first ally to fall permanently raises your Damage this battle. | `trophy` `beast` | 13 | Rift only | [The Sow](Bestiary-Beast#the-sow)<br>[The Undertow](Bestiary-Humanoid#the-undertow) |
+| <a name="utility_veterans_resolve" id="utility_veterans_resolve"></a>**Veteran's Resolve**<br>On first dropping below 40% health: raise a barrier and gain +4 Damage this battle.<br>`utility_veterans_resolve` | Defense 2 | — | **Last Stand** — Falling below 40% health once: raise a barrier and gain +4 damage for the battle. | `charm` | 8 | Found | — |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | `banner` | 14 | 695g |
-| **Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | `banner` `rally` | 11 | 565g |
+| <a name="ability_muster_banner" id="ability_muster_banner"></a>**Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | `banner` | 14 | 695g |
+| <a name="ability_rally_banner" id="ability_rally_banner"></a>**Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | `banner` `rally` | 11 | 565g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **War Drums**<br>Allies adjacent to you gain Inspiration.<br>`consumable_war_drums` | Yourself · 8 stamina · speed 4 | 9 | `rally` | 6 | 140g |
+| <a name="consumable_war_drums" id="consumable_war_drums"></a>**War Drums**<br>Allies adjacent to you gain Inspiration.<br>`consumable_war_drums` | Yourself · 8 stamina · speed 4 | 9 | `rally` | 6 | 140g |
 

@@ -14,24 +14,24 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | `signature` `shield` | 5 | Signature relic |
-| **Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | `plate` | 5 | Found |
+| <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | `signature` `shield` | 5 | Signature relic |
+| <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | `plate` | 5 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `charm` `nature` | 5 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) |
-| **The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | `trinket` | 12 | Found | — |
-| **The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | `structure` | 5 | Found | — |
-| **Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `charm` | 5 | Found | — |
+| <a name="utility_the_close_herd" id="utility_the_close_herd"></a>**The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `charm` `nature` | 5 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) |
+| <a name="utility_held_line" id="utility_held_line"></a>**The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | `trinket` | 12 | Found | — |
+| <a name="utility_lent_aegis" id="utility_lent_aegis"></a>**The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | `structure` | 5 | Found | — |
+| <a name="utility_unyielding_seal" id="utility_unyielding_seal"></a>**Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `charm` | 5 | Found | — |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Safeguard**<br>Trade places with an ally. Both of you brace, by a share of your own defense.<br>`ability_safeguard` | Ally · reach 2 · 7 stamina · speed 5 | `impact` | 5 | 300g |
-| **Shared Burden**<br>Bonds an ally: half of every wound they take is borne by you instead, wherever you stand.<br>`ability_shared_burden` | unit · reach 3 · 10 stamina · speed 4 | `impact` | 5 | 210g |
-| **Single Combat**<br>Inflicts Duelbound on the caster and a foe.<br>`ability_single_combat` | Enemy · reach 3 · 10 stamina · speed 3 | `physical` | 9 | 475g |
-| **Straw Sentry**<br>Plants a lifeless dummy and inflicts Taunt on nearby foes, onto it instead of you.<br>`ability_straw_sentry` | Tile · reach 3 · 10 stamina · speed 5 | `decoy` `taunt` | 12 | 610g |
+| <a name="ability_safeguard" id="ability_safeguard"></a>**Safeguard**<br>Trade places with an ally. Both of you brace, by a share of your own defense.<br>`ability_safeguard` | Ally · reach 2 · 7 stamina · speed 5 | `impact` | 5 | 300g |
+| <a name="ability_shared_burden" id="ability_shared_burden"></a>**Shared Burden**<br>Bonds an ally: half of every wound they take is borne by you instead, wherever you stand.<br>`ability_shared_burden` | unit · reach 3 · 10 stamina · speed 4 | `impact` | 5 | 210g |
+| <a name="ability_single_combat" id="ability_single_combat"></a>**Single Combat**<br>Inflicts Duelbound on the caster and a foe.<br>`ability_single_combat` | Enemy · reach 3 · 10 stamina · speed 3 | `physical` | 9 | 475g |
+| <a name="ability_straw_sentry" id="ability_straw_sentry"></a>**Straw Sentry**<br>Plants a lifeless dummy and inflicts Taunt on nearby foes, onto it instead of you.<br>`ability_straw_sentry` | Tile · reach 3 · 10 stamina · speed 5 | `decoy` `taunt` | 12 | 610g |
 

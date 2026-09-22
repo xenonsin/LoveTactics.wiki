@@ -14,22 +14,22 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) |
+| <a name="armor_breakers_harness" id="armor_breakers_harness"></a>**Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
-| **Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | `charm` | 12 | Found | — | — |
-| **Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | `trinket` | 12 | Found | — | opens the fight with a boon |
-| **Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | `charm` | 12 | Found | — | — |
-| **The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | `charm` `nature` | 12 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) | — |
-| **The Wedge**<br>Knockback 2 and inflicts Sunder down the lane ahead of you.<br>`utility_the_wedge` | Damage 2 | Tile · reach 1 · 12 stamina · speed 6 | — | `signature` `impact` `physical` | 12 | Signature relic | — | — |
+| <a name="utility_breakers_wedge" id="utility_breakers_wedge"></a>**Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | `charm` | 12 | Found | — | — |
+| <a name="utility_honed_edge" id="utility_honed_edge"></a>**Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | `trinket` | 12 | Found | — | opens the fight with a boon |
+| <a name="utility_stripped_plate" id="utility_stripped_plate"></a>**Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | `charm` | 12 | Found | — | — |
+| <a name="utility_lowered_crown" id="utility_lowered_crown"></a>**The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | `charm` `nature` | 12 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) | — |
+| <a name="utility_the_wedge" id="utility_the_wedge"></a>**The Wedge**<br>Knockback 2 and inflicts Sunder down the lane ahead of you.<br>`utility_the_wedge` | Damage 2 | Tile · reach 1 · 12 stamina · speed 6 | — | `signature` `impact` `physical` | 12 | Signature relic | — | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Pry Open**<br>Strikes a foe and inflicts Sundered.<br>`ability_pry_open` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `pierce` `physical` `guile` | 12 | 390g |
-| **Shieldbreak**<br>Knockback 2 and inflicts Sundered.<br>`ability_shieldbreak` | Damage 15 → 25 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 13 | 650g |
+| <a name="ability_pry_open" id="ability_pry_open"></a>**Pry Open**<br>Strikes a foe and inflicts Sundered.<br>`ability_pry_open` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `pierce` `physical` `guile` | 12 | 390g |
+| <a name="ability_shieldbreak" id="ability_shieldbreak"></a>**Shieldbreak**<br>Knockback 2 and inflicts Sundered.<br>`ability_shieldbreak` | Damage 15 → 25 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 13 | 650g |
 

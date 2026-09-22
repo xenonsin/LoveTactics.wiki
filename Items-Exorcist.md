@@ -14,18 +14,18 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Cleansing Ward**<br>Strips the first debuff to land on you, then goes on cooldown.<br>`utility_cleansing_ward` | Magic Defense 2 | — | **Cleansing Ward** — Shrugs off the first debuff to touch you, then goes on cooldown. | `ward` | 3 | Found |
-| **The Rite Unspoken**<br>Banishes every summon within 3 and strips the ground of what was laid on it.<br>`utility_rite_unspoken` | Magic Defense 2 | Centred on you · square 3 · 15 mana · speed 6 | — | `signature` `holy` | 3 | Signature relic |
-| **The Stayed Hand**<br>On dropping to 25% health: cleanse you and lift you out of reach.<br>`utility_stayed_hand` | Magic Defense 1 → 11 | — | **The Stayed Hand** — At the edge of death, cleanses its wearer and lifts them out of reach. | `holy` | 8 | Found |
+| <a name="utility_cleansing_ward" id="utility_cleansing_ward"></a>**Cleansing Ward**<br>Strips the first debuff to land on you, then goes on cooldown.<br>`utility_cleansing_ward` | Magic Defense 2 | — | **Cleansing Ward** — Shrugs off the first debuff to touch you, then goes on cooldown. | `ward` | 3 | Found |
+| <a name="utility_rite_unspoken" id="utility_rite_unspoken"></a>**The Rite Unspoken**<br>Banishes every summon within 3 and strips the ground of what was laid on it.<br>`utility_rite_unspoken` | Magic Defense 2 | Centred on you · square 3 · 15 mana · speed 6 | — | `signature` `holy` | 3 | Signature relic |
+| <a name="utility_stayed_hand" id="utility_stayed_hand"></a>**The Stayed Hand**<br>On dropping to 25% health: cleanse you and lift you out of reach.<br>`utility_stayed_hand` | Magic Defense 1 → 11 | — | **The Stayed Hand** — At the edge of death, cleanses its wearer and lifts them out of reach. | `holy` | 8 | Found |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Banish**<br>Unmakes summoned creatures in area.<br>`ability_banish` | — | Tile · reach 4 · square 1 · 14 mana · speed 5 | `holy` | 4 | 255g |
-| **Dispel Illusions**<br>Reveals hidden units and shatters illusions in area.<br>`ability_dispel_illusions` | — | Tile · reach 4 · square 1 · 14 mana · speed 4 | `holy` | 3 | 170g |
-| **Scouring Mercy**<br>Sears one body, then grants it Regeneration.<br>`ability_scouring_mercy` | Damage 13 → 23 | Tile · reach 4 · 11 mana · speed 3 | `holy` `magical` | 10 | 520g |
-| **Silence**<br>Inflicts Silence.<br>`ability_silence` | — | Enemy · reach 3 · 14 mana · speed 4 | `holy` | 7 | 390g |
-| **The Greater Rite**<br>Channelled: lifts every hex in the company, and each one bursts as it goes.<br>`ability_greater_rite` | Damage 16 → 26 | Centred on you · square 2 · 18 mana · speed 10 · wind-up 2–4 | `holy` `magical` | 13 | 650g |
-| **The Lesser Rite**<br>Lifts one hex from an ally's kit; in a fight the binding bursts for holy damage.<br>`ability_lesser_rite` | Damage 15 → 25 | Ally · reach 2 · square 1 · 12 mana · speed 6 | `holy` `magical` | 11 | 565g |
+| <a name="ability_banish" id="ability_banish"></a>**Banish**<br>Unmakes summoned creatures in area.<br>`ability_banish` | — | Tile · reach 4 · square 1 · 14 mana · speed 5 | `holy` | 4 | 255g |
+| <a name="ability_dispel_illusions" id="ability_dispel_illusions"></a>**Dispel Illusions**<br>Reveals hidden units and shatters illusions in area.<br>`ability_dispel_illusions` | — | Tile · reach 4 · square 1 · 14 mana · speed 4 | `holy` | 3 | 170g |
+| <a name="ability_scouring_mercy" id="ability_scouring_mercy"></a>**Scouring Mercy**<br>Sears one body, then grants it Regeneration.<br>`ability_scouring_mercy` | Damage 13 → 23 | Tile · reach 4 · 11 mana · speed 3 | `holy` `magical` | 10 | 520g |
+| <a name="ability_silence" id="ability_silence"></a>**Silence**<br>Inflicts Silence.<br>`ability_silence` | — | Enemy · reach 3 · 14 mana · speed 4 | `holy` | 7 | 390g |
+| <a name="ability_greater_rite" id="ability_greater_rite"></a>**The Greater Rite**<br>Channelled: lifts every hex in the company, and each one bursts as it goes.<br>`ability_greater_rite` | Damage 16 → 26 | Centred on you · square 2 · 18 mana · speed 10 · wind-up 2–4 | `holy` `magical` | 13 | 650g |
+| <a name="ability_lesser_rite" id="ability_lesser_rite"></a>**The Lesser Rite**<br>Lifts one hex from an ally's kit; in a fight the binding bursts for holy damage.<br>`ability_lesser_rite` | Damage 15 → 25 | Ally · reach 2 · square 1 · 12 mana · speed 6 | `holy` `magical` | 11 | 565g |
 

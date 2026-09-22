@@ -14,21 +14,21 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Coveted Blood**<br>Inflicts Vulnerable: Pierce on adjacent foes.<br>`utility_coveted_blood` | Incense 8 → 18<br>Damage 2 | — | — | `charm` `poison` | 8 | Found | — |
-| **The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | `pack` | 9 | Found | acts between fights |
-| **The Open Ward**<br>Every heal you cast also lends its number back as a ward this battle.<br>`utility_open_ward` | Magic Defense 2 | Yourself · 10 mana · speed 5 | — | `signature` `holy` | 8 | Signature relic | — |
-| **The Shared Ledger**<br>Anyone you heal also borrows a share of your own guard.<br>`utility_shared_ledger` | Magic Defense 2 | — | **The Shared Ledger** — Anyone you heal also borrows a share of your own guard. | `charm` | 8 | Found | — |
+| <a name="utility_coveted_blood" id="utility_coveted_blood"></a>**Coveted Blood**<br>Inflicts Vulnerable: Pierce on adjacent foes.<br>`utility_coveted_blood` | Incense 8 → 18<br>Damage 2 | — | — | `charm` `poison` | 8 | Found | — |
+| <a name="utility_deep_larder" id="utility_deep_larder"></a>**The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | `pack` | 9 | Found | acts between fights |
+| <a name="utility_open_ward" id="utility_open_ward"></a>**The Open Ward**<br>Every heal you cast also lends its number back as a ward this battle.<br>`utility_open_ward` | Magic Defense 2 | Yourself · 10 mana · speed 5 | — | `signature` `holy` | 8 | Signature relic | — |
+| <a name="utility_shared_ledger" id="utility_shared_ledger"></a>**The Shared Ledger**<br>Anyone you heal also borrows a share of your own guard.<br>`utility_shared_ledger` | Magic Defense 2 | — | **The Shared Ledger** — Anyone you heal also borrows a share of your own guard. | `charm` | 8 | Found | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Transfusion**<br>Heals an ally, draining the same amount from your own health.<br>`ability_transfusion` | Healing 18 → 38 | Ally · reach 2 · speed 3 | `restorative` | 14 | 695g |
+| <a name="ability_transfusion" id="ability_transfusion"></a>**Transfusion**<br>Heals an ally, draining the same amount from your own health.<br>`ability_transfusion` | Healing 18 → 38 | Ally · reach 2 · speed 3 | `restorative` | 14 | 695g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g |
-| **The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g |
+| <a name="consumable_borrowed_hands" id="consumable_borrowed_hands"></a>**Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g |
+| <a name="consumable_the_tithe" id="consumable_the_tithe"></a>**The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g |
 

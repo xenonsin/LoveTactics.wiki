@@ -47,9 +47,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Silt Knife](Items-Rogue#weapons) *(opens with)* |
-| **Signature** | [Silt Knife](Items-Rogue#weapons) |
-| **Drops** | [The Unlit Hood](Items-Rogue#armor) · [Glutton's Purse](Items-Mammonite#utility) · [Skimmer's Cut](Items-Mammonite#utility) · [Still Hungry](Items-Mammonite#utility) · [Breaker's Harness](Items-Vanguard#armor) |
+| **Carries** | [Silt Knife](Items-Rogue#weapon_silt_knife) *(opens with)* |
+| **Signature** | [Silt Knife](Items-Rogue#weapon_silt_knife) |
+| **Drops** | [The Unlit Hood](Items-Rogue#armor_unlit_hood) · [Glutton's Purse](Items-Mammonite#utility_gluttons_purse) · [Skimmer's Cut](Items-Mammonite#utility_skimmers_cut) · [Still Hungry](Items-Mammonite#utility_still_hungry) · [Breaker's Harness](Items-Vanguard#armor_breakers_harness) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Shoal |
 
@@ -63,9 +63,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapons) · [Fire Bomb](Items-Alchemist#consumables) *(opens with)* · [Fire Stone](Items-Alchemist#consumables) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Apothecary's Lancet](Items-Alchemist#weapons) · [Fire Bomb](Items-Alchemist#consumables) |
-| **Drops** | [Quicksilver Mantle](Items-Alchemist#armor) · [The Far Mark](Items-Bombardier#utility) · [Envenomed Kris](Items-Alchemist#weapons) · [The Open Wound](Items-Poisoner#utility) · [Round for the House](Items-Warbrewer#utility) |
+| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) *(opens with)* · [Fire Stone](Items-Alchemist#consumable_fire_stone) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) |
+| **Drops** | [Quicksilver Mantle](Items-Alchemist#armor_quicksilver_mantle) · [The Far Mark](Items-Bombardier#utility_far_mark) · [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) · [The Open Wound](Items-Poisoner#utility_open_wound) · [Round for the House](Items-Warbrewer#utility_round_for_the_house) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Apothecary
@@ -78,8 +78,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapons) · [Transfusion](Items-Apothecary#abilities) · [Healing Potion](Items-Alchemist#consumables) · [Heal](Items-Priest#abilities) *(opens with)* · [Coveted Blood](Items-Apothecary#utility) · [Borrowed Hands](Items-Apothecary#consumables) · [The Shared Ledger](Items-Apothecary#utility) · [The Tithe](Items-Apothecary#consumables) · [The Open Ward](Items-Apothecary#utility) |
-| **Drops** | [Volatile Carapace](Items-Alchemist#armor) · [Salvage Rig](Items-Artificer#utility) · [Vitriol Wand](Items-Alchemist#weapons) · [Philosopher's Stone](Items-Alchemist#utility) · [Alchemist's Bandolier](Items-Warbrewer#utility) |
+| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) · [Transfusion](Items-Apothecary#ability_transfusion) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Heal](Items-Priest#ability_heal) *(opens with)* · [Coveted Blood](Items-Apothecary#utility_coveted_blood) · [Borrowed Hands](Items-Apothecary#consumable_borrowed_hands) · [The Shared Ledger](Items-Apothecary#utility_shared_ledger) · [The Tithe](Items-Apothecary#consumable_the_tithe) · [The Open Ward](Items-Apothecary#utility_open_ward) |
+| **Drops** | [Volatile Carapace](Items-Alchemist#armor_volatile_carapace) · [Salvage Rig](Items-Artificer#utility_salvage_rig) · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Philosopher's Stone](Items-Alchemist#utility_philosophers_stone) · [Alchemist's Bandolier](Items-Warbrewer#utility_survivors_reflex) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Archer
@@ -92,9 +92,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Leather Armor](Items-Rogue#armor) · [Spike Trap](Items-Poacher#abilities) · [Trap Sense Charm](Items-Trapper#utility) · [Buckler](Items-Knight#armor) · [Iron Bow](Items-Hunter#weapons) *(opens with)* · [Rain of Arrows](Items-Hunter#abilities) · [Healing Potion](Items-Alchemist#consumables) · [Summon Wolf](Items-Beastmaster#abilities) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Rain of Arrows](Items-Hunter#abilities) |
-| **Drops** | [Stalker's Pelt](Items-Druid#armor) · [Deadfall Bow](Items-Hunter#weapons) · [The Unravelling Shaft](Items-Hunter#weapons) · [The Hexbrand](Items-Shaman#weapons) · [The Yoked Company](Items-Shaman#utility) |
+| **Carries** | [Leather Armor](Items-Rogue#armor_leather_armor) · [Spike Trap](Items-Poacher#ability_spike_trap) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Buckler](Items-Knight#armor_buckler) · [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Summon Wolf](Items-Beastmaster#ability_summon_wolf) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) |
+| **Drops** | [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [The Unravelling Shaft](Items-Hunter#weapon_unravelling_shaft) · [The Hexbrand](Items-Shaman#weapon_hexbrand) · [The Yoked Company](Items-Shaman#utility_yoked_company) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Bandit
@@ -107,7 +107,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Beastmaster
@@ -120,8 +120,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Longbow](Items-Hunter#weapons) *(opens with)* · [Summon Wolf](Items-Beastmaster#abilities) · [Healing Potion](Items-Alchemist#consumables) · [Beastlord's Bond](Items-Beastmaster#utility) · [Companion Whistle](Items-Beastmaster#utility) · [Hunting Horn](Items-Beastmaster#utility) · [Stalker's Pelt](Items-Druid#armor) · [The Second Leash](Items-Beastmaster#utility) |
-| **Drops** | [Ancestor Mask](Items-Shaman#utility) · [Treeline Horn](Items-Beastmaster#utility) · [The Struck Ledger](Items-Hunter#weapons) · [The Witchlight Bow](Items-Hunter#weapons) · [Hailfall Longbow](Items-Hunter#weapons) |
+| **Carries** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) *(opens with)* · [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Beastlord's Bond](Items-Beastmaster#utility_beastlords_bond) · [Companion Whistle](Items-Beastmaster#utility_companion_whistle) · [Hunting Horn](Items-Beastmaster#utility_hunting_horn) · [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [The Second Leash](Items-Beastmaster#utility_second_leash) |
+| **Drops** | [Ancestor Mask](Items-Shaman#utility_ancestor_mask) · [Treeline Horn](Items-Beastmaster#utility_treeline_horn) · [The Struck Ledger](Items-Hunter#weapon_struck_ledger) · [The Witchlight Bow](Items-Hunter#weapon_witchlight_bow) · [Hailfall Longbow](Items-Hunter#weapon_hailfall_longbow) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Clem
@@ -134,8 +134,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Envenomed Kris](Items-Alchemist#weapons) *(opens with)* · [Shadow Strike](Items-Assassin#abilities) · [Smoke Bomb](Items-Rogue#consumables) · [Shadow Step](Items-Rogue#abilities) · [Borrowed Time](Items-Rogue#weapons) · [Feather Boots](Items-Rogue#utility) |
-| **Signature** | [Borrowed Time](Items-Rogue#weapons) · [Shadow Strike](Items-Assassin#abilities) |
+| **Carries** | [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) *(opens with)* · [Shadow Strike](Items-Assassin#ability_shadow_strike) · [Smoke Bomb](Items-Rogue#consumable_smoke_bomb) · [Shadow Step](Items-Rogue#ability_shadow_step) · [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Feather Boots](Items-Rogue#utility_feather_boots) |
+| **Signature** | [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Shadow Strike](Items-Assassin#ability_shadow_strike) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 damage, +1 stamina a level in any class |
 
@@ -149,9 +149,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Main-Gauche](Items-Duelist#weapons) *(opens with)* · [En Garde](Items-Duelist#abilities) · [Coup Droit](Items-Duelist#abilities) · [Reading the Blade](Items-Duelist#utility) · [Duelist's Poise](Items-Duelist#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Long Bout](Items-Duelist#weapons) |
-| **Signature** | [Main-Gauche](Items-Duelist#weapons) · [En Garde](Items-Duelist#abilities) |
-| **Drops** | [Slipstep Leathers](Items-Rogue#armor) · [Duelist's Spur](Items-Duelist#utility) · [The Quick Draw](Items-Ninja#utility) · [Kingsblood Dagger](Items-Rogue#weapons) · [The Long Wait](Items-Saboteur#utility) |
+| **Carries** | [Main-Gauche](Items-Duelist#weapon_main_gauche) *(opens with)* · [En Garde](Items-Duelist#ability_en_garde) · [Coup Droit](Items-Duelist#ability_coup_droit) · [Reading the Blade](Items-Duelist#utility_reading_the_blade) · [Duelist's Poise](Items-Duelist#utility_duelists_poise) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Long Bout](Items-Duelist#weapon_long_bout) |
+| **Signature** | [Main-Gauche](Items-Duelist#weapon_main_gauche) · [En Garde](Items-Duelist#ability_en_garde) |
+| **Drops** | [Slipstep Leathers](Items-Rogue#armor_slipstep_leathers) · [Duelist's Spur](Items-Duelist#utility_duelists_spur) · [The Quick Draw](Items-Ninja#utility_quick_draw) · [Kingsblood Dagger](Items-Rogue#weapon_kingsblood_dagger) · [The Long Wait](Items-Saboteur#utility_long_wait) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Elementalist
@@ -164,8 +164,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Staff of the Graven Circle](Items-Mage#weapons) · [Blizzard](Items-Elementalist#abilities) *(opens with)* · [Silk Robes](Items-Mage#armor) · [Twinned Sigil](Items-Elementalist#utility) · [Quickened Sigil](Items-Elementalist#utility) · [Distant Sigil](Items-Elementalist#utility) · [Healing Potion](Items-Alchemist#consumables) · [The Ninth Sigil](Items-Elementalist#utility) |
-| **Drops** | [The Overreach](Items-Elementalist#utility) · [Wand of the Second Utterance](Items-Mage#weapons) · [The Overdraft](Items-Necromancer#utility) · [The Swineherd's Wand](Items-Mage#weapons) · [Pilgrim's Sandals](Items-Theurge#utility) |
+| **Carries** | [Staff of the Graven Circle](Items-Mage#weapon_graven_circle_staff) · [Blizzard](Items-Elementalist#ability_blizzard) *(opens with)* · [Silk Robes](Items-Mage#armor_silk_robes) · [Twinned Sigil](Items-Elementalist#utility_twinned_sigil) · [Quickened Sigil](Items-Elementalist#utility_quickened_sigil) · [Distant Sigil](Items-Elementalist#utility_distant_sigil) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Ninth Sigil](Items-Elementalist#utility_ninth_sigil) |
+| **Drops** | [The Overreach](Items-Elementalist#utility_overreach) · [Wand of the Second Utterance](Items-Mage#weapon_second_utterance_wand) · [The Overdraft](Items-Necromancer#utility_overdraft) · [The Swineherd's Wand](Items-Mage#weapon_swineherds_wand) · [Pilgrim's Sandals](Items-Theurge#utility_pilgrims_sandals) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Exorcist
@@ -178,8 +178,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Censer](Items-Priest#weapons) · [Banish](Items-Exorcist#abilities) *(opens with)* · [Healing Potion](Items-Alchemist#consumables) · [Dispel Illusions](Items-Exorcist#abilities) · [Silence](Items-Exorcist#abilities) · [Cleansing Ward](Items-Exorcist#utility) · [Heal](Items-Priest#abilities) · [The Rite Unspoken](Items-Exorcist#utility) |
-| **Drops** | [Reliquary Mantle](Items-Priest#armor) · [Intercessor's Staff](Items-Priest#weapons) · [Warding Chasuble](Items-Priest#armor) · [Drill Standard](Items-Paladin#utility) · [Second Utterance](Items-Theurge#utility) |
+| **Carries** | [Censer](Items-Priest#weapon_censer) · [Banish](Items-Exorcist#ability_banish) *(opens with)* · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Dispel Illusions](Items-Exorcist#ability_dispel_illusions) · [Silence](Items-Exorcist#ability_silence) · [Cleansing Ward](Items-Exorcist#utility_cleansing_ward) · [Heal](Items-Priest#ability_heal) · [The Rite Unspoken](Items-Exorcist#utility_rite_unspoken) |
+| **Drops** | [Reliquary Mantle](Items-Priest#armor_reliquary_mantle) · [Intercessor's Staff](Items-Priest#weapon_intercessors_staff) · [Warding Chasuble](Items-Priest#armor_warding_chasuble) · [Drill Standard](Items-Paladin#utility_drill_standard) · [Second Utterance](Items-Theurge#utility_second_utterance) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Fen Lancer
@@ -192,9 +192,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Brackish Lance](Items-Knight#weapons) *(opens with)* |
-| **Signature** | [Brackish Lance](Items-Knight#weapons) |
-| **Drops** | [Scale Hauberk](Items-Knight#armor) · [Bellowing Edge](Items-Fighter#weapons) · [The Mired Maul](Items-Fighter#weapons) · [The Slow Verdict](Items-Fighter#weapons) · [The Whetted Vow](Items-Crusader#utility) |
+| **Carries** | [Brackish Lance](Items-Knight#weapon_brackish_lance) *(opens with)* |
+| **Signature** | [Brackish Lance](Items-Knight#weapon_brackish_lance) |
+| **Drops** | [Scale Hauberk](Items-Knight#armor_scale_hauberk) · [Bellowing Edge](Items-Fighter#weapon_bellowing_edge) · [The Mired Maul](Items-Fighter#weapon_mired_maul) · [The Slow Verdict](Items-Fighter#weapon_slow_verdict) · [The Whetted Vow](Items-Crusader#utility_whetted_vow) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Shoal · The Undertow |
 
@@ -208,9 +208,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Axe](Items-Fighter#weapons) *(opens with)* · [Clear Out](Items-Fighter#abilities) · [Rend](Items-Fighter#abilities) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Iron Axe](Items-Fighter#weapons) · [Rend](Items-Fighter#abilities) |
-| **Drops** | [Bellfounder's Hammer](Items-Fighter#weapons) · [Frostfall Hammer](Items-Fighter#weapons) · [The Sealed Hour](Items-Fighter#weapons) · [Tempo Debt](Items-Fighter#weapons) · [Avalanche](Items-Fighter#weapons) |
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Clear Out](Items-Fighter#ability_clear_out) · [Rend](Items-Fighter#ability_rend) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) · [Rend](Items-Fighter#ability_rend) |
+| **Drops** | [Bellfounder's Hammer](Items-Fighter#weapon_bellfounders_hammer) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [The Sealed Hour](Items-Fighter#weapon_sealed_hour) · [Tempo Debt](Items-Fighter#weapon_tempo_debt) · [Avalanche](Items-Fighter#weapon_avalanche) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Forsworn Knight
@@ -223,8 +223,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Spear](Items-Knight#weapons) *(opens with)* · [Chainmail](Items-Knight#armor) |
-| **Drops** | [Buckler](Items-Knight#armor) · [The Given Guard](Items-Knight#armor) · [The Shared Bulwark](Items-Knight#armor) · [The Long Fall](Items-Knight#weapons) · [Exposing Pike](Items-Knight#weapons) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) |
+| **Drops** | [Buckler](Items-Knight#armor_buckler) · [The Given Guard](Items-Knight#armor_given_guard) · [The Shared Bulwark](Items-Knight#armor_shared_bulwark) · [The Long Fall](Items-Knight#weapon_long_fall) · [Exposing Pike](Items-Knight#weapon_exposing_pike) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Gyeom
@@ -237,8 +237,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Wand](Items-Mage#weapons) *(opens with)* · [Fire Bolt](Items-Mage#abilities) · [Mana Potion](Items-Alchemist#consumables) · [The Ledger](Items-Mage#utility) |
-| **Signature** | [Wand](Items-Mage#weapons) · [The Ledger](Items-Mage#utility) |
+| **Carries** | [Wand](Items-Mage#weapon_wand) *(opens with)* · [Fire Bolt](Items-Mage#ability_fire_bolt) · [Mana Potion](Items-Alchemist#consumable_mana_potion) · [The Ledger](Items-Mage#utility_ledger) |
+| **Signature** | [Wand](Items-Mage#weapon_wand) · [The Ledger](Items-Mage#utility_ledger) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 magicDamage, +1 mana a level in any class |
 
@@ -252,9 +252,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Bow](Items-Hunter#weapons) *(opens with)* · [Field Brew](Items-Herbalist#abilities) · [Distil](Items-Herbalist#abilities) · [Wildcraft Poultice](Items-Herbalist#consumables) · [Bitterroot Draught](Items-Herbalist#consumables) · [Culler's Kit](Items-Herbalist#utility) · [Healing Potion](Items-Alchemist#consumables) · [The Culler's Basket](Items-Herbalist#utility) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Field Brew](Items-Herbalist#abilities) |
-| **Drops** | [Kennelbound Jerkin](Items-Hunter#armor) · [The Common Burden](Items-Shaman#utility) · [Corvid's Bow](Items-Hunter#weapons) · [Sunfall](Items-Hunter#weapons) · [The Knell-Shaft](Items-Hunter#weapons) |
+| **Carries** | [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Field Brew](Items-Herbalist#ability_field_brew) · [Distil](Items-Herbalist#ability_distil) · [Wildcraft Poultice](Items-Herbalist#consumable_wildcraft_poultice) · [Bitterroot Draught](Items-Herbalist#consumable_bitterroot_draught) · [Culler's Kit](Items-Herbalist#utility_cullers_kit) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Culler's Basket](Items-Herbalist#utility_cullers_basket) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Field Brew](Items-Herbalist#ability_field_brew) |
+| **Drops** | [Kennelbound Jerkin](Items-Hunter#armor_kennelbound_jerkin) · [The Common Burden](Items-Shaman#utility_common_burden) · [Corvid's Bow](Items-Hunter#weapon_corvids_bow) · [Sunfall](Items-Hunter#weapon_sunfall) · [The Knell-Shaft](Items-Hunter#weapon_knell_shaft) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Kaya
@@ -267,8 +267,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Longbow](Items-Hunter#weapons) *(opens with)* · [Pinning Shot](Items-Hunter#abilities) · [Healing Potion](Items-Alchemist#consumables) · [Wolfsong Horn](Items-Hunter#utility) |
-| **Signature** | [Iron Longbow](Items-Hunter#weapons) · [Wolfsong Horn](Items-Hunter#utility) |
+| **Carries** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) *(opens with)* · [Pinning Shot](Items-Hunter#ability_pinning_shot) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) |
+| **Signature** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +2 damage a level in any class |
 
@@ -282,9 +282,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Spear](Items-Knight#weapons) *(opens with)* · [Iron Sword](Items-Knight#weapons) · [Chainmail](Items-Knight#armor) · [Buckler](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Iron Spear](Items-Knight#weapons) · [Buckler](Items-Knight#armor) |
-| **Drops** | [Runed Plate](Items-Knight#armor) · [The Braced Stance](Items-Bulwark#armor) · [The Held Line](Items-Sentinel#utility) · [Warding Icon](Items-Paladin#utility) · [Marching Standard](Items-Knight#weapons) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Chainmail](Items-Knight#armor_chainmail) · [Buckler](Items-Knight#armor_buckler) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
+| **Drops** | [Runed Plate](Items-Knight#armor_runed_plate) · [The Braced Stance](Items-Bulwark#armor_braced_stance) · [The Held Line](Items-Sentinel#utility_held_line) · [Warding Icon](Items-Paladin#utility_warding_icon) · [Marching Standard](Items-Knight#weapon_marching_standard) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Knight in Grey
@@ -297,8 +297,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Spear](Items-Knight#weapons) *(opens with)* · [Chainmail](Items-Knight#armor) |
-| **Drops** | [Shield of the Kept Wound](Items-Knight#armor) · [The Martyr's Shield](Items-Knight#armor) · [Unyielding Harness](Items-Bulwark#armor) · [Wetstone Mace](Items-Knight#weapons) · [Knell-Point](Items-Knight#weapons) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) |
+| **Drops** | [Shield of the Kept Wound](Items-Knight#armor_kept_wound_shield) · [The Martyr's Shield](Items-Knight#armor_martyrs_shield) · [Unyielding Harness](Items-Bulwark#armor_unyielding_harness) · [Wetstone Mace](Items-Knight#weapon_wetstone_mace) · [Knell-Point](Items-Knight#weapon_knell_point) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Mage
@@ -311,9 +311,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Healing Potion](Items-Alchemist#consumables) · [Minor Shock](Items-Mage#abilities) · [Silk Robes](Items-Mage#armor) · [Parasitic Staff](Items-Mage#weapons) · [Fireball](Items-Mage#abilities) *(opens with)* · [Fire Stone](Items-Alchemist#consumables) · [Rain](Items-Mage#abilities) · [Summon Fire Elemental](Items-Summoner#abilities) |
-| **Signature** | [Parasitic Staff](Items-Mage#weapons) · [Fireball](Items-Mage#abilities) |
-| **Drops** | [Gaunt Vigil Plate](Items-Mage#armor) · [The Pale Vesture](Items-Mage#utility) · [Wand of the Sealed Ward](Items-Mage#weapons) · [The Last Sounder](Items-Necromancer#utility) · [Vigil Beads](Items-Theurge#utility) |
+| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Minor Shock](Items-Mage#ability_minor_shock) · [Silk Robes](Items-Mage#armor_silk_robes) · [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) *(opens with)* · [Fire Stone](Items-Alchemist#consumable_fire_stone) · [Rain](Items-Mage#ability_rain) · [Summon Fire Elemental](Items-Summoner#ability_summon_fire_elemental) |
+| **Signature** | [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) |
+| **Drops** | [Gaunt Vigil Plate](Items-Mage#armor_gaunt_vigil_plate) · [The Pale Vesture](Items-Mage#utility_pale_vesture) · [Wand of the Sealed Ward](Items-Mage#weapon_sealed_ward_wand) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) · [Vigil Beads](Items-Theurge#utility_vigil_beads) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Poacher
@@ -326,9 +326,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Poacher's Kris](Items-Poacher#weapons) *(opens with)* · [Bolas](Items-Poacher#abilities) · [Throatcut](Items-Poacher#abilities) · [Quarry's Due](Items-Poacher#utility) · [The Long Wait](Items-Poacher#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [Quarry's End](Items-Poacher#utility) |
-| **Signature** | [Poacher's Kris](Items-Poacher#weapons) · [Bolas](Items-Poacher#abilities) |
-| **Drops** | [Quarry's Due](Items-Poacher#utility) · [Reading the Blade](Items-Duelist#utility) · [Substitution](Items-Ninja#utility) · [Main-Gauche](Items-Duelist#weapons) · [The Unpaid Tithe](Items-Inquisitor#utility) |
+| **Carries** | [Poacher's Kris](Items-Poacher#weapon_poachers_kris) *(opens with)* · [Bolas](Items-Poacher#ability_bolas) · [Throatcut](Items-Poacher#ability_throatcut) · [Quarry's Due](Items-Poacher#utility_quarrys_due) · [The Long Wait](Items-Poacher#utility_the_long_wait) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Quarry's End](Items-Poacher#utility_quarrys_end) |
+| **Signature** | [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Bolas](Items-Poacher#ability_bolas) |
+| **Drops** | [Quarry's Due](Items-Poacher#utility_quarrys_due) · [Reading the Blade](Items-Duelist#utility_reading_the_blade) · [Substitution](Items-Ninja#utility_substitution) · [Main-Gauche](Items-Duelist#weapon_main_gauche) · [The Unpaid Tithe](Items-Inquisitor#utility_unpaid_tithe) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Priest
@@ -341,9 +341,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Heal](Items-Priest#abilities) · [Minor Shock](Items-Mage#abilities) *(opens with)* · [Silk Robes](Items-Mage#armor) · [Healing Potion](Items-Alchemist#consumables) · [Censer](Items-Priest#weapons) · [Focus Stone](Items-Mage#utility) · [Sanctuary](Items-Priest#abilities) |
-| **Signature** | [Censer](Items-Priest#weapons) · [Heal](Items-Priest#abilities) |
-| **Drops** | [Censer-Cloth Habit](Items-Priest#armor) · [Robes Unbidden](Items-Priest#armor) · [Consecration](Items-Priest#utility) · [Hem of the Stayed Hand](Items-Priest#armor) · [Litany Staff](Items-Theurge#weapons) |
+| **Carries** | [Heal](Items-Priest#ability_heal) · [Minor Shock](Items-Mage#ability_minor_shock) *(opens with)* · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Censer](Items-Priest#weapon_censer) · [Focus Stone](Items-Mage#utility_focus_stone) · [Sanctuary](Items-Priest#ability_sanctuary) |
+| **Signature** | [Censer](Items-Priest#weapon_censer) · [Heal](Items-Priest#ability_heal) |
+| **Drops** | [Censer-Cloth Habit](Items-Priest#armor_censer_cloth_habit) · [Robes Unbidden](Items-Priest#armor_robes_unbidden) · [Consecration](Items-Priest#utility_consecration) · [Hem of the Stayed Hand](Items-Priest#armor_hem_of_the_stayed_hand) · [Litany Staff](Items-Theurge#weapon_litany_staff) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Ren
@@ -356,8 +356,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Heal](Items-Priest#abilities) *(opens with)* · [Vitriol Wand](Items-Alchemist#weapons) · [Panacea](Items-Alchemist#consumables) · [Aqua Vitae](Items-Alchemist#utility) |
-| **Signature** | [Vitriol Wand](Items-Alchemist#weapons) · [Aqua Vitae](Items-Alchemist#utility) |
+| **Carries** | [Heal](Items-Priest#ability_heal) *(opens with)* · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Panacea](Items-Alchemist#consumable_panacea) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
+| **Signature** | [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +2 mana a level in any class |
 
@@ -371,8 +371,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Chainmail](Items-Knight#armor) |
-| **Drops** | [Reflecting Shield](Items-Knight#armor) · [The Aegis Unbidden](Items-Knight#armor) · [Tower Shield](Items-Knight#armor) · [Martyr's Icon](Items-Paladin#utility) · [Mailpiercer](Items-Knight#weapons) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) |
+| **Drops** | [Reflecting Shield](Items-Knight#armor_reflecting_shield) · [The Aegis Unbidden](Items-Knight#armor_aegis_unbidden) · [Tower Shield](Items-Knight#armor_tower_shield) · [Martyr's Icon](Items-Paladin#utility_martyrs_icon) · [Mailpiercer](Items-Knight#weapon_mailpiercer) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Road-Knight
@@ -385,7 +385,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Leather Armor](Items-Rogue#armor) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Rogue
@@ -398,9 +398,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Dagger](Items-Rogue#weapons) *(opens with)* · [Exploit Weakness](Items-Rogue#abilities) · [Shadow Step](Items-Rogue#abilities) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Iron Dagger](Items-Rogue#weapons) · [Shadow Step](Items-Rogue#abilities) |
-| **Drops** | [The Long Wait](Items-Poacher#utility) · [The Thin Blade](Items-Assassin#utility) · [Quietus](Items-Assassin#weapons) · [Nightjar](Items-Rogue#weapons) · [The Mired Kris](Items-Rogue#weapons) |
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Exploit Weakness](Items-Rogue#ability_exploit) · [Shadow Step](Items-Rogue#ability_shadow_step) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [Shadow Step](Items-Rogue#ability_shadow_step) |
+| **Drops** | [The Long Wait](Items-Poacher#utility_the_long_wait) · [The Thin Blade](Items-Assassin#utility_thin_blade) · [Quietus](Items-Assassin#weapon_quietus) · [Nightjar](Items-Rogue#weapon_nightjar) · [The Mired Kris](Items-Rogue#weapon_mired_kris) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Rowan
@@ -413,8 +413,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Mace](Items-Knight#weapons) *(opens with)* · [Chainmail](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) · [Torch](Items-Hunter#utility) · [Sworn Aegis](Items-Knight#armor) |
-| **Signature** | [Iron Mace](Items-Knight#weapons) · [Sworn Aegis](Items-Knight#armor) |
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Torch](Items-Hunter#utility_torch) · [Sworn Aegis](Items-Knight#armor_sworn_aegis) |
+| **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) · [Sworn Aegis](Items-Knight#armor_sworn_aegis) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +1 defense, +1 health a level in any class |
 
@@ -428,9 +428,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Dagger](Items-Rogue#weapons) · [Set Charge](Items-Saboteur#abilities) *(opens with)* · [Detonator](Items-Saboteur#abilities) · [Ghost Kit](Items-Saboteur#abilities) · [Bring It Down](Items-Saboteur#abilities) · [Sapper's Line](Items-Saboteur#consumables) · [Healing Potion](Items-Alchemist#consumables) · [The Signal](Items-Saboteur#utility) |
-| **Signature** | [Iron Dagger](Items-Rogue#weapons) · [Set Charge](Items-Saboteur#abilities) |
-| **Drops** | [The Thrill of the Hunt](Items-Poacher#utility) · [Knapped Claw](Items-Poacher#utility) · [The Thin Place](Items-Rogue#weapons) · [Slipknife](Items-Rogue#weapons) · [The Second Bite](Items-Rogue#weapons) |
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [Set Charge](Items-Saboteur#ability_set_charge) *(opens with)* · [Detonator](Items-Saboteur#ability_detonator) · [Ghost Kit](Items-Saboteur#ability_ghost_kit) · [Bring It Down](Items-Saboteur#ability_bring_it_down) · [Sapper's Line](Items-Saboteur#consumable_sappers_line) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Signal](Items-Saboteur#utility_the_signal) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [Set Charge](Items-Saboteur#ability_set_charge) |
+| **Drops** | [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) · [Knapped Claw](Items-Poacher#utility_knapped_claw) · [The Thin Place](Items-Rogue#weapon_thin_place) · [Slipknife](Items-Rogue#weapon_slipknife) · [The Second Bite](Items-Rogue#weapon_the_second_bite) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Stranger
@@ -443,7 +443,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Leather Armor](Items-Rogue#armor) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +2 stamina a level in any class |
 
@@ -457,8 +457,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Buckler](Items-Knight#armor) |
-| **Drops** | [Cuirass of the Roll](Items-Knight#armor) · [Shepherd's Crook](Items-Knight#weapons) · [Oathkeeper Shield](Items-Knight#armor) · [The Answering Bell](Items-Knight#weapons) · [The Disarming Pike](Items-Knight#weapons) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Buckler](Items-Knight#armor_buckler) |
+| **Drops** | [Cuirass of the Roll](Items-Knight#armor_cuirass_of_the_roll) · [Shepherd's Crook](Items-Knight#weapon_shepherds_crook) · [Oathkeeper Shield](Items-Knight#armor_oathkeeper_shield) · [The Answering Bell](Items-Knight#weapon_answering_bell) · [The Disarming Pike](Items-Knight#weapon_disarming_pike) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Theurge
@@ -471,9 +471,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Litany Staff](Items-Theurge#weapons) *(opens with)* · [Invocation](Items-Theurge#abilities) · [Benediction](Items-Theurge#abilities) · [The Long Prayer](Items-Theurge#abilities) · [Vigil Beads](Items-Theurge#utility) · [Silk Robes](Items-Mage#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Unbroken Vigil](Items-Theurge#utility) |
-| **Signature** | [Litany Staff](Items-Theurge#weapons) · [Invocation](Items-Theurge#abilities) |
-| **Drops** | [Overchannel Weave](Items-Mage#armor) · [The Unravelling Wand](Items-Mage#weapons) · [Codex of Hubris](Items-Mage#utility) · [Wand of the Turning Year](Items-Mage#weapons) · [Breaker](Items-Mage#abilities) |
+| **Carries** | [Litany Staff](Items-Theurge#weapon_litany_staff) *(opens with)* · [Invocation](Items-Theurge#ability_invocation) · [Benediction](Items-Theurge#ability_benediction) · [The Long Prayer](Items-Theurge#ability_the_long_prayer) · [Vigil Beads](Items-Theurge#utility_vigil_beads) · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Unbroken Vigil](Items-Theurge#utility_unbroken_vigil) |
+| **Signature** | [Litany Staff](Items-Theurge#weapon_litany_staff) · [Invocation](Items-Theurge#ability_invocation) |
+| **Drops** | [Overchannel Weave](Items-Mage#armor_overchannel_weave) · [The Unravelling Wand](Items-Mage#weapon_unravelling_wand) · [Codex of Hubris](Items-Mage#utility_codex_of_hubris) · [Wand of the Turning Year](Items-Mage#weapon_turning_year) · [Breaker](Items-Mage#ability_breaker) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Thief
@@ -486,9 +486,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Cutpurse Knife](Items-Rogue#weapons) *(opens with)* · [Pickpocket](Items-Thief#abilities) · [Sap](Items-Thief#abilities) · [Shakedown](Items-Thief#abilities) · [Charm](Items-Thief#abilities) · [Cutpurse's Tally](Items-Thief#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Bag of Holding](Items-Thief#utility) |
-| **Signature** | [Cutpurse Knife](Items-Rogue#weapons) · [Pickpocket](Items-Thief#abilities) |
-| **Drops** | [Cutpurse's Coat](Items-Mammonite#armor) · [Second-Chance Vest](Items-Rogue#armor) · [Duelist's Poise](Items-Duelist#utility) · [Smoke Mantle](Items-Ninja#armor) · [The Throughline](Items-Rogue#weapons) |
+| **Carries** | [Cutpurse Knife](Items-Rogue#weapon_cutpurse_knife) *(opens with)* · [Pickpocket](Items-Thief#ability_pickpocket) · [Sap](Items-Thief#ability_sap) · [Shakedown](Items-Thief#ability_shakedown) · [Charm](Items-Thief#ability_charm) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Bag of Holding](Items-Thief#utility_bag_of_holding) |
+| **Signature** | [Cutpurse Knife](Items-Rogue#weapon_cutpurse_knife) · [Pickpocket](Items-Thief#ability_pickpocket) |
+| **Drops** | [Cutpurse's Coat](Items-Mammonite#armor_cutpurse_coat) · [Second-Chance Vest](Items-Rogue#armor_second_chance_vest) · [Duelist's Poise](Items-Duelist#utility_duelists_poise) · [Smoke Mantle](Items-Ninja#armor_smoke_mantle) · [The Throughline](Items-Rogue#weapon_throughline) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Tidecaller
@@ -501,9 +501,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Brine Bolt](Items-Mage#abilities) *(opens with)* · [Stormwake](Items-Mage#abilities) |
-| **Signature** | [Stormwake](Items-Mage#abilities) |
-| **Drops** | [Bloodstone Focus](Items-Mage#utility) · [Marrowlight](Items-Necromancer#utility) · [The Sealed Coat](Items-Mage#armor) · [The Reflecting Wand](Items-Mage#weapons) · [Riptide](Items-Mage#abilities) |
+| **Carries** | [Brine Bolt](Items-Mage#ability_brine_bolt) *(opens with)* · [Stormwake](Items-Mage#ability_stormwake) |
+| **Signature** | [Stormwake](Items-Mage#ability_stormwake) |
+| **Drops** | [Bloodstone Focus](Items-Mage#utility_bloodstone_focus) · [Marrowlight](Items-Necromancer#utility_marrowlight) · [The Sealed Coat](Items-Mage#armor_sealed_coat) · [The Reflecting Wand](Items-Mage#weapon_reflecting_wand) · [Riptide](Items-Mage#ability_riptide) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Undertow |
 
@@ -517,8 +517,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Bolas](Items-Poacher#abilities) *(opens with)* · [Iron Bow](Items-Hunter#weapons) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Bolas](Items-Poacher#abilities) |
+| **Carries** | [Bolas](Items-Poacher#ability_bolas) *(opens with)* · [Iron Bow](Items-Hunter#weapon_iron_bow) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Bolas](Items-Poacher#ability_bolas) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Xin
@@ -531,8 +531,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Heal](Items-Priest#abilities) *(opens with)* · [Crozier](Items-Priest#weapons) · [Healing Potion](Items-Alchemist#consumables) · [Reliquary of the Kept Trust](Items-Priest#utility) |
-| **Signature** | [Crozier](Items-Priest#weapons) · [Reliquary of the Kept Trust](Items-Priest#utility) |
+| **Carries** | [Heal](Items-Priest#ability_heal) *(opens with)* · [Crozier](Items-Priest#weapon_crozier) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Reliquary of the Kept Trust](Items-Priest#utility_reliquary_kept_trust) |
+| **Signature** | [Crozier](Items-Priest#weapon_crozier) · [Reliquary of the Kept Trust](Items-Priest#utility_reliquary_kept_trust) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 magicDefense, +1 mana a level in any class |
 
@@ -546,7 +546,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Longbow](Items-Hunter#weapons) *(opens with)* · [The Snare Stake](Items-Trapper#abilities) · [Bear Trap](Items-Trapper#abilities) · [The Blightstake](Items-Trapper#abilities) · [Snare Stake Kit](Items-Trapper#consumables) · [Caltrop Greaves](Items-Trapper#utility) · [Trap Sense Charm](Items-Trapper#utility) · [Healing Potion](Items-Alchemist#consumables) · [The Patient Line](Items-Trapper#utility) |
+| **Carries** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) *(opens with)* · [The Snare Stake](Items-Trapper#ability_snare_stake) · [Bear Trap](Items-Trapper#ability_bear_trap) · [The Blightstake](Items-Trapper#ability_blightstake) · [Snare Stake Kit](Items-Trapper#consumable_snare_stake) · [Caltrop Greaves](Items-Trapper#utility_caltrop_greaves) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Patient Line](Items-Trapper#utility_patient_line) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -560,8 +560,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Wand](Items-Mage#weapons) *(opens with)* · [Field Assembly](Items-Artificer#abilities) · [Emplace Sentry](Items-Artificer#abilities) · [Recall Construct](Items-Artificer#abilities) · [Overcharge](Items-Artificer#abilities) · [Salvage Rig](Items-Artificer#utility) · [Silk Robes](Items-Mage#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Standing Order](Items-Artificer#utility) |
-| **Signature** | [Wand](Items-Mage#weapons) · [Emplace Sentry](Items-Artificer#abilities) |
+| **Carries** | [Wand](Items-Mage#weapon_wand) *(opens with)* · [Field Assembly](Items-Artificer#ability_field_assembly) · [Emplace Sentry](Items-Artificer#ability_emplace_sentry) · [Recall Construct](Items-Artificer#ability_recall_construct) · [Overcharge](Items-Artificer#ability_overcharge) · [Salvage Rig](Items-Artificer#utility_salvage_rig) · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Standing Order](Items-Artificer#utility_standing_order) |
+| **Signature** | [Wand](Items-Mage#weapon_wand) · [Emplace Sentry](Items-Artificer#ability_emplace_sentry) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -575,8 +575,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Quietus](Items-Assassin#weapons) *(opens with)* · [Coup de Grace](Items-Assassin#abilities) · [Shadow Strike](Items-Assassin#abilities) · [Stillshade](Items-Assassin#abilities) · [Dual Wield](Items-Assassin#abilities) · [The Greyveil Cloak](Items-Assassin#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Quiet Errand](Items-Assassin#utility) |
-| **Signature** | [Quietus](Items-Assassin#weapons) · [Coup de Grace](Items-Assassin#abilities) |
+| **Carries** | [Quietus](Items-Assassin#weapon_quietus) *(opens with)* · [Coup de Grace](Items-Assassin#ability_coup_de_grace) · [Shadow Strike](Items-Assassin#ability_shadow_strike) · [Stillshade](Items-Assassin#ability_stillshade) · [Dual Wield](Items-Assassin#ability_dual_wield) · [The Greyveil Cloak](Items-Assassin#utility_greyveil_cloak) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Quiet Errand](Items-Assassin#utility_quiet_errand) |
+| **Signature** | [Quietus](Items-Assassin#weapon_quietus) · [Coup de Grace](Items-Assassin#ability_coup_de_grace) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -590,8 +590,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Shakedown](Items-Thief#abilities) · [Sap](Items-Thief#abilities) · [Cutpurse's Tally](Items-Thief#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Iron Sword](Items-Knight#weapons) · [Shakedown](Items-Thief#abilities) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Shakedown](Items-Thief#ability_shakedown) · [Sap](Items-Thief#ability_sap) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) · [Shakedown](Items-Thief#ability_shakedown) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -605,8 +605,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Crimson Greataxe](Items-Fighter#weapons) *(opens with)* · [Fury](Items-Barbarian#abilities) · [Desperate Strike](Items-Barbarian#abilities) · [Reckless Stance](Items-Barbarian#abilities) · [The Culling Stroke](Items-Barbarian#abilities) · [The Red Thirst](Items-Barbarian#utility) · [Vampiric Strike](Items-Barbarian#utility) · [The Unspent Heart](Items-Barbarian#armor) · [The Red Account](Items-Barbarian#utility) |
-| **Signature** | [Crimson Greataxe](Items-Fighter#weapons) · [Fury](Items-Barbarian#abilities) |
+| **Carries** | [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) *(opens with)* · [Fury](Items-Barbarian#ability_fury) · [Desperate Strike](Items-Barbarian#ability_desperate_strike) · [Reckless Stance](Items-Barbarian#ability_reckless_stance) · [The Culling Stroke](Items-Barbarian#ability_culling_stroke) · [The Red Thirst](Items-Barbarian#utility_red_thirst) · [Vampiric Strike](Items-Barbarian#utility_vampiric_strike) · [The Unspent Heart](Items-Barbarian#armor_unspent_heart) · [The Red Account](Items-Barbarian#utility_red_account) |
+| **Signature** | [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) · [Fury](Items-Barbarian#ability_fury) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -620,8 +620,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Emberwand](Items-Mage#weapons) · [Arcane Cleave](Items-Battlemage#abilities) *(opens with)* · [Spellstrike](Items-Battlemage#utility) · [Resonant Grip](Items-Battlemage#utility) · [Arcane Conduit](Items-Battlemage#utility) · [Battle Casting](Items-Battlemage#utility) · [Silk Robes](Items-Mage#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Folded Word](Items-Battlemage#utility) |
-| **Signature** | [Emberwand](Items-Mage#weapons) · [Arcane Cleave](Items-Battlemage#abilities) |
+| **Carries** | [Emberwand](Items-Mage#weapon_emberwand) · [Arcane Cleave](Items-Battlemage#ability_arcane_cleave) *(opens with)* · [Spellstrike](Items-Battlemage#utility_spellstrike) · [Resonant Grip](Items-Battlemage#utility_resonant_grip) · [Arcane Conduit](Items-Battlemage#utility_arcane_conduit) · [Battle Casting](Items-Battlemage#utility_battle_casting) · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Folded Word](Items-Battlemage#utility_folded_word) |
+| **Signature** | [Emberwand](Items-Mage#weapon_emberwand) · [Arcane Cleave](Items-Battlemage#ability_arcane_cleave) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -635,8 +635,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Vitriol Wand](Items-Alchemist#weapons) · [Powder Keg](Items-Bombardier#abilities) · [Blast Charge](Items-Bombardier#abilities) *(opens with)* · [The Held Reaction](Items-Bombardier#abilities) · [Acid Bomb](Items-Bombardier#consumables) · [Ice Bomb](Items-Bombardier#consumables) · [Lightning Bomb](Items-Bombardier#consumables) · [Healing Potion](Items-Alchemist#consumables) · [The Short Fuse](Items-Bombardier#utility) |
-| **Signature** | [Vitriol Wand](Items-Alchemist#weapons) · [Blast Charge](Items-Bombardier#abilities) |
+| **Carries** | [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Powder Keg](Items-Bombardier#ability_powder_keg) · [Blast Charge](Items-Bombardier#ability_blast_charge) *(opens with)* · [The Held Reaction](Items-Bombardier#ability_held_reaction) · [Acid Bomb](Items-Bombardier#consumable_acid_bomb) · [Ice Bomb](Items-Bombardier#consumable_ice_bomb) · [Lightning Bomb](Items-Bombardier#consumable_lightning_bomb) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Short Fuse](Items-Bombardier#utility_short_fuse) |
+| **Signature** | [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Blast Charge](Items-Bombardier#ability_blast_charge) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -650,9 +650,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Mace](Items-Knight#weapons) *(opens with)* · [Push](Items-Bulwark#abilities) · [Shout](Items-Bulwark#abilities) · [The Closed Ring](Items-Bulwark#abilities) · [Stand Down](Items-Bulwark#abilities) · [Rooted Stance](Items-Bulwark#utility) · [The Halting Rank](Items-Bulwark#armor) · [Doorstone](Items-Bulwark#utility) · [Healing Potion](Items-Alchemist#consumables) |
-| **Signature** | [Iron Mace](Items-Knight#weapons) · [Push](Items-Bulwark#abilities) |
-| **Drops** | [Rimebell](Items-Knight#weapons) · [Dampening Oath](Items-Spellbreaker#utility) · [Tidesbreak](Items-Knight#weapons) · [Unclosing Spear](Items-Plague-Knight#weapons) · [Marchstone](Items-Warden#utility) |
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [Push](Items-Bulwark#ability_push) · [Shout](Items-Bulwark#ability_shout) · [The Closed Ring](Items-Bulwark#ability_closed_ring) · [Stand Down](Items-Bulwark#ability_stand_down) · [Rooted Stance](Items-Bulwark#utility_rooted_stance) · [The Halting Rank](Items-Bulwark#armor_halting_rank) · [Doorstone](Items-Bulwark#utility_doorstone) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) · [Push](Items-Bulwark#ability_push) |
+| **Drops** | [Rimebell](Items-Knight#weapon_rimebell) · [Dampening Oath](Items-Spellbreaker#utility_dampening_oath) · [Tidesbreak](Items-Knight#weapon_tidesbreak) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) · [Marchstone](Items-Warden#utility_marchstone) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Champion
@@ -665,8 +665,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Greatsword](Items-Fighter#weapons) *(opens with)* · [Provoke](Items-Champion#abilities) · [Defiant Stand](Items-Champion#abilities) · [Answering Blow](Items-Champion#abilities) · [Reprisal](Items-Champion#utility) · [Crowd's Favour](Items-Champion#utility) · [Bulwark](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Crowd's Due](Items-Champion#armor) |
-| **Signature** | [Iron Greatsword](Items-Fighter#weapons) · [Provoke](Items-Champion#abilities) |
+| **Carries** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Provoke](Items-Champion#ability_provoke) · [Defiant Stand](Items-Champion#ability_defiant_stand) · [Answering Blow](Items-Champion#ability_answering_blow) · [Reprisal](Items-Champion#utility_reprisal) · [Crowd's Favour](Items-Champion#utility_crowds_favour) · [Bulwark](Items-Knight#armor_bulwark_shield) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Crowd's Due](Items-Champion#armor_crowds_due) |
+| **Signature** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) · [Provoke](Items-Champion#ability_provoke) |
 | **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -680,9 +680,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Demon Bane](Items-Knight#weapons) · [Smite](Items-Crusader#abilities) *(opens with)* · [Zealous Charge](Items-Crusader#abilities) · [Reckoning](Items-Crusader#abilities) · [Vow of the March](Items-Crusader#utility) · [Crusader's Tabard](Items-Crusader#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Marching Vow](Items-Crusader#armor) |
-| **Signature** | [Demon Bane](Items-Knight#weapons) · [Smite](Items-Crusader#abilities) |
-| **Drops** | [The Bared Head](Items-Battlemage#utility) · [Resonant Grip](Items-Battlemage#utility) · [Anvil of the Ninth](Items-Fighter#weapons) · [The Hollow Arc](Items-Fighter#weapons) · [Brawler's Bandolier](Items-Warbrewer#utility) |
+| **Carries** | [Demon Bane](Items-Knight#weapon_demon_bane) · [Smite](Items-Crusader#ability_smite) *(opens with)* · [Zealous Charge](Items-Crusader#ability_zealous_charge) · [Reckoning](Items-Crusader#ability_reckoning) · [Vow of the March](Items-Crusader#utility_vow_of_the_march) · [Crusader's Tabard](Items-Crusader#armor_crusaders_tabard) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Marching Vow](Items-Crusader#armor_marching_vow) |
+| **Signature** | [Demon Bane](Items-Knight#weapon_demon_bane) · [Smite](Items-Crusader#ability_smite) |
+| **Drops** | [The Bared Head](Items-Battlemage#utility_bared_head) · [Resonant Grip](Items-Battlemage#utility_resonant_grip) · [Anvil of the Ninth](Items-Fighter#weapon_anvil_of_the_ninth) · [The Hollow Arc](Items-Fighter#weapon_hollow_arc) · [Brawler's Bandolier](Items-Warbrewer#utility_brawlers_bandolier) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Druid
@@ -695,9 +695,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Bow](Items-Hunter#weapons) *(opens with)* · [Wild Shape: Bear](Items-Druid#abilities) · [Wild Shape: Wolf](Items-Druid#abilities) · [Wild Shape: Raven](Items-Druid#abilities) · [Thicketing](Items-Druid#abilities) · [Stalker's Pelt](Items-Druid#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Borrowed Pelt](Items-Druid#utility) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Wild Shape: Bear](Items-Druid#abilities) |
-| **Drops** | [Let It Spread](Items-Shaman#utility) · [The Long Watch](Items-Herbalist#utility) · [Poacher's Kris](Items-Poacher#weapons) · [Piercing Draw](Items-Hunter#weapons) · [Wildcraft Reagent](Items-Herbalist#consumables) |
+| **Carries** | [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Wild Shape: Bear](Items-Druid#ability_wild_shape_bear) · [Wild Shape: Wolf](Items-Druid#ability_wild_shape_wolf) · [Wild Shape: Raven](Items-Druid#ability_wild_shape_raven) · [Thicketing](Items-Druid#ability_thicketing) · [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Borrowed Pelt](Items-Druid#utility_borrowed_pelt) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Wild Shape: Bear](Items-Druid#ability_wild_shape_bear) |
+| **Drops** | [Let It Spread](Items-Shaman#utility_let_it_spread) · [The Long Watch](Items-Herbalist#utility_long_watch) · [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Piercing Draw](Items-Hunter#weapon_piercing_draw) · [Wildcraft Reagent](Items-Herbalist#consumable_wildcraft_reagent) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Forsworn Captain
@@ -710,9 +710,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Mace](Items-Knight#weapons) *(opens with)* · [Tower Shield](Items-Knight#armor) · [Warden's Oath](Items-Sentinel#armor) · [The Lent Aegis](Items-Sentinel#utility) |
-| **Signature** | [Iron Mace](Items-Knight#weapons) · [Warden's Oath](Items-Sentinel#armor) |
-| **Drops** | [Bulwark](Items-Knight#armor) · [Reach of the Second Rank](Items-Knight#weapons) · [Mirrorsilk](Items-Spellbreaker#armor) · [Empty Vessel](Items-Spellbreaker#utility) · [The Rooted Oath](Items-Warden#utility) |
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [Tower Shield](Items-Knight#armor_tower_shield) · [Warden's Oath](Items-Sentinel#armor_wardens_oath) · [The Lent Aegis](Items-Sentinel#utility_lent_aegis) |
+| **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) · [Warden's Oath](Items-Sentinel#armor_wardens_oath) |
+| **Drops** | [Bulwark](Items-Knight#armor_bulwark_shield) · [Reach of the Second Rank](Items-Knight#weapon_second_rank) · [Mirrorsilk](Items-Spellbreaker#armor_mirrorsilk) · [Empty Vessel](Items-Spellbreaker#utility_empty_vessel) · [The Rooted Oath](Items-Warden#utility_rooted_oath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Inquisitor
@@ -725,8 +725,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Confessor's Needle](Items-Inquisitor#weapons) *(opens with)* · [Mark of Heresy](Items-Inquisitor#abilities) · [Sentence](Items-Inquisitor#abilities) · [The Question](Items-Inquisitor#abilities) · [The Pyre](Items-Inquisitor#abilities) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Written Charge](Items-Inquisitor#utility) |
-| **Signature** | [Confessor's Needle](Items-Inquisitor#weapons) · [Mark of Heresy](Items-Inquisitor#abilities) |
+| **Carries** | [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) *(opens with)* · [Mark of Heresy](Items-Inquisitor#ability_mark_of_heresy) · [Sentence](Items-Inquisitor#ability_sentence) · [The Question](Items-Inquisitor#ability_the_question) · [The Pyre](Items-Inquisitor#ability_the_pyre) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Written Charge](Items-Inquisitor#utility_written_charge) |
+| **Signature** | [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [Mark of Heresy](Items-Inquisitor#ability_mark_of_heresy) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -740,7 +740,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Dagger](Items-Rogue#weapons) *(opens with)* · [Vanishing Strike](Items-Ninja#abilities) · [Mirror Image](Items-Ninja#abilities) · [Scatterlight](Items-Ninja#abilities) · [Shadow Trade](Items-Ninja#abilities) · [Substitution](Items-Ninja#utility) · [Smoke Mantle](Items-Ninja#armor) · [Healing Potion](Items-Alchemist#consumables) |
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Vanishing Strike](Items-Ninja#ability_vanishing_strike) · [Mirror Image](Items-Ninja#ability_mirror_image) · [Scatterlight](Items-Ninja#ability_scatterlight) · [Shadow Trade](Items-Ninja#ability_shadow_trade) · [Substitution](Items-Ninja#utility_substitution) · [Smoke Mantle](Items-Ninja#armor_smoke_mantle) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -754,9 +754,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [The Gilded Wound](Items-Mammonite#abilities) · [The Open Account](Items-Mammonite#abilities) · [Blood Money](Items-Mammonite#abilities) · [Grease Palms](Items-Mammonite#abilities) · [Cutpurse's Coat](Items-Mammonite#armor) · [A Price on the Head](Items-Mammonite#abilities) · [Iron Dagger](Items-Rogue#weapons) *(opens with)* · [Healing Potion](Items-Alchemist#consumables) · [With Interest](Items-Mammonite#utility) |
-| **Signature** | [Iron Dagger](Items-Rogue#weapons) · [The Open Account](Items-Mammonite#abilities) |
-| **Drops** | [Breaker's Wedge](Items-Vanguard#utility) · [The Greyveil Cloak](Items-Assassin#utility) · [Honed Edge](Items-Vanguard#utility) · [Cutpurse Knife](Items-Rogue#weapons) · [Decoy](Items-Ninja#utility) |
+| **Carries** | [The Gilded Wound](Items-Mammonite#ability_gilded_wound) · [The Open Account](Items-Mammonite#ability_open_account) · [Blood Money](Items-Mammonite#ability_blood_money) · [Grease Palms](Items-Mammonite#ability_grease_palms) · [Cutpurse's Coat](Items-Mammonite#armor_cutpurse_coat) · [A Price on the Head](Items-Mammonite#ability_price_on_the_head) · [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [With Interest](Items-Mammonite#utility_with_interest) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [The Open Account](Items-Mammonite#ability_open_account) |
+| **Drops** | [Breaker's Wedge](Items-Vanguard#utility_breakers_wedge) · [The Greyveil Cloak](Items-Assassin#utility_greyveil_cloak) · [Honed Edge](Items-Vanguard#utility_honed_edge) · [Cutpurse Knife](Items-Rogue#weapon_cutpurse_knife) · [Decoy](Items-Ninja#utility_decoy) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Monk
@@ -769,9 +769,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Fist](Items-Monk#utility) · [Flurry](Items-Monk#abilities) *(opens with)* · [Swift Fist](Items-Monk#utility) · [Drunken Fist](Items-Monk#utility) · [Asura Strike](Items-Monk#abilities) · [Shadow Fist](Items-Monk#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Unheld Hand](Items-Monk#utility) |
-| **Signature** | [Iron Fist](Items-Monk#utility) · [Flurry](Items-Monk#abilities) |
-| **Drops** | [Vow-Marked Plate](Items-Paladin#armor) · [Aegis of the Oath](Items-Paladin#utility) · [Confessor's Needle](Items-Inquisitor#weapons) · [The Held Breath](Items-Monk#utility) · [The Kept Vigil](Items-Theurge#utility) |
+| **Carries** | [Iron Fist](Items-Monk#utility_iron_fist) · [Flurry](Items-Monk#ability_flurry) *(opens with)* · [Swift Fist](Items-Monk#utility_swift_fist) · [Drunken Fist](Items-Monk#utility_drunken_fist) · [Asura Strike](Items-Monk#ability_asura_strike) · [Shadow Fist](Items-Monk#utility_shadow_fist) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Unheld Hand](Items-Monk#utility_unheld_hand) |
+| **Signature** | [Iron Fist](Items-Monk#utility_iron_fist) · [Flurry](Items-Monk#ability_flurry) |
+| **Drops** | [Vow-Marked Plate](Items-Paladin#armor_vow_marked_plate) · [Aegis of the Oath](Items-Paladin#utility_aegis_of_the_oath) · [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [The Held Breath](Items-Monk#utility_held_breath) · [The Kept Vigil](Items-Theurge#utility_kept_vigil) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Necromancer
@@ -784,8 +784,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [The Unreturning](Items-Necromancer#weapons) *(opens with)* · [Raise Dead](Items-Necromancer#abilities) · [Corpse Burst](Items-Necromancer#abilities) · [Toll the Knell](Items-Necromancer#abilities) · [Sever the Thread](Items-Necromancer#abilities) · [Veil of Night](Items-Necromancer#abilities) · [Charnel Reliquary](Items-Necromancer#utility) · [Silk Robes](Items-Mage#armor) · [The Second Reading](Items-Necromancer#utility) |
-| **Signature** | [The Unreturning](Items-Necromancer#weapons) · [Raise Dead](Items-Necromancer#abilities) |
+| **Carries** | [The Unreturning](Items-Necromancer#weapon_the_unreturning) *(opens with)* · [Raise Dead](Items-Necromancer#ability_raise_dead) · [Corpse Burst](Items-Necromancer#ability_corpse_burst) · [Toll the Knell](Items-Necromancer#ability_knell) · [Sever the Thread](Items-Necromancer#ability_sever_the_thread) · [Veil of Night](Items-Necromancer#ability_veil_of_night) · [Charnel Reliquary](Items-Necromancer#utility_charnel_reliquary) · [Silk Robes](Items-Mage#armor_silk_robes) · [The Second Reading](Items-Necromancer#utility_second_reading) |
+| **Signature** | [The Unreturning](Items-Necromancer#weapon_the_unreturning) · [Raise Dead](Items-Necromancer#ability_raise_dead) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -799,7 +799,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Dagger](Items-Rogue#weapons) *(opens with)* · [Vanishing Strike](Items-Ninja#abilities) · [Mirror Image](Items-Ninja#abilities) · [Scatterlight](Items-Ninja#abilities) · [Shadow Trade](Items-Ninja#abilities) · [Substitution](Items-Ninja#utility) · [Smoke Mantle](Items-Ninja#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Fourth Shadow](Items-Ninja#utility) |
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Vanishing Strike](Items-Ninja#ability_vanishing_strike) · [Mirror Image](Items-Ninja#ability_mirror_image) · [Scatterlight](Items-Ninja#ability_scatterlight) · [Shadow Trade](Items-Ninja#ability_shadow_trade) · [Substitution](Items-Ninja#utility_substitution) · [Smoke Mantle](Items-Ninja#armor_smoke_mantle) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Fourth Shadow](Items-Ninja#utility_fourth_shadow) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -813,9 +813,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Demon Bane](Items-Knight#weapons) · [Lay On Hands](Items-Paladin#abilities) *(opens with)* · [Consecrate](Items-Paladin#abilities) · [Oathkeeper's Litany](Items-Paladin#abilities) · [Aegis of the Oath](Items-Paladin#utility) · [Vow-Marked Plate](Items-Paladin#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Held Oath](Items-Paladin#armor) |
-| **Signature** | [Demon Bane](Items-Knight#weapons) · [Lay On Hands](Items-Paladin#abilities) |
-| **Drops** | [Stripped Plate](Items-Vanguard#utility) · [Suspension Mace](Items-Knight#weapons) · [Skeptic's Harness](Items-Spellbreaker#armor) · [Spell Eater](Items-Spellbreaker#utility) · [The Surveyor's Chain](Items-Warden#utility) |
+| **Carries** | [Demon Bane](Items-Knight#weapon_demon_bane) · [Lay On Hands](Items-Paladin#ability_lay_on_hands) *(opens with)* · [Consecrate](Items-Paladin#ability_consecrate) · [Oathkeeper's Litany](Items-Paladin#ability_oathkeepers_litany) · [Aegis of the Oath](Items-Paladin#utility_aegis_of_the_oath) · [Vow-Marked Plate](Items-Paladin#armor_vow_marked_plate) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Held Oath](Items-Paladin#armor_held_oath) |
+| **Signature** | [Demon Bane](Items-Knight#weapon_demon_bane) · [Lay On Hands](Items-Paladin#ability_lay_on_hands) |
+| **Drops** | [Stripped Plate](Items-Vanguard#utility_stripped_plate) · [Suspension Mace](Items-Knight#weapon_suspension_mace) · [Skeptic's Harness](Items-Spellbreaker#armor_skeptics_harness) · [Spell Eater](Items-Spellbreaker#utility_spell_eater) · [The Surveyor's Chain](Items-Warden#utility_surveyors_chain) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Plague Knight
@@ -828,8 +828,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Pestilent Flail](Items-Plague-Knight#weapons) *(opens with)* · [Contagion](Items-Plague-Knight#utility) · [Miasmal Plate](Items-Plague-Knight#utility) · [Rot-Fume Gauntlet](Items-Plague-Knight#utility) · [Plaguebearer's Draught](Items-Plague-Knight#consumables) · [Chainmail](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Sealed Bell](Items-Plague-Knight#utility) |
-| **Signature** | [Pestilent Flail](Items-Plague-Knight#weapons) · [Contagion](Items-Plague-Knight#utility) |
+| **Carries** | [Pestilent Flail](Items-Plague-Knight#weapon_pestilent_flail) *(opens with)* · [Contagion](Items-Plague-Knight#utility_contagion) · [Miasmal Plate](Items-Plague-Knight#utility_miasmal_plate) · [Rot-Fume Gauntlet](Items-Plague-Knight#utility_rot_fume_gauntlet) · [Plaguebearer's Draught](Items-Plague-Knight#consumable_plaguebearers_draught) · [Chainmail](Items-Knight#armor_chainmail) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Sealed Bell](Items-Plague-Knight#utility_sealed_bell) |
+| **Signature** | [Pestilent Flail](Items-Plague-Knight#weapon_pestilent_flail) · [Contagion](Items-Plague-Knight#utility_contagion) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -843,8 +843,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Envenomed Kris](Items-Alchemist#weapons) *(opens with)* · [Envenom](Items-Poisoner#consumables) · [Crawler Mucus](Items-Poisoner#consumables) · [Thinblood Rime](Items-Poisoner#consumables) · [The Miasma Flask](Items-Poisoner#utility) · [Spiteful Ichor](Items-Poisoner#utility) · [Leather Armor](Items-Rogue#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Mother Vat](Items-Poisoner#utility) |
-| **Signature** | [Envenomed Kris](Items-Alchemist#weapons) · [Envenom](Items-Poisoner#consumables) |
+| **Carries** | [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) *(opens with)* · [Envenom](Items-Poisoner#consumable_envenom) · [Crawler Mucus](Items-Poisoner#consumable_crawler_mucus) · [Thinblood Rime](Items-Poisoner#consumable_thinblood_rime) · [The Miasma Flask](Items-Poisoner#utility_miasma_flask) · [Spiteful Ichor](Items-Poisoner#utility_spiteful_ichor) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Mother Vat](Items-Poisoner#utility_mother_vat) |
+| **Signature** | [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) · [Envenom](Items-Poisoner#consumable_envenom) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -858,8 +858,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Healing Potion](Items-Alchemist#consumables) · [Bolas](Items-Poacher#abilities) · [The First Motion](Items-Fighter#weapons) *(opens with)* |
-| **Signature** | [The First Motion](Items-Fighter#weapons) · [Bolas](Items-Poacher#abilities) |
+| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Bolas](Items-Poacher#ability_bolas) · [The First Motion](Items-Fighter#weapon_first_motion) *(opens with)* |
+| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Bolas](Items-Poacher#ability_bolas) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +1 damage, +1 health a level in any class |
 
@@ -873,8 +873,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Healing Potion](Items-Alchemist#consumables) · [Bolas](Items-Poacher#abilities) · [The First Motion](Items-Fighter#weapons) *(opens with)* · [The Gatekeeper's Measure](Items-Creature#utility) |
-| **Signature** | [The First Motion](Items-Fighter#weapons) · [Bolas](Items-Poacher#abilities) |
+| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Bolas](Items-Poacher#ability_bolas) · [The First Motion](Items-Fighter#weapon_first_motion) *(opens with)* · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) |
+| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Bolas](Items-Poacher#ability_bolas) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 damage, +1 health a level in any class |
 
@@ -888,9 +888,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Single Combat](Items-Sentinel#abilities) · [Shared Burden](Items-Sentinel#abilities) · [Straw Sentry](Items-Sentinel#abilities) · [The Lent Aegis](Items-Sentinel#utility) · [Unyielding Seal](Items-Sentinel#utility) · [Warden's Oath](Items-Sentinel#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Standing Debt](Items-Sentinel#armor) |
-| **Signature** | [Iron Sword](Items-Knight#weapons) · [Shared Burden](Items-Sentinel#abilities) |
-| **Drops** | [Brackish Lance](Items-Knight#weapons) · [The Sworn Lance](Items-Knight#weapons) · [The Bared Nerve](Items-Spellbreaker#utility) · [Boar Spear](Items-Knight#weapons) · [Warden's Writ](Items-Warden#utility) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Single Combat](Items-Sentinel#ability_single_combat) · [Shared Burden](Items-Sentinel#ability_shared_burden) · [Straw Sentry](Items-Sentinel#ability_straw_sentry) · [The Lent Aegis](Items-Sentinel#utility_lent_aegis) · [Unyielding Seal](Items-Sentinel#utility_unyielding_seal) · [Warden's Oath](Items-Sentinel#armor_wardens_oath) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Standing Debt](Items-Sentinel#armor_standing_debt) |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) · [Shared Burden](Items-Sentinel#ability_shared_burden) |
+| **Drops** | [Brackish Lance](Items-Knight#weapon_brackish_lance) · [The Sworn Lance](Items-Knight#weapon_sworn_lance) · [The Bared Nerve](Items-Spellbreaker#utility_bared_nerve) · [Boar Spear](Items-Knight#weapon_boar_spear) · [Warden's Writ](Items-Warden#utility_wardens_writ) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Shaman
@@ -903,9 +903,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Bow](Items-Hunter#weapons) *(opens with)* · [Call Spirit](Items-Shaman#abilities) · [Bind Spirit](Items-Shaman#abilities) · [Spirit Fetish](Items-Shaman#utility) · [Ancestor Mask](Items-Shaman#utility) · [Ghost-Wind](Items-Shaman#utility) · [Healing Potion](Items-Alchemist#consumables) · [The Old Wind](Items-Shaman#utility) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Call Spirit](Items-Shaman#abilities) |
-| **Drops** | [Outrider's Harness](Items-Skirmisher#armor) · [Skirmisher's Momentum](Items-Skirmisher#utility) · [Harrier's Bow](Items-Skirmisher#weapons) · [Totem-Carver's Kit](Items-Totemist#utility) · [Swailing Brand](Items-Druid#utility) |
+| **Carries** | [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Call Spirit](Items-Shaman#ability_call_spirit) · [Bind Spirit](Items-Shaman#ability_bind_spirit) · [Spirit Fetish](Items-Shaman#utility_spirit_fetish) · [Ancestor Mask](Items-Shaman#utility_ancestor_mask) · [Ghost-Wind](Items-Shaman#utility_ghost_wind) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Old Wind](Items-Shaman#utility_old_wind) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Call Spirit](Items-Shaman#ability_call_spirit) |
+| **Drops** | [Outrider's Harness](Items-Skirmisher#armor_outriders_harness) · [Skirmisher's Momentum](Items-Skirmisher#utility_skirmishers_momentum) · [Harrier's Bow](Items-Skirmisher#weapon_harriers_bow) · [Totem-Carver's Kit](Items-Totemist#utility_totem_carvers_kit) · [Swailing Brand](Items-Druid#utility_swailing_brand) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Skirmisher
@@ -918,7 +918,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Harrier's Bow](Items-Skirmisher#weapons) *(opens with)* · [Harrying Strike](Items-Skirmisher#abilities) · [Running Shot](Items-Skirmisher#abilities) · [Skirmisher's Momentum](Items-Skirmisher#utility) · [Outrider's Harness](Items-Skirmisher#armor) · [Healing Potion](Items-Alchemist#consumables) · [Ground Given](Items-Skirmisher#utility) |
+| **Carries** | [Harrier's Bow](Items-Skirmisher#weapon_harriers_bow) *(opens with)* · [Harrying Strike](Items-Skirmisher#ability_harrying_strike) · [Running Shot](Items-Skirmisher#ability_running_shot) · [Skirmisher's Momentum](Items-Skirmisher#utility_skirmishers_momentum) · [Outrider's Harness](Items-Skirmisher#armor_outriders_harness) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Ground Given](Items-Skirmisher#utility_ground_given) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -932,8 +932,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Silencing Blade](Items-Spellbreaker#weapons) *(opens with)* · [Mana Sunder](Items-Spellbreaker#abilities) · [Null Field](Items-Spellbreaker#abilities) · [Dampening Oath](Items-Spellbreaker#utility) · [Spell Eater](Items-Spellbreaker#utility) · [Empty Vessel](Items-Spellbreaker#utility) · [Chainmail](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Dry Word](Items-Spellbreaker#utility) |
-| **Signature** | [Silencing Blade](Items-Spellbreaker#weapons) · [Mana Sunder](Items-Spellbreaker#abilities) |
+| **Carries** | [Silencing Blade](Items-Spellbreaker#weapon_silencing_blade) *(opens with)* · [Mana Sunder](Items-Spellbreaker#ability_mana_sunder) · [Null Field](Items-Spellbreaker#ability_null_field) · [Dampening Oath](Items-Spellbreaker#utility_dampening_oath) · [Spell Eater](Items-Spellbreaker#utility_spell_eater) · [Empty Vessel](Items-Spellbreaker#utility_empty_vessel) · [Chainmail](Items-Knight#armor_chainmail) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Dry Word](Items-Spellbreaker#utility_dry_word) |
+| **Signature** | [Silencing Blade](Items-Spellbreaker#weapon_silencing_blade) · [Mana Sunder](Items-Spellbreaker#ability_mana_sunder) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -947,8 +947,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Staff](Items-Mage#weapons) *(opens with)* · [Summon Earth Elemental](Items-Summoner#abilities) · [Summon Ice Elemental](Items-Summoner#abilities) · [Summon Lightning Elemental](Items-Summoner#abilities) · [Summon Water Elemental](Items-Summoner#abilities) · [Summon Wind Elemental](Items-Summoner#abilities) · [Doppelganger](Items-Summoner#abilities) · [Mana Wellspring](Items-Summoner#utility) · [The Court Kept Waiting](Items-Summoner#utility) |
-| **Signature** | [Staff](Items-Mage#weapons) · [Summon Lightning Elemental](Items-Summoner#abilities) |
+| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Summon Earth Elemental](Items-Summoner#ability_summon_earth_elemental) · [Summon Ice Elemental](Items-Summoner#ability_summon_ice_elemental) · [Summon Lightning Elemental](Items-Summoner#ability_summon_lightning_elemental) · [Summon Water Elemental](Items-Summoner#ability_summon_water_elemental) · [Summon Wind Elemental](Items-Summoner#ability_summon_wind_elemental) · [Doppelganger](Items-Summoner#ability_doppelganger) · [Mana Wellspring](Items-Summoner#utility_mana_wellspring) · [The Court Kept Waiting](Items-Summoner#utility_court_kept_waiting) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) · [Summon Lightning Elemental](Items-Summoner#ability_summon_lightning_elemental) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -962,7 +962,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [First Blade](Items-Creature#utility) · [Rank and File](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [First Blade](Items-Creature#utility_first_blade) · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -976,9 +976,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Undertow Pike](Items-Knight#weapons) *(opens with)* · [Riptide](Items-Mage#abilities) · [Breaker](Items-Mage#abilities) · [Gillscale Wrap](Items-Rogue#utility) |
-| **Signature** | [Undertow Pike](Items-Knight#weapons) · [Riptide](Items-Mage#abilities) |
-| **Drops** | [Arcane Conduit](Items-Battlemage#utility) · [Battle Casting](Items-Battlemage#utility) · [Spellstrike](Items-Battlemage#utility) · [The Yearling Pelt](Items-Warlord#utility) · [Field Still](Items-Warbrewer#utility) |
+| **Carries** | [Undertow Pike](Items-Knight#weapon_undertow_pike) *(opens with)* · [Riptide](Items-Mage#ability_riptide) · [Breaker](Items-Mage#ability_breaker) · [Gillscale Wrap](Items-Rogue#utility_gillscale_wrap) |
+| **Signature** | [Undertow Pike](Items-Knight#weapon_undertow_pike) · [Riptide](Items-Mage#ability_riptide) |
+| **Drops** | [Arcane Conduit](Items-Battlemage#utility_arcane_conduit) · [Battle Casting](Items-Battlemage#utility_battle_casting) · [Spellstrike](Items-Battlemage#utility_spellstrike) · [The Yearling Pelt](Items-Warlord#utility_the_yearling_pelt) · [Field Still](Items-Warbrewer#utility_field_still) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Undertow |
 
@@ -992,9 +992,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Bow](Items-Hunter#weapons) · [Raise Totem](Items-Totemist#abilities) · [Totem of Renewal](Items-Totemist#abilities) *(opens with)* · [Ley Line](Items-Totemist#abilities) · [Carved Stake](Items-Totemist#abilities) · [Totem-Carver's Kit](Items-Totemist#utility) · [Healing Potion](Items-Alchemist#consumables) · [The Standing Stone](Items-Totemist#utility) |
-| **Signature** | [Iron Bow](Items-Hunter#weapons) · [Raise Totem](Items-Totemist#abilities) |
-| **Drops** | [In and Out](Items-Skirmisher#utility) · [The Second Hound](Items-Skirmisher#utility) · [Culler's Kit](Items-Herbalist#utility) · [The Long Silence](Items-Hunter#weapons) · [Mother's Howl](Items-Hunter#abilities) |
+| **Carries** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Raise Totem](Items-Totemist#ability_raise_totem) · [Totem of Renewal](Items-Totemist#ability_totem_of_renewal) *(opens with)* · [Ley Line](Items-Totemist#ability_ley_line) · [Carved Stake](Items-Totemist#ability_carved_stake) · [Totem-Carver's Kit](Items-Totemist#utility_totem_carvers_kit) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Standing Stone](Items-Totemist#utility_standing_stone) |
+| **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Raise Totem](Items-Totemist#ability_raise_totem) |
+| **Drops** | [In and Out](Items-Skirmisher#utility_in_and_out) · [The Second Hound](Items-Skirmisher#utility_the_second_hound) · [Culler's Kit](Items-Herbalist#utility_cullers_kit) · [The Long Silence](Items-Hunter#weapon_long_silence) · [Mother's Howl](Items-Hunter#ability_mothers_howl) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Vanguard
@@ -1007,8 +1007,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Mailpiercer](Items-Knight#weapons) *(opens with)* · [Shieldbreak](Items-Vanguard#abilities) · [Pry Open](Items-Vanguard#abilities) · [Breaker's Wedge](Items-Vanguard#utility) · [Stripped Plate](Items-Vanguard#utility) · [Breaker's Harness](Items-Vanguard#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Wedge](Items-Vanguard#utility) |
-| **Signature** | [Mailpiercer](Items-Knight#weapons) · [Shieldbreak](Items-Vanguard#abilities) |
+| **Carries** | [Mailpiercer](Items-Knight#weapon_mailpiercer) *(opens with)* · [Shieldbreak](Items-Vanguard#ability_shieldbreak) · [Pry Open](Items-Vanguard#ability_pry_open) · [Breaker's Wedge](Items-Vanguard#utility_breakers_wedge) · [Stripped Plate](Items-Vanguard#utility_stripped_plate) · [Breaker's Harness](Items-Vanguard#armor_breakers_harness) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Wedge](Items-Vanguard#utility_the_wedge) |
+| **Signature** | [Mailpiercer](Items-Knight#weapon_mailpiercer) · [Shieldbreak](Items-Vanguard#ability_shieldbreak) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1022,8 +1022,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Axe](Items-Fighter#weapons) *(opens with)* · [Berserker's Brew](Items-Warbrewer#consumables) · [Battle Tonic](Items-Warbrewer#consumables) · [Brawler's Bandolier](Items-Warbrewer#utility) · [Field Still](Items-Warbrewer#utility) · [Round for the House](Items-Warbrewer#utility) · [Healing Potion](Items-Alchemist#consumables) · [Last Call](Items-Warbrewer#utility) |
-| **Signature** | [Iron Axe](Items-Fighter#weapons) · [Berserker's Brew](Items-Warbrewer#consumables) |
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Berserker's Brew](Items-Warbrewer#consumable_berserkers_brew) · [Battle Tonic](Items-Warbrewer#consumable_battle_tonic) · [Brawler's Bandolier](Items-Warbrewer#utility_brawlers_bandolier) · [Field Still](Items-Warbrewer#utility_field_still) · [Round for the House](Items-Warbrewer#utility_round_for_the_house) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Last Call](Items-Warbrewer#utility_last_call) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) · [Berserker's Brew](Items-Warbrewer#consumable_berserkers_brew) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1037,9 +1037,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Spear](Items-Knight#weapons) *(opens with)* · [March-Warden's Standard](Items-Warden#abilities) · [Warding Line](Items-Warden#abilities) · [Beat the Bounds](Items-Warden#abilities) · [Warden's Writ](Items-Warden#utility) · [Marchstone](Items-Warden#utility) · [Chainmail](Items-Knight#armor) · [Healing Potion](Items-Alchemist#consumables) · [The Bound Mile](Items-Warden#utility) |
-| **Signature** | [Iron Spear](Items-Knight#weapons) · [Warding Line](Items-Warden#abilities) |
-| **Drops** | [Pestilent Flail](Items-Plague-Knight#weapons) · [Undertow Pike](Items-Knight#weapons) · [Unraveller's Sigil](Items-Spellbreaker#utility) · [Silencing Blade](Items-Spellbreaker#weapons) · [Crescent Blade](Items-Knight#weapons) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [March-Warden's Standard](Items-Warden#ability_march_wardens_standard) · [Warding Line](Items-Warden#ability_warding_line) · [Beat the Bounds](Items-Warden#ability_beat_the_bounds) · [Warden's Writ](Items-Warden#utility_wardens_writ) · [Marchstone](Items-Warden#utility_marchstone) · [Chainmail](Items-Knight#armor_chainmail) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Bound Mile](Items-Warden#utility_bound_mile) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Warding Line](Items-Warden#ability_warding_line) |
+| **Drops** | [Pestilent Flail](Items-Plague-Knight#weapon_pestilent_flail) · [Undertow Pike](Items-Knight#weapon_undertow_pike) · [Unraveller's Sigil](Items-Spellbreaker#utility_counter_magic) · [Silencing Blade](Items-Spellbreaker#weapon_silencing_blade) · [Crescent Blade](Items-Knight#weapon_crescent_blade) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Acedia, the Unrelieved
@@ -1052,8 +1052,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [The Forsworn Pike](Items-Creature#weapons) · [Oathkeeper Shield](Items-Knight#armor) |
-| **As Sloth's general, in queue order** | 1. [The Forsworn Pike](Items-Creature#weapons) · 2. [Banneret's Steel](Items-Knight#consumables) · 3. [The Closed Entry](Items-Knight#utility) · 4. [Forty-One Marks](Items-Knight#utility) · 5. [The Names He Kept](Items-Knight#utility) · 6. [The Relief Order, Unsealed](Items-Knight#utility) · 7. [The Struck Name](Items-Knight#utility) · 8. [The Lending Blade](Items-Knight#weapons) · 9. [Splitglass Saber](Items-Knight#weapons) · 10. [Sunderer's Answer](Items-Knight#weapons) · 11. [The Warden's Tongue](Items-Knight#weapons) |
+| **Carries** | [The Forsworn Pike](Items-Creature#weapon_forsworn_pike) · [Oathkeeper Shield](Items-Knight#armor_oathkeeper_shield) |
+| **As Sloth's general, in queue order** | 1. [The Forsworn Pike](Items-Creature#weapon_forsworn_pike) · 2. [Banneret's Steel](Items-Knight#consumable_bannerets_steel) · 3. [The Closed Entry](Items-Knight#utility_closed_entry) · 4. [Forty-One Marks](Items-Knight#utility_forty_one_marks) · 5. [The Names He Kept](Items-Knight#utility_names_he_kept) · 6. [The Relief Order, Unsealed](Items-Knight#utility_relief_order) · 7. [The Struck Name](Items-Knight#utility_struck_name) · 8. [The Lending Blade](Items-Knight#weapon_lending_blade) · 9. [Splitglass Saber](Items-Knight#weapon_splitglass_saber) · 10. [Sunderer's Answer](Items-Knight#weapon_sunderers_answer) · 11. [The Warden's Tongue](Items-Knight#weapon_wardens_tongue) |
 | **Where** | **on the stair** at [floor 10](The-Rift#floor-10--sloth) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · born with The Unrelieved |
 
@@ -1067,8 +1067,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Pickpocket](Items-Thief#abilities) · [The Gilded Wound](Items-Mammonite#abilities) · [Kingsblood Dagger](Items-Rogue#weapons) *(opens with)* · [Bottomless Purse](Items-Creature#utility) |
-| **As Greed's general, in queue order** | 1. [Bottomless Purse](Items-Creature#utility) |
+| **Carries** | [Pickpocket](Items-Thief#ability_pickpocket) · [The Gilded Wound](Items-Mammonite#ability_gilded_wound) · [Kingsblood Dagger](Items-Rogue#weapon_kingsblood_dagger) *(opens with)* · [Bottomless Purse](Items-Creature#utility_bottomless_purse) |
+| **As Greed's general, in queue order** | 1. [Bottomless Purse](Items-Creature#utility_bottomless_purse) |
 | **Where** | **on the stair** at [floor 6](The-Rift#floor-6--greed) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1082,8 +1082,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Summon Wolf](Items-Beastmaster#abilities) · [Summon Wolf](Items-Beastmaster#abilities) · [Gralloch Knife](Items-Creature#weapons) *(opens with)* · [Maw of the Unfed](Items-Creature#utility) |
-| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility) · 2. [Ravener's Hide](Items-Hunter#armor) · 3. [The Held Breath](Items-Hunter#weapons) · 4. [The Last Word](Items-Hunter#weapons) |
+| **Carries** | [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Gralloch Knife](Items-Creature#weapon_gralloch_knife) *(opens with)* · [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) |
+| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 3. [The Held Breath](Items-Hunter#weapon_held_breath) · 4. [The Last Word](Items-Hunter#weapon_last_word) |
 | **Where** | **on the stair** at [floor 4](The-Rift#floor-4--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1097,8 +1097,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [The Unappeased Heart](Items-Creature#utility) · [Crimson Greataxe](Items-Fighter#weapons) |
-| **As Wrath's general, in queue order** | 1. [Mail of the Unappeased](Items-Creature#armor) · 2. [Adrenal Harness](Items-Fighter#armor) · 3. [Blood-Fever Mail](Items-Fighter#armor) · 4. [Last Stand Plate](Items-Fighter#armor) · 5. [The Given Hour](Items-Fighter#weapons) · 6. [Kingsfall](Items-Fighter#weapons) · 7. [The Long Count](Items-Fighter#weapons) · 8. [The Mired Maul](Items-Fighter#weapons) · 9. [The Reaper's Due](Items-Fighter#weapons) · 10. [Tempo Debt](Items-Fighter#weapons) · 11. [The Stillness](Items-Fighter#weapons) · 12. [The Whitening](Items-Fighter#weapons) |
+| **Carries** | [The Unappeased Heart](Items-Creature#utility_unappeased_heart) · [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) |
+| **As Wrath's general, in queue order** | 1. [Mail of the Unappeased](Items-Creature#armor_mail_of_the_unappeased) · 2. [Adrenal Harness](Items-Fighter#armor_adrenal_harness) · 3. [Blood-Fever Mail](Items-Fighter#armor_blood_fever_mail) · 4. [Last Stand Plate](Items-Fighter#armor_last_stand_plate) · 5. [The Given Hour](Items-Fighter#weapon_given_hour) · 6. [Kingsfall](Items-Fighter#weapon_kingsfall) · 7. [The Long Count](Items-Fighter#weapon_long_count) · 8. [The Mired Maul](Items-Fighter#weapon_mired_maul) · 9. [The Reaper's Due](Items-Fighter#weapon_reapers_due) · 10. [Tempo Debt](Items-Fighter#weapon_tempo_debt) · 11. [The Stillness](Items-Fighter#weapon_the_stillness) · 12. [The Whitening](Items-Fighter#weapon_whitening) |
 | **Where** | **on the stair** at [floor 8](The-Rift#floor-8--wrath) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1112,8 +1112,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Summon Homunculus](Items-Alchemist#abilities) · [Summon Homunculus](Items-Alchemist#abilities) · [Vitriol Wand](Items-Alchemist#weapons) *(opens with)* · [The Envious Glass](Items-Creature#utility) |
-| **As Envy's general, in queue order** | 1. [The Envious Glass](Items-Creature#utility) |
+| **Carries** | [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) *(opens with)* · [The Envious Glass](Items-Creature#utility_envious_glass) |
+| **As Envy's general, in queue order** | 1. [The Envious Glass](Items-Creature#utility_envious_glass) |
 | **Where** | **on the stair** at [floor 12](The-Rift#floor-12--envy) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1127,8 +1127,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Reliquary of the Unbidden](Items-Creature#utility) · [Censer of Ashes](Items-Priest#weapons) |
-| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility) · 2. [Censer of the Grasping Hollow](Items-Priest#weapons) · 3. [Censer of the Hollow Dark](Items-Priest#weapons) · 4. [Censer of the Unravelling](Items-Priest#weapons) · 5. [The Renewal Staff](Items-Priest#weapons) |
+| **Carries** | [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · [Censer of Ashes](Items-Priest#weapon_censer_of_ashes) |
+| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · 2. [Censer of the Grasping Hollow](Items-Priest#weapon_censer_of_the_grasping_hollow) · 3. [Censer of the Hollow Dark](Items-Priest#weapon_censer_of_the_hollow_dark) · 4. [Censer of the Unravelling](Items-Priest#weapon_censer_of_the_unravelling) · 5. [The Renewal Staff](Items-Priest#weapon_renewal_staff) |
 | **Where** | **on the stair** at [floor 2](The-Rift#floor-2--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1142,8 +1142,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Gilded Pike](Items-Creature#weapons) *(opens with)* · [Marginal Note](Items-Creature#utility) |
-| **As Pride's lieutenant, in queue order** | 1. [Marginal Gloss](Items-Creature#utility) |
+| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Marginal Note](Items-Creature#utility_marginal_note) |
+| **As Pride's lieutenant, in queue order** | 1. [Marginal Gloss](Items-Creature#utility_marginal_gloss) |
 | **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1157,9 +1157,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Undertow Pike](Items-Knight#weapons) *(opens with)* · [Riptide](Items-Mage#abilities) · [Rising Water](Items-Creature#abilities) · [Breaker](Items-Mage#abilities) |
-| **Signature** | [Undertow Pike](Items-Knight#weapons) · [Rising Water](Items-Creature#abilities) |
-| **Drops** | [Gillscale Wrap](Items-Rogue#utility) · [Undertow Pike](Items-Knight#weapons) |
+| **Carries** | [Undertow Pike](Items-Knight#weapon_undertow_pike) *(opens with)* · [Riptide](Items-Mage#ability_riptide) · [Rising Water](Items-Creature#ability_rising_water) · [Breaker](Items-Mage#ability_breaker) |
+| **Signature** | [Undertow Pike](Items-Knight#weapon_undertow_pike) · [Rising Water](Items-Creature#ability_rising_water) |
+| **Drops** | [Gillscale Wrap](Items-Rogue#utility_gillscale_wrap) · [Undertow Pike](Items-Knight#weapon_undertow_pike) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1173,8 +1173,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Rain](Items-Mage#abilities) · [Doppelganger](Items-Summoner#abilities) · [Raise Dead](Items-Necromancer#abilities) · [Wand](Items-Mage#weapons) · [The Codex Unanswered](Items-Creature#utility) · [Fire Bolt](Items-Mage#abilities) |
-| **As Pride's general, in queue order** | 1. [The Codex Unanswered](Items-Creature#utility) · 2. [Unravelling Habit](Items-Mage#armor) · 3. [The Overchannelled Staff](Items-Mage#weapons) · 4. [The Unravelling Wand](Items-Mage#weapons) |
+| **Carries** | [Rain](Items-Mage#ability_rain) · [Doppelganger](Items-Summoner#ability_doppelganger) · [Raise Dead](Items-Necromancer#ability_raise_dead) · [Wand](Items-Mage#weapon_wand) · [The Codex Unanswered](Items-Creature#utility_codex_unanswered) · [Fire Bolt](Items-Mage#ability_fire_bolt) |
+| **As Pride's general, in queue order** | 1. [The Codex Unanswered](Items-Creature#utility_codex_unanswered) · 2. [Unravelling Habit](Items-Mage#armor_unravelling_habit) · 3. [The Overchannelled Staff](Items-Mage#weapon_overchannelled_staff) · 4. [The Unravelling Wand](Items-Mage#weapon_unravelling_wand) |
 | **Where** | **on the stair** at [floor 14](The-Rift#floor-14--pride) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1188,8 +1188,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Drift Touch](Items-Creature#weapons) *(opens with)* · [Unkept Watch](Items-Creature#utility) |
-| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Creature#utility) |
+| **Carries** | [Drift Touch](Items-Creature#weapon_drift_touch) *(opens with)* · [Unkept Watch](Items-Creature#utility_unkept_watch) |
+| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Creature#utility_unblown_horn) |
 | **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -1203,8 +1203,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Sword](Items-Knight#weapons) *(opens with)* · [Muster Banner](Items-Warlord#abilities) · [Rally Banner](Items-Warlord#abilities) · [War Drums](Items-Warlord#consumables) · [The Last Order](Items-Warlord#utility) |
-| **Signature** | [Iron Sword](Items-Knight#weapons) · [Rally Banner](Items-Warlord#abilities) |
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Muster Banner](Items-Warlord#ability_muster_banner) · [Rally Banner](Items-Warlord#ability_rally_banner) · [War Drums](Items-Warlord#consumable_war_drums) · [The Last Order](Items-Warlord#utility_last_order) |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) · [Rally Banner](Items-Warlord#ability_rally_banner) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

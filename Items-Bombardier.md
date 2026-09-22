@@ -14,22 +14,22 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 12 | Found | rewrites a rule: abilityRange, contactPenalty |
-| **The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | `signature` `impact` | 3 | Signature relic | — |
+| <a name="utility_far_mark" id="utility_far_mark"></a>**The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 12 | Found | rewrites a rule: abilityRange, contactPenalty |
+| <a name="utility_short_fuse" id="utility_short_fuse"></a>**The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | `signature` `impact` | 3 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Blast Charge**<br>Buries powder on a tile. The first foe across it sets off damage in area.<br>`ability_blast_charge` | — | Tile · reach 3 · 12 mana · speed 4 | `trap` `fire` | 7 | 390g |
-| **Powder Keg**<br>Sets down an explosive barrel. Anything that hits it sets off a blast around it.<br>`ability_powder_keg` | — | Tile · reach 3 · 12 mana · speed 5 | `fire` `explosive` | 4 | 255g |
-| **The Held Reaction**<br>Channeled: increase damage the longer it is held; past the safe window it bursts on you.<br>`ability_held_reaction` | Damage 12 → 22 | Tile · reach 4 · square 1 · 12 mana · speed 4 · wind-up 2–6 | `fire` `explosive` | 10 | 520g |
+| <a name="ability_blast_charge" id="ability_blast_charge"></a>**Blast Charge**<br>Buries powder on a tile. The first foe across it sets off damage in area.<br>`ability_blast_charge` | — | Tile · reach 3 · 12 mana · speed 4 | `trap` `fire` | 7 | 390g |
+| <a name="ability_powder_keg" id="ability_powder_keg"></a>**Powder Keg**<br>Sets down an explosive barrel. Anything that hits it sets off a blast around it.<br>`ability_powder_keg` | — | Tile · reach 3 · 12 mana · speed 5 | `fire` `explosive` | 4 | 255g |
+| <a name="ability_held_reaction" id="ability_held_reaction"></a>**The Held Reaction**<br>Channeled: increase damage the longer it is held; past the safe window it bursts on you.<br>`ability_held_reaction` | Damage 12 → 22 | Tile · reach 4 · square 1 · 12 mana · speed 4 · wind-up 2–6 | `fire` `explosive` | 10 | 520g |
 
 ## Consumables
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 13 | 260g |
-| **Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 15 | 295g |
-| **Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `lightning` | 11 | 225g |
+| <a name="consumable_acid_bomb" id="consumable_acid_bomb"></a>**Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 13 | 260g |
+| <a name="consumable_ice_bomb" id="consumable_ice_bomb"></a>**Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 15 | 295g |
+| <a name="consumable_lightning_bomb" id="consumable_lightning_bomb"></a>**Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `lightning` | 11 | 225g |
 

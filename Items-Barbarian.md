@@ -14,26 +14,26 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **The Unspent Heart**<br>Heals its wearer hard while untouched; any wound stops it for several turns.<br>`armor_unspent_heart` | Defense 2 → 12<br>Health 10 → 30<br>Movement -2 | **Unspent Heart** — Heals while untouched. Any wound shuts it for 25 ticks. | `heavy` | 8 | Found |
+| <a name="armor_unspent_heart" id="armor_unspent_heart"></a>**The Unspent Heart**<br>Heals its wearer hard while untouched; any wound stops it for several turns.<br>`armor_unspent_heart` | Defense 2 → 12<br>Health 10 → 30<br>Movement -2 | **Unspent Heart** — Heals while untouched. Any wound shuts it for 25 ticks. | `heavy` | 8 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | `belt` | 8 | Found |
-| **Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | `charm` | 5 | Found |
-| **Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | `charm` | 5 | Found |
-| **The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | `trinket` | 12 | Found |
-| **The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | `signature` `physical` | 5 | Signature relic |
-| **The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | `dark` | 5 | Found |
-| **Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | `charm` | 6 | Found |
+| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | `belt` | 8 | Found |
+| <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | `charm` | 5 | Found |
+| <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | `charm` | 5 | Found |
+| <a name="utility_keen_edge" id="utility_keen_edge"></a>**The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | `trinket` | 12 | Found |
+| <a name="utility_red_account" id="utility_red_account"></a>**The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | `signature` `physical` | 5 | Signature relic |
+| <a name="utility_red_thirst" id="utility_red_thirst"></a>**The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | `dark` | 5 | Found |
+| <a name="utility_vampiric_strike" id="utility_vampiric_strike"></a>**Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | `charm` | 6 | Found |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | `slash` `physical` | 9 | 475g |
-| **Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | `physical` | 14 | 695g |
-| **Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | `impact` | 5 | 300g |
-| **The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | `slash` `physical` | 12 | 610g |
+| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | `slash` `physical` | 9 | 475g |
+| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | `physical` | 14 | 695g |
+| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | `impact` | 5 | 300g |
+| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | `slash` `physical` | 12 | 610g |
 

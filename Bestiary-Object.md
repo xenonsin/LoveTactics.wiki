@@ -46,7 +46,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 | | |
 |---|---|
-| **Carries** | [Vigil's Ward](Items-Creature#utility) |
+| **Carries** | [Vigil's Ward](Items-Creature#utility_vigil_ward) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## March Standard
@@ -95,7 +95,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 | | |
 |---|---|
-| **Carries** | [Gilt Maw](Items-Creature#weapons) *(opens with)* · [The Hoard](Items-Creature#utility) |
+| **Carries** | [Gilt Maw](Items-Creature#weapon_gilt_maw) *(opens with)* · [The Hoard](Items-Creature#utility_the_hoard) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Hoard |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |

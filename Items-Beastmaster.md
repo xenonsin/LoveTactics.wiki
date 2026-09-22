@@ -14,16 +14,16 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Beastlord's Bond**<br>Each time you act, creatures you have summoned within 3 tiles are healed.<br>`utility_beastlords_bond` | Damage 1 | — | **Beastlord's Bond** — Every action you take heals the creatures you summoned that are standing near you. | `charm` `beast` | 5 | Found | — |
-| **Companion Whistle**<br>Starts each battle with a wolf at your side.<br>`utility_companion_whistle` | Damage 1 | — | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `beast` | 11 | Found | — |
-| **Falconer's Glove**<br>Starts each battle with a hawk at your side; it inflicts Mark on the nearest foe at the opening bell.<br>`utility_falconers_glove` | Skill 2 | — | **Falconer's Hawk** — A hawk starts at your side and Marks the nearest foe at the opening bell. | `beast` | 11 | Found | — |
-| **Hunting Horn**<br>Replaces Wait with Perform: sound the next of three airs for yourself and every ally in earshot.<br>`utility_hunting_horn` | Air Duration 10 → 20<br>Air Amount 5 → 15<br>Magic Defense 1 | — | — | `horn` | 10 | Found | — |
-| **The Second Leash**<br>Braces every beast you field, and each is emboldened by the others still standing.<br>`utility_second_leash` | Defense 2 | Yourself · 10 stamina · speed 5 | — | `signature` `primal` | 3 | Signature relic | — |
-| **Treeline Horn**<br>Calls a wild boar. One at a time; reserves a third of your stamina.<br>`utility_treeline_horn` | — | Tile · reach 2 · 8 stamina · speed 5 | — | `horn` `summon` | 12 | Rift only | [The Unseeing](Bestiary-Beast#the-unseeing) |
+| <a name="utility_beastlords_bond" id="utility_beastlords_bond"></a>**Beastlord's Bond**<br>Each time you act, creatures you have summoned within 3 tiles are healed.<br>`utility_beastlords_bond` | Damage 1 | — | **Beastlord's Bond** — Every action you take heals the creatures you summoned that are standing near you. | `charm` `beast` | 5 | Found | — |
+| <a name="utility_companion_whistle" id="utility_companion_whistle"></a>**Companion Whistle**<br>Starts each battle with a wolf at your side.<br>`utility_companion_whistle` | Damage 1 | — | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `beast` | 11 | Found | — |
+| <a name="utility_falconers_glove" id="utility_falconers_glove"></a>**Falconer's Glove**<br>Starts each battle with a hawk at your side; it inflicts Mark on the nearest foe at the opening bell.<br>`utility_falconers_glove` | Skill 2 | — | **Falconer's Hawk** — A hawk starts at your side and Marks the nearest foe at the opening bell. | `beast` | 11 | Found | — |
+| <a name="utility_hunting_horn" id="utility_hunting_horn"></a>**Hunting Horn**<br>Replaces Wait with Perform: sound the next of three airs for yourself and every ally in earshot.<br>`utility_hunting_horn` | Air Duration 10 → 20<br>Air Amount 5 → 15<br>Magic Defense 1 | — | — | `horn` | 10 | Found | — |
+| <a name="utility_second_leash" id="utility_second_leash"></a>**The Second Leash**<br>Braces every beast you field, and each is emboldened by the others still standing.<br>`utility_second_leash` | Defense 2 | Yourself · 10 stamina · speed 5 | — | `signature` `primal` | 3 | Signature relic | — |
+| <a name="utility_treeline_horn" id="utility_treeline_horn"></a>**Treeline Horn**<br>Calls a wild boar. One at a time; reserves a third of your stamina.<br>`utility_treeline_horn` | — | Tile · reach 2 · 8 stamina · speed 5 | — | `horn` `summon` | 12 | Rift only | [The Unseeing](Bestiary-Beast#the-unseeing) |
 
 ## Abilities
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Summon Wolf**<br>Summons a wolf to your side. One at a time; reserves a quarter of your max mana while it lives.<br>`ability_summon_wolf` | Tile · reach 1 · speed 6 | `summon` `beast` | 11 | 565g |
+| <a name="ability_summon_wolf" id="ability_summon_wolf"></a>**Summon Wolf**<br>Summons a wolf to your side. One at a time; reserves a quarter of your max mana while it lives.<br>`ability_summon_wolf` | Tile · reach 1 · speed 6 | `summon` `beast` | 11 | 565g |
 
