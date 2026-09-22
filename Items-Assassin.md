@@ -22,7 +22,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- |
 | **The Greyveil Cloak**<br>Hides an ally from being targeted, and wards them against one magical blast.<br>`utility_greyveil_cloak` | Luck 2 | Ally · reach 4 · 12 mana · speed 2 | `dark` | 14 | Found |
 | **The Quiet Errand**<br>Strikes anywhere in sight for the distance you have blinked, and returns you to your tile.<br>`utility_quiet_errand` | Skill 2 | Enemy · reach 8 · 10 stamina · speed 5 | `signature` `pierce` `physical` | 5 | Signature relic |
-| **The Thin Blade**<br>Raises damage and skill by 2 each. Lowers maximum health by 8.<br>`utility_thin_blade` | Damage 2<br>Skill 2<br>Max Health -8 | — | `trinket` | 11 | Found |
+| **The Thin Blade**<br>Raises damage and skill by 2 each. Lowers maximum health by 8.<br>`utility_thin_blade` | Damage 2<br>Skill 2<br>Max Health -8 | — | `trinket` | 12 | Found |
 
 ## Abilities
 

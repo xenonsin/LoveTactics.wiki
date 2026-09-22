@@ -20,7 +20,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 9 | Rift only |
+| **Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | `trophy` `beast` | 8 | Rift only |
 | **Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | `charm` | 8 | Found |
 | **Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | `signature` `primal` | 8 | Signature relic |
 | **The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | `charm` `guile` | 8 | Found |

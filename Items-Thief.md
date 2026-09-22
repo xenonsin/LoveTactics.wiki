@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Cutpurse's Tally**<br>Blows deal extra damage for every debuff already on the target.<br>`utility_cutpurse_tally` | Luck 2 | — | **Cutpurse's Tally** — Your blows deal extra damage for every debuff already on the target. | `charm` | 6 | Found |
+| **Cutpurse's Tally**<br>Blows deal extra damage for every debuff already on the target.<br>`utility_cutpurse_tally` | Luck 2 | — | **Cutpurse's Tally** — Your blows deal extra damage for every debuff already on the target. | `charm` | 8 | Found |
 | **The Bag of Holding**<br>Holds what you steal. Empties into every foe near you, scaled by how much is in it.<br>`utility_bag_of_holding` | Luck 2 | Centred on you · square 2 · 9 stamina · speed 5 | — | `signature` `impact` | 3 | Signature relic |
 
 ## Abilities

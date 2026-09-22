@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Stalker's Pelt**<br>On being attacked: strike first; a kill stops the blow before it lands.<br>`armor_stalkers_pelt` | Defense 4 → 14<br>Movement -1<br>Resist physical 1 | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `hide` | 10 | Found |
+| **Stalker's Pelt**<br>On being attacked: strike first; a kill stops the blow before it lands.<br>`armor_stalkers_pelt` | Defense 4 → 14<br>Movement -1<br>Resist physical 1 | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `hide` | 9 | Found |
 
 ## Utility
 

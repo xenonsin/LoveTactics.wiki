@@ -15,14 +15,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
 | **The Crowd's Due**<br>Inflicts Taunt on every foe on the field and grants you Defending.<br>`armor_crowds_due` | Defense 3 → 13<br>Brace 6 → 16<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | `signature` `shield` | 8 | Signature relic |
-| **Whirlplate**<br>On melee hit taken: cut every adjacent foe.<br>`armor_whirlplate` | Defense 3 → 13<br>Movement -2 | — | **Whirl Answer** — When struck in melee, cuts everything adjacent rather than only the attacker. | `heavy` | 10 | Found |
+| **Whirlplate**<br>On melee hit taken: cut every adjacent foe.<br>`armor_whirlplate` | Defense 3 → 13<br>Movement -2 | — | **Whirl Answer** — When struck in melee, cuts everything adjacent rather than only the attacker. | `heavy` | 11 | Found |
 
 ## Utility
 
 | Item | Stats | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
 | **Crowd's Favour**<br>Increase defense by 1 per 2 Defiance held, up to 8. Banks Defiance when an ally beside you is struck.<br>`utility_crowds_favour` | Magic Defense 2 | **Still Standing** — Gains defense for every two points of Defiance held. | `charm` | 8 | Found |
-| **Reprisal**<br>On melee hit taken: counter every adjacent foe. Increase damage for each adjacent foe.<br>`utility_reprisal` | Defense 2 | **Whirl Answer** — When struck in melee, cuts everything adjacent rather than only the attacker. | `charm` | 10 | Found |
+| **Reprisal**<br>On melee hit taken: counter every adjacent foe. Increase damage for each adjacent foe.<br>`utility_reprisal` | Defense 2 | **Whirl Answer** — When struck in melee, cuts everything adjacent rather than only the attacker. | `charm` | 11 | Found |
 | **The Odds Against**<br>Gains defense and speed for each enemy standing beside you, moment to moment.<br>`utility_odds_against` | Defense 1 → 11 | **Against The Odds** — Gains defense and speed for each enemy standing beside it, moment to moment. | `charm` | 8 | Found |
 
 ## Abilities

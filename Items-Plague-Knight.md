@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Hands | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Pestilent Flail**<br>Knockback 2 and inflicts Poison in area.<br>`weapon_pestilent_flail` | Damage 16 → 26 | Enemy · reach 1 · 8 stamina · speed 4 | — | `mace` `impact` `physical` `melee` `poison` | 13 | Found |
+| **Pestilent Flail**<br>Knockback 2 and inflicts Poison in area.<br>`weapon_pestilent_flail` | Damage 16 → 26 | Enemy · reach 1 · 8 stamina · speed 4 | — | `mace` `impact` `physical` `melee` `poison` | 11 | Found |
 | **Unclosing Spear**<br>Skewers a two-tile line. The far tile cannot be healed.<br>`weapon_unclosing_spear` | Damage 15 → 25 | Tile · reach 1 · line 2 · 8 stamina · speed 3 | 2 | `spear` `pierce` `physical` `melee` | 15 | Rift only |
 
 ## Utility
@@ -23,7 +23,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | --- | :--: | --- |
 | **Contagion**<br>At the start of your turn, every poisoned body infects your foes standing beside it.<br>`utility_contagion` | Magic Damage 2 | — | **Contagion** — At the top of your turn, poison spreads from every poisoned body to your foes beside it. | `charm` `poison` | 9 | Found |
 | **Miasmal Plate**<br>Inflicts Poison on adjacent foes.<br>`utility_miasmal_plate` | Incense 3 → 13<br>Defense 2 | — | — | `charm` `poison` | 9 | Found |
-| **Rot-Fume Gauntlet**<br>Increase damage for each Poisoned body on the field, your own included.<br>`utility_rot_fume_gauntlet` | Defense 2 | — | **Rot-Fume** — Increase damage by 3 per poisoned body on the field. | `charm` `poison` | 10 | Found |
+| **Rot-Fume Gauntlet**<br>Increase damage for each Poisoned body on the field, your own included.<br>`utility_rot_fume_gauntlet` | Defense 2 | — | **Rot-Fume** — Increase damage by 3 per poisoned body on the field. | `charm` `poison` | 11 | Found |
 | **The Sealed Bell**<br>Copies every affliction on the target onto every other foe within 2 tiles.<br>`utility_sealed_bell` | Magic Damage 2 | Yourself · 11 stamina · speed 6 | — | `signature` `poison` | 9 | Signature relic |
 | **The Wake**<br>The tile you step off is cursed: it eats at whoever stands there, and they cannot be healed.<br>`utility_the_wake` | Movement 1 | — | — | `boots` `dark` | 9 | Rift only |
 

@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 11 | Found | rewrites a rule: abilityRange, contactPenalty |
+| **The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 12 | Found | rewrites a rule: abilityRange, contactPenalty |
 | **The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | `signature` `impact` | 3 | Signature relic | — |
 
 ## Abilities
@@ -29,7 +29,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 15 | 295g |
-| **Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 13 | 260g |
+| **Acid Bomb**<br>Inflicts Acid in area.<br>`consumable_acid_bomb` | Damage 6 → 16 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `acid` | 13 | 260g |
+| **Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `ice` | 15 | 295g |
 | **Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | 9 | `lightning` | 11 | 225g |
 

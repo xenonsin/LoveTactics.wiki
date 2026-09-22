@@ -15,7 +15,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
 | **Coveted Blood**<br>Inflicts Vulnerable: Pierce on adjacent foes.<br>`utility_coveted_blood` | Incense 8 → 18<br>Damage 2 | — | — | `charm` `poison` | 8 | Found | — |
-| **The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | `pack` | 8 | Found | acts between fights |
+| **The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | `pack` | 9 | Found | acts between fights |
 | **The Open Ward**<br>Every heal you cast also lends its number back as a ward this battle.<br>`utility_open_ward` | Magic Defense 2 | Yourself · 10 mana · speed 5 | — | `signature` `holy` | 8 | Signature relic | — |
 | **The Shared Ledger**<br>Anyone you heal also borrows a share of your own guard.<br>`utility_shared_ledger` | Magic Defense 2 | — | **The Shared Ledger** — Anyone you heal also borrows a share of your own guard. | `charm` | 8 | Found | — |
 

@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **Centering Charm**<br>Replaces Wait with Gather: end your turn to coil and gain Empowered.<br>`utility_centering_charm` | Gather Power 4 → 14<br>Skill 2 | — | `fist` | 8 | Found | — |
+| **Centering Charm**<br>Replaces Wait with Gather: end your turn to coil and gain Empowered.<br>`utility_centering_charm` | Gather Power 4 → 14<br>Skill 2 | — | `fist` | 10 | Found | — |
 | **Drunken Fist**<br>Adds damage to bare-handed strikes while Drunk. Does nothing while sober.<br>`utility_drunken_fist` | Fist Drunk Damage 6 → 16<br>Luck 2 | — | `fist` | 5 | Found | — |
 | **Iron Fist**<br>Adds damage to bare-handed strikes. Does nothing for a weapon.<br>`utility_iron_fist` | Fist Damage 4 → 14<br>Defense 1 | — | `fist` | 5 | Found | — |
 | **Shadow Fist**<br>Bare-handed strikes reach one tile farther. Does nothing for a weapon.<br>`utility_shadow_fist` | Fist Range 1 → 2<br>Movement 1 | — | `fist` | 5 | Found | — |

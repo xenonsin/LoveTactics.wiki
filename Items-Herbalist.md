@@ -23,13 +23,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
 | **Distil**<br>Consumes a hazard on a nearby tile and brews it into a reagent in your grid.<br>`ability_distil` | Tile · reach 2 · 8 mana · speed 4 | `utility` | 12 | 255g |
-| **Field Brew**<br>Brews a 3x3 of restorative ground from the field: allies standing on it recover.<br>`ability_field_brew` | Tile · reach 3 · square 1 · 8 stamina · speed 4 | `restorative` | 12 | 300g |
+| **Field Brew**<br>Brews a 3x3 of restorative ground from the field: allies standing on it recover.<br>`ability_field_brew` | Tile · reach 3 · square 1 · 8 stamina · speed 4 | `restorative` | 12 | 475g |
 
 ## Consumables
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
 | **Bitterroot Draught**<br>Cleanses your afflictions and proofs you against hazards.<br>`consumable_bitterroot_draught` | — | Yourself · speed 2 | 3 | `draught` `restorative` | 12 | 245g |
-| **Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | 9 | `restorative` | 12 | 190g |
+| **Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | 9 | `restorative` | 12 | 120g |
 | **Wildcraft Reagent**<br>Heals an ally and cleanses their afflictions.<br>`consumable_wildcraft_reagent` | Healing 18 → 28 | Ally · reach 1 · speed 2 | 5 | `draught` `restorative` | 12 | Found |
 

@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 8 → 18<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 15 | Found |
+| **Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 11 → 21<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 15 | Found |
 
 ## Utility
 
@@ -30,8 +30,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 15 | 610g |
+| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 15 | 300g |
 | **Invocation**<br>Channeled: sears enemies in area.<br>`ability_invocation` | Damage 15 → 25 | Tile · reach 4 · diamond 1 · 14 mana · speed 5 · wind-up 4 | `holy` `magical` | 15 | 695g |
-| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 15 | 300g |
-| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 15 | 475g |
+| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 15 | 475g |
+| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 15 | 610g |
 

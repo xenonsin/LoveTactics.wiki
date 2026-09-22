@@ -23,7 +23,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | **Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | `trick` `illusion` | 15 | Found | — |
 | **Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | `charm` `illusion` | 11 | Found | — |
 | **The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | `signature` `shadow` | 11 | Signature relic | — |
-| **The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | `trinket` | 11 | Found | rewrites a rule: staminaSurcharge |
+| **The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | `trinket` | 12 | Found | rewrites a rule: staminaSurcharge |
 
 ## Abilities
 

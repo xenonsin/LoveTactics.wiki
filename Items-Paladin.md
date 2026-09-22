@@ -30,8 +30,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Consecrate**<br>Consecrates an area: allies who stand within carry a barrier that swallows a blow.<br>`ability_consecrate` | — | Tile · reach 3 · square 1 · 12 mana · speed 4 | `holy` | 11 | 430g |
-| **Lay On Hands**<br>Heals and wards an ally, and takes every debuff they carry onto yourself.<br>`ability_lay_on_hands` | Healing 14 → 29 | Ally · reach 1 · 12 mana · speed 4 | `holy` | 11 | 565g |
+| **Consecrate**<br>Consecrates an area: allies who stand within carry a barrier that swallows a blow.<br>`ability_consecrate` | — | Tile · reach 3 · square 1 · 12 mana · speed 4 | `holy` | 11 | 565g |
+| **Lay On Hands**<br>Heals and wards an ally, and takes every debuff they carry onto yourself.<br>`ability_lay_on_hands` | Healing 14 → 29 | Ally · reach 1 · 12 mana · speed 4 | `holy` | 11 | 430g |
 | **Oathkeeper's Litany**<br>Braces every ally beside you against the next blows they take.<br>`ability_oathkeepers_litany` | — | Yourself · 10 mana · speed 4 | `holy` | 11 | 255g |
 | **Renewal Banner**<br>Plants a destructible banner granting nearby allies Regeneration while it stands.<br>`ability_renewal_banner` | — | Tile · reach 3 · 16 mana · speed 5 | `banner` `holy` `restorative` | 13 | 650g |
 | **Sacred Banner**<br>Plants a destructible banner that leaves Sacred Ground around it while it stands.<br>`ability_sacred_banner` | — | Tile · reach 3 · 16 mana · speed 5 | `banner` `holy` | 15 | 740g |

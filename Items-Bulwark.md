@@ -14,17 +14,17 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | `plate` | 11 | Found |
+| **The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | `plate` | 12 | Found |
 | **The Halting Rank**<br>Inflicts Halt on adjacent foes.<br>`armor_halting_rank` | Defense 3 → 13<br>Movement -2<br>Resist impact 2<br>Resist physical 3 | Tile · reach 1 · square 1 · 8 stamina · 6 mana · speed 5 | — | `heavy` `plate` | 3 | Found |
-| **Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `heavy` `plate` | 12 | Found |
+| **Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `heavy` `plate` | 5 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
 | **Doorstone**<br>Raises a wall across three tiles, and inflicts Halt on whoever it displaces.<br>`utility_doorstone` | Defense 3 | Tile · reach 1 · 14 stamina · speed 6 | `signature` `impact` | 3 | Signature relic | — |
-| **Held Ground**<br>Replaces Wait with Overwatch, and the ground beside you costs 2 more to enter.<br>`utility_held_ground` | Defense 1 → 11<br>Overwatch Stamina 4 | — | `charm` | 9 | Found | — |
-| **Rooted Stance**<br>Immune to Stun.<br>`utility_rooted_stance` | Defense 1 → 11 | — | `charm` | 3 | Found | immune to 1 |
+| **Held Ground**<br>Replaces Wait with Overwatch, and the ground beside you costs 2 more to enter.<br>`utility_held_ground` | Defense 1 → 11<br>Overwatch Stamina 4 | — | `charm` | 10 | Found | — |
+| **Rooted Stance**<br>Immune to Stun.<br>`utility_rooted_stance` | Defense 1 → 11 | — | `charm` | 4 | Found | immune to 1 |
 
 ## Abilities
 

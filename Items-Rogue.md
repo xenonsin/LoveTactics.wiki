@@ -15,13 +15,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
 | **Borrowed Time**<br>Increase damage by 0.6% per 1% of the foe's missing health. At three kills collected, grants the party Haste.<br>`weapon_borrowed_time` | Damage 5 → 16 | Enemy · reach 1 · 8 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` `signature` | 0 | Signature relic | bound to its bearer |
-| **Cutpurse Knife**<br>Inflicts Bleed and drains the target's stamina into your own.<br>`weapon_cutpurse_knife` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `guile` `melee` | 14 | Found | — |
+| **Cutpurse Knife**<br>Inflicts Bleed and drains the target's stamina into your own.<br>`weapon_cutpurse_knife` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `guile` `melee` | 12 | Found | — |
 | **Iron Dagger**<br>Inflicts Bleed.<br>`weapon_iron_dagger` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 0 | 80g | — |
 | **Kingsblood Dagger**<br>Inflicts a Bleed of 5. Deal 50% more damage to a foe that already carries Bleed.<br>`weapon_kingsblood_dagger` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 1 | — | — | `dagger` `pierce` `physical` `melee` | 13 | Found | — |
 | **Nightjar**<br>Inflicts Bleed. A kill leaves you Invisible until your next turn.<br>`weapon_nightjar` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 12 | Found | — |
 | **Silt Knife**<br>Bleeds. Deals 4 extra damage to a Wet target.<br>`weapon_silt_knife` | Damage 8 → 18 | Enemy · reach 1 · 4 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 4 | Found | never in a starting kit |
-| **Slipknife**<br>Inflicts Bleed. On hit taken: appear beside the attacker and cut.<br>`weapon_slipknife` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 2 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | — | `dagger` `pierce` `physical` `melee` | 13 | Found | — |
-| **The Mired Kris**<br>Inflicts Bleed and Mired.<br>`weapon_mired_kris` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 15 | Found | — |
+| **Slipknife**<br>Inflicts Bleed. On hit taken: appear beside the attacker and cut.<br>`weapon_slipknife` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 2 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — |
+| **The Mired Kris**<br>Inflicts Bleed and Mired.<br>`weapon_mired_kris` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 14 | Found | — |
 | **The Second Bite**<br>Strikes twice when your Speed exceeds the target's by 2 or more. Inflicts Bleed.<br>`weapon_the_second_bite` | Damage 15 → 25 | Enemy · reach 1 · 5 stamina · speed 2 | — | 1 | `dagger` `pierce` `physical` `melee` | 15 | Rift only | — |
 | **The Thin Place**<br>Inflicts Bleed. The stab is turned by wards, the wound by nothing.<br>`weapon_thin_place` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `magical` `melee` | 11 | Found | — |
 | **The Throughline**<br>Deals 40% damage and inflicts Bleed on the tile behind, +20% per adjacent dagger.<br>`weapon_throughline` | Damage 14 → 24 | Enemy · reach 1 · 5 stamina · speed 2 | — | — | `dagger` `pierce` `physical` `melee` | 15 | Found | — |
@@ -30,11 +30,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Leather Armor**<br>Medium armor. Turns aside a glancing blade.<br>`armor_leather_armor` | Defense 2 → 12<br>Movement -1<br>Resist physical 2<br>Resist slash 3 | — | — | 8 | Found |
-| **Opportunist's Harness**<br>On inflicting a debuff: gain Haste, then go on cooldown.<br>`armor_opportunists_harness` | Defense 3 → 13<br>Movement -1 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `leather` | 8 | Found |
-| **Second-Chance Vest**<br>On a physical attack: deflect it, then go on cooldown.<br>`armor_second_chance_vest` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | `leather` | 10 | Found |
-| **Slipstep Leathers**<br>On hit taken: appear beside the attacker and cut, for a swing's stamina.<br>`armor_slipstep_leathers` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | `leather` | 11 | Found |
-| **Smokecloth Wrap**<br>Deflects the first attack that would hit you, and blinks you two tiles clear.<br>`armor_smokecloth_wrap` | Defense 2 → 12<br>Movement -1 | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | `cloth` | 3 | Found |
+| **Leather Armor**<br>Medium armor. Turns aside a glancing blade.<br>`armor_leather_armor` | Defense 2 → 12<br>Movement -1<br>Resist physical 2<br>Resist slash 3 | — | — | 1 | Found |
+| **Opportunist's Harness**<br>On inflicting a debuff: gain Haste, then go on cooldown.<br>`armor_opportunists_harness` | Defense 3 → 13<br>Movement -1 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `leather` | 6 | Found |
+| **Second-Chance Vest**<br>On a physical attack: deflect it, then go on cooldown.<br>`armor_second_chance_vest` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | `leather` | 9 | Found |
+| **Slipstep Leathers**<br>On hit taken: appear beside the attacker and cut, for a swing's stamina.<br>`armor_slipstep_leathers` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Slipstep** — When struck from any range, appear beside the attacker for a swing's stamina and cut. | `leather` | 10 | Found |
+| **Smokecloth Wrap**<br>Deflects the first attack that would hit you, and blinks you two tiles clear.<br>`armor_smokecloth_wrap` | Defense 2 → 12<br>Movement -1 | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | `cloth` | 2 | Found |
 | **The Unlit Hood**<br>On surviving a hit: turn Invisible until your next turn.<br>`armor_unlit_hood` | Defense 2 → 12<br>Movement -1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `cloth` | 9 | Found |
 
 ## Utility
@@ -43,28 +43,28 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- | --- |
 | **Boots of Speed**<br>Grants bonus Movement.<br>`utility_boots_of_speed` | Movement 1 → 3 | — | `boots` | 0 | Found | — |
 | **Deadhand Grip**<br>Immune to Disarm.<br>`utility_deadhand_grip` | Defense 1<br>Damage 1 | — | `charm` | 5 | Found | immune to 1 |
-| **Feather Boots**<br>Traps never spring underfoot. Yours or the enemy's.<br>`utility_feather_boots` | Movement 1 | — | `boots` `ignore traps` | 1 | Found | — |
+| **Feather Boots**<br>Traps never spring underfoot. Yours or the enemy's.<br>`utility_feather_boots` | Movement 1 | — | `boots` `ignore traps` | 0 | Found | — |
 | **Gillscale Wrap**<br>Water costs one tile to cross and deep water can be entered. You cannot drown.<br>`utility_gillscale_wrap` | — | — | `swim` | 1 | Found | never in a starting kit |
-| **Guttering Lamp**<br>Struck and still standing, the bearer slips out of sight until its next turn.<br>`utility_vanishing_act` | Movement 0 → 1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `charm` | 7 | Found | — |
-| **Opportunist's Charm**<br>When you afflict a foe with a debuff, you gain Hasted. Then it goes on cooldown.<br>`utility_opportunists_charm` | Luck 3 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `charm` | 4 | Found | — |
-| **Sidelong Greaves**<br>Its wearer walks straight through enemy bodies, though never stops on one.<br>`utility_sidelong_greaves` | Movement 0 → 3 | — | `boots` | 2 | Found | — |
+| **Guttering Lamp**<br>Struck and still standing, the bearer slips out of sight until its next turn.<br>`utility_vanishing_act` | Movement 0 → 1 | **Vanishing Act** — Struck and still standing, the bearer slips out of sight until its next turn. | `charm` | 8 | Found | — |
+| **Opportunist's Charm**<br>When you afflict a foe with a debuff, you gain Hasted. Then it goes on cooldown.<br>`utility_opportunists_charm` | Luck 3 | **Opportunist** — When you afflict a foe with a debuff, seize the moment. You gain Haste. Then it goes on cooldown. | `charm` | 5 | Found | — |
+| **Sidelong Greaves**<br>Its wearer walks straight through enemy bodies, though never stops on one.<br>`utility_sidelong_greaves` | Movement 0 → 3 | — | `boots` | 3 | Found | — |
 | **Slipchain Charm**<br>Immune to Root and Mired.<br>`utility_slipchain_charm` | Luck 1<br>Movement 1 | — | `charm` | 4 | Found | immune to 1, 2 |
-| **Zephyr Striders**<br>Every tile costs one to cross, and no ground is impassable -- mountains included. Walls still stop you.<br>`utility_zephyr_striders` | Movement 1 | — | `boots` `flying` | 6 | Found | — |
+| **Zephyr Striders**<br>Every tile costs one to cross, and no ground is impassable -- mountains included. Walls still stop you.<br>`utility_zephyr_striders` | Movement 1 | — | `boots` `flying` | 7 | Found | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
 | **Disarm**<br>Inflicts Disarm.<br>`ability_disarm` | — | Enemy · reach 2 · 6 stamina · speed 4 | `guile` `utility` | 2 | 170g |
-| **Drain Mana**<br>Siphons a foe's mana into your own reserves.<br>`ability_drain_mana` | Restore 8 → 20 | Enemy · reach 3 · 4 stamina · speed 4 | `guile` `utility` | 4 | 255g |
-| **Exploit Weakness**<br>Doubles damage against an afflicted foe, +50% per further debuff. Needs a melee weapon adjacent.<br>`ability_exploit` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 4 | `guile` `physical` | 11 | 565g |
-| **Immunity: Acid**<br>Wards yourself or an ally with Immune: Acid.<br>`ability_seal_acid` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 9 | 475g |
-| **Immunity: Dark**<br>Wards yourself or an ally with Immune: Dark.<br>`ability_seal_dark` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 9 | 475g |
-| **Resistant: Acid**<br>Wards yourself or an ally with Resistant: Acid.<br>`ability_ward_acid` | — | Ally · reach 3 · 8 mana · speed 3 | `protective` | 3 | 210g |
-| **Resistant: Dark**<br>Wards yourself or an ally with Resistant: Dark.<br>`ability_ward_dark` | — | Ally · reach 3 · 8 mana · speed 3 | `protective` | 3 | 210g |
-| **Shadow Step**<br>Blinks to the target's side and strikes it.<br>`ability_shadow_step` | Damage 15 → 25 | Enemy · reach 4 · 4 stamina · speed 4 | `guile` `physical` | 13 | 650g |
+| **Drain Mana**<br>Siphons a foe's mana into your own reserves.<br>`ability_drain_mana` | Restore 8 → 20 | Enemy · reach 3 · 4 stamina · speed 4 | `guile` `utility` | 6 | 345g |
+| **Exploit Weakness**<br>Doubles damage against an afflicted foe, +50% per further debuff. Needs a melee weapon adjacent.<br>`ability_exploit` | Damage 13 → 23 | Enemy · reach 1 · 6 stamina · speed 4 | `guile` `physical` | 9 | 475g |
+| **Immunity: Acid**<br>Wards yourself or an ally with Immune: Acid.<br>`ability_seal_acid` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 4 | 255g |
+| **Immunity: Dark**<br>Wards yourself or an ally with Immune: Dark.<br>`ability_seal_dark` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 4 | 255g |
+| **Resistant: Acid**<br>Wards yourself or an ally with Resistant: Acid.<br>`ability_ward_acid` | — | Ally · reach 3 · 8 mana · speed 3 | `protective` | 1 | 125g |
+| **Resistant: Dark**<br>Wards yourself or an ally with Resistant: Dark.<br>`ability_ward_dark` | — | Ally · reach 3 · 8 mana · speed 3 | `protective` | 1 | 125g |
+| **Shadow Step**<br>Blinks to the target's side and strikes it.<br>`ability_shadow_step` | Damage 15 → 25 | Enemy · reach 4 · 4 stamina · speed 4 | `guile` `physical` | 12 | 610g |
 | **Splitglass**<br>Deflects the next 2 hits of any kind, +1 per item beside it.<br>`ability_splitglass` | — | Yourself · 10 mana · speed 2 | `arcane` | 10 | 520g |
-| **Swap**<br>Trades places with a foe within range. Both spring whatever waits on the tile.<br>`ability_swap` | — | Enemy · reach 3 · 4 stamina · speed 3 | `guile` `utility` | 6 | 345g |
+| **Swap**<br>Trades places with a foe within range. Both spring whatever waits on the tile.<br>`ability_swap` | — | Enemy · reach 3 · 4 stamina · speed 3 | `guile` `utility` | 7 | 390g |
 
 ## Consumables
 
@@ -72,6 +72,6 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | :--: | --- | :--: | --- |
 | **Ball Bearings**<br>Inflicts Cripple in area.<br>`consumable_ball_bearings` | Tile · reach 3 · square 1 · 4 stamina · speed 4 | — | 9 | `snare` | 0 | 30g |
 | **Flash Bomb**<br>Inflicts Blind in area.<br>`consumable_flash_bomb` | Tile · reach 3 · square 1 · 4 stamina · speed 4 | — | 9 | `flash` | 11 | 225g |
-| **Smoke Bomb**<br>Deflects the next attack that would hit you and slips you two tiles clear.<br>`consumable_smoke_bomb` | — | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | 9 | `smoke` | 7 | 155g |
-| **Spiteful Caltrops**<br>Inflicts Bleed in area.<br>`consumable_spiteful_caltrops` | Tile · reach 3 · square 1 · 5 stamina · speed 4 | — | 9 | `caltrop` | 12 | 245g |
+| **Smoke Bomb**<br>Deflects the next attack that would hit you and slips you two tiles clear.<br>`consumable_smoke_bomb` | — | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | 9 | `smoke` | 1 | 50g |
+| **Spiteful Caltrops**<br>Inflicts Bleed in area.<br>`consumable_spiteful_caltrops` | Tile · reach 3 · square 1 · 5 stamina · speed 4 | — | 9 | `caltrop` | 11 | 225g |
 

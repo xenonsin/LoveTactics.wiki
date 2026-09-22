@@ -24,11 +24,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | :--: | --- |
 | **Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 300g |
 | **The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 14 | 695g |
-| **The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 9 | 475g |
+| **The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 12 | 610g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 12 | 245g |
+| **Snare Stake Kit**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`consumable_snare_stake` | Tile · reach 2 · 4 stamina · speed 3 | 9 | `trap` | 9 | 190g |
 

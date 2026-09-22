@@ -14,14 +14,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **Careful Sigil**<br>Adjacent magic spares your own side. Though not the ground it leaves behind.<br>`utility_careful_sigil` | Skill 2 | — | `arcane` `sigil` | 4 | Found | — |
-| **Cinderstride Boots**<br>Sets the tile you step off alight.<br>`utility_cinderstride_boots` | Movement 1 | — | `boots` `fire` | 4 | Found | — |
-| **Distant Sigil**<br>Adjacent magic reaches further.<br>`utility_distant_sigil` | Aura Range 1 → 3<br>Magic Damage 1 | — | `arcane` `sigil` | 5 | Found | — |
-| **Quickened Sigil**<br>Adjacent magic costs less time. The caster comes back around sooner.<br>`utility_quickened_sigil` | Aura Tempo -1 → -4<br>Speed 2 | — | `arcane` `sigil` | 4 | Found | — |
+| **Careful Sigil**<br>Adjacent magic spares your own side. Though not the ground it leaves behind.<br>`utility_careful_sigil` | Skill 2 | — | `arcane` `sigil` | 6 | Found | — |
+| **Cinderstride Boots**<br>Sets the tile you step off alight.<br>`utility_cinderstride_boots` | Movement 1 | — | `boots` `fire` | 6 | Found | — |
+| **Distant Sigil**<br>Adjacent magic reaches further.<br>`utility_distant_sigil` | Aura Range 1 → 3<br>Magic Damage 1 | — | `arcane` `sigil` | 6 | Found | — |
+| **Quickened Sigil**<br>Adjacent magic costs less time. The caster comes back around sooner.<br>`utility_quickened_sigil` | Aura Tempo -1 → -4<br>Speed 2 | — | `arcane` `sigil` | 6 | Found | — |
 | **The Ninth Sigil**<br>Copies every working you have laid beneath every foe on the field.<br>`utility_ninth_sigil` | Magic Damage 3 | Yourself · 14 mana · speed 6 | `signature` `arcane` | 3 | Signature relic | — |
-| **The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | `charm` | 11 | Found | rewrites a rule: manaSurcharge |
-| **Tidewalker Boots**<br>Leaves Rain on every tile you step off; crossers are left Wet.<br>`utility_tidewalker_boots` | Movement 1 | — | `boots` `water` | 5 | Found | — |
-| **Twinned Sigil**<br>Adjacent single-target magic also strikes one foe beside its target.<br>`utility_twinned_sigil` | Magic Damage 2 | — | `arcane` `sigil` | 8 | Found | — |
+| **The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | `charm` | 12 | Found | rewrites a rule: manaSurcharge |
+| **Tidewalker Boots**<br>Leaves Rain on every tile you step off; crossers are left Wet.<br>`utility_tidewalker_boots` | Movement 1 | — | `boots` `water` | 6 | Found | — |
+| **Twinned Sigil**<br>Adjacent single-target magic also strikes one foe beside its target.<br>`utility_twinned_sigil` | Magic Damage 2 | — | `arcane` `sigil` | 7 | Found | — |
 
 ## Abilities
 
@@ -29,7 +29,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- |
 | **Blizzard**<br>Inflicts Frozen in area.<br>`ability_blizzard` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `ice` `magical` | 15 | 740g |
 | **Graven Circle**<br>Cuts sigils around you. While you stand within, your abilities and steps cost less time.<br>`ability_graven_circle` | — | Centred on you · square 1 · 10 mana · speed 5 | `magical` `arcane` | 4 | 255g |
-| **Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 11 → 21 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | `fire` `magical` | 8 | 430g |
-| **The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 13 → 23 | Centred on you · square 2 · 16 mana · speed 4 | `earth` `impact` `magical` | 11 | 565g |
+| **Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 13 → 23 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | `fire` `magical` | 11 | 565g |
+| **The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 11 → 21 | Centred on you · square 2 · 16 mana · speed 4 | `earth` `impact` `magical` | 8 | 430g |
 | **Thunder Storm**<br>Inflicts Stun in area.<br>`ability_thunder_storm` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `lightning` `magical` | 13 | 650g |
 
