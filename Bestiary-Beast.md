@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**32 bodies**, 24 of them fielded by the rift. Shallowest tier first.
+**22 bodies**, 15 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Carrion Crawler](#carrion-crawler) · [Coin-Chitter](#coin-chitter) · [Gorge-Fly](#gorge-fly) · [Hawk](#hawk) · [Petal-Drift](#petal-drift) · [Raven](#raven) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Bogswallow](#bogswallow) · [Slime](#slime) · [Tallow Hound](#tallow-hound) · [Wild Boar](#wild-boar) · [Wyrmling](#wyrmling) · [Grendlemaw](#grendlemaw) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Gilt Wyrm](#the-gilt-wyrm) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [The Winter Hart](#the-winter-hart) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime) · [The Gralloch](#the-gralloch)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime) · [The Gralloch](#the-gralloch)
 
 ## Dire Bear
 
@@ -38,51 +38,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
 
-## Carrion Crawler
-
-`character_carrion_crawler` · tier 1 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 26 | 0 | 16 | 2 | 7 | 0 | 3 | 1 | 5 | 5 | 2 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact +2 · pierce −2 |
-| **Carries** | [Carrion Jaws](Items-Creature#weapon_carrion_jaws) *(opens with)* |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | Carrion Flight · Carrion Swarm |
-
-## Coin-Chitter
-
-`character_coin_chitter` · tier 1 · skirmish posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 | 0 | 14 | 3 | 5 | 0 | 2 | 2 | 6 | 6 | 3 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact +2 · pierce −2 |
-| **Carries** | [Cutpurse Nip](Items-Creature#weapon_cutpurse_nip) *(opens with)* |
-| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Assay · The Chitters · The Hoard |
-
-## Gorge-Fly
-
-`character_gorge_fly` · tier 1 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 12 | 0 | 12 | 3 | 5 | 0 | 1 | 1 | 6 | 6 | 2 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact −2 · slash +2 |
-| **Carries** | [Gorge Bite](Items-Creature#weapon_gorge_bite) *(opens with)* |
-| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) · **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | The Fen Swarm · The Sated |
-
 ## Hawk
 
 `character_hawk` · tier 1
@@ -95,23 +50,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Talons](Items-Creature#weapon_talons) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | Carrion Flight |
-
-## Petal-Drift
-
-`character_petal_drift` · tier 1 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 9 | 0 | 12 | 3 | 2 | 4 | 1 | 4 | 5 | 6 | 2 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire −4 · pierce +2 · slash −2 |
-| **Carries** | [Petal Touch](Items-Creature#weapon_petal_touch) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) |
-| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--lust) · **warding the stair** at [floor 2](The-Rift#floor-2--lust) · **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
-| **Stands in** | The Choir · The Drift · The Hartwood Bride |
+| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) · **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Stands in** | The Sated |
 
 ## Raven
 
@@ -191,21 +131,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | Bear · The Sow |
 
-## Bogswallow
-
-`character_bogswallow` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 62 | 0 | 20 | 2 | 12 | 0 | 8 | 3 | 3 | 3 | 3 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact +3 · lightning −3 · slash −3 |
-| **Carries** | [Swallowing Grip](Items-Creature#weapon_swallowing_grip) *(opens with)* |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | The Fen Mouth |
-
 ## Slime
 
 `character_slime` · tier 2 · aggressive posture
@@ -219,23 +144,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | acid +3 · ice −3 |
 | **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Amorphous Body](Items-Creature#utility_amorphous_body) |
 | **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) |
-| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
-
-## Tallow Hound
-
-`character_tallow_hound` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 54 | 0 | 22 | 3 | 14 | 0 | 5 | 3 | 5 | 5 | 3 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire −6 · impact +3 · slash −3 |
-| **Carries** | [Tallow Maw](Items-Creature#weapon_tallow_maw) *(opens with)* · [Rendered Hide](Items-Creature#utility_rendered_hide) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | The Fen Swarm |
 
 ## Wild Boar
 
@@ -252,36 +162,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Bristlehide](Items-Hunter#armor_bristlehide) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The Meandering Stag · The Unseeing · Wild Boar |
-
-## Wyrmling
-
-`character_wyrmling` · tier 2 · skirmish posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 44 | 0 | 20 | 2 | 8 | 11 | 5 | 6 | 4 | 4 | 4 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire +3 · ice −3 · pierce −3 · slash +3 |
-| **Carries** | [Wyrmling Breath](Items-Creature#weapon_wyrmling_breath) *(opens with)* |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Grendlemaw
-
-`character_grendlemaw` · tier 3 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 118 | 0 | 26 | 2 | 16 | 0 | 10 | 4 | 3 | 2 | 4 | 5 |
-
-| | |
-|---|---|
-| **Hide** | pierce −4 · slash +4 |
-| **Carries** | [Gullet](Items-Creature#weapon_grendlemaw_gullet) *(opens with)* |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
-| **Stands in** | The Fen Mouth |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Meandering Stag
 
@@ -314,22 +194,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | stands on 2×2 tiles |
-
-## The Gilt Wyrm
-
-`character_the_gilt_wyrm` · tier 3 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 146 | 0 | 24 | 2 | 16 | 0 | 14 | 7 | 2 | 2 | 4 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact −6 · lightning −4 · pierce +2 · slash +4 |
-| **Carries** | [Gilt Maw](Items-Creature#weapon_gilt_maw) *(opens with)* |
-| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Gilt Wyrm |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## The Sated
 
@@ -427,22 +291,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Mother's Howl](Items-Hunter#ability_mothers_howl) · [The Wood Remembers](Items-Hunter#utility_the_wood_remembers) · [The Second Bite](Items-Rogue#weapon_the_second_bite) |
 | **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
 | **Stands in** | The White Wolf |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
-
-## The Winter Hart
-
-`character_the_winter_hart` · tier 3 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 136 | 0 | 24 | 3 | 15 | 6 | 10 | 12 | 4 | 3 | 4 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire −8 · ice +4 · impact +4 · slash −4 |
-| **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [Hoarfrost Pelt](Items-Creature#utility_hoarfrost_pelt) |
-| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
-| **Stands in** | The Winter Hart |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## Vengeful Spirit

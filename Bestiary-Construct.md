@@ -4,13 +4,13 @@
 
 > **Construct** — Built to fight, and built by somebody. None of it chose to be here.
 
-**16 bodies**, 10 of them fielded by the rift. Shallowest tier first.
+**15 bodies**, 9 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Coffer-Crawler](#coffer-crawler) · [Crucible Golem](#crucible-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Second Water](#second-water)
+[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Second Water](#second-water)
 
 ## Reagent
 
@@ -66,21 +66,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −2 · lightning −4 · slash +2 |
 | **Carries** | [Sentry Bolt](Items-Creature#weapon_sentry_bolt) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Coffer-Crawler
-
-`character_coffer_crawler` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 72 | 0 | 18 | 2 | 10 | 0 | 11 | 4 | 2 | 2 | 6 | 0 |
-
-| | |
-|---|---|
-| **Hide** | impact −6 · pierce +3 · slash +3 |
-| **Carries** | [Coffer Shell](Items-Creature#weapon_coffer_shell) *(opens with)* |
-| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Assay · The Chitters · The Gilt Wyrm |
 
 ## Crucible Golem
 

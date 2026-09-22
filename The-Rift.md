@@ -32,49 +32,37 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thinwall Keep** (`castle`) · company level **2–5** · gate: The ward holds
 
-**Boss** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Petal-Drift](Bestiary-Beast#petal-drift) ×8
+**Boss** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×8
 
 **Ordinary**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Drift | [Bloom-Wraith](Bestiary-Undead#bloom-wraith), [Petal-Drift](Bestiary-Beast#petal-drift) ×3 | 5 |
-| The Choir | [Chorister](Bestiary-Demon#chorister), [Bloom-Wraith](Bestiary-Undead#bloom-wraith), [Petal-Drift](Bestiary-Beast#petal-drift) | 4 |
+_Nothing is eligible here._
 
 **Elite**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Hartwood Bride | [The Hartwood Bride](Bestiary-Demon#the-hartwood-bride), [Petal-Drift](Bestiary-Beast#petal-drift) ×3 | 10 |
-| The Beloved | [The Beloved](Bestiary-Demon#the-beloved), [Chorister](Bestiary-Demon#chorister), [Bloom-Wraith](Bestiary-Undead#bloom-wraith) | 1.5 |
+_Nothing is eligible here._
 
 ## Floor 2 — Lust
 
 > **Thinwall Keep** (`castle`) · company level **5–9** · gate: The ward holds
 
-**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [The Suppliant](Bestiary-Demon#the-suppliant), [Petal-Drift](Bestiary-Beast#petal-drift) ×3
+**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×3
 
-**Ward** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Petal-Drift](Bestiary-Beast#petal-drift) ×4. The stair holds until it falls.
+**Ward** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×4. The stair holds until it falls.
 
 **Ordinary**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Drift | [Bloom-Wraith](Bestiary-Undead#bloom-wraith), [Petal-Drift](Bestiary-Beast#petal-drift) ×3 | 5 |
-| The Choir | [Chorister](Bestiary-Demon#chorister), [Bloom-Wraith](Bestiary-Undead#bloom-wraith), [Petal-Drift](Bestiary-Beast#petal-drift) | 4 |
+_Nothing is eligible here._
 
 **Elite**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Beloved | [The Beloved](Bestiary-Demon#the-beloved), [Chorister](Bestiary-Demon#chorister), [Bloom-Wraith](Bestiary-Undead#bloom-wraith) | 10 |
-| The Hartwood Bride | [The Hartwood Bride](Bestiary-Demon#the-hartwood-bride), [Petal-Drift](Bestiary-Beast#petal-drift) ×3 | 1.5 |
+_Nothing is eligible here._
 
 ## Floor 3 — Gluttony
 
 > **Thornveil Wood** (`forest`) · company level **9–12** · gate: Nothing may be left alive on this floor
 
-**Boss** — The Gralloch: [The Gralloch](Bestiary-Beast#the-gralloch), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×5
+**Boss** — The Gralloch: [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×5
 
 **Ordinary**
 
@@ -82,21 +70,16 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| The Fen Swarm | [Tallow Hound](Bestiary-Beast#tallow-hound), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×3 | 5 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| Carrion Flight | [Carrion Crawler](Bestiary-Beast#carrion-crawler), [Hawk](Bestiary-Beast#hawk) ×3 | 4 |
 | Bear | [Bear](Bestiary-Beast#bear) ×3 | 3 |
-| Carrion Swarm | [Carrion Crawler](Bestiary-Beast#carrion-crawler) ×4 | 3 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
-| Wyrmling Brood | [Wyrmling](Bestiary-Beast#wyrmling) ×3 | 3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Fen Mouth | [Grendlemaw](Bestiary-Beast#grendlemaw), [Bogswallow](Bestiary-Beast#bogswallow) ×3 | 10 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×2 | 1.5 |
+| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
 | The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
@@ -105,7 +88,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thornveil Wood** (`forest`) · company level **12–15** · gate: Nothing may be left alive on this floor
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [The Gralloch](Bestiary-Beast#the-gralloch), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×3
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×2
 
 **Ordinary**
 
@@ -113,20 +96,15 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| The Fen Swarm | [Tallow Hound](Bestiary-Beast#tallow-hound), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×3 | 5 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| Carrion Flight | [Carrion Crawler](Bestiary-Beast#carrion-crawler), [Hawk](Bestiary-Beast#hawk) ×3 | 4 |
 | Bear | [Bear](Bestiary-Beast#bear) ×4 | 3 |
-| Carrion Swarm | [Carrion Crawler](Bestiary-Beast#carrion-crawler) ×5 | 3 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
-| Wyrmling Brood | [Wyrmling](Bestiary-Beast#wyrmling) ×3 | 3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Gorge-Fly](Bestiary-Beast#gorge-fly) ×3 | 10 |
-| The Fen Mouth | [Grendlemaw](Bestiary-Beast#grendlemaw), [Bogswallow](Bestiary-Beast#bogswallow) ×3 | 1.5 |
+| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×3 | 10 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
@@ -136,23 +114,19 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Drowned Fen** (`swamp`) · company level **15–19** · gate: The stair takes its share
 
-**Boss** — The Tally: [The Tally](Bestiary-Demon#the-tally), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×5
+**Boss** — The Tally: [The Tally](Bestiary-Demon#the-tally), [Slime](Bestiary-Beast#slime) ×4
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Chitters | [Coffer-Crawler](Bestiary-Construct#coffer-crawler), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×4 | 5 |
-| The Assay | [Assayer](Bestiary-Demon#assayer), [Coffer-Crawler](Bestiary-Construct#coffer-crawler), [Coin-Chitter](Bestiary-Beast#coin-chitter) | 4 |
 | The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×3 | 3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Gilt Wyrm | [The Gilt Wyrm](Bestiary-Beast#the-gilt-wyrm), [Coffer-Crawler](Bestiary-Construct#coffer-crawler) ×2 | 10 |
 | The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 1.5 |
-| The Hoard | [The Hoard](Bestiary-Object#the-hoard), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×2 | 1.5 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
 | The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2 | 1.5 |
 
@@ -160,23 +134,19 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Drowned Fen** (`swamp`) · company level **19–22** · gate: The stair takes its share
 
-**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [The Tally](Bestiary-Demon#the-tally), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×4
+**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [The Tally](Bestiary-Demon#the-tally), [Slime](Bestiary-Beast#slime) ×3
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Chitters | [Coffer-Crawler](Bestiary-Construct#coffer-crawler), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×4 | 5 |
-| The Assay | [Assayer](Bestiary-Demon#assayer), [Coffer-Crawler](Bestiary-Construct#coffer-crawler), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×2 | 4 |
 | The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×3 | 3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Hoard | [The Hoard](Bestiary-Object#the-hoard), [Coin-Chitter](Bestiary-Beast#coin-chitter) ×3 | 10 |
 | The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 1.5 |
-| The Gilt Wyrm | [The Gilt Wyrm](Bestiary-Beast#the-gilt-wyrm), [Coffer-Crawler](Bestiary-Construct#coffer-crawler) ×3 | 1.5 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
 | The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×3 | 1.5 |
 
@@ -224,41 +194,33 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Meltwater Reach** (`tundra`) · company level **28–32** · gate: the stair stands open
 
-**Boss** — The Late Watch: [The Late Watch](Bestiary-Humanoid#the-late-watch), [Drift-Thing](Bestiary-Elemental#drift-thing) ×6
+**Boss** — The Late Watch: [The Late Watch](Bestiary-Humanoid#the-late-watch), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×6
 
 **Ordinary**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Drift Line | [Drift-Thing](Bestiary-Elemental#drift-thing), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×4 | 5 |
-| The Sleepers | [Hollow Sleeper](Bestiary-Undead#hollow-sleeper), [Drift-Thing](Bestiary-Elemental#drift-thing), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×2 | 4 |
+_Nothing is eligible here._
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Winter Hart | [The Winter Hart](Bestiary-Beast#the-winter-hart), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×4 | 10 |
-| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Hollow Sleeper](Bestiary-Undead#hollow-sleeper) ×2 | 1.5 |
+| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×2 | 1.5 |
 
 ## Floor 10 — Sloth
 
 > **Meltwater Reach** (`tundra`) · company level **32–35** · gate: the stair stands open
 
-**Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Late Watch](Bestiary-Humanoid#the-late-watch), [Drift-Thing](Bestiary-Elemental#drift-thing) ×5
+**Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Late Watch](Bestiary-Humanoid#the-late-watch), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×5
 
 **Ordinary**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Drift Line | [Drift-Thing](Bestiary-Elemental#drift-thing), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×5 | 5 |
-| The Sleepers | [Hollow Sleeper](Bestiary-Undead#hollow-sleeper), [Drift-Thing](Bestiary-Elemental#drift-thing), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×2 | 4 |
+_Nothing is eligible here._
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Hollow Sleeper](Bestiary-Undead#hollow-sleeper) ×2 | 10 |
-| The Winter Hart | [The Winter Hart](Bestiary-Beast#the-winter-hart), [Rime-Gnat](Bestiary-Elemental#rime-gnat) ×4 | 1.5 |
+| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×2 | 10 |
 
 ## Floor 11 — Envy
 

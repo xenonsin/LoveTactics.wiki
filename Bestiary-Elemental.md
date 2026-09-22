@@ -4,13 +4,13 @@
 
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**12 bodies**, 6 of them fielded by the rift. Shallowest tier first.
+**10 bodies**, 5 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Ember-Spit](#ember-spit) · [Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Rime-Gnat](#rime-gnat) · [Water Elemental](#water-elemental) · [Wind Elemental](#wind-elemental) · [Drift-Thing](#drift-thing) · [Earth Elemental](#earth-elemental) · [Rift-Born](#rift-born) · [The Long Winter](#the-long-winter)
+[Ember-Spit](#ember-spit) · [Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Wind Elemental](#wind-elemental) · [Earth Elemental](#earth-elemental) · [Rift-Born](#rift-born) · [The Long Winter](#the-long-winter)
 
 ## Ember-Spit
 
@@ -68,7 +68,8 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 |---|---|
 | **Hide** | fire −4 · ice +2 · impact −2 · slash +2 |
 | **Carries** | [Frost Fists](Items-Creature#weapon_frost_fists) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Long Winter |
 
 ## Lightning Elemental
 
@@ -83,21 +84,6 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Hide** | impact −2 · lightning +2 · slash +2 · water −4 |
 | **Carries** | [Storm Fists](Items-Creature#weapon_storm_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Rime-Gnat
-
-`character_rime_gnat` · tier 1 · aggressive posture
-
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10 | 12 | 3 | 3 | 4 | 1 | 3 | 6 | 6 | 2 | 6 |
-
-| | |
-|---|---|
-| **Hide** | fire −4 · ice +2 · impact +2 · slash −2 |
-| **Carries** | [Rime Nip](Items-Creature#weapon_rime_nip) *(opens with)* |
-| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
-| **Stands in** | The Drift Line · The Sleepers · The Winter Hart |
 
 ## Water Elemental
 
@@ -126,21 +112,6 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Hide** | impact −4 · lightning −4 · pierce +2 · slash +2 |
 | **Carries** | [Gale Fists](Items-Creature#weapon_gale_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Drift-Thing
-
-`character_drift_thing` · tier 2 · aggressive posture
-
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 60 | 20 | 2 | 6 | 9 | 7 | 9 | 3 | 2 | 3 | 6 |
-
-| | |
-|---|---|
-| **Hide** | fire −6 · ice +3 · pierce +3 · slash −3 |
-| **Carries** | [Drift Touch](Items-Creature#weapon_drift_touch) *(opens with)* |
-| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
-| **Stands in** | The Drift Line · The Sleepers |
 
 ## Earth Elemental
 

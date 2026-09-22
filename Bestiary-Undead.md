@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**10 bodies**, 2 of them fielded by the rift. Shallowest tier first.
+**8 bodies**, 0 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Zombie](#zombie) · [Bloom-Wraith](#bloom-wraith) · [Hollow Sleeper](#hollow-sleeper) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Miller's Ghost](#the-millers-ghost) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Zombie](#zombie) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Miller's Ghost](#the-millers-ghost) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -39,36 +39,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire −4 · holy −4 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Rotting Claws](Items-Creature#weapon_rotting_claws) · [Grave-Cold](Items-Creature#utility_grave_cold) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Bloom-Wraith
-
-`character_bloom_wraith` · tier 2 · skirmish posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 52 | 0 | 22 | 3 | 12 | 0 | 5 | 8 | 5 | 5 | 3 | 0 |
-
-| | |
-|---|---|
-| **Hide** | dark +3 · holy −6 · pierce −3 · slash +3 |
-| **Carries** | [Bloom Reach](Items-Creature#weapon_bloom_reach) *(opens with)* |
-| **Where** | **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
-| **Stands in** | The Beloved · The Choir · The Drift |
-
-## Hollow Sleeper
-
-`character_hollow_sleeper` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 68 | 16 | 18 | 2 | 9 | 10 | 6 | 10 | 3 | 3 | 2 | 0 |
-
-| | |
-|---|---|
-| **Hide** | holy −6 · impact −6 · pierce +3 · slash +3 |
-| **Carries** | [Drift Touch](Items-Creature#weapon_drift_touch) *(opens with)* · [Sleeper's Weight](Items-Creature#utility_sleepers_weight) |
-| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
-| **Stands in** | The Long Winter · The Sleepers |
 
 ## Skeleton Archer
 

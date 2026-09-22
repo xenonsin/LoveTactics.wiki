@@ -11,15 +11,15 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 173 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 32
-  - [Construct](Bestiary-Construct) — 16
-  - [Demon](Bestiary-Demon) — 15
-  - [Elemental](Bestiary-Elemental) — 12
+- **[Bestiary](Bestiary)** — all 153 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 22
+  - [Construct](Bestiary-Construct) — 15
+  - [Demon](Bestiary-Demon) — 11
+  - [Elemental](Bestiary-Elemental) — 10
   - [Humanoid](Bestiary-Humanoid) — 81
-  - [Object](Bestiary-Object) — 7
-  - [Undead](Bestiary-Undead) — 10
-- **[Items](Items)** — all 858 items, by class and type.
+  - [Object](Bestiary-Object) — 6
+  - [Undead](Bestiary-Undead) — 8
+- **[Items](Items)** — all 842 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 7
   - [Artificer](Items-Artificer) — 6
@@ -30,7 +30,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Bombardier](Items-Bombardier) — 8
   - [Bulwark](Items-Bulwark) — 11
   - [Champion](Items-Champion) — 8
-  - [Creature](Items-Creature) — 142
+  - [Creature](Items-Creature) — 126
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 8
   - [Duelist](Items-Duelist) — 7

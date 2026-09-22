@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**15 bodies**, 10 of them fielded by the rift. Shallowest tier first.
+**11 bodies**, 7 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Assayer](#assayer) · [Chorister](#chorister) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Demon Champion](#demon-champion) · [The Beloved](#the-beloved) · [The Hartwood Bride](#the-hartwood-bride) · [Ira, Unbound](#ira-unbound) · [The Anvil](#the-anvil) · [The Hollow Crown](#the-hollow-crown) · [The Suppliant](#the-suppliant) · [The Tally](#the-tally)
+[Bomblet](#bomblet) · [Imp](#imp) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Demon Champion](#demon-champion) · [Ira, Unbound](#ira-unbound) · [The Anvil](#the-anvil) · [The Hollow Crown](#the-hollow-crown) · [The Suppliant](#the-suppliant) · [The Tally](#the-tally)
 
 ## Bomblet
 
@@ -39,38 +39,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire +2 · holy −4 · pierce −2 · slash +2 |
 | **Carries** | [Cinder Spit](Items-Creature#weapon_cinder_spit) *(opens with)* |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--lust) · **warding the stair** at [floor 2](The-Rift#floor-2--lust) |
 | **Notes** | no downed window — it does not come back |
-
-## Assayer
-
-`character_assayer` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 60 | 20 | 20 | 2 | 9 | 6 | 6 | 8 | 4 | 4 | 6 | 5 |
-
-| | |
-|---|---|
-| **Hide** | dark +3 · holy −6 · pierce −3 · slash +3 |
-| **Carries** | [Cutpurse Nip](Items-Creature#weapon_cutpurse_nip) *(opens with)* · [Assay Scales](Items-Creature#utility_assay_scales) |
-| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Assay |
-
-## Chorister
-
-`character_chorister` · tier 2 · skirmish posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 56 | 24 | 18 | 2 | 7 | 11 | 5 | 10 | 4 | 4 | 7 | 5 |
-
-| | |
-|---|---|
-| **Hide** | dark +3 · holy −6 · pierce +3 · slash −3 |
-| **Carries** | [Petal Touch](Items-Creature#weapon_petal_touch) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) · [Chorister's Call](Items-Creature#utility_chorister_call) |
-| **Where** | **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
-| **Stands in** | The Beloved · The Choir |
 
 ## Cinder-Kin
 
@@ -131,38 +101,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Heave](Items-Fighter#ability_heave) · [Demon's Roar](Items-Creature#ability_demon_roar) · [Demon's Cleave](Items-Creature#ability_demon_cleave) · [Infernal Claws](Items-Creature#weapon_demon_claws) *(opens with)* · [Ascendant Sigil](Items-Creature#utility_demon_sigil) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
-
-## The Beloved
-
-`character_the_beloved` · tier 3 · defensive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 134 | 40 | 22 | 2 | 12 | 13 | 10 | 14 | 2 | 3 | 6 | 5 |
-
-| | |
-|---|---|
-| **Hide** | dark +4 · holy −8 · pierce −4 · slash +4 |
-| **Carries** | [Antler Crown](Items-Creature#weapon_antler_crown) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) · [Beloved's Devotion](Items-Creature#utility_beloveds_devotion) |
-| **Where** | **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
-| **Stands in** | The Beloved |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
-
-## The Hartwood Bride
-
-`character_the_hartwood_bride` · tier 3 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 126 | 30 | 24 | 3 | 15 | 10 | 9 | 13 | 4 | 4 | 7 | 5 |
-
-| | |
-|---|---|
-| **Hide** | dark +4 · fire −4 · holy −4 · impact −4 · pierce +4 |
-| **Carries** | [Antler Crown](Items-Creature#weapon_antler_crown) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) · [Chorister's Call](Items-Creature#utility_chorister_call) |
-| **Where** | **Lust** ([floor 1](The-Rift#floor-1--lust), [floor 2](The-Rift#floor-2--lust)) |
-| **Stands in** | The Hartwood Bride |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## Ira, Unbound
 

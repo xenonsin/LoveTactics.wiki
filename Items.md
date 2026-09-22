@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **858 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **842 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 56 | 2 | 64 | 20 | — | **142** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 47 | 2 | 57 | 20 | — | **126** |
 
