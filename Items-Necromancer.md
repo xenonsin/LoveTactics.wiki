@@ -14,15 +14,15 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **The Unreturning**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`weapon_the_unreturning` | Damage 5 → 15 | Enemy · reach 5 · 12 mana · speed 5 | `wand` `dark` `magical` | 5 | Found |
+| **The Unreturning**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`weapon_the_unreturning` | Damage 7 → 17 | Enemy · reach 5 · 12 mana · speed 5 | `wand` `dark` `magical` | 5 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- |
-| **Charnel Reliquary**<br>Each body that falls near you raises your Magic Damage this battle.<br>`utility_charnel_reliquary` | Magic Defense 1 | — | **Death's Dividend** — Every real body that falls near you permanently raises your Magic Damage for the battle. | `charm` | 6 | Found | — |
-| **Marrowlight**<br>Consume 40 mana to rise at full health each time you fall. Every heal aimed at you wounds you instead.<br>`utility_marrowlight` | Max Mana 5 → 15 | — | **Grave-Cold** — Healing does not reach the dead: every heal aimed at this body wounds it instead.<br>**Bone-Knit** — Consume 40 mana when a blow would fell this body, and it stands back up at full health. | `charm` `dark` | 10 | Found | immune to 1 |
-| **The Last Sounder**<br>Every corpse nearby stands back up as a cursed wild boar on your side.<br>`utility_the_last_sounder` | — | Tile · reach 3 · square 1 · 12 stamina · speed 6 | — | `horn` `summon` `dark` | 14 | Rift only | — |
+| **Charnel Reliquary**<br>Each body that falls near you raises your Magic Damage this battle.<br>`utility_charnel_reliquary` | Magic Defense 1 | — | **Death's Dividend** — Every real body that falls near you permanently raises your Magic Damage for the battle. | `charm` | 7 | Found | — |
+| **Marrowlight**<br>Consume 40 mana to rise at full health each time you fall. Every heal aimed at you wounds you instead.<br>`utility_marrowlight` | Max Mana 5 → 15 | — | **Grave-Cold** — Healing does not reach the dead: every heal aimed at this body wounds it instead.<br>**Bone-Knit** — Consume 40 mana when a blow would fell this body, and it stands back up at full health. | `charm` `dark` | 12 | Found | immune to 1 |
+| **The Last Sounder**<br>Every corpse nearby stands back up as a cursed wild boar on your side.<br>`utility_the_last_sounder` | — | Tile · reach 3 · square 1 · 12 stamina · speed 6 | — | `horn` `summon` `dark` | 15 | Rift only | — |
 | **The Overdraft**<br>Abilities cost no mana. Each cast takes that price in health instead.<br>`utility_overdraft` | — | — | — | `charm` | 14 | Found | rewrites a rule: manaToHealth |
 | **The Second Reading**<br>Every zombie you raised goes back down, and an ally who fell this fight stands up.<br>`utility_second_reading` | Magic Defense 1 | Yourself · 16 mana · speed 7 | — | `signature` `dark` | 5 | Signature relic | — |
 
@@ -30,10 +30,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Corpse Burst**<br>For each corpse in area consume it. Increase damage by 6 per corpse.<br>`ability_corpse_burst` | Damage 12 → 22 | Tile · reach 5 · square 1 · 16 mana · speed 6 | `dark` `magical` | 12 | 575g |
-| **Early Rites**<br>Inflicts Interred on one foe.<br>`ability_early_rites` | — | Enemy · reach 4 · 20 mana · speed 5 | `magical` `dark` | 5 | 245g |
-| **Raise Dead**<br>For each corpse in area, summon an allied, uncontrollable zombie.<br>`ability_raise_dead` | — | Tile · reach 3 · square 1 · 16 mana · speed 6 | `dark` `magical` | 9 | 495g |
-| **Sever the Thread**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`ability_sever_the_thread` | Damage 9 → 24 | Enemy · reach 6 · 15 mana · speed 6 | `dark` `magical` | 5 | 245g |
-| **Toll the Knell**<br>Inflicts Knell on one foe.<br>`ability_knell` | — | Enemy · reach 5 · 28 mana · speed 6 · wind-up 3 | `magical` `dark` | 11 | 575g |
-| **Veil of Night**<br>Leaves Darkness in area.<br>`ability_veil_of_night` | — | Tile · reach 5 · square 1 · 14 mana · speed 5 | `magical` `dark` | 5 | 165g |
+| **Corpse Burst**<br>For each corpse in area consume it. Increase damage by 6 per corpse.<br>`ability_corpse_burst` | Damage 15 → 25 | Tile · reach 5 · square 1 · 16 mana · speed 6 | `dark` `magical` | 13 | 650g |
+| **Early Rites**<br>Inflicts Interred on one foe.<br>`ability_early_rites` | — | Enemy · reach 4 · 20 mana · speed 5 | `magical` `dark` | 7 | 390g |
+| **Raise Dead**<br>For each corpse in area, summon an allied, uncontrollable zombie.<br>`ability_raise_dead` | — | Tile · reach 3 · square 1 · 16 mana · speed 6 | `dark` `magical` | 5 | 300g |
+| **Sever the Thread**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`ability_sever_the_thread` | Damage 12 → 27 | Enemy · reach 6 · 15 mana · speed 6 | `dark` `magical` | 10 | 520g |
+| **Toll the Knell**<br>Inflicts Knell on one foe.<br>`ability_knell` | — | Enemy · reach 5 · 28 mana · speed 6 · wind-up 3 | `magical` `dark` | 11 | 565g |
+| **Veil of Night**<br>Leaves Darkness in area.<br>`ability_veil_of_night` | — | Tile · reach 5 · square 1 · 14 mana · speed 5 | `magical` `dark` | 5 | 255g |
 

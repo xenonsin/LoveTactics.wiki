@@ -21,14 +21,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 410g |
-| **Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 165g |
-| **Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 16 → 26 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 15 | 740g |
-| **Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 245g |
+| **Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 255g |
+| **Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 430g |
+| **Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 13 → 23 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 14 | 650g |
+| **Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 565g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 14 | 195g |
+| **Sapper's Line**<br>Buries three charges in a line, fused for two of your turns.<br>`consumable_sappers_line` | Tile · reach 3 · speed 4 | 3 | `explosive` | 14 | 120g |
 

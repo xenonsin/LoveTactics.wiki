@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Hands | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Harrier's Bow**<br>Fires without ending your turn, leaving your move to spend.<br>`weapon_harriers_bow` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 3 | 2 | `bow` `pierce` `physical` `ranged` | 12 | Found |
+| **Harrier's Bow**<br>Fires without ending your turn, leaving your move to spend.<br>`weapon_harriers_bow` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 3 | 2 | `bow` `pierce` `physical` `ranged` | 14 | Found |
 
 ## Armor
 
@@ -35,7 +35,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Break Off**<br>Deals damage, then steps you one tile back from the target. Requires an adjacent bow.<br>`ability_break_off` | Damage 10 → 20 | Enemy · reach 4 · 6 stamina · speed 4 | `pierce` `physical` | 11 | 330g |
-| **Harrying Strike**<br>Strikes a foe, then slips back a tile out of reach.<br>`ability_harrying_strike` | Damage 9 → 19 | Enemy · reach 1 · 6 stamina · speed 3 | `slash` `physical` | 11 | 245g |
-| **Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 10 → 20 | Enemy · reach 4 · 7 stamina · speed 4 | `ranged` `physical` `pierce` | 11 | 330g |
+| **Break Off**<br>Deals damage, then steps you one tile back from the target. Requires an adjacent bow.<br>`ability_break_off` | Damage 15 → 25 | Enemy · reach 4 · 6 stamina · speed 4 | `pierce` `physical` | 14 | 695g |
+| **Harrying Strike**<br>Strikes a foe, then slips back a tile out of reach.<br>`ability_harrying_strike` | Damage 9 → 19 | Enemy · reach 1 · 6 stamina · speed 3 | `slash` `physical` | 11 | 345g |
+| **Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 13 → 23 | Enemy · reach 4 · 7 stamina · speed 4 | `ranged` `physical` `pierce` | 11 | 565g |
 

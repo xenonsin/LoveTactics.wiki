@@ -6,7 +6,7 @@ Not a career — kit that belongs to no job.
 
 > Gear rather than a career. Natural weapons, demon art, and the machinery a boss runs its phases on. None of it is sold, taught, or carried by the party.
 
-**140 items** — [Weapons](#weapons) 55 · [Armor](#armor) 2 · [Utility](#utility) 63 · [Abilities](#abilities) 20
+**142 items** — [Weapons](#weapons) 56 · [Armor](#armor) 2 · [Utility](#utility) 64 · [Abilities](#abilities) 20
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
@@ -15,6 +15,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
 | **Antler Crown**<br>Inflicts Charm in area.<br>`weapon_antler_crown` | Damage 10 → 20 | Enemy · reach 1 · front · 8 stamina · speed 5 | — | — | `natural` `pierce` `physical` `melee` | 0 | Monster kit | cannot be stolen |
+| **Antlers**<br>Sweeps a three-wide rank. Throws back whatever strikes it in melee.<br>`weapon_stag_antlers` | Damage 4 → 14 | Enemy · reach 1 · front · 6 stamina · speed 4 | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | — | `natural` `pierce` `physical` `melee` | 0 | Monster kit | cannot be stolen |
 | **Ashen Echo**<br>Strikes an adjacent foe. Increase damage by 2 per 10 health it is missing, up to 14.<br>`weapon_ashen_echo` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 3 | — | — | `natural` `impact` `physical` `melee` | 0 | Monster kit | cannot be stolen |
 | **Beckoning Bough**<br>Hauls a distant foe to its feet.<br>`weapon_beckoning_bough` | Damage 3 → 14 | Enemy · reach 4 · 9 stamina · speed 6 | — | — | `natural` `impact` `physical` `melee` | 0 | Monster kit | cannot be stolen |
 | **Blight Spitter**<br>Inflicts Poison.<br>`weapon_blight_spitter` | Damage 3 | Enemy · reach 3 · speed 5 | — | — | `natural` `poison` `physical` | 0 | Monster kit | cannot be stolen |
@@ -104,6 +105,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | **Gralloch Hook**<br>Feeds when something falls nearby, and on every blow once it is wounded.<br>`utility_gralloch_hook` | — | — | **Engorge** — Whenever anything falls nearby, it feeds and heals.<br>**Demon Ascendant** — Answers each wound with the next stage of the fight. | `natural` | 0 | Monster kit | cannot be stolen |
 | **Grave-Cold**<br>Every heal aimed at this body wounds it for the same amount instead.<br>`utility_grave_cold` | — | — | **Grave-Cold** — Healing does not reach the dead: every heal aimed at this body wounds it instead. | `dark` | 0 | Monster kit | cannot be stolen |
 | **Hallowed Chalice**<br>Heals you and adjacent allies each tick.<br>`utility_hallowed_chalice` | Magic Defense 2 → 12 | — | **Sanctified Presence** — Allies adjacent to you (and you) heal a little health each tick. | `signature` | 0 | Signature relic | bound to its bearer |
+| **Herd Warmth**<br>Heals a little health each tick while another of its kind stands beside it.<br>`utility_herd_warmth` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `beast` | 0 | Monster kit | cannot be stolen |
 | **Hoarfrost Pelt**<br>Leaves black ice on the tile it is standing on as it acts.<br>`utility_hoarfrost_pelt` | — | — | **Conduction** — Leaves black ice on the tile it is standing on as it acts. | `natural` | 0 | Monster kit | cannot be stolen |
 | **Larder Hook**<br>Increase damage by 1 per 6 health you hold above half.<br>`utility_larder_hook` | Health 4 → 14 | — | **Larder** — Increase damage by 1 per 6 health you hold above half. | `relic` | 0 | Monster kit | cannot be stolen |
 | **Marginal Gloss**<br>Any spell worked near you returns mana.<br>`utility_marginal_gloss` | Magic Defense 2 → 12 | — | **Glossed** — Any spell worked nearby returns mana. | `relic` | 0 | Monster kit | cannot be stolen |

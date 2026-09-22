@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 12 | Found |
+| **Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 13 | Found |
 
 ## Utility
 
@@ -30,7 +30,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Bolas**<br>Inflicts Root.<br>`ability_bolas` | Damage 6 → 16 | Enemy · reach 3 · 7 stamina · speed 4 | `pierce` `physical` | 13 | 660g |
-| **Spike Trap**<br>Places a hidden spike trap on a nearby tile.<br>`ability_spike_trap` | — | Tile · reach 3 · 8 mana · speed 4 | `trap` `utility` | 8 | 245g |
-| **Throatcut**<br>Executes a Rooted or Crippled foe below a third of its health. A kill returns your action.<br>`ability_throatcut` | Damage 10 → 20 | Enemy · reach 1 · 7 stamina · speed 4 | `pierce` `physical` `guile` | 8 | 330g |
+| **Bolas**<br>Inflicts Root.<br>`ability_bolas` | Damage 6 → 16 | Enemy · reach 3 · 7 stamina · speed 4 | `pierce` `physical` | 14 | 695g |
+| **Spike Trap**<br>Places a hidden spike trap on a nearby tile.<br>`ability_spike_trap` | — | Tile · reach 3 · 8 mana · speed 4 | `trap` `utility` | 8 | 345g |
+| **Throatcut**<br>Executes a Rooted or Crippled foe below a third of its health. A kill returns your action.<br>`ability_throatcut` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 4 | `pierce` `physical` `guile` | 11 | 565g |
 

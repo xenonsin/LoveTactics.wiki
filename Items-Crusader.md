@@ -21,8 +21,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| **Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 6 | Found | — |
-| **The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 6 | Found | — |
+| **Dawn Chrism**<br>Adjacent weapons and abilities gain holy.<br>`utility_dawn_chrism` | Magic Damage 2 | — | `holy` | 7 | Found | — |
+| **The Burning Halo**<br>Enemies beside its bearer burn, and cannot see far enough to shoot.<br>`utility_burning_halo` | Incense 4 → 14<br>Magic Damage 2 | — | `fire` | 7 | Found | — |
 | **The Savior's Watch**<br>Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3.<br>`utility_saviors_watch` | Magic Defense 1 → 11 | **Savior's Watch** — Increase damage by 2 and movement by 1 per wounded ally within 3 tiles, up to 3. | `charm` `holy` | 6 | Found | — |
 | **The Whetted Vow**<br>Deal double damage. Halves your maximum health.<br>`utility_whetted_vow` | — | — | `charm` | 14 | Found | rewrites a rule: damageMultiplier, halveMaxHealth |
 | **Vow of the March**<br>Increase magic defense by 1 per 2 Zeal held. Zeal also banks when any enemy falls, or anyone on your side is healed.<br>`utility_vow_of_the_march` | Defense 2 | **Kept Faith** — Gains magic defense for every two points of Zeal held. | `charm` `holy` | 6 | Found | — |
@@ -31,7 +31,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Reckoning**<br>Consume all Zeal: +3 damage per point, healing adjacent allies as much as it dealt.<br>`ability_reckoning` | Damage 10 → 20 | Enemy · reach 1 · 8 stamina · speed 5 | `holy` `impact` | 7 | 410g |
-| **Smite**<br>Leaves Sanctuary where it lands.<br>`ability_smite` | Damage 13 → 23 | Enemy · reach 1 · 10 mana · speed 4 | `holy` `impact` | 13 | 660g |
-| **Zealous Charge**<br>On damage dealt: heal, more for each adjacent enemy.<br>`ability_zealous_charge` | Damage 12 → 22<br>Healing 4 → 14 | Enemy · reach 1 · 9 stamina · speed 4 | `holy` `slash` | 11 | 575g |
+| **Reckoning**<br>Consume all Zeal: +3 damage per point, healing adjacent allies as much as it dealt.<br>`ability_reckoning` | Damage 10 → 20 | Enemy · reach 1 · 8 stamina · speed 5 | `holy` `impact` | 6 | 345g |
+| **Smite**<br>Leaves Sanctuary where it lands.<br>`ability_smite` | Damage 13 → 23 | Enemy · reach 1 · 10 mana · speed 4 | `holy` `impact` | 14 | 695g |
+| **Zealous Charge**<br>On damage dealt: heal, more for each adjacent enemy.<br>`ability_zealous_charge` | Damage 12 → 22<br>Healing 4 → 14 | Enemy · reach 1 · 9 stamina · speed 4 | `holy` `slash` | 11 | 565g |
 

@@ -25,5 +25,5 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Arcane Cleave**<br>Inflicts Burn.<br>`ability_arcane_cleave` | Damage 15 → 25 | Enemy · reach 1 · 8 stamina · speed 4 | `magical` `fire` | 13 | 660g |
+| **Arcane Cleave**<br>Inflicts Burn.<br>`ability_arcane_cleave` | Damage 13 → 23 | Enemy · reach 1 · 8 stamina · speed 4 | `magical` `fire` | 12 | 565g |
 

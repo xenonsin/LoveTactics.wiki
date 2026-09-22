@@ -26,8 +26,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Asura Strike**<br>Consume all your chi in one blow. Increase damage by 6 per chi.<br>`ability_asura_strike` | Damage 10 → 20 | Enemy · reach 1 · 10 stamina · speed 7 | — | `fist` `physical` | 5 | 330g |
-| **Binding Grace**<br>Applies Magic Denied and Disarm.<br>`ability_binding_grace` | — | Ally · reach 4 · 13 mana · speed 3 | — | `holy` `magical` | 13 | 660g |
-| **Flurry**<br>Throws three bare-handed strikes in one motion. Consume 3 chi.<br>`ability_flurry` | — | Enemy · reach 1 · 6 stamina · speed 5 | — | `fist` `physical` | 15 | 740g |
-| **Keen Senses**<br>On being attacked: strike first before the blow lands.<br>`ability_keen_senses` | — | — | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `holy` `reaction` | 7 | 410g |
+| **Asura Strike**<br>Consume all your chi in one blow. Increase damage by 6 per chi.<br>`ability_asura_strike` | Damage 10 → 20 | Enemy · reach 1 · 10 stamina · speed 7 | — | `fist` `physical` | 5 | 300g |
+| **Binding Grace**<br>Applies Magic Denied and Disarm.<br>`ability_binding_grace` | — | Ally · reach 4 · 13 mana · speed 3 | — | `holy` `magical` | 12 | 610g |
+| **Flurry**<br>Throws three bare-handed strikes in one motion. Consume 3 chi.<br>`ability_flurry` | — | Enemy · reach 1 · 6 stamina · speed 5 | — | `fist` `physical` | 14 | 695g |
+| **Keen Senses**<br>On being attacked: strike first before the blow lands.<br>`ability_keen_senses` | — | — | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `holy` `reaction` | 9 | 475g |
 

@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **852 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **857 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -14,7 +14,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 10 | 7 | 14 | **44** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 6 | 2 | 15 | 1 | **55** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 20 | 8 | 8 | 13 | 2 | **51** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 20 | 9 | 8 | 13 | 2 | **52** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 17 | 10 | 7 | 2 | **68** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 8 | 10 | 32 | — | **65** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 14 | 7 | 5 | 17 | 2 | **45** |
@@ -36,7 +36,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 7 | 4 | — | **11** |
 | **[Necromancer](Items-Necromancer)** | Raises the dead. | 1 | — | 5 | 6 | — | **12** |
 | **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | — | 4 | — | 3 | **7** |
-| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | — | 2 | 3 | 4 | — | **9** |
+| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | — | 2 | 4 | 4 | — | **10** |
 | **[Summoner](Items-Summoner)** | Fields elementals instead of spells. | — | — | 2 | 7 | — | **9** |
 | **[Thief](Items-Thief)** | Steals with the strike. | — | — | 2 | 4 | — | **6** |
 | **[Trapper](Items-Trapper)** | Prepares the ground before the fight reaches it. | — | — | 3 | 3 | 1 | **7** |
@@ -64,7 +64,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 6 | 4 | — | **13** |
 | **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 5 | 4 | — | **10** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
-| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | — | 1 | 4 | 2 | — | **7** |
+| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | — | 1 | 5 | 2 | — | **8** |
 | **[Warbrewer](Items-Warbrewer)** | Drinks in the middle of the swing. | — | — | 5 | — | 2 | **7** |
 | **[Warden](Items-Warden)** | Marks a zone and holds it. | — | — | 5 | 4 | — | **9** |
 
@@ -72,5 +72,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 55 | 2 | 63 | 20 | — | **140** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 56 | 2 | 64 | 20 | — | **142** |
 

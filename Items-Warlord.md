@@ -14,16 +14,16 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | `cloth` `banner` | 7 | Found |
+| **Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | `cloth` `banner` | 8 | Found |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 9 | Found |
-| **Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 10 | Found |
+| **Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | `charm` | 10 | Found |
+| **Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | `trinket` | 11 | Found |
 | **Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | `banner` | 8 | Found |
-| **The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 3 | Found |
+| **The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | `banner` | 4 | Found |
 | **The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | `signature` `banner` | 3 | Signature relic |
 | **The Yearling Pelt**<br>Grants Bereft.<br>`utility_the_yearling_pelt` | — | — | **Bereft** — The first ally to fall permanently raises your Damage this battle. | `trophy` `beast` | 13 | Rift only |
 | **Veteran's Resolve**<br>On first dropping below 40% health: raise a barrier and gain +4 Damage this battle.<br>`utility_veterans_resolve` | Defense 2 | — | **Last Stand** — Falling below 40% health once: raise a barrier and gain +4 damage for the battle. | `charm` | 8 | Found |
@@ -32,12 +32,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | `banner` | 15 | 740g |
-| **Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | `banner` `rally` | 15 | 740g |
+| **Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | `banner` | 14 | 695g |
+| **Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | `banner` `rally` | 11 | 565g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **War Drums**<br>Allies adjacent to you gain Inspiration.<br>`consumable_war_drums` | Yourself · 8 stamina · speed 4 | 9 | `rally` | 3 | 65g |
+| **War Drums**<br>Allies adjacent to you gain Inspiration.<br>`consumable_war_drums` | Yourself · 8 stamina · speed 4 | 9 | `rally` | 6 | 140g |
 

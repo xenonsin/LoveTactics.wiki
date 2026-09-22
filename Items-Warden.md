@@ -24,8 +24,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Beat the Bounds**<br>Inflicts Root on every enemy standing in a hazard.<br>`ability_beat_the_bounds` | Damage 8 → 18 | Yourself · 9 stamina · speed 5 | `control` `physical` | 15 | 245g |
-| **March-Warden's Standard**<br>Plants a standard whose 3x3 of ground inflicts Halt on any foe that crosses it. Cut it down to lift the zone.<br>`ability_march_wardens_standard` | — | Tile · reach 3 · 12 stamina · speed 5 | `summon` | 15 | 740g |
-| **The Grasping Hollow**<br>Leaves Grasping Hollow in area.<br>`ability_grasping_hollow` | — | Tile · reach 4 · square 1 · 8 mana · 6 stamina · speed 4 | `earth` | 15 | 245g |
-| **Warding Line**<br>Drives a snare stake into a tile; it inflicts Root on the foe that crosses it. Needs an adjacent bow.<br>`ability_warding_line` | — | Tile · reach 4 · 7 stamina · speed 4 | `utility` | 15 | 165g |
+| **Beat the Bounds**<br>Inflicts Root on every enemy standing in a hazard.<br>`ability_beat_the_bounds` | Damage 13 → 23 | Yourself · 9 stamina · speed 5 | `control` `physical` | 15 | 610g |
+| **March-Warden's Standard**<br>Plants a standard whose 3x3 of ground inflicts Halt on any foe that crosses it. Cut it down to lift the zone.<br>`ability_march_wardens_standard` | — | Tile · reach 3 · 12 stamina · speed 5 | `summon` | 15 | 695g |
+| **The Grasping Hollow**<br>Leaves Grasping Hollow in area.<br>`ability_grasping_hollow` | — | Tile · reach 4 · square 1 · 8 mana · 6 stamina · speed 4 | `earth` | 15 | 475g |
+| **Warding Line**<br>Drives a snare stake into a tile; it inflicts Root on the foe that crosses it. Needs an adjacent bow.<br>`ability_warding_line` | — | Tile · reach 4 · 7 stamina · speed 4 | `utility` | 15 | 300g |
 

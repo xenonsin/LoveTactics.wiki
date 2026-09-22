@@ -24,6 +24,6 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Stack | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- | :--: | --- |
-| **Battle Tonic**<br>Restores stamina without ending your turn.<br>`consumable_battle_tonic` | Restore 20 → 40 | Yourself · speed 0 | 3 | `draught` `restorative` | 15 | 265g |
-| **Berserker's Brew**<br>Grants an extra action now, but leaves you Reckless.<br>`consumable_berserkers_brew` | — | Yourself · speed 0 | 9 | `restorative` | 15 | 295g |
+| **Battle Tonic**<br>Restores stamina without ending your turn.<br>`consumable_battle_tonic` | Restore 20 → 40 | Yourself · speed 0 | 3 | `draught` `restorative` | 15 | 155g |
+| **Berserker's Brew**<br>Grants an extra action now, but leaves you Reckless.<br>`consumable_berserkers_brew` | — | Yourself · speed 0 | 9 | `restorative` | 15 | 260g |
 

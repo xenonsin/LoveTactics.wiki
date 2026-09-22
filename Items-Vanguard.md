@@ -6,7 +6,7 @@ An **earned crossing**, opened by Knight 12 and Rogue 12.
 
 > Opens a hole in the enemy line. Knockback strips guard and armor from the foe it pushes, leaving the gap for the rest of the party.
 
-**7 items** — [Armor](#armor) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 2
+**8 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue.
 
@@ -23,12 +23,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | **Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | `charm` | 12 | Found | — |
 | **Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | `trinket` | 12 | Found | opens the fight with a boon |
 | **Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | `charm` | 12 | Found | — |
+| **The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | `charm` `nature` | 12 | Rift only | — |
 | **The Wedge**<br>Knockback 2 and inflicts Sunder down the lane ahead of you.<br>`utility_the_wedge` | Damage 2 | Tile · reach 1 · 12 stamina · speed 6 | — | `signature` `impact` `physical` | 12 | Signature relic | — |
 
 ## Abilities
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Pry Open**<br>Strikes a foe and inflicts Sundered.<br>`ability_pry_open` | Damage 15 → 25 | Enemy · reach 1 · 6 stamina · speed 3 | `pierce` `physical` `guile` | 13 | 660g |
-| **Shieldbreak**<br>Knockback 2 and inflicts Sundered.<br>`ability_shieldbreak` | Damage 12 → 22 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 12 | 575g |
+| **Pry Open**<br>Strikes a foe and inflicts Sundered.<br>`ability_pry_open` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `pierce` `physical` `guile` | 12 | 390g |
+| **Shieldbreak**<br>Knockback 2 and inflicts Sundered.<br>`ability_shieldbreak` | Damage 15 → 25 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 13 | 650g |
 

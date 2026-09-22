@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| **Silencing Blade**<br>Inflicts Silence. Increase damage by 1 per 10 mana the target holds.<br>`weapon_silencing_blade` | Damage 16 → 26 | Enemy · reach 1 · 8 stamina · speed 4 | **Parry** — When struck by a foe your weapon can reach, spend a swing's stamina to turn the blow and cut back. | `sword` `slash` `physical` `melee` | 13 | Found |
+| **Silencing Blade**<br>Inflicts Silence. Increase damage by 1 per 10 mana the target holds.<br>`weapon_silencing_blade` | Damage 16 → 26 | Enemy · reach 1 · 8 stamina · speed 4 | **Parry** — When struck by a foe your weapon can reach, spend a swing's stamina to turn the blow and cut back. | `sword` `slash` `physical` `melee` | 14 | Found |
 
 ## Armor
 
@@ -38,8 +38,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Mana Sunder**<br>Strikes a foe, burns its mana away, and inflicts Silenced.<br>`ability_mana_sunder` | Damage 14 → 24<br>Restore 10 → 30 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 13 | 660g |
-| **Null Field**<br>Inflicts Silence.<br>`ability_null_field` | — | Enemy · reach 3 · 10 mana · speed 4 | `utility` | 13 | 495g |
-| **The Gagging Storm**<br>Lays a screaming squall: nothing in it can spend mana, and channels in it shatter.<br>`ability_gagging_storm` | — | Tile · reach 5 · square 1 · 15 mana · speed 4 | `lightning` `magical` | 13 | 165g |
-| **The Gaunt Vigil**<br>Plants an iron figure that bites anyone working a spell near it.<br>`ability_gaunt_vigil` | — | Tile · reach 3 · 18 mana · speed 5 | `dark` | 15 | 740g |
+| **Mana Sunder**<br>Strikes a foe, burns its mana away, and inflicts Silenced.<br>`ability_mana_sunder` | Damage 14 → 24<br>Restore 10 → 30 | Enemy · reach 1 · 9 stamina · speed 4 | `impact` `physical` | 13 | 610g |
+| **Null Field**<br>Inflicts Silence.<br>`ability_null_field` | — | Enemy · reach 3 · 10 mana · speed 4 | `utility` | 13 | 475g |
+| **The Gagging Storm**<br>Lays a screaming squall: nothing in it can spend mana, and channels in it shatter.<br>`ability_gagging_storm` | — | Tile · reach 5 · square 1 · 15 mana · speed 4 | `lightning` `magical` | 13 | 300g |
+| **The Gaunt Vigil**<br>Plants an iron figure that bites anyone working a spell near it.<br>`ability_gaunt_vigil` | — | Tile · reach 3 · 18 mana · speed 5 | `dark` | 14 | 695g |
 

@@ -29,10 +29,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **A Price on the Head**<br>Inflicts Struck Ledger.<br>`ability_price_on_the_head` | — | Enemy · reach 6 · 5 stamina · speed 2 | `dark` | 7 | 245g |
-| **Blood Money**<br>Consume gold from your purse for the blow: increase damage by 1 per 5 gold spent.<br>`ability_blood_money` | Damage 15 → 25 | Enemy · reach 1 · 5 stamina · speed 4 | `physical` `guile` | 13 | 660g |
-| **Grease Palms**<br>Grants Haste, consuming gold from your purse: 1 extra tick per 3 gold spent.<br>`ability_grease_palms` | — | Ally · reach 2 · 3 stamina · speed 3 | `guile` | 13 | 660g |
-| **The Gilded Wound**<br>Pay gold to carve a wound. Ten gold per point of damage, dialed at the swing.<br>`ability_gilded_wound` | Damage 0 | Enemy · reach 3 · 4 stamina · speed 5 | `physical` `guile` | 13 | 660g |
-| **The Ledger's Due**<br>Consume a corpse for gold; nothing can raise or revive it afterwards.<br>`ability_ledgers_due` | — | Tile · reach 1 · 6 stamina · speed 4 | `dark` | 7 | 245g |
-| **The Open Account**<br>Toggle: wounds are paid out of your purse at 5 gold a point, up to a cap per blow.<br>`ability_open_account` | — | Yourself · 3 stamina · speed 2 | `guile` | 13 | 660g |
+| **A Price on the Head**<br>Inflicts Struck Ledger.<br>`ability_price_on_the_head` | — | Enemy · reach 6 · 5 stamina · speed 2 | `dark` | 7 | 170g |
+| **Blood Money**<br>Consume gold from your purse for the blow: increase damage by 1 per 5 gold spent.<br>`ability_blood_money` | Damage 12 → 22 | Enemy · reach 1 · 5 stamina · speed 4 | `physical` `guile` | 10 | 520g |
+| **Grease Palms**<br>Grants Haste, consuming gold from your purse: 1 extra tick per 3 gold spent.<br>`ability_grease_palms` | — | Ally · reach 2 · 3 stamina · speed 3 | `guile` | 13 | 650g |
+| **The Gilded Wound**<br>Pay gold to carve a wound. Ten gold per point of damage, dialed at the swing.<br>`ability_gilded_wound` | Damage 0 | Enemy · reach 3 · 4 stamina · speed 5 | `physical` `guile` | 8 | 430g |
+| **The Ledger's Due**<br>Consume a corpse for gold; nothing can raise or revive it afterwards.<br>`ability_ledgers_due` | — | Tile · reach 1 · 6 stamina · speed 4 | `dark` | 7 | 170g |
+| **The Open Account**<br>Toggle: wounds are paid out of your purse at 5 gold a point, up to a cap per blow.<br>`ability_open_account` | — | Yourself · 3 stamina · speed 2 | `guile` | 11 | 565g |
 

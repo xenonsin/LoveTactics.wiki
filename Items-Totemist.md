@@ -21,8 +21,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Carved Stake**<br>Plants a warding totem whose 3x3 zone leaves Shared Bulwark. Needs an adjacent bow.<br>`ability_carved_stake` | Tile · reach 3 · 12 stamina · speed 5 | `summon` | 15 | 740g |
-| **Ley Line**<br>Joins two of your standing totems: the ground on the line between them is sanctified.<br>`ability_ley_line` | Yourself · 14 mana · speed 5 | `holy` | 13 | 495g |
-| **Raise Totem**<br>Summons a totem whose 3x3 zone heals allies standing in it. Cut it down to lift it.<br>`ability_raise_totem` | Tile · reach 3 · 12 mana · speed 5 | `holy` `summon` `restorative` | 15 | 740g |
-| **Totem of Renewal**<br>Plants a totem granting Regeneration. Allies who touch its ground carry the healing away with them.<br>`ability_totem_of_renewal` | Tile · reach 3 · 12 mana · speed 5 | `holy` `summon` | 15 | 740g |
+| **Carved Stake**<br>Plants a warding totem whose 3x3 zone leaves Shared Bulwark. Needs an adjacent bow.<br>`ability_carved_stake` | Tile · reach 3 · 12 stamina · speed 5 | `summon` | 13 | 475g |
+| **Ley Line**<br>Joins two of your standing totems: the ground on the line between them is sanctified.<br>`ability_ley_line` | Yourself · 14 mana · speed 5 | `holy` | 13 | 300g |
+| **Raise Totem**<br>Summons a totem whose 3x3 zone heals allies standing in it. Cut it down to lift it.<br>`ability_raise_totem` | Tile · reach 3 · 12 mana · speed 5 | `holy` `summon` `restorative` | 13 | 610g |
+| **Totem of Renewal**<br>Plants a totem granting Regeneration. Allies who touch its ground carry the healing away with them.<br>`ability_totem_of_renewal` | Tile · reach 3 · 12 mana · speed 5 | `holy` `summon` | 14 | 695g |
 

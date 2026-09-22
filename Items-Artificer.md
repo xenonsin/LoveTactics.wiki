@@ -21,8 +21,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Use | Tags | Rank | Source |
 | --- | --- | --- | :--: | --- |
-| **Emplace Sentry**<br>Summons a crossbow sentry that cannot move and fires four tiles. Reserves a fifth of your max mana.<br>`ability_emplace_sentry` | Tile · reach 2 · speed 6 | `summon` | 15 | 740g |
-| **Field Assembly**<br>Consumes a draught from your grid to summon a sentry, scaled by what it cost.<br>`ability_field_assembly` | Tile · reach 2 · 10 mana · speed 5 | `summon` | 10 | 330g |
-| **Overcharge**<br>Grants Haste to a friendly construct or ally.<br>`ability_overcharge` | Ally · reach 2 · 5 stamina · speed 3 | `utility` | 11 | 575g |
-| **Recall Construct**<br>Dismisses one of your constructs, refunds half its mana, and lets you rebuild it in range.<br>`ability_recall_construct` | Tile · reach 3 · 4 mana · speed 3 | `utility` | 10 | 165g |
+| **Emplace Sentry**<br>Summons a crossbow sentry that cannot move and fires four tiles. Reserves a fifth of your max mana.<br>`ability_emplace_sentry` | Tile · reach 2 · speed 6 | `summon` | 12 | 610g |
+| **Field Assembly**<br>Consumes a draught from your grid to summon a sentry, scaled by what it cost.<br>`ability_field_assembly` | Tile · reach 2 · 10 mana · speed 5 | `summon` | 10 | 210g |
+| **Overcharge**<br>Grants Haste to a friendly construct or ally.<br>`ability_overcharge` | Ally · reach 2 · 5 stamina · speed 3 | `utility` | 10 | 475g |
+| **Recall Construct**<br>Dismisses one of your constructs, refunds half its mana, and lets you rebuild it in range.<br>`ability_recall_construct` | Tile · reach 3 · 4 mana · speed 3 | `utility` | 10 | 300g |
 

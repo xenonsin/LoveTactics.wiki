@@ -1,6 +1,7 @@
 ### Project Tactics
 
 - [Home](Home)
+- [The Rift](The-Rift)
 - [Items](Items)
   - [Alchemist](Items-Alchemist)
   - [Apothecary](Items-Apothecary)

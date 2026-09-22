@@ -30,8 +30,8 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 15 | 410g |
-| **Invocation**<br>Channeled: sears enemies in area.<br>`ability_invocation` | Damage 12 → 22 | Tile · reach 4 · diamond 1 · 14 mana · speed 5 · wind-up 4 | `holy` `magical` | 15 | 575g |
-| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 15 | 165g |
-| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 15 | 245g |
+| **Benediction**<br>Channeled: heals every ally. Increase healing for each tick held.<br>`ability_benediction` | Healing 10 → 23 | Yourself · 18 mana · speed 6 · wind-up 3 | `holy` | 15 | 610g |
+| **Invocation**<br>Channeled: sears enemies in area.<br>`ability_invocation` | Damage 15 → 25 | Tile · reach 4 · diamond 1 · 14 mana · speed 5 · wind-up 4 | `holy` `magical` | 15 | 695g |
+| **The Long Prayer**<br>Channeled: leaves Sacred Ground in area, wider for each tick held.<br>`ability_the_long_prayer` | — | Tile · reach 4 · 16 mana · speed 6 · wind-up 4 | `holy` | 15 | 300g |
+| **Vital Points**<br>Grants an ally two actions on their next turn, and brings it sooner.<br>`ability_vital_points` | — | Ally · reach 2 · 8 mana · speed 6 | `holy` | 15 | 475g |
 

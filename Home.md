@@ -10,7 +10,8 @@ The design documents — why the game is shaped this way — live in the reposit
 
 ## Pages
 
-- **[Items](Items)** — all 852 items, by class and type.
+- **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
+- **[Items](Items)** — all 857 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 7
   - [Artificer](Items-Artificer) — 6
@@ -21,7 +22,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Bombardier](Items-Bombardier) — 8
   - [Bulwark](Items-Bulwark) — 11
   - [Champion](Items-Champion) — 8
-  - [Creature](Items-Creature) — 140
+  - [Creature](Items-Creature) — 142
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 8
   - [Duelist](Items-Duelist) — 7
@@ -29,7 +30,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Exorcist](Items-Exorcist) — 9
   - [Fighter](Items-Fighter) — 55
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 51
+  - [Hunter](Items-Hunter) — 52
   - [Inquisitor](Items-Inquisitor) — 8
   - [Knight](Items-Knight) — 68
   - [Mage](Items-Mage) — 65
@@ -44,7 +45,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Priest](Items-Priest) — 45
   - [Rogue](Items-Rogue) — 40
   - [Saboteur](Items-Saboteur) — 7
-  - [Sentinel](Items-Sentinel) — 9
+  - [Sentinel](Items-Sentinel) — 10
   - [Shaman](Items-Shaman) — 19
   - [Skirmisher](Items-Skirmisher) — 9
   - [Spellbreaker](Items-Spellbreaker) — 13
@@ -53,7 +54,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Thief](Items-Thief) — 6
   - [Totemist](Items-Totemist) — 6
   - [Trapper](Items-Trapper) — 7
-  - [Vanguard](Items-Vanguard) — 7
+  - [Vanguard](Items-Vanguard) — 8
   - [Warbrewer](Items-Warbrewer) — 7
   - [Warden](Items-Warden) — 9
   - [Warlord](Items-Warlord) — 11

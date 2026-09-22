@@ -23,12 +23,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| **Transfusion**<br>Heals an ally, draining the same amount from your own health.<br>`ability_transfusion` | Healing 18 → 38 | Ally · reach 2 · speed 3 | `restorative` | 11 | 575g |
+| **Transfusion**<br>Heals an ally, draining the same amount from your own health.<br>`ability_transfusion` | Healing 18 → 38 | Ally · reach 2 · speed 3 | `restorative` | 14 | 695g |
 
 ## Consumables
 
 | Item | Use | Stack | Tags | Rank | Source |
 | --- | --- | :--: | --- | :--: | --- |
-| **Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 65g |
-| **The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 8 | 65g |
+| **Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g |
+| **The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g |
 
