@@ -43,7 +43,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 20 | 0 | 14 | — | 10 | 0 | 2 | 2 | 3 | 5 | 5 | 4 |
+| 20 | 0 | 14 | — | 10 | 0 | 2 | 2 | 3 | 4 | 5 | 4 |
 
 | | |
 |---|---|

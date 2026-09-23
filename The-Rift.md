@@ -39,8 +39,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
+| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
+| Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
+| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
 
 **Elite**
 
@@ -60,12 +62,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| Bear | [Bear](Bestiary-Beast#bear) ×3 | 3 |
-| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
+| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |
+| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 0.9 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 0.75 |
-| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 0.6 |
+| Bear | [Bear](Bestiary-Beast#bear) ×3 | 0.45 |
+| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 0.45 |
 
 **Elite**
 
@@ -139,7 +141,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×3 | 3 |
+| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
 
 **Elite**
 
@@ -157,7 +159,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×3 | 3 |
+| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
 
 **Elite**
 
