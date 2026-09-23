@@ -6,9 +6,9 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**12 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 4
+**13 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 5
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -30,10 +30,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | `slash` `physical` | 9 | 475g |
-| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | `physical` | 14 | 695g |
-| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | `impact` | 5 | 300g |
-| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | `slash` `physical` | 12 | 610g |
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | `slash` `physical` | 9 | 475g | — |
+| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | `physical` | 14 | 695g | — |
+| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | `impact` | 5 | 300g | — |
+| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | `slash` `physical` | 12 | 610g | — |
+| <a name="ability_whirlwind" id="ability_whirlwind"></a>**Whirlwind**<br>Rushes to a random tile up to four away, cutting all it passes; a body on that tile is thrown one tile.<br>`ability_whirlwind` | Damage 9 → 19 | Centred on you · area · 10 stamina · speed 5 | `wind` `slash` `physical` | 5 | Rift only | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
 

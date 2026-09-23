@@ -175,8 +175,8 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire +4 · ice −8 · impact −4 · slash +4 · water −8 |
-| **Carries** | [Chimney-Draw](Items-Creature#weapon_chimney_draw) · [Flashover](Items-Creature#weapon_flashover) *(opens with)* · [Flue Throat](Items-Creature#utility_flue_throat) |
-| **Drops** | [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) · [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
+| **Carries** | [Chimney-Draw](Items-Creature#weapon_chimney_draw) · [Flashover](Items-Creature#weapon_flashover) *(opens with)* · [Gyre](Items-Creature#weapon_gyre) · [Flue Throat](Items-Creature#utility_flue_throat) |
+| **Drops** | [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) · [Whirlwind](Items-Barbarian#ability_whirlwind) · [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Flue |
 

@@ -19,18 +19,18 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Humanoid](Bestiary-Humanoid) — 79
   - [Object](Bestiary-Object) — 8
   - [Undead](Bestiary-Undead) — 8
-- **[Items](Items)** — all 913 items, by class and type.
+- **[Items](Items)** — all 915 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 8
   - [Artificer](Items-Artificer) — 6
   - [Assassin](Items-Assassin) — 9
-  - [Barbarian](Items-Barbarian) — 12
+  - [Barbarian](Items-Barbarian) — 13
   - [Battlemage](Items-Battlemage) — 7
   - [Beastmaster](Items-Beastmaster) — 7
   - [Bombardier](Items-Bombardier) — 10
   - [Bulwark](Items-Bulwark) — 12
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 172
+  - [Creature](Items-Creature) — 173
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 19
   - [Duelist](Items-Duelist) — 7

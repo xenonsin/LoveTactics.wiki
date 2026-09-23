@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **913 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **915 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -27,7 +27,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 4 | 4 | — | **9** |
-| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 4 | — | **12** |
+| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 5 | — | **13** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 6 | 1 | — | **7** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 4 | **10** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 4 | 5 | — | **12** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 78 | 2 | 71 | 21 | — | **172** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 79 | 2 | 71 | 21 | — | **173** |
 
