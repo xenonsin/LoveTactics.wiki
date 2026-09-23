@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**11 bodies**, 7 of them fielded by the rift. Shallowest tier first.
+**15 bodies**, 10 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Demon Champion](#demon-champion) · [Ira, Unbound](#ira-unbound) · [The Anvil](#the-anvil) · [The Hollow Crown](#the-hollow-crown) · [The Suppliant](#the-suppliant) · [The Tally](#the-tally)
+[Bomblet](#bomblet) · [Imp](#imp) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Harpy Matriarch](#harpy-matriarch) · [Ira, Unbound](#ira-unbound) · [The Anvil](#the-anvil) · [The Hollow Crown](#the-hollow-crown) · [The Suppliant](#the-suppliant) · [The Tally](#the-tally)
 
 ## Bomblet
 
@@ -39,7 +39,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire +2 · holy −4 · pierce −2 · slash +2 |
 | **Carries** | [Cinder Spit](Items-Creature#weapon_cinder_spit) *(opens with)* |
-| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--lust) · **warding the stair** at [floor 2](The-Rift#floor-2--lust) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | no downed window — it does not come back |
 
 ## Cinder-Kin
@@ -87,6 +87,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Forge Pit |
 
+## Harpy
+
+`character_harpy` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 48 | 0 | 20 | 3 | 12 | 0 | 4 | 6 | 6 | 5 | 7 | 7 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · holy −6 · pierce −3 · slash +3 |
+| **Carries** | [Harpy Talons](Items-Creature#weapon_harpy_talons) *(opens with)* · [Stooping Gust](Items-Creature#weapon_stooping_gust) |
+| **Drops** | [The Updraught](Items-Skirmisher#utility_the_updraught) |
+| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Eyrie · The Open Roof |
+
+## Lamia
+
+`character_lamia` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 62 | 0 | 22 | 2 | 13 | 0 | 7 | 5 | 4 | 4 | 7 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · holy −6 · impact −3 · slash +3 |
+| **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) |
+| **Drops** | [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Cistern · The Drowned Stair |
+
 ## Demon Champion
 
 `character_demon_champion` · tier 3 · aggressive posture
@@ -101,6 +133,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Heave](Items-Fighter#ability_heave) · [Demon's Roar](Items-Creature#ability_demon_roar) · [Demon's Cleave](Items-Creature#ability_demon_cleave) · [Infernal Claws](Items-Creature#weapon_demon_claws) *(opens with)* · [Ascendant Sigil](Items-Creature#utility_demon_sigil) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
+
+## Elder Lamia
+
+`character_elder_lamia` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 104 | 0 | 28 | 3 | 17 | 0 | 11 | 7 | 4 | 4 | 9 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · holy −8 · impact −4 · slash +4 |
+| **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) · [Serpent's Length](Items-Creature#utility_serpents_length) |
+| **Drops** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Drowned Stair |
+
+## Harpy Matriarch
+
+`character_harpy_matriarch` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 112 | 44 | 26 | 3 | 15 | 14 | 8 | 12 | 6 | 5 | 9 | 7 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · holy −8 · pierce −4 · slash +4 |
+| **Carries** | [Harpy Talons](Items-Creature#weapon_harpy_talons) *(opens with)* · [Stooping Gust](Items-Creature#weapon_stooping_gust) · [The Wanting](Items-Creature#weapon_the_wanting) · [Flight Feathers](Items-Creature#utility_flight_feathers) |
+| **Drops** | [Coalsong](Items-Champion#utility_coalsong) · [The Updraught](Items-Skirmisher#utility_the_updraught) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Eyrie |
 
 ## Ira, Unbound
 
@@ -161,7 +225,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | dark +5 · holy −10 · impact −5 · slash +5 |
 | **Carries** | [Petal Touch](Items-Creature#weapon_petal_touch) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) · [Beckoning Bough](Items-Creature#weapon_beckoning_bough) · [Offered Nothing](Items-Creature#utility_offered_nothing) |
 | **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Creature#utility_beggars_bowl) |
-| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--lust) · **warding the stair** at [floor 2](The-Rift#floor-2--lust) |
+| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Tally

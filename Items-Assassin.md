@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
-| <a name="weapon_quietus" id="weapon_quietus"></a>**Quietus**<br>Inflicts Bleed. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`weapon_quietus` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 12 | Found |
+| <a name="weapon_quietus" id="weapon_quietus"></a>**Quietus**<br>Inflicts Bleed. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`weapon_quietus` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 13 | Found |
 
 ## Utility
 

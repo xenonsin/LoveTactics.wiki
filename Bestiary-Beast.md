@@ -50,7 +50,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Talons](Items-Creature#weapon_talons) |
-| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) · **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Sated |
 
 ## Raven
@@ -80,7 +80,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −2 · slash +2 |
 | **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Endurance](Items-Hunter#utility_endurance) · [Runner's Hide](Items-Hunter#armor_runners_hide) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Dire Wolf · The Meandering Stag · The White Wolf · Wolf Pack |
 
 ## Alpha Wolf
@@ -96,7 +96,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [Pack Presence](Items-Creature#utility_pack_presence) · [Howl](Items-Creature#ability_howl_lesser) |
 | **Drops** | [Ravener's Hide](Items-Hunter#armor_raveners_hide) · [In and Out](Items-Skirmisher#utility_in_and_out) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Wolf Pack |
 
 ## Ancient Stag
@@ -112,7 +112,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact +3 · pierce −3 |
 | **Carries** | [Antlers](Items-Creature#weapon_stag_antlers) *(opens with)* · [Herd Warmth](Items-Creature#utility_herd_warmth) |
 | **Drops** | [Bellowhide](Items-Hunter#armor_bellowhide) · [The Close Herd](Items-Sentinel#utility_the_close_herd) · [The Lowered Crown](Items-Vanguard#utility_lowered_crown) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Herd |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
@@ -128,7 +128,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce +3 · slash −3 |
 | **Carries** | [Great Claws](Items-Creature#weapon_great_claws) *(opens with)* · [The Same Wound](Items-Creature#utility_the_same_wound) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Bear · The Sow |
 
 ## Slime
@@ -160,7 +160,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Tusks](Items-Creature#weapon_tusks) *(opens with)* · [Gore](Items-Creature#ability_gore) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Bristlehide](Items-Hunter#armor_bristlehide) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Meandering Stag · The Unseeing · Wild Boar |
 
 ## Meandering Stag
@@ -176,7 +176,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire −4 · ice +4 · impact −4 · pierce +3 · slash +1 |
 | **Carries** | [What the Wood Owes It](Items-Creature#utility_what_the_wood_owes_it) |
 | **Drops** | [Wellspring Sandals](Items-Alchemist#utility_wellspring_sandals) · [The Second Hound](Items-Skirmisher#utility_the_second_hound) · [Swailing Brand](Items-Druid#utility_swailing_brand) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Meandering Stag |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles · no natural weapon at all: it cannot strike |
 
@@ -207,7 +207,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | impact +4 · slash −4 |
 | **Carries** | [Glutted Bulk](Items-Creature#weapon_glutted_bulk) *(opens with)* · [Distended Hide](Items-Creature#utility_distended_hide) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Sated |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -224,7 +224,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | pierce +4 · slash −4 |
 | **Carries** | [Great Claws](Items-Creature#weapon_great_claws) *(opens with)* · [Overpower](Items-Creature#ability_overpower) · [The Same Wound](Items-Creature#utility_the_same_wound) · [The Year Behind Her](Items-Creature#utility_the_year_behind_her) |
 | **Drops** | [Winterhide](Items-Hunter#armor_winterhide) · [Knapped Claw](Items-Poacher#utility_knapped_claw) · [The Yearling Pelt](Items-Warlord#utility_the_yearling_pelt) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Sow |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -272,7 +272,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −4 · slash +4 |
 | **Carries** | [The Call](Items-Creature#ability_the_call) *(opens with)* · [The Iron in Him](Items-Creature#utility_the_iron_in_him) |
 | **Drops** | [The Wake](Items-Plague-Knight#utility_the_wake) · [Treeline Horn](Items-Beastmaster#utility_treeline_horn) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Unseeing |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -289,7 +289,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −4 · slash +4 |
 | **Carries** | [The White Wolf's Teeth](Items-Creature#weapon_white_wolf_fangs) *(opens with)* · [The White Wolf's Howl](Items-Creature#ability_howl) · [The Wood Behind Her](Items-Creature#utility_the_wood_behind_her) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Mother's Howl](Items-Hunter#ability_mothers_howl) · [The Wood Remembers](Items-Hunter#utility_the_wood_remembers) · [The Second Bite](Items-Rogue#weapon_the_second_bite) |
-| **Where** | **Gluttony** ([floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony)) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The White Wolf |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -352,6 +352,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact +5 · slash −5 |
 | **Carries** | [Tallow Maw](Items-Creature#weapon_tallow_maw) *(opens with)* · [Gralloch Hook](Items-Creature#utility_gralloch_hook) |
 | **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
-| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--gluttony), [floor 4](The-Rift#floor-4--gluttony) |
+| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

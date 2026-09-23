@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**9 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 3
+**10 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -30,6 +30,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_in_and_out" id="utility_in_and_out"></a>**In and Out**<br>After a melee blow lands, step back one tile. Answers a blow the same way.<br>`utility_in_and_out` | — | — | **In and Out** — After a melee blow, step back one tile. | `beast` | 11 | Rift only | [Alpha Wolf](Bestiary-Beast#alpha-wolf) |
 | <a name="utility_skirmishers_momentum" id="utility_skirmishers_momentum"></a>**Skirmisher's Momentum**<br>Increase damage by 5 on your first strike after moving.<br>`utility_skirmishers_momentum` | Damage 1<br>Movement 1 | — | **Skirmisher's Momentum** — Your first strike after moving deals extra damage. | `charm` | 11 | Found | — |
 | <a name="utility_the_second_hound" id="utility_the_second_hound"></a>**The Second Hound**<br>Struck while two or more foes are on you, you give a step of ground.<br>`utility_the_second_hound` | — | — | **The Second Hound** — Struck while two or more foes are on you, you give a step of ground. | `charm` `nature` | 11 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) |
+| <a name="utility_the_updraught" id="utility_the_updraught"></a>**The Updraught**<br>Your melee blows drive what they hit back a tile.<br>`utility_the_updraught` | — | — | **Stooping Blow** — Your melee blows drive what they hit back a tile. | `charm` `wind` | 11 | Found | • [Harpy](Bestiary-Demon#harpy)<br>• [Harpy Matriarch](Bestiary-Demon#harpy-matriarch) |
 
 ## Abilities
 

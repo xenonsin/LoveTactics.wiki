@@ -1084,7 +1084,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Gralloch Knife](Items-Creature#weapon_gralloch_knife) *(opens with)* · [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) |
 | **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 3. [The Held Breath](Items-Hunter#weapon_held_breath) · 4. [The Last Word](Items-Hunter#weapon_last_word) |
-| **Where** | **on the stair** at [floor 4](The-Rift#floor-4--gluttony) |
+| **Where** | **on the stair** at [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Ira, the Unappeased
@@ -1129,7 +1129,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · [Censer of Ashes](Items-Priest#weapon_censer_of_ashes) |
 | **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · 2. [Censer of the Grasping Hollow](Items-Priest#weapon_censer_of_the_grasping_hollow) · 3. [Censer of the Hollow Dark](Items-Priest#weapon_censer_of_the_hollow_dark) · 4. [Censer of the Unravelling](Items-Priest#weapon_censer_of_the_unravelling) · 5. [The Renewal Staff](Items-Priest#weapon_renewal_staff) |
-| **Where** | **on the stair** at [floor 2](The-Rift#floor-2--lust) |
+| **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Marginalia

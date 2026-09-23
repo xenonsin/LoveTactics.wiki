@@ -12,10 +12,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Floor | Circle | Ground | Company | On the stair | The gate |
 | :--: | --- | --- | :--: | --- | --- |
-| **1** | Lust | Thinwall Keep | 2–5 | The Suppliant | The ward holds |
-| **2** | Lust — her floor | Thinwall Keep | 5–9 | Luxuria, the Unbidden | The ward holds |
-| **3** | Gluttony | Thornveil Wood | 9–12 | The Gralloch | Nothing may be left alive on this floor |
-| **4** | Gluttony — her floor | Thornveil Wood | 12–15 | Gula, the Unsated | Nothing may be left alive on this floor |
+| **1** | Gluttony | Thornveil Wood | 2–5 | The Gralloch | Nothing may be left alive on this floor |
+| **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
+| **3** | Lust | Thinwall Keep | 9–12 | The Suppliant | The ward holds |
+| **4** | Lust — her floor | Thinwall Keep | 12–15 | Luxuria, the Unbidden | The ward holds |
 | **5** | Greed | Drowned Fen | 15–19 | The Tally | The stair takes its share |
 | **6** | Greed — her floor | Drowned Fen | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
 | **7** | Wrath | Cinderfall Flows | 22–25 | The Anvil | Unappeased |
@@ -28,41 +28,37 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **14** | Pride — her floor | Gallowglass Spire | 44–48 | Sublimitas, the Unequalled | She will not fight beneath herself |
 | **15** | The Hollow Crown | The Underworld | 48–50 | The Hollow Crown | — |
 
-## Floor 1 — Lust
+## Floor 1 — Gluttony
 
-> **Thinwall Keep** (`castle`) · company level **2–5** · gate: The ward holds
+> **Thornveil Wood** (`forest`) · company level **2–5** · gate: Nothing may be left alive on this floor
 
-**Boss** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×8
-
-**Ordinary**
-
-_Nothing is eligible here._
-
-**Elite**
-
-_Nothing is eligible here._
-
-## Floor 2 — Lust
-
-> **Thinwall Keep** (`castle`) · company level **5–9** · gate: The ward holds
-
-**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×3
-
-**Ward** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Imp](Bestiary-Demon#imp) ×4. The stair holds until it falls.
+**Boss** — The Gralloch: [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×7
 
 **Ordinary**
 
-_Nothing is eligible here._
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
+| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
+| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
+| Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
+| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
 
 **Elite**
 
-_Nothing is eligible here._
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
+| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 1.5 |
+| The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
+| The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
+| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
 
-## Floor 3 — Gluttony
+## Floor 2 — Gluttony
 
-> **Thornveil Wood** (`forest`) · company level **9–12** · gate: Nothing may be left alive on this floor
+> **Thornveil Wood** (`forest`) · company level **5–9** · gate: Nothing may be left alive on this floor
 
-**Boss** — The Gralloch: [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×5
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×3
 
 **Ordinary**
 
@@ -78,37 +74,53 @@ _Nothing is eligible here._
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
+| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 10 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
 | The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
 
-## Floor 4 — Gluttony
+## Floor 3 — Lust
 
-> **Thornveil Wood** (`forest`) · company level **12–15** · gate: Nothing may be left alive on this floor
+> **Thinwall Keep** (`castle`) · company level **9–12** · gate: The ward holds
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×2
+**Boss** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×4
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
-| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| Bear | [Bear](Bestiary-Beast#bear) ×4 | 3 |
-| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
+| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
+| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×3 | 10 |
-| The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
-| The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
-| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
+| The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
+| The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 1.5 |
+
+## Floor 4 — Lust
+
+> **Thinwall Keep** (`castle`) · company level **12–15** · gate: The ward holds
+
+**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×2
+
+**Ward** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×3. The stair holds until it falls.
+
+**Ordinary**
+
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
+| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
+
+**Elite**
+
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
+| The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 1.5 |
 
 ## Floor 5 — Greed
 
