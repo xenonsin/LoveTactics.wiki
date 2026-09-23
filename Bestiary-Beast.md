@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**21 bodies**, 14 of them fielded by the rift. Shallowest tier first.
+**24 bodies**, 16 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Giant Spider](#giant-spider) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -65,6 +65,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Flung Quills](Items-Creature#weapon_flung_quills) · [Fan of Feathers](Items-Creature#ability_fan_of_feathers) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Spiderling
+
+`character_spiderling` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 10 | 0 | 12 | — | 5 | 0 | 1 | 2 | 5 | 5 | 2 | 5 |
+
+| | |
+|---|---|
+| **Hide** | fire −2 · impact −2 · pierce +2 |
+| **Carries** | [Spider Fangs](Items-Creature#weapon_spider_fangs) *(opens with)* · [Brood Hunger](Items-Creature#utility_brood_hunger) · [Silkfoot](Items-Creature#utility_silkfoot) |
+| **Drops** | [Spider's Supper](Items-Poisoner#consumable_spiders_supper) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Wolf
@@ -132,6 +147,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Bear · The Sow |
 
+## Giant Spider
+
+`character_giant_spider` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 42 | 0 | 22 | 3 | 13 | 0 | 5 | 6 | 4 | 4 | 4 | 5 |
+
+| | |
+|---|---|
+| **Hide** | fire −3 · impact −3 · pierce +3 |
+| **Carries** | [Spider Fangs](Items-Creature#weapon_spider_fangs) *(opens with)* · [Silk Shot](Items-Creature#ability_silk_shot) · [Spin](Items-Creature#ability_spin) · [Silkfoot](Items-Creature#utility_silkfoot) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Gossamer Mantle](Items-Poacher#armor_gossamer_mantle) · [Dragline](Items-Skirmisher#ability_dragline) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Larder · The Tangle |
+
 ## Slime
 
 `character_slime` · tier 2 · aggressive posture
@@ -195,6 +226,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | stands on 2×2 tiles |
+
+## The Larder Mother
+
+`character_the_larder_mother` · tier 3 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 134 | 0 | 26 | 3 | 14 | 0 | 9 | 8 | 3 | 5 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | fire −4 · impact −4 · pierce +4 |
+| **Carries** | [Larder Fangs](Items-Creature#weapon_larder_fangs) *(opens with)* · [Silk Shot](Items-Creature#ability_silk_shot) · [Cast the Net](Items-Creature#ability_cast_the_net) · [Strand-walk](Items-Creature#ability_strand_walk) · [Egg Sac](Items-Creature#ability_egg_sac) · [Silkfoot](Items-Creature#utility_silkfoot) · [Waits at the Hub](Items-Creature#utility_the_still_hunt_beast) · [Feels the Web](Items-Creature#utility_feels_the_web) · [Moult](Items-Creature#utility_moult) |
+| **Drops** | [The Still Hunt](Items-Hunter#utility_the_still_hunt) · [Brood Sac](Items-Beastmaster#ability_brood_sac) · [Tremor Cord](Items-Trapper#utility_tremor_cord) · [Castoff Coat](Items-Poacher#armor_castoff_coat) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Larder |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## The Sated
 

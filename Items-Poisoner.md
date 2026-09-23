@@ -6,7 +6,7 @@ An **earned subclass**, opened by Alchemist 5.
 
 > Coats the blade before the swing. A weapon infusion adds its own damage and status to every hit, and is used up as it goes.
 
-**7 items** — [Utility](#utility) 4 · [Consumables](#consumables) 3
+**8 items** — [Utility](#utility) 4 · [Consumables](#consumables) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -25,5 +25,6 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | :--: | --- | :--: | --- |
 | <a name="consumable_crawler_mucus" id="consumable_crawler_mucus"></a>**Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | 9 | `poison` `coating` | 6 | 140g |
 | <a name="consumable_envenom" id="consumable_envenom"></a>**Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | 9 | `poison` `coating` | 11 | 225g |
+| <a name="consumable_spiders_supper" id="consumable_spiders_supper"></a>**Spider's Supper**<br>Adjacent weapons inflict Digesting on a hit, healing you as it works. Spent as they are used.<br>`consumable_spiders_supper` | Aura Effect 2 → 12 | 4 | `poison` `coating` | 5 | 180g |
 | <a name="consumable_thinblood_rime" id="consumable_thinblood_rime"></a>**Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | 4 | `coating` `ice` | 14 | 280g |
 

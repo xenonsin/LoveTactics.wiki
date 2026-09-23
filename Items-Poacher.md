@@ -6,7 +6,7 @@ An **earned crossing**, opened by Hunter 8 and Rogue 8.
 
 > Traps first, kills second. A snare leaves the quarry Rooted, and your strikes hit a Rooted foe far harder.
 
-**9 items** — [Weapons](#weapons) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 3
+**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -15,6 +15,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Tags | Rank | Source |
 | --- | --- | --- | --- | :--: | --- |
 | <a name="weapon_poachers_kris" id="weapon_poachers_kris"></a>**Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 13 | Found |
+
+## Armor
+
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_castoff_coat" id="armor_castoff_coat"></a>**Castoff Coat**<br>Once, at half health: shed every harmful status and go Invisible until your next turn.<br>`armor_castoff_coat` | Defense 2 → 12<br>Movement -1 | **Castoff** — Once, at half health: sheds every harmful status and goes Invisible until your next turn. | `hide` | 8 | Rift only | [The Larder Mother](Bestiary-Beast#the-larder-mother) |
+| <a name="armor_gossamer_mantle" id="armor_gossamer_mantle"></a>**Gossamer Mantle**<br>Walk Web freely, and move farther and act quicker while standing on it.<br>`armor_gossamer_mantle` | Defense 1 → 11<br>Resist pierce 1 → 11<br>Movement -1<br>Resist fire -4 | **Silkfoot** — Walks web freely instead of being caught, and moves farther and acts quicker while standing on it. | `silk` | 8 | Rift only | [Giant Spider](Bestiary-Beast#giant-spider) |
 
 ## Utility
 

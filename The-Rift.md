@@ -39,16 +39,15 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
-| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
-| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
+| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 10 |
+| The Larder | [The Larder Mother](Bestiary-Beast#the-larder-mother), [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 1.5 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
 
 ## Floor 2 — Gluttony
@@ -61,11 +60,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
 | Bear | [Bear](Bestiary-Beast#bear) ×3 | 3 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
+| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |
+| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 0.75 |
+| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 0.6 |
 
 **Elite**
 
@@ -87,13 +87,9 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 5 |
 | The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
-| The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
-| The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
-| The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
 | The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
-| The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
 
 **Elite**
 
@@ -115,15 +111,15 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 5 |
-| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
 | The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
-| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
-| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 | The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
 | The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
-| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
 | The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
+| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 0.75 |
+| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 0.75 |
+| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 0.75 |
+| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 0.75 |
+| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.6 |
 
 **Elite**
 
@@ -181,7 +177,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
-| The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
 
 **Elite**
 
@@ -199,8 +194,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
 | The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
+| The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 0.75 |
 
 **Elite**
 
@@ -285,7 +280,6 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Rank | [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×5 | 5 |
-| The Colours | [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×3 | 4 |
 
 **Elite**
 
@@ -303,8 +297,8 @@ _Nothing is eligible here._
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Rank | [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×5 | 5 |
 | The Colours | [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×3 | 4 |
+| The Rank | [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×5 | 0.75 |
 
 **Elite**
 

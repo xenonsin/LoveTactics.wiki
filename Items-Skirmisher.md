@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**10 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 3
+**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -34,9 +34,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_break_off" id="ability_break_off"></a>**Break Off**<br>Deals damage, then steps you one tile back from the target. Requires an adjacent bow.<br>`ability_break_off` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 4 | `pierce` `physical` | 14 | 695g |
-| <a name="ability_harrying_strike" id="ability_harrying_strike"></a>**Harrying Strike**<br>Strikes a foe, then slips back a tile out of reach.<br>`ability_harrying_strike` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `slash` `physical` | 11 | 345g |
-| <a name="ability_running_shot" id="ability_running_shot"></a>**Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 13 → 23 | Enemy · reach 4 · 7 stamina · speed 4 | `ranged` `physical` `pierce` | 11 | 565g |
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_break_off" id="ability_break_off"></a>**Break Off**<br>Deals damage, then steps you one tile back from the target. Requires an adjacent bow.<br>`ability_break_off` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 4 | `pierce` `physical` | 14 | 695g | — |
+| <a name="ability_dragline" id="ability_dragline"></a>**Dragline**<br>Leap to open ground beside a Rooted or Marked foe.<br>`ability_dragline` | — | Enemy · reach 6 · 6 stamina · speed 3 | `silk` `movement` | 11 | Rift only | [Giant Spider](Bestiary-Beast#giant-spider) |
+| <a name="ability_harrying_strike" id="ability_harrying_strike"></a>**Harrying Strike**<br>Strikes a foe, then slips back a tile out of reach.<br>`ability_harrying_strike` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `slash` `physical` | 11 | 345g | — |
+| <a name="ability_running_shot" id="ability_running_shot"></a>**Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 13 → 23 | Enemy · reach 4 · 7 stamina · speed 4 | `ranged` `physical` `pierce` | 11 | 565g | — |
 
