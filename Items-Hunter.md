@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**54 items** — [Weapons](#weapons) 21 · [Armor](#armor) 9 · [Utility](#utility) 9 · [Abilities](#abilities) 13 · [Consumables](#consumables) 2
+**56 items** — [Weapons](#weapons) 21 · [Armor](#armor) 10 · [Utility](#utility) 10 · [Abilities](#abilities) 13 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -46,6 +46,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="armor_bristlehide" id="armor_bristlehide"></a>**Bristlehide**<br>Turns a blade. It was never going to help with a mace.<br>`armor_bristlehide` | Defense 2 → 12<br>Movement -1<br>Resist slash 3 | — | `hide` | 2 | Rift only | [Wild Boar](Bestiary-Beast#wild-boar) |
 | <a name="armor_kennelbound_jerkin" id="armor_kennelbound_jerkin"></a>**Kennelbound Jerkin**<br>Start each battle with a wolf at your side, free of any reservation.<br>`armor_kennelbound_jerkin` | Defense 2 → 12<br>Movement -1 | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `hide` | 9 | Found | — |
 | <a name="armor_quarryhide" id="armor_quarryhide"></a>**Quarryhide**<br>On inflicting Stun or Freeze: inflict Mark, then go on cooldown.<br>`armor_quarryhide` | Defense 3 → 13<br>Movement -1<br>Resist physical 1 | **Executioner's Eye** — When you stun or freeze a foe, mark it for the kill. Then it goes on cooldown. | `hide` | 5 | Found | — |
+| <a name="armor_quillhide" id="armor_quillhide"></a>**Quillhide**<br>A foe that strikes you in melee is inflicted with Quilled.<br>`armor_quillhide` | Defense 1 → 11<br>Resist slash 1 → 11<br>Movement -1 | **Quillhide** — A foe that strikes you in melee is inflicted with Quilled. | `hide` | 2 | Rift only | [Manticore](Bestiary-Beast#manticore) |
 | <a name="armor_raveners_hide" id="armor_raveners_hide"></a>**Ravener's Hide**<br>On damage dealt: heal, growing the longer the fight lasts.<br>`armor_raveners_hide` | Defense 2 → 12<br>Movement -1 | **Ravenous** — Every blow she lands feeds her: she heals on the hit, and a long trade only fattens her. | `hide` | 5 | Rift only | [Alpha Wolf](Bestiary-Beast#alpha-wolf) |
 | <a name="armor_runners_hide" id="armor_runners_hide"></a>**Runner's Hide**<br>Increase Speed by 1. Turns blades. Costs a square of movement, like every coat.<br>`armor_runners_hide` | Defense 1 → 11<br>Movement -1<br>Speed 1<br>Resist slash 2 | — | `hide` | 2 | Rift only | [Wolf](Bestiary-Beast#wolf) |
 | <a name="armor_winterhide" id="armor_winterhide"></a>**Winterhide**<br>Turns a point. There was never a great deal it could do about an edge.<br>`armor_winterhide` | Defense 3 → 14<br>Movement -1<br>Resist pierce 4 | — | `hide` | 3 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
@@ -54,6 +55,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_barbed_fletching" id="utility_barbed_fletching"></a>**Barbed Fletching**<br>Your weapon blows inflict Quilled on the foe they strike.<br>`utility_barbed_fletching` | — | — | **Barbed Fletching** — Your weapon blows inflict Quilled on the foe they strike. | `pierce` | 3 | Rift only | [Manticore](Bestiary-Beast#manticore) | — |
 | <a name="utility_endurance" id="utility_endurance"></a>**Endurance**<br>Raises your maximum stamina.<br>`utility_endurance` | Max Stamina 15 → 30<br>Defense 1 | — | — | `charm` | 0 | Found | [Wolf](Bestiary-Beast#wolf) | — |
 | <a name="utility_executioners_eye" id="utility_executioners_eye"></a>**Executioner's Eye**<br>When you Stun or Freeze a foe, it is also Marked. Then it goes on cooldown.<br>`utility_executioners_eye` | Skill 2 | — | **Executioner's Eye** — When you stun or freeze a foe, mark it for the kill. Then it goes on cooldown. | `charm` | 0 | Found | — | — |
 | <a name="utility_marksmans_lens" id="utility_marksmans_lens"></a>**Marksman's Lens**<br>Ranged attacks deal extra damage against a Marked foe.<br>`utility_marksmans_lens` | Skill 3 | — | **Marksman's Lens** — Your ranged attacks deal extra damage against a Marked foe. | `charm` | 8 | Found | — | — |

@@ -62,6 +62,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
+| The Manticores | [Manticore](Bestiary-Beast#manticore) ×2 | 4 |
 | The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 0.9 |

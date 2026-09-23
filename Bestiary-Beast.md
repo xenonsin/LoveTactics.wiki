@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**24 bodies**, 16 of them fielded by the rift. Shallowest tier first.
+**25 bodies**, 17 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Giant Spider](#giant-spider) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -162,6 +162,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Gossamer Mantle](Items-Poacher#armor_gossamer_mantle) · [Dragline](Items-Skirmisher#ability_dragline) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Larder · The Tangle |
+
+## Manticore
+
+`character_manticore` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 52 | 0 | 20 | 3 | 15 | 0 | 6 | 4 | 5 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | pierce −3 · slash +3 |
+| **Carries** | [Three Rows](Items-Creature#weapon_three_rows) *(opens with)* · [Tail Volley](Items-Creature#ability_tail_volley) · [Bristle](Items-Creature#utility_bristle) · [Wings](Items-Creature#utility_manticore_wings) · [Man-eater](Items-Creature#utility_man_eater) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Quillhide](Items-Hunter#armor_quillhide) · [Barbed Fletching](Items-Hunter#utility_barbed_fletching) · [The Bristling](Items-Trapper#utility_the_bristling) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Manticores |
 
 ## Slime
 

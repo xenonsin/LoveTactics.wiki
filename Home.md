@@ -11,15 +11,15 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 169 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 24
+- **[Bestiary](Bestiary)** — all 170 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 25
   - [Construct](Bestiary-Construct) — 14
   - [Demon](Bestiary-Demon) — 24
   - [Elemental](Bestiary-Elemental) — 11
   - [Humanoid](Bestiary-Humanoid) — 79
   - [Object](Bestiary-Object) — 9
   - [Undead](Bestiary-Undead) — 8
-- **[Items](Items)** — all 934 items, by class and type.
+- **[Items](Items)** — all 942 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 8
   - [Artificer](Items-Artificer) — 6
@@ -30,7 +30,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Bombardier](Items-Bombardier) — 10
   - [Bulwark](Items-Bulwark) — 12
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 185
+  - [Creature](Items-Creature) — 190
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 19
   - [Duelist](Items-Duelist) — 7
@@ -38,7 +38,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Exorcist](Items-Exorcist) — 9
   - [Fighter](Items-Fighter) — 55
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 54
+  - [Hunter](Items-Hunter) — 56
   - [Inquisitor](Items-Inquisitor) — 8
   - [Knight](Items-Knight) — 69
   - [Mage](Items-Mage) — 65
@@ -61,7 +61,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Theurge](Items-Theurge) — 11
   - [Thief](Items-Thief) — 7
   - [Totemist](Items-Totemist) — 6
-  - [Trapper](Items-Trapper) — 8
+  - [Trapper](Items-Trapper) — 9
   - [Vanguard](Items-Vanguard) — 8
   - [Warbrewer](Items-Warbrewer) — 7
   - [Warden](Items-Warden) — 10
