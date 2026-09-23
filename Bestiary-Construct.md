@@ -4,13 +4,13 @@
 
 > **Construct** — Built to fight, and built by somebody. None of it chose to be here.
 
-**15 bodies**, 9 of them fielded by the rift. Shallowest tier first.
+**14 bodies**, 8 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Second Water](#second-water)
+[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted)
 
 ## Reagent
 
@@ -36,7 +36,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
-| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Gallery · The Rank |
 
 ## Homunculus
@@ -93,6 +93,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −3 · slash +3 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
+| **As Pride's lieutenant, in queue order** | 1. [Marginal Gloss](Items-Creature#utility_marginal_gloss) |
 | **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Rank |
 
@@ -108,7 +109,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* |
-| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Creature#utility_second_vessel) |
+| **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) · **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Glass Field · The Unwanted |
 
 ## Mimic-of-Ash
@@ -217,20 +219,4 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Unwanted |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
-
-## Second Water
-
-`character_second_water` · tier 4 · defensive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 182 | 24 | 24 | 3 | 14 | 12 | 9 | 12 | 4 | 4 | 7 | 1 |
-
-| | |
-|---|---|
-| **Hide** | impact −5 · lightning −5 · slash +5 |
-| **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* · [Second Wash](Items-Creature#utility_second_wash) |
-| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Creature#utility_second_vessel) |
-| **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

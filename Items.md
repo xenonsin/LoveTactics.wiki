@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **853 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **870 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -26,11 +26,11 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 3 | 4 | — | **8** |
+| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 4 | 4 | — | **9** |
 | **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 4 | — | **12** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 6 | 1 | — | **7** |
-| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 2 | 3 | 3 | **8** |
-| **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 3 | 5 | — | **11** |
+| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 3 | **9** |
+| **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 4 | 5 | — | **12** |
 | **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 3 | 4 | — | **8** |
 | **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 8 | 5 | — | **13** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | — | — | 3 | 6 | — | **9** |
@@ -38,9 +38,9 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 7 | 4 | — | **11** |
 | **[Necromancer](Items-Necromancer)** | Raises the dead. | 1 | — | 5 | 6 | — | **12** |
 | **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | — | 4 | — | 3 | **7** |
-| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | — | 2 | 5 | 4 | — | **11** |
+| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | — | 2 | 6 | 4 | — | **12** |
 | **[Summoner](Items-Summoner)** | Fields elementals instead of spells. | — | — | 2 | 7 | — | **9** |
-| **[Thief](Items-Thief)** | Steals with the strike. | — | — | 2 | 4 | — | **6** |
+| **[Thief](Items-Thief)** | Steals with the strike. | — | — | 3 | 4 | — | **7** |
 | **[Trapper](Items-Trapper)** | Prepares the ground before the fight reaches it. | — | — | 3 | 3 | 1 | **7** |
 | **[Warlord](Items-Warlord)** | Commands from inside the formation. | — | 1 | 7 | 2 | 1 | **11** |
 
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 52 | 2 | 59 | 20 | — | **133** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 57 | 2 | 66 | 20 | — | **145** |
 

@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**22 bodies**, 15 of them fielded by the rift. Shallowest tier first.
+**21 bodies**, 14 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime) · [The Gralloch](#the-gralloch)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -96,7 +96,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [Pack Presence](Items-Creature#utility_pack_presence) · [Howl](Items-Creature#ability_howl_lesser) |
 | **Drops** | [Ravener's Hide](Items-Hunter#armor_raveners_hide) · [In and Out](Items-Skirmisher#utility_in_and_out) |
-| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
+| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Wolf Pack |
 
 ## Ancient Stag
@@ -337,21 +338,5 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Unbroken Surface](Items-Alchemist#utility_unbroken_surface) · [Iron Plate](Items-Fighter#armor_iron_plate) · [Quicksilver Mantle](Items-Alchemist#armor_quicksilver_mantle) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The King Slime |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
-
-## The Gralloch
-
-`character_the_gralloch` · tier 4 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 178 | 0 | 28 | 3 | 17 | 0 | 11 | 6 | 4 | 4 | 5 | 6 |
-
-| | |
-|---|---|
-| **Hide** | impact +5 · slash −5 |
-| **Carries** | [Tallow Maw](Items-Creature#weapon_tallow_maw) *(opens with)* · [Gralloch Hook](Items-Creature#utility_gralloch_hook) |
-| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
-| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

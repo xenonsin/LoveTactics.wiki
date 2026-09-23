@@ -8,13 +8,13 @@ An **earned crossing**, opened by Mage 15 and Priest 15.
 
 **11 items** — [Weapons](#weapons) 1 · [Utility](#utility) 6 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="weapon_litany_staff" id="weapon_litany_staff"></a>**Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 11 → 21<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 15 | Found |
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_litany_staff" id="weapon_litany_staff"></a>**Litany Staff**<br>Replaces Wait with Focus to recover mana; its holy strike is a feeble afterthought.<br>`weapon_litany_staff` | Damage 11 → 21<br>Focus Mana 9 → 19 | Enemy · reach 1 · 6 stamina · speed 4 | `staff` `magical` `holy` `melee` | 15 | Found | [Priest](Bestiary-Humanoid#priest) |
 
 ## Utility
 

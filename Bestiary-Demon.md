@@ -10,11 +10,11 @@
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Harpy Matriarch](#harpy-matriarch) · [Ira, Unbound](#ira-unbound) · [The Anvil](#the-anvil) · [The Hollow Crown](#the-hollow-crown) · [The Suppliant](#the-suppliant) · [The Tally](#the-tally)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Succubus](#succubus) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
-`character_demon_bomblet` · tier 1 · aggressive posture
+`character_demon_bomblet_tutorial` · tier 1 · aggressive posture
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -25,11 +25,11 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire −4 · holy −4 · impact −2 · pierce +2 |
 | **Carries** | [Self-Destruct](Items-Creature#ability_self_destruct) · [Volatile Core](Items-Creature#utility_volatile_core) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | no downed window — it does not come back · no natural weapon at all: it cannot strike |
+| **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
 
 ## Imp
 
-`character_demon_imp` · tier 1
+`character_demon_imp_tutorial` · tier 1
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -40,7 +40,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire +2 · holy −4 · pierce −2 · slash +2 |
 | **Carries** | [Cinder Spit](Items-Creature#weapon_cinder_spit) *(opens with)* |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | no downed window — it does not come back |
+| **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company |
+
+## Lesser Succubus
+
+`character_lesser_succubus` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 28 | 20 | 16 | 3 | 10 | 9 | 4 | 6 | 5 | 5 | 7 | 8 |
+
+| | |
+|---|---|
+| **Hide** | dark +2 · holy −2 |
+| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [The Blooded](Items-Creature#utility_the_blooded) |
+| **Drops** | [Charm](Items-Thief#ability_charm) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Chapter House · The Long Gallery |
 
 ## Cinder-Kin
 
@@ -59,7 +75,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 ## Demon Grunt
 
-`character_demon_grunt` · tier 2
+`character_demon_grunt_tutorial` · tier 2
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -84,7 +100,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire +3 · holy −6 · impact +3 · pierce −3 |
 | **Carries** | [Cinder Brand](Items-Creature#weapon_cinder_brand) *(opens with)* · [Forge Scar](Items-Creature#utility_forge_scar) |
-| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **As Wrath's lieutenant, in queue order** | 1. [The Anvil's Face](Items-Creature#utility_anvils_face) |
+| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) · **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Forge Pit |
 
 ## Harpy
@@ -116,12 +133,29 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire +3 · holy −6 · impact −3 · slash +3 |
 | **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) |
 | **Drops** | [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
-| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Creature#utility_beggars_bowl) |
+| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Cistern · The Drowned Stair |
+
+## Succubus
+
+`character_succubus` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 30 | 18 | 2 | 11 | 13 | 5 | 10 | 5 | 5 | 8 | 8 |
+
+| | |
+|---|---|
+| **Hide** | dark +3 · holy −3 |
+| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [The Blooded](Items-Creature#utility_the_blooded) · [Borrowed Blood](Items-Creature#utility_borrowed_blood) |
+| **Drops** | [Charm](Items-Thief#ability_charm) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Chapter House · The Lady Chapel |
 
 ## Demon Champion
 
-`character_demon_champion` · tier 3 · aggressive posture
+`character_demon_champion_tutorial` · tier 3 · aggressive posture
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -166,6 +200,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Eyrie |
 
+## Succubus Abbess
+
+`character_succubus_abbess` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 92 | 50 | 22 | 3 | 12 | 16 | 7 | 13 | 4 | 5 | 9 | 9 |
+
+| | |
+|---|---|
+| **Hide** | dark +4 · holy −4 |
+| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [The Blooded](Items-Creature#utility_the_blooded) · [The Anointed](Items-Creature#utility_the_anointed) · [Borrowed Blood](Items-Creature#utility_borrowed_blood) · [Fallen Wings](Items-Creature#utility_fallen_wings) |
+| **Drops** | [Charm](Items-Thief#ability_charm) · [The Congregation](Items-Thief#utility_the_congregation) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Lady Chapel |
+
 ## Ira, Unbound
 
 `character_general_wrath_demon` · tier 4 · aggressive posture
@@ -181,22 +231,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
-## The Anvil
-
-`character_the_anvil` · tier 4 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 174 | 0 | 28 | 3 | 13 | 0 | 13 | 8 | 3 | 3 | 8 | 6 |
-
-| | |
-|---|---|
-| **Hide** | fire +5 · holy −10 · impact −5 · slash +5 |
-| **Carries** | [Cinder Brand](Items-Creature#weapon_cinder_brand) *(opens with)* · [Cold Forge](Items-Creature#utility_cold_forge) |
-| **As Wrath's lieutenant, in queue order** | 1. [The Anvil's Face](Items-Creature#utility_anvils_face) |
-| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
-
 ## The Hollow Crown
 
 `character_demon_lord` · tier 4
@@ -211,36 +245,4 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [The Hollow Crown](Items-Creature#armor_hollow_crown) · [Demonic Essence](Items-Creature#utility_demonic_essence) |
 | **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
-
-## The Suppliant
-
-`character_the_suppliant` · tier 4 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 180 | 60 | 22 | 3 | 11 | 15 | 10 | 14 | 4 | 4 | 8 | 6 |
-
-| | |
-|---|---|
-| **Hide** | dark +5 · holy −10 · impact −5 · slash +5 |
-| **Carries** | [Petal Touch](Items-Creature#weapon_petal_touch) *(opens with)* · [Briar Lash](Items-Creature#weapon_briar_lash) · [Beckoning Bough](Items-Creature#weapon_beckoning_bough) · [Offered Nothing](Items-Creature#utility_offered_nothing) |
-| **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Creature#utility_beggars_bowl) |
-| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
-
-## The Tally
-
-`character_the_tally` · tier 4 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 176 | 40 | 24 | 3 | 14 | 10 | 12 | 11 | 4 | 4 | 8 | 6 |
-
-| | |
-|---|---|
-| **Hide** | dark +5 · holy −10 · pierce +5 · slash −5 |
-| **Carries** | [Cutpurse Nip](Items-Creature#weapon_cutpurse_nip) *(opens with)* · [The Reckoning](Items-Creature#utility_the_reckoning) |
-| **As Greed's lieutenant, in queue order** | 1. [The Tally Stick](Items-Creature#utility_tally_stick) |
-| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

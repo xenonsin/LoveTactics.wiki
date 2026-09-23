@@ -8,7 +8,7 @@ An **earned crossing**, opened by Knight 11 and Priest 11.
 
 **11 items** — [Armor](#armor) 2 · [Utility](#utility) 4 · [Abilities](#abilities) 5
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -19,12 +19,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_aegis_of_the_oath" id="utility_aegis_of_the_oath"></a>**Aegis of the Oath**<br>Grants Physical Barrier to adjacent allies.<br>`utility_aegis_of_the_oath` | Incense 1 → 11<br>Magic Defense 2 | — | `charm` `holy` | 11 | Found | — |
-| <a name="utility_drill_standard" id="utility_drill_standard"></a>**Drill Standard**<br>Increase defense for each ally flanking you at battle start.<br>`utility_drill_standard` | Magic Defense 2 | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks. | `banner` | 11 | Found | — |
-| <a name="utility_martyrs_icon" id="utility_martyrs_icon"></a>**Martyr's Icon**<br>Once per battle, take a mortal blow meant for an ally beside you.<br>`utility_martyrs_icon` | Defense 2 | **Martyr's Vow** — Once per battle, take a lethal blow meant for an adjacent ally. | `holy` | 11 | Found | — |
-| <a name="utility_warding_icon" id="utility_warding_icon"></a>**Warding Icon**<br>Start each battle behind a barrier soaking 8 damage.<br>`utility_warding_icon` | — | — | `charm` | 11 | Found | opens the fight with a boon |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_aegis_of_the_oath" id="utility_aegis_of_the_oath"></a>**Aegis of the Oath**<br>Grants Physical Barrier to adjacent allies.<br>`utility_aegis_of_the_oath` | Incense 1 → 11<br>Magic Defense 2 | — | `charm` `holy` | 11 | Found | — | — |
+| <a name="utility_drill_standard" id="utility_drill_standard"></a>**Drill Standard**<br>Increase defense for each ally flanking you at battle start.<br>`utility_drill_standard` | Magic Defense 2 | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks. | `banner` | 11 | Found | — | — |
+| <a name="utility_martyrs_icon" id="utility_martyrs_icon"></a>**Martyr's Icon**<br>Once per battle, take a mortal blow meant for an ally beside you.<br>`utility_martyrs_icon` | Defense 2 | **Martyr's Vow** — Once per battle, take a lethal blow meant for an adjacent ally. | `holy` | 11 | Found | — | — |
+| <a name="utility_warding_icon" id="utility_warding_icon"></a>**Warding Icon**<br>Start each battle behind a barrier soaking 8 damage.<br>`utility_warding_icon` | — | — | `charm` | 11 | Found | [Knight](Bestiary-Humanoid#knight) | opens the fight with a boon |
 
 ## Abilities
 

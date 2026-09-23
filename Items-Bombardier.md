@@ -6,16 +6,17 @@ An **earned subclass**, opened by Alchemist 3.
 
 > Throws bombs at range. Each one leaves a hazard on the ground where it lands, and a blast sets off any other bomb near it.
 
-**8 items** — [Utility](#utility) 2 · [Abilities](#abilities) 3 · [Consumables](#consumables) 3
+**9 items** — [Utility](#utility) 3 · [Abilities](#abilities) 3 · [Consumables](#consumables) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_far_mark" id="utility_far_mark"></a>**The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | `trinket` | 12 | Found | rewrites a rule: abilityRange, contactPenalty |
-| <a name="utility_short_fuse" id="utility_short_fuse"></a>**The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | `signature` `impact` | 3 | Signature relic | — |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_the_climbing_flame" id="utility_the_climbing_flame"></a>**The Climbing Flame**<br>A burning foe you hit without standing beside it is dragged a tile toward you.<br>`utility_the_climbing_flame` | — | — | **Climbing Flame** — A burning foe you hit at range is dragged a tile toward you. | `charm` `fire` | 14 | Found | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) | — |
+| <a name="utility_far_mark" id="utility_far_mark"></a>**The Far Mark**<br>Every ability reaches 1 tile further. Lowers damage by 3 against adjacent foes.<br>`utility_far_mark` | — | — | — | `trinket` | 12 | Found | — | rewrites a rule: abilityRange, contactPenalty |
+| <a name="utility_short_fuse" id="utility_short_fuse"></a>**The Short Fuse**<br>Sets off every charge you have planted, at once.<br>`utility_short_fuse` | Damage 2 | Yourself · 9 stamina · speed 5 | — | `signature` `impact` | 3 | Signature relic | — | — |
 
 ## Abilities
 

@@ -6,9 +6,9 @@ An **earned subclass**, opened by Rogue 5.
 
 > Kills one target and leaves. Blinks to a wounded foe, lands a strike that is certain to finish it, and returns to the tile you started on.
 
-**8 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 4
+**9 items** — [Weapons](#weapons) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -18,11 +18,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="utility_greyveil_cloak" id="utility_greyveil_cloak"></a>**The Greyveil Cloak**<br>Hides an ally from being targeted, and wards them against one magical blast.<br>`utility_greyveil_cloak` | Luck 2 | Ally · reach 4 · 12 mana · speed 2 | `dark` | 14 | Found |
-| <a name="utility_quiet_errand" id="utility_quiet_errand"></a>**The Quiet Errand**<br>Strikes anywhere in sight for the distance you have blinked, and returns you to your tile.<br>`utility_quiet_errand` | Skill 2 | Enemy · reach 8 · 10 stamina · speed 5 | `signature` `pierce` `physical` | 5 | Signature relic |
-| <a name="utility_thin_blade" id="utility_thin_blade"></a>**The Thin Blade**<br>Raises damage and skill by 2 each. Lowers maximum health by 8.<br>`utility_thin_blade` | Damage 2<br>Skill 2<br>Max Health -8 | — | `trinket` | 12 | Found |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_greyveil_cloak" id="utility_greyveil_cloak"></a>**The Greyveil Cloak**<br>Hides an ally from being targeted, and wards them against one magical blast.<br>`utility_greyveil_cloak` | Luck 2 | Ally · reach 4 · 12 mana · speed 2 | — | `dark` | 14 | Found | — |
+| <a name="utility_the_offered_place" id="utility_the_offered_place"></a>**The Offered Place**<br>Your melee blows trade places with what they hit.<br>`utility_the_offered_place` | — | — | **The Offered Place** — Your melee blows trade places with what they hit. | `charm` `dark` | 6 | Found | • [Lesser Succubus](Bestiary-Demon#lesser-succubus)<br>• [Succubus](Bestiary-Demon#succubus)<br>• [Succubus Abbess](Bestiary-Demon#succubus-abbess) |
+| <a name="utility_quiet_errand" id="utility_quiet_errand"></a>**The Quiet Errand**<br>Strikes anywhere in sight for the distance you have blinked, and returns you to your tile.<br>`utility_quiet_errand` | Skill 2 | Enemy · reach 8 · 10 stamina · speed 5 | — | `signature` `pierce` `physical` | 5 | Signature relic | — |
+| <a name="utility_thin_blade" id="utility_thin_blade"></a>**The Thin Blade**<br>Raises damage and skill by 2 each. Lowers maximum health by 8.<br>`utility_thin_blade` | Damage 2<br>Skill 2<br>Max Health -8 | — | — | `trinket` | 12 | Found | — |
 
 ## Abilities
 

@@ -11,26 +11,26 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 157 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 22
-  - [Construct](Bestiary-Construct) — 15
+- **[Bestiary](Bestiary)** — all 154 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 21
+  - [Construct](Bestiary-Construct) — 14
   - [Demon](Bestiary-Demon) — 15
-  - [Elemental](Bestiary-Elemental) — 10
-  - [Humanoid](Bestiary-Humanoid) — 81
+  - [Elemental](Bestiary-Elemental) — 11
+  - [Humanoid](Bestiary-Humanoid) — 79
   - [Object](Bestiary-Object) — 6
   - [Undead](Bestiary-Undead) — 8
-- **[Items](Items)** — all 853 items, by class and type.
+- **[Items](Items)** — all 870 items, by class and type.
   - [Alchemist](Items-Alchemist) — 44
   - [Apothecary](Items-Apothecary) — 7
   - [Artificer](Items-Artificer) — 6
-  - [Assassin](Items-Assassin) — 8
+  - [Assassin](Items-Assassin) — 9
   - [Barbarian](Items-Barbarian) — 12
   - [Battlemage](Items-Battlemage) — 7
   - [Beastmaster](Items-Beastmaster) — 7
-  - [Bombardier](Items-Bombardier) — 8
-  - [Bulwark](Items-Bulwark) — 11
+  - [Bombardier](Items-Bombardier) — 9
+  - [Bulwark](Items-Bulwark) — 12
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 133
+  - [Creature](Items-Creature) — 145
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 8
   - [Duelist](Items-Duelist) — 7
@@ -53,13 +53,13 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Priest](Items-Priest) — 45
   - [Rogue](Items-Rogue) — 40
   - [Saboteur](Items-Saboteur) — 7
-  - [Sentinel](Items-Sentinel) — 11
+  - [Sentinel](Items-Sentinel) — 12
   - [Shaman](Items-Shaman) — 19
   - [Skirmisher](Items-Skirmisher) — 10
   - [Spellbreaker](Items-Spellbreaker) — 13
   - [Summoner](Items-Summoner) — 9
   - [Theurge](Items-Theurge) — 11
-  - [Thief](Items-Thief) — 6
+  - [Thief](Items-Thief) — 7
   - [Totemist](Items-Totemist) — 6
   - [Trapper](Items-Trapper) — 7
   - [Vanguard](Items-Vanguard) — 8

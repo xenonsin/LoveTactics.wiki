@@ -12,19 +12,19 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Floor | Circle | Ground | Company | On the stair | The gate |
 | :--: | --- | --- | :--: | --- | --- |
-| **1** | Gluttony | Thornveil Wood | 2–5 | The Gralloch | Nothing may be left alive on this floor |
+| **1** | Gluttony | Thornveil Wood | 2–5 | Alpha Wolf | Nothing may be left alive on this floor |
 | **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
-| **3** | Lust | Thinwall Keep | 9–12 | The Suppliant | The ward holds |
+| **3** | Lust | Thinwall Keep | 9–12 | Lamia | The ward holds |
 | **4** | Lust — her floor | Thinwall Keep | 12–15 | Luxuria, the Unbidden | The ward holds |
-| **5** | Greed | Drowned Fen | 15–19 | The Tally | The stair takes its share |
+| **5** | Greed | Drowned Fen | 15–19 | Fen Lancer | The stair takes its share |
 | **6** | Greed — her floor | Drowned Fen | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
-| **7** | Wrath | Cinderfall Flows | 22–25 | The Anvil | Unappeased |
+| **7** | Wrath | Cinderfall Flows | 22–25 | Forge-Wretch | Unappeased |
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Ira, the Unappeased | Unappeased |
-| **9** | Sloth | Meltwater Reach | 28–32 | The Late Watch | the stair stands open |
+| **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
 | **10** | Sloth — her floor | Meltwater Reach | 32–35 | Acedia, the Unrelieved | the stair stands open |
-| **11** | Envy | Ribstone Waste | 35–38 | Second Water | She wants what you are carrying |
+| **11** | Envy | Ribstone Waste | 35–38 | Glass-Eater | She wants what you are carrying |
 | **12** | Envy — her floor | Ribstone Waste | 38–41 | Livia, the Unborn | She wants what you are carrying |
-| **13** | Pride | Gallowglass Spire | 41–44 | Marginalia | She will not fight beneath herself |
+| **13** | Pride | Gallowglass Spire | 41–44 | Gilded Sworn | She will not fight beneath herself |
 | **14** | Pride — her floor | Gallowglass Spire | 44–48 | Sublimitas, the Unequalled | She will not fight beneath herself |
 | **15** | The Hollow Crown | The Underworld | 48–50 | The Hollow Crown | — |
 
@@ -32,7 +32,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thornveil Wood** (`forest`) · company level **2–5** · gate: Nothing may be left alive on this floor
 
-**Boss** — The Gralloch: [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×7
+**Boss** — Alpha Wolf: [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk) ×7
 
 **Ordinary**
 
@@ -48,17 +48,14 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 1.5 |
-| The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
+| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 10 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
-| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
 
 ## Floor 2 — Gluttony
 
 > **Thornveil Wood** (`forest`) · company level **5–9** · gate: Nothing may be left alive on this floor
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [The Gralloch](Bestiary-Beast#the-gralloch), [Hawk](Bestiary-Beast#hawk) ×3
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk) ×3
 
 **Ordinary**
 
@@ -77,56 +74,62 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 10 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
-| The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
-| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 1.5 |
 
 ## Floor 3 — Lust
 
 > **Thinwall Keep** (`castle`) · company level **9–12** · gate: The ward holds
 
-**Boss** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×4
+**Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×4
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
+| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 5 |
 | The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
+| The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
+| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
+| The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
-| The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 1.5 |
+| The Flue | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2 | 1.5 |
 
 ## Floor 4 — Lust
 
 > **Thinwall Keep** (`castle`) · company level **12–15** · gate: The ward holds
 
-**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×2
+**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×2
 
-**Ward** — The Suppliant: [The Suppliant](Bestiary-Demon#the-suppliant), [Harpy](Bestiary-Demon#harpy) ×3. The stair holds until it falls.
+**Ward** — Lamia: [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×3. The stair holds until it falls.
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
+| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 5 |
 | The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
+| The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
+| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
+| The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
-| The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 1.5 |
+| The Lady Chapel | [Succubus Abbess](Bestiary-Demon#succubus-abbess), [Succubus](Bestiary-Demon#succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 1.5 |
 
 ## Floor 5 — Greed
 
 > **Drowned Fen** (`swamp`) · company level **15–19** · gate: The stair takes its share
 
-**Boss** — The Tally: [The Tally](Bestiary-Demon#the-tally), [Slime](Bestiary-Beast#slime) ×4
+**Boss** — Fen Lancer: [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Slime](Bestiary-Beast#slime) ×5
 
 **Ordinary**
 
@@ -138,15 +141,13 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 1.5 |
-| The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
-| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2 | 1.5 |
+| The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 10 |
 
 ## Floor 6 — Greed
 
 > **Drowned Fen** (`swamp`) · company level **19–22** · gate: The stair takes its share
 
-**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [The Tally](Bestiary-Demon#the-tally), [Slime](Bestiary-Beast#slime) ×3
+**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Slime](Bestiary-Beast#slime) ×4
 
 **Ordinary**
 
@@ -158,15 +159,14 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 1.5 |
+| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×3 | 10 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
-| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×3 | 1.5 |
 
 ## Floor 7 — Wrath
 
 > **Cinderfall Flows** (`volcanic`) · company level **22–25** · gate: Unappeased
 
-**Boss** — The Anvil: [The Anvil](Bestiary-Demon#the-anvil), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×5
+**Boss** — Forge-Wretch: [Forge-Wretch](Bestiary-Demon#forge-wretch), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×5
 
 **Ordinary**
 
@@ -180,13 +180,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 10 |
-| Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 1.5 |
 
 ## Floor 8 — Wrath
 
 > **Cinderfall Flows** (`volcanic`) · company level **25–28** · gate: Unappeased
 
-**Boss** — Ira, the Unappeased: [Ira, the Unappeased](Bestiary-Humanoid#ira-the-unappeased), [The Anvil](Bestiary-Demon#the-anvil), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×4
+**Boss** — Ira, the Unappeased: [Ira, the Unappeased](Bestiary-Humanoid#ira-the-unappeased), [Forge-Wretch](Bestiary-Demon#forge-wretch), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×4
 
 **Ordinary**
 
@@ -200,13 +199,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 10 |
-| The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 1.5 |
 
 ## Floor 9 — Sloth
 
 > **Meltwater Reach** (`tundra`) · company level **28–32** · gate: the stair stands open
 
-**Boss** — The Late Watch: [The Late Watch](Bestiary-Humanoid#the-late-watch), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×6
+**Boss** — The Long Winter: [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×6
 
 **Ordinary**
 
@@ -214,15 +212,13 @@ _Nothing is eligible here._
 
 **Elite**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×2 | 1.5 |
+_Nothing is eligible here._
 
 ## Floor 10 — Sloth
 
 > **Meltwater Reach** (`tundra`) · company level **32–35** · gate: the stair stands open
 
-**Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Late Watch](Bestiary-Humanoid#the-late-watch), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×5
+**Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×5
 
 **Ordinary**
 
@@ -238,7 +234,7 @@ _Nothing is eligible here._
 
 > **Ribstone Waste** (`desert`) · company level **35–38** · gate: She wants what you are carrying
 
-**Boss** — Second Water: [Second Water](Bestiary-Construct#second-water), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
+**Boss** — Glass-Eater: [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
 
 **Ordinary**
 
@@ -251,13 +247,12 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unwanted | [The Unwanted](Bestiary-Construct#the-unwanted), [Glass-Eater](Bestiary-Construct#glass-eater) ×2 | 10 |
-| The Second Self | [The Second Self](Bestiary-Construct#the-second-self), [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash), [Glass-Mote](Bestiary-Elemental#glass-mote) ×3 | 1.5 |
 
 ## Floor 12 — Envy
 
 > **Ribstone Waste** (`desert`) · company level **38–41** · gate: She wants what you are carrying
 
-**Boss** — Livia, the Unborn: [Livia, the Unborn](Bestiary-Humanoid#livia-the-unborn), [Second Water](Bestiary-Construct#second-water), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
+**Boss** — Livia, the Unborn: [Livia, the Unborn](Bestiary-Humanoid#livia-the-unborn), [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
 
 **Ordinary**
 
@@ -270,13 +265,12 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Second Self | [The Second Self](Bestiary-Construct#the-second-self), [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash), [Glass-Mote](Bestiary-Elemental#glass-mote) ×4 | 10 |
-| The Unwanted | [The Unwanted](Bestiary-Construct#the-unwanted), [Glass-Eater](Bestiary-Construct#glass-eater) ×3 | 1.5 |
 
 ## Floor 13 — Pride
 
 > **Gallowglass Spire** (`spire`) · company level **41–44** · gate: She will not fight beneath herself
 
-**Boss** — Marginalia: [Marginalia](Bestiary-Humanoid#marginalia), [Gilded Sworn](Bestiary-Construct#gilded-sworn) ×7
+**Boss** — Gilded Sworn: [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×8
 
 **Ordinary**
 
@@ -295,7 +289,7 @@ _Nothing is eligible here._
 
 > **Gallowglass Spire** (`spire`) · company level **44–48** · gate: She will not fight beneath herself
 
-**Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Marginalia](Bestiary-Humanoid#marginalia), [Gilded Sworn](Bestiary-Construct#gilded-sworn) ×6
+**Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×7
 
 **Ordinary**
 
@@ -306,9 +300,7 @@ _Nothing is eligible here._
 
 **Elite**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Gallery | [The Gallery](Bestiary-Construct#the-gallery), [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Page](Bestiary-Construct#gilded-page) ×4 | 10 |
+_Nothing is eligible here._
 
 ## Floor 15 — The Hollow Crown
 

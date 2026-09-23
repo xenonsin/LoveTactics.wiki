@@ -4,13 +4,13 @@
 
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**10 bodies**, 5 of them fielded by the rift. Shallowest tier first.
+**11 bodies**, 8 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Ember-Spit](#ember-spit) · [Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Wind Elemental](#wind-elemental) · [Earth Elemental](#earth-elemental) · [Rift-Born](#rift-born) · [The Long Winter](#the-long-winter)
+[Ember-Spit](#ember-spit) · [Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [Rift-Born](#rift-born) · [The Long Winter](#the-long-winter) · [Whirl Elemental](#whirl-elemental)
 
 ## Ember-Spit
 
@@ -29,7 +29,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 ## Fire Elemental
 
-`character_fire_elemental` · tier 1
+`character_fire_elemental` · tier 1 · defensive posture
 
 | HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -38,8 +38,10 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Hide** | fire +2 · ice −4 · impact −2 · slash +2 · water −4 |
-| **Carries** | [Flame Fists](Items-Creature#weapon_flame_fists) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Carries** | [Flame Fists](Items-Creature#weapon_flame_fists) *(opens with)* · [Living Flame](Items-Creature#utility_living_flame) |
+| **Drops** | [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Flue · The Lamp Room |
 
 ## Glass-Mote
 
@@ -99,20 +101,6 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Tide Fists](Items-Creature#weapon_tide_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
-## Wind Elemental
-
-`character_wind_elemental` · tier 1
-
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 16 | 15 | 2 | 4 | 10 | 2 | 7 | 6 | 7 | 2 | 6 |
-
-| | |
-|---|---|
-| **Hide** | impact −4 · lightning −4 · pierce +2 · slash +2 |
-| **Carries** | [Gale Fists](Items-Creature#weapon_gale_fists) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
 ## Earth Elemental
 
 `character_earth_elemental` · tier 2
@@ -126,6 +114,22 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Hide** | impact −5 · lightning +3 · pierce +2 · slash +3 |
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Wind Elemental
+
+`character_wind_elemental` · tier 2 · skirmish posture
+
+| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 22 | 3 | 10 | 10 | 3 | 9 | 6 | 6 | 7 | 8 |
+
+| | |
+|---|---|
+| **Hide** | impact −6 · lightning −4 · pierce +3 · slash +3 |
+| **Carries** | [Bellstroke](Items-Creature#weapon_bellstroke) · [Gale Fists](Items-Creature#weapon_gale_fists) *(opens with)* · [Moving Air](Items-Creature#utility_moving_air) |
+| **Drops** | [The Unheld](Items-Bulwark#utility_the_unheld) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Bell Loft |
 
 ## Rift-Born
 
@@ -155,7 +159,24 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 |---|---|
 | **Hide** | fire −8 · ice +4 · impact −4 · slash +4 |
 | **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [The Long Dark](Items-Creature#utility_long_dark) |
-| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Creature#utility_unblown_horn) |
+| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Long Winter |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Whirl Elemental
+
+`character_whirl_elemental` · tier 3 · aggressive posture
+
+| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 28 | 3 | 15 | 15 | 8 | 13 | 5 | 5 | 8 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · ice −8 · impact −4 · slash +4 · water −8 |
+| **Carries** | [Chimney-Draw](Items-Creature#weapon_chimney_draw) · [Flashover](Items-Creature#weapon_flashover) *(opens with)* · [Flue Throat](Items-Creature#utility_flue_throat) |
+| **Drops** | [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) · [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Flue |
 
