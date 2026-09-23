@@ -14,7 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Notes |
 | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_long_wait" id="utility_long_wait"></a>**The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 15 | Found | rewrites a rule: burstActions, initiativeCost |
+| <a name="utility_long_wait" id="utility_long_wait"></a>**The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | `charm` | 14 | Found | rewrites a rule: burstActions, initiativeCost |
 | <a name="utility_the_signal" id="utility_the_signal"></a>**The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | `signature` `impact` | 14 | Signature relic | — |
 
 ## Abilities

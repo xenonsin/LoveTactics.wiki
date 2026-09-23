@@ -6,9 +6,9 @@ An **earned crossing**, opened by Alchemist 8 and Priest 8.
 
 > Treats the party with doses. Elixirs heal an ally and lend them your own stats, so what you are carrying decides what a dose is worth.
 
-**7 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 2
+**8 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
@@ -27,8 +27,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Consumables
 
-| Item | Use | Stack | Tags | Rank | Source |
-| --- | --- | :--: | --- | :--: | --- |
-| <a name="consumable_borrowed_hands" id="consumable_borrowed_hands"></a>**Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g |
-| <a name="consumable_the_tithe" id="consumable_the_tithe"></a>**The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g |
+| Item | Use | Stack | Tags | Rank | Source | Dropped by |
+| --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="consumable_borrowed_hands" id="consumable_borrowed_hands"></a>**Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g | — |
+| <a name="consumable_mandragora" id="consumable_mandragora"></a>**Mandragora**<br>Restores all health, and puts the drinker to sleep.<br>`consumable_mandragora` | Ally · reach 1 · speed 2 | 9 | `potion` `restorative` | 15 | Rift only | • [Alraune](Bestiary-Demon#alraune)<br>• [Alraune Anchoress](Bestiary-Demon#alraune-anchoress) |
+| <a name="consumable_the_tithe" id="consumable_the_tithe"></a>**The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g | — |
 

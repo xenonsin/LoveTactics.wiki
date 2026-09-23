@@ -16,7 +16,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | --- | :--: | --- | --- |
 | <a name="armor_braced_stance" id="armor_braced_stance"></a>**The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | `plate` | 12 | Found | [Knight](Bestiary-Humanoid#knight) |
 | <a name="armor_halting_rank" id="armor_halting_rank"></a>**The Halting Rank**<br>Inflicts Halt on adjacent foes.<br>`armor_halting_rank` | Defense 3 → 13<br>Movement -2<br>Resist impact 2<br>Resist physical 3 | Tile · reach 1 · square 1 · 8 stamina · 6 mana · speed 5 | — | `heavy` `plate` | 3 | Found | — |
-| <a name="armor_unyielding_harness" id="armor_unyielding_harness"></a>**Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `heavy` `plate` | 5 | Found | — |
+| <a name="armor_unyielding_harness" id="armor_unyielding_harness"></a>**Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `heavy` `plate` | 6 | Found | — |
 
 ## Utility
 
@@ -25,7 +25,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_doorstone" id="utility_doorstone"></a>**Doorstone**<br>Raises a wall across three tiles, and inflicts Halt on whoever it displaces.<br>`utility_doorstone` | Defense 3 | Tile · reach 1 · 14 stamina · speed 6 | — | `signature` `impact` | 3 | Signature relic | — | — |
 | <a name="utility_held_ground" id="utility_held_ground"></a>**Held Ground**<br>Replaces Wait with Overwatch, and the ground beside you costs 2 more to enter.<br>`utility_held_ground` | Defense 1 → 11<br>Overwatch Stamina 4 | — | — | `charm` | 10 | Found | — | — |
 | <a name="utility_rooted_stance" id="utility_rooted_stance"></a>**Rooted Stance**<br>Immune to Stun.<br>`utility_rooted_stance` | Defense 1 → 11 | — | — | `charm` | 4 | Found | — | immune to 1 |
-| <a name="utility_the_unheld" id="utility_the_unheld"></a>**The Unheld**<br>You cannot be moved: no shove, drag, throw or charge shifts you.<br>`utility_the_unheld` | — | — | **Nothing to Hold** — Cannot be moved: no shove, drag, throw or charge shifts it. | `charm` `wind` | 9 | Found | [Wind Elemental](Bestiary-Elemental#wind-elemental) | — |
+| <a name="utility_the_unheld" id="utility_the_unheld"></a>**The Unheld**<br>You cannot be moved: no shove, drag, throw or charge shifts you.<br>`utility_the_unheld` | — | — | **Nothing to Hold** — Cannot be moved: no shove, drag, throw or charge shifts it. | `charm` `wind` | 5 | Found | [Wind Elemental](Bestiary-Elemental#wind-elemental) | — |
 
 ## Abilities
 

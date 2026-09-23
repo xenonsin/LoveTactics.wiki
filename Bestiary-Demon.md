@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**15 bodies**, 10 of them fielded by the rift. Shallowest tier first.
+**24 bodies**, 19 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Succubus](#succubus) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -58,6 +58,71 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Chapter House · The Long Gallery |
 
+## Mandrake
+
+`character_mandrake` · tier 1 · guard posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 20 | 24 | 0 | — | 0 | 8 | 2 | 6 | 0 | 5 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | dark +2 · fire −4 · holy −2 · pierce +2 · slash −2 |
+| **Carries** | [Taproot](Items-Creature#weapon_taproot) *(opens with)* · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
+| **Drops** | [Mandrake Sprout](Items-Druid#ability_mandrake_sprout) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Anchorhold · The Pit Garth |
+
+## Nymph
+
+`character_nymph` · tier 1 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 24 | 32 | 10 | 2 | 4 | 9 | 3 | 7 | 5 | 4 | 8 | 9 |
+
+| | |
+|---|---|
+| **Hide** | holy −2 · impact −2 · slash +2 · water +2 |
+| **Carries** | [Wisp-Light](Items-Creature#weapon_mistlight) *(opens with)* · [Yew-Seed](Items-Creature#weapon_seedfall) · [Into the Green](Items-Creature#weapon_greenstep) · [Springwater](Items-Creature#weapon_springwater) |
+| **Drops** | [Mistlight](Items-Druid#ability_mistlight) · [Seedfall](Items-Druid#ability_seedfall) · [Greenstep](Items-Druid#ability_greenstep) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Churchyard Yew · The Rood Loft |
+
+## Swooncap Puffer
+
+`character_swooncap_puffer` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 12 | 0 | 0 | — | 0 | 0 | 1 | 2 | 4 | 2 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | holy −2 · impact +2 · pierce −2 · poison +2 |
+| **Carries** | [Pop](Items-Creature#ability_spore_pop) · [Spore Sac](Items-Creature#utility_spore_sac) |
+| **Drops** | [Puffball](Items-Bombardier#consumable_puffball) |
+| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Anchorhold · The Ossuary · The Pit Garth |
+| **Notes** | no downed window — it does not come back · no natural weapon at all: it cannot strike |
+
+## Alraune
+
+`character_alraune` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 54 | 46 | 10 | 2 | 6 | 13 | 5 | 10 | 2 | 5 | 8 | 6 |
+
+| | |
+|---|---|
+| **Hide** | dark +3 · fire −4 · holy −3 · pierce +3 · slash −3 |
+| **Carries** | [Nightshade](Items-Creature#weapon_nightshade) *(opens with)* · [Honeyed Ground](Items-Creature#weapon_honeyed_ground) · [Gallows Bloom](Items-Creature#weapon_gallows_seed) · [Taproot](Items-Creature#weapon_taproot) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
+| **Drops** | [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Mandrake Sprout](Items-Druid#ability_mandrake_sprout) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Pit Garth |
+
 ## Cinder-Kin
 
 `character_cinder_kin` · tier 2 · aggressive posture
@@ -88,6 +153,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company |
 
+## Dryad
+
+`character_dryad` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 58 | 52 | 14 | 2 | 8 | 12 | 6 | 9 | 4 | 5 | 8 | 7 |
+
+| | |
+|---|---|
+| **Hide** | fire −4 · holy −3 · impact −3 · slash +3 |
+| **Carries** | [Bramble Lash](Items-Creature#weapon_thorn_whip) *(opens with)* · [Briar Spread](Items-Creature#weapon_briarfloor) · [Hedgerow](Items-Creature#weapon_quickset) · [Barkskin](Items-Creature#weapon_barkskin) · [Wisp-Light](Items-Creature#weapon_mistlight) · [Yew-Seed](Items-Creature#weapon_seedfall) · [Into the Green](Items-Creature#weapon_greenstep) |
+| **Drops** | [Briarfloor](Items-Druid#ability_briarfloor) · [Thorn Whip](Items-Druid#ability_thorn_whip) · [Quickset](Items-Druid#ability_quickset) · [Mistlight](Items-Druid#ability_mistlight) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Rood Loft |
+
 ## Forge-Wretch
 
 `character_forge_wretch` · tier 2 · aggressive posture
@@ -117,8 +198,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire +3 · holy −6 · pierce −3 · slash +3 |
 | **Carries** | [Harpy Talons](Items-Creature#weapon_harpy_talons) *(opens with)* · [Stooping Gust](Items-Creature#weapon_stooping_gust) |
 | **Drops** | [The Updraught](Items-Skirmisher#utility_the_updraught) |
-| **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Eyrie · The Open Roof |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Eyrie · The Open Roof · The Rood Loft |
 
 ## Lamia
 
@@ -153,6 +234,54 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Chapter House · The Lady Chapel |
 
+## Swooncap Thurifer
+
+`character_swooncap_thurifer` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 50 | 12 | 2 | 6 | 12 | 4 | 9 | 4 | 5 | 7 | 5 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact +3 · poison +3 · slash −3 |
+| **Carries** | [Spore Bolt](Items-Creature#weapon_spore_bolt) *(opens with)* · [Sporebloom](Items-Creature#weapon_sporebloom) · [Mycelial Heal](Items-Creature#weapon_mycelial_heal) · [Thurifer's Cap](Items-Creature#weapon_thurifer_cap) |
+| **Drops** | [Spore Censer](Items-Priest#weapon_spore_censer) · [Puffball](Items-Bombardier#consumable_puffball) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Ossuary |
+
+## Swooncap Verger
+
+`character_swooncap_verger` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 76 | 0 | 26 | 3 | 12 | 0 | 9 | 4 | 3 | 6 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact +3 · poison +3 · slash −3 |
+| **Carries** | [Cap-Staff](Items-Creature#weapon_cap_staff) *(opens with)* · [Call to Order](Items-Creature#weapon_call_to_order) · [Spongeflesh](Items-Creature#utility_spongeflesh) |
+| **Drops** | [Spongeflesh Mantle](Items-Knight#armor_spongeflesh_mantle) · [Puffball](Items-Bombardier#consumable_puffball) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Ossuary |
+
+## Alraune Anchoress
+
+`character_alraune_anchoress` · tier 3 · guard posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 104 | 72 | 10 | 2 | 6 | 16 | 7 | 13 | 0 | 5 | 9 | 8 |
+
+| | |
+|---|---|
+| **Hide** | dark +4 · fire −6 · holy −4 · pierce +4 · slash −4 |
+| **Carries** | [Nightshade](Items-Creature#weapon_nightshade) *(opens with)* · [Honeyed Ground](Items-Creature#weapon_honeyed_ground) · [Gallows Bloom](Items-Creature#weapon_gallows_seed) · [Taproot](Items-Creature#weapon_taproot) · [Compline](Items-Creature#weapon_compline) · [The Anchorhold](Items-Creature#utility_the_anchorhold) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
+| **Drops** | [The Pit Grows](Items-Druid#utility_the_pit_grows) · [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Anchorhold |
+
 ## Demon Champion
 
 `character_demon_champion_tutorial` · tier 3 · aggressive posture
@@ -183,6 +312,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Drowned Stair |
+
+## Hamadryad
+
+`character_hamadryad` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 90 | 72 | 16 | 2 | 10 | 15 | 8 | 12 | 4 | 5 | 9 | 8 |
+
+| | |
+|---|---|
+| **Hide** | fire −6 · holy −4 · impact −4 · slash +4 |
+| **Carries** | [The Grain Remembers](Items-Creature#weapon_through_the_grain) · [Bramble Lash](Items-Creature#weapon_thorn_whip) *(opens with)* · [Briar Spread](Items-Creature#weapon_briarfloor) · [Hedgerow](Items-Creature#weapon_quickset) · [Wild Growth](Items-Creature#weapon_wild_growth) · [Barkskin](Items-Creature#weapon_barkskin) · [Wisp-Light](Items-Creature#weapon_mistlight) · [Into the Green](Items-Creature#weapon_greenstep) · [Heartwood Bond](Items-Creature#utility_heartwood_bond) |
+| **Drops** | [Heartwood](Items-Druid#utility_heartwood) · [Churchyard Yew](Items-Hunter#weapon_churchyard_yew) · [Through the Grain](Items-Druid#ability_through_the_grain) · [Briarfloor](Items-Druid#ability_briarfloor) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Churchyard Yew |
 
 ## Harpy Matriarch
 

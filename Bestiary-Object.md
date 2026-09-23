@@ -4,13 +4,13 @@
 
 > **Object** — A thing on the board that is not a body. It may be broken; it cannot be killed.
 
-**6 bodies**, 0 of them fielded by the rift. Shallowest tier first.
+**8 bodies**, 0 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed. A stat no body on this page carries is left off the table.
 
-[Banner](#banner) · [Caravan Driver](#caravan-driver) · [Gaunt Vigil](#gaunt-vigil) · [March Standard](#march-standard) · [Straw Sentry](#straw-sentry) · [Totem](#totem)
+[Banner](#banner) · [Caravan Driver](#caravan-driver) · [Gaunt Vigil](#gaunt-vigil) · [Heartwood Tree](#heartwood-tree) · [March Standard](#march-standard) · [Sapling](#sapling) · [Straw Sentry](#straw-sentry) · [Totem](#totem)
 
 ## Banner
 
@@ -49,6 +49,18 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Vigil's Ward](Items-Creature#utility_vigil_ward) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Heartwood Tree
+
+`character_heartwood_tree` · tier 0
+
+| HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 60 | 0 | — | 0 | 4 | 12 | 0 | 0 |
+
+| | |
+|---|---|
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
 ## March Standard
 
 `character_field_standard` · tier 0
@@ -56,6 +68,18 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 30 | 0 | — | 0 | 5 | 5 | 0 | 0 |
+
+| | |
+|---|---|
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Sapling
+
+`character_sapling` · tier 0
+
+| HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | — | 0 | 3 | 3 | 0 | 0 |
 
 | | |
 |---|---|

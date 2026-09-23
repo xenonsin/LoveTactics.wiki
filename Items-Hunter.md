@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**52 items** — [Weapons](#weapons) 20 · [Armor](#armor) 9 · [Utility](#utility) 8 · [Abilities](#abilities) 13 · [Consumables](#consumables) 2
+**53 items** — [Weapons](#weapons) 21 · [Armor](#armor) 9 · [Utility](#utility) 8 · [Abilities](#abilities) 13 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -14,6 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_churchyard_yew" id="weapon_churchyard_yew"></a>**Churchyard Yew**<br>Channeled. Half again as hard against a foe with a plant, wall or blocker beside it.<br>`weapon_churchyard_yew` | Damage 14 → 26 | Enemy · reach 5 · 9 stamina · speed 4 · wind-up 2 | — | 2 | `longbow` `pierce` `physical` `ranged` | 5 | Rift only | [Hamadryad](Bestiary-Demon#hamadryad) |
 | <a name="weapon_corvids_bow" id="weapon_corvids_bow"></a>**Corvid's Bow**<br>Inflicts Blind.<br>`weapon_corvids_bow` | Damage 12 → 22 | Enemy · reach 3 · 7 stamina · speed 2 | — | 2 | `bow` `pierce` `physical` `ranged` | 13 | Found | — |
 | <a name="weapon_deadfall_bow" id="weapon_deadfall_bow"></a>**Deadfall Bow**<br>Channeled: arms a trap where it lands, or inflicts Root on whoever is already standing there.<br>`weapon_deadfall_bow` | Damage 18 → 28 | Tile · reach 5 · 10 stamina · speed 4 · wind-up 2 | — | 2 | `longbow` `pierce` `physical` `ranged` | 9 | Found | — |
 | <a name="weapon_hailfall_longbow" id="weapon_hailfall_longbow"></a>**Hailfall Longbow**<br>Channeled: hits five random tiles in area, allies included.<br>`weapon_hailfall_longbow` | Damage 22 → 32 | Tile · reach 5 · diamond 2 · 10 stamina · speed 4 · wind-up 2 | — | 2 | `longbow` `pierce` `physical` `ranged` | 15 | Found | — |

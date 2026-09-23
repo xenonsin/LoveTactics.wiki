@@ -23,7 +23,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- | --- |
 | <a name="utility_duelists_poise" id="utility_duelists_poise"></a>**Duelist's Poise**<br>While exactly one foe stands adjacent to you, your blows deal extra damage.<br>`utility_duelists_poise` | Skill 2 | **Duelist's Poise** — When you face exactly one adjacent foe, your blows deal extra damage. | `charm` | 11 | Found | — |
 | <a name="utility_duelists_spur" id="utility_duelists_spur"></a>**Duelist's Spur**<br>Start each battle Hasted.<br>`utility_duelists_spur` | — | — | `trinket` | 10 | Found | opens the fight with a boon |
-| <a name="utility_reading_the_blade" id="utility_reading_the_blade"></a>**Reading the Blade**<br>Increase damage by 1 per Tempo held. Blows on the foe you struck last bank Tempo; strike anyone else and it is gone.<br>`utility_reading_the_blade` | Speed 1 | **Watching the Shoulder** — Increase damage by 1 per point of Tempo held. | `charm` | 10 | Found | — |
+| <a name="utility_reading_the_blade" id="utility_reading_the_blade"></a>**Reading the Blade**<br>Increase damage by 1 per Tempo held. Blows on the foe you struck last bank Tempo; strike anyone else and it is gone.<br>`utility_reading_the_blade` | Speed 1 | **Watching the Shoulder** — Increase damage by 1 per point of Tempo held. | `charm` | 11 | Found | — |
 
 ## Abilities
 

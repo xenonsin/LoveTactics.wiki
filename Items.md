@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **870 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **913 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -16,10 +16,10 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 10 | 7 | 14 | **44** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 6 | 2 | 15 | 1 | **55** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 20 | 9 | 8 | 13 | 2 | **52** |
-| **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 17 | 10 | 7 | 2 | **68** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 9 | 8 | 13 | 2 | **53** |
+| **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 18 | 10 | 7 | 2 | **69** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 8 | 10 | 32 | — | **65** |
-| **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 14 | 7 | 5 | 17 | 2 | **45** |
+| **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 7 | 5 | 17 | 2 | **46** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 11 | 6 | 9 | 10 | 4 | **40** |
 
 ## Subclasses
@@ -29,9 +29,9 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 4 | 4 | — | **9** |
 | **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 4 | — | **12** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 6 | 1 | — | **7** |
-| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 3 | **9** |
+| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 4 | **10** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 4 | 5 | — | **12** |
-| **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 3 | 4 | — | **8** |
+| **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 5 | 13 | — | **19** |
 | **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 8 | 5 | — | **13** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | — | — | 3 | 6 | — | **9** |
 | **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 4 | 6 | — | **11** |
@@ -48,7 +48,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 4 | 1 | 2 | **7** |
+| **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 4 | 1 | 3 | **8** |
 | **[Artificer](Items-Artificer)** | Builds machines that fight for you. | — | — | 2 | 4 | — | **6** |
 | **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 6 | 1 | — | **7** |
 | **[Champion](Items-Champion)** | Draws the whole field onto you. | — | 2 | 4 | 3 | — | **9** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 57 | 2 | 66 | 20 | — | **145** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 78 | 2 | 71 | 21 | — | **172** |
 

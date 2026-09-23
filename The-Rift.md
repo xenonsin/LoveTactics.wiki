@@ -79,7 +79,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thinwall Keep** (`castle`) · company level **9–12** · gate: The ward holds
 
-**Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×4
+**Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×7
 
 **Ordinary**
 
@@ -91,21 +91,25 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 | The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
+| The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
+| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
+| The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
+| The Anchorhold | [Alraune Anchoress](Bestiary-Demon#alraune-anchoress), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 1.5 |
 | The Flue | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2 | 1.5 |
 
 ## Floor 4 — Lust
 
 > **Thinwall Keep** (`castle`) · company level **12–15** · gate: The ward holds
 
-**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×2
+**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
 
-**Ward** — Lamia: [Lamia](Bestiary-Demon#lamia), [Harpy](Bestiary-Demon#harpy) ×3. The stair holds until it falls.
+**Ward** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×4. The stair holds until it falls.
 
 **Ordinary**
 
@@ -117,12 +121,16 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 | The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
+| The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
+| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
+| The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
+| The Churchyard Yew | [Hamadryad](Bestiary-Demon#hamadryad), [Nymph](Bestiary-Demon#nymph) ×2 | 1.5 |
 | The Lady Chapel | [Succubus Abbess](Bestiary-Demon#succubus-abbess), [Succubus](Bestiary-Demon#succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 1.5 |
 
 ## Floor 5 — Greed
