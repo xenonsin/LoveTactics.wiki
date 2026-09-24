@@ -6,7 +6,7 @@ An **earned subclass**, opened by Rogue 5.
 
 > Kills one target and leaves. Blinks to a wounded foe, lands a strike that is certain to finish it, and returns to the tile you started on.
 
-**9 items** — [Weapons](#weapons) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 4
+**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -16,6 +16,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- |
 | <a name="weapon_quietus" id="weapon_quietus"></a>**Quietus**<br>Inflicts Bleed. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`weapon_quietus` | Damage 13 → 23 | Enemy · reach 1 · 7 stamina · speed 2 | `dagger` `pierce` `physical` `melee` | 12 | Found |
 
+## Armor
+
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_stalkers_mantle" id="armor_stalkers_mantle"></a>**Stalker's Mantle**<br>The first blow you land in a fight, from a tile no foe can see, is a critical.<br>`armor_stalkers_mantle` | Defense 2 → 12<br>Movement -1 | **Stalker's Mantle** — The first blow you land in a fight, from a tile no foe can see, is a critical. | `leather` | 5 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) |
+
 ## Utility
 
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
@@ -24,6 +30,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_the_offered_place" id="utility_the_offered_place"></a>**The Offered Place**<br>Your melee blows trade places with what they hit.<br>`utility_the_offered_place` | — | — | **The Offered Place** — Your melee blows trade places with what they hit. | `charm` `dark` | 6 | Found | • [Lesser Succubus](Bestiary-Demon#lesser-succubus)<br>• [Succubus](Bestiary-Demon#succubus)<br>• [Succubus Abbess](Bestiary-Demon#succubus-abbess) |
 | <a name="utility_quiet_errand" id="utility_quiet_errand"></a>**The Quiet Errand**<br>Strikes anywhere in sight for the distance you have blinked, and returns you to your tile.<br>`utility_quiet_errand` | Skill 2 | Enemy · reach 8 · 10 stamina · speed 5 | — | `signature` `pierce` `physical` | 5 | Signature relic | — |
 | <a name="utility_thin_blade" id="utility_thin_blade"></a>**The Thin Blade**<br>Raises damage and skill by 2 each. Lowers maximum health by 8.<br>`utility_thin_blade` | Damage 2<br>Skill 2<br>Max Health -8 | — | — | `trinket` | 12 | Found | — |
+| <a name="utility_the_unbroken_stalk" id="utility_the_unbroken_stalk"></a>**The Unbroken Stalk**<br>A blow struck while Invisible that downs its target keeps you Invisible, into your next turn.<br>`utility_the_unbroken_stalk` | — | — | **The Unbroken Stalk** — A blow struck while Invisible that downs its target keeps you Invisible, into your next turn. | `illusion` | 5 | Rift only | [The Longfang](Bestiary-Beast#the-longfang) |
 
 ## Abilities
 

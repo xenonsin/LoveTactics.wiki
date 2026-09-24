@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**57 items** — [Weapons](#weapons) 21 · [Armor](#armor) 10 · [Utility](#utility) 10 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
+**58 items** — [Weapons](#weapons) 21 · [Armor](#armor) 10 · [Utility](#utility) 11 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -64,6 +64,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_the_still_hunt" id="utility_the_still_hunt"></a>**The Still Hunt**<br>Each turn ended without moving adds a stack, up to 3. Your next blow consumes them.<br>`utility_the_still_hunt` | — | — | **The Still Hunt** — Each turn ended without moving adds a stack, up to 3. Your next blow consumes them. | `charm` | 5 | Rift only | [The Larder Mother](Bestiary-Beast#the-larder-mother) | — |
 | <a name="utility_the_wood_remembers" id="utility_the_wood_remembers"></a>**The Wood Remembers**<br>Starts each battle with a wolf at your side, free of any reservation.<br>`utility_the_wood_remembers` | — | — | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `beast` | 10 | Rift only | [The White Wolf](Bestiary-Beast#the-white-wolf) | — |
 | <a name="utility_torch" id="utility_torch"></a>**Torch**<br>Reveals one more place on the overworld, and keeps your sight in the dark.<br>`utility_torch` | Skill 1 | — | — | — | 0 | 80g | — | — |
+| <a name="utility_trophy_cord" id="utility_trophy_cord"></a>**Trophy Cord**<br>+2 Damage for each different kind of foe you have killed this trip, up to +10.<br>`utility_trophy_cord` | — | — | **Trophy Cord** — +2 Damage for each different kind of foe you have killed this trip, up to +10. | `beast` | 3 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) | — |
 | <a name="utility_wolfsong_horn" id="utility_wolfsong_horn"></a>**Wolfsong Horn**<br>Starts each battle with a wolf. While it lives, the horn inflicts Root on foes within two tiles of you or it.<br>`utility_wolfsong_horn` | Speed 1 → 3 | Centred on you · area · speed 6 | **Wolf Companion** — Starts each battle with a wolf at your side, free of any reservation. | `signature` | 0 | Signature relic | — | bound to its bearer |
 
 ## Abilities

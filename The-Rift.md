@@ -43,6 +43,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
 | Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
+| The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 3 |
+| The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 2 |
 
 **Elite**
 
@@ -71,6 +73,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 0.75 |
 | Bear | [Bear](Bestiary-Beast#bear) ×3 | 0.45 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 0.45 |
+| The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 0.45 |
+| The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 0.3 |
 
 **Elite**
 

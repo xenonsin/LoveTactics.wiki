@@ -6,9 +6,9 @@ An **earned crossing**, opened by Mage 11 and Rogue 11.
 
 > Avoids the blow and answers it. Blinks out of reach, leaves a clone standing to take the hit, and stays unseen until the strike that kills.
 
-**9 items** — [Armor](#armor) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 4
+**10 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -18,12 +18,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_decoy" id="utility_decoy"></a>**Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | `trick` `illusion` | 15 | Found | — |
-| <a name="utility_substitution" id="utility_substitution"></a>**Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | `charm` `illusion` | 11 | Found | — |
-| <a name="utility_fourth_shadow" id="utility_fourth_shadow"></a>**The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | `signature` `shadow` | 11 | Signature relic | — |
-| <a name="utility_quick_draw" id="utility_quick_draw"></a>**The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | `trinket` | 12 | Found | rewrites a rule: staminaSurcharge |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_ambush_charm" id="utility_ambush_charm"></a>**Ambush Charm**<br>Adjacent weapons land a critical on a turn you open Invisible.<br>`utility_ambush_charm` | — | — | — | `illusion` | 11 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) | — |
+| <a name="utility_decoy" id="utility_decoy"></a>**Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | `trick` `illusion` | 15 | Found | — | — |
+| <a name="utility_substitution" id="utility_substitution"></a>**Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | `charm` `illusion` | 11 | Found | — | — |
+| <a name="utility_fourth_shadow" id="utility_fourth_shadow"></a>**The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | `signature` `shadow` | 11 | Signature relic | — | — |
+| <a name="utility_quick_draw" id="utility_quick_draw"></a>**The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | `trinket` | 12 | Found | — | rewrites a rule: staminaSurcharge |
 
 ## Abilities
 

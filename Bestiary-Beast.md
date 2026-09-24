@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**31 bodies**, 21 of them fielded by the rift. Shallowest tier first.
+**33 bodies**, 23 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Sabertooth](#sabertooth) · [Slime](#slime) · [The Longfang](#the-longfang) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -225,6 +225,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Manticores |
 
+## Sabertooth
+
+`character_sabertooth` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 20 | 3 | 17 | 0 | 6 | 3 | 4 | 4 | 4 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [Tawny Hide](Items-Creature#utility_tawny_hide) · [Wood-Walker](Items-Creature#utility_wood_walker) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Stalker's Mantle](Items-Assassin#armor_stalkers_mantle) · [Ambush Charm](Items-Ninja#utility_ambush_charm) · [Trophy Cord](Items-Hunter#utility_trophy_cord) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Pride · The Sabertooths |
+
 ## Slime
 
 `character_slime` · tier 2 · aggressive posture
@@ -240,6 +256,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
+
+## The Longfang
+
+`character_the_longfang` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 60 | 0 | 24 | 3 | 18 | 0 | 7 | 3 | 4 | 5 | 4 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [Tawny Hide](Items-Creature#utility_tawny_hide) · [Wood-Walker](Items-Creature#utility_wood_walker) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [The Longfang's Hunt](Items-Creature#utility_the_longfangs_hunt) |
+| **Drops** | [The Unbroken Stalk](Items-Assassin#utility_the_unbroken_stalk) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Pride |
 
 ## Wild Boar
 

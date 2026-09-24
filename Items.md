@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **963 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **971 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -16,7 +16,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 10 | 7 | 14 | **44** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 6 | 2 | 15 | 1 | **55** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 10 | 10 | 14 | 2 | **57** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 10 | 11 | 14 | 2 | **58** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 18 | 10 | 7 | 2 | **69** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 8 | 10 | 32 | — | **65** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 7 | 5 | 17 | 2 | **46** |
@@ -26,7 +26,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 4 | 4 | — | **9** |
+| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | 1 | 5 | 4 | — | **11** |
 | **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 5 | — | **13** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 8 | 2 | — | **10** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 4 | **10** |
@@ -56,7 +56,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Duelist](Items-Duelist)** | Fights one foe at a time. | 2 | — | 3 | 2 | — | **7** |
 | **[Herbalist](Items-Herbalist)** | Brews from the ground it stands on. | — | — | 3 | 2 | 3 | **8** |
 | **[Inquisitor](Items-Inquisitor)** | Marks a foe and executes it. | 1 | — | 2 | 5 | — | **8** |
-| **[Ninja](Items-Ninja)** | Avoids the blow and answers it. | — | 1 | 4 | 4 | — | **9** |
+| **[Ninja](Items-Ninja)** | Avoids the blow and answers it. | — | 1 | 5 | 4 | — | **10** |
 | **[Paladin](Items-Paladin)** | Stands as a ward for the party. | — | 2 | 4 | 5 | — | **11** |
 | **[Plague Knight](Items-Plague-Knight)** | Carries the plague into melee. | 2 | — | 5 | — | 1 | **8** |
 | **[Poacher](Items-Poacher)** | Traps first, kills second. | 1 | 2 | 5 | 3 | — | **11** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 84 | 2 | 85 | 32 | — | **203** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 85 | 2 | 88 | 32 | — | **207** |
 
