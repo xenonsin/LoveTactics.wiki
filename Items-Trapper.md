@@ -6,19 +6,20 @@ An **earned subclass**, opened by Hunter 7.
 
 > Prepares the ground before the fight reaches it. Traps are placed on tiles in advance and inflict Root or damage on whoever walks in.
 
-**9 items** — [Utility](#utility) 5 · [Abilities](#abilities) 3 · [Consumables](#consumables) 1
+**10 items** — [Utility](#utility) 6 · [Abilities](#abilities) 3 · [Consumables](#consumables) 1
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_caltrop_greaves" id="utility_caltrop_greaves"></a>**Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | — | `boots` | 7 | Found | — |
-| <a name="utility_the_bristling" id="utility_the_bristling"></a>**The Bristling**<br>Every 15 damage taken, sprays quills at every adjacent foe, inflicting Quilled.<br>`utility_the_bristling` | — | — | **Bristle** — Every 15 damage taken, sprays quills at every foe within 2, inflicting Quilled. | `pierce` | 7 | Rift only | [Manticore](Bestiary-Beast#manticore) |
-| <a name="utility_patient_line" id="utility_patient_line"></a>**The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | — | `signature` `primal` | 7 | Signature relic | — |
-| <a name="utility_trap_sense" id="utility_trap_sense"></a>**Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | — | `detect traps` | 7 | Found | — |
-| <a name="utility_tremor_cord" id="utility_tremor_cord"></a>**Tremor Cord**<br>Abilities see a Rooted foe through cover.<br>`utility_tremor_cord` | — | — | **Tremor Cord** — Abilities see a Rooted foe through cover. | `charm` | 7 | Rift only | [The Larder Mother](Bestiary-Beast#the-larder-mother) |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_caltrop_greaves" id="utility_caltrop_greaves"></a>**Caltrop Greaves**<br>Scatters caltrops on every tile you leave: the ground behind you turns against the enemy.<br>`utility_caltrop_greaves` | Movement 1 | — | — | — | `boots` | 7 | Found | — |
+| <a name="utility_hawk_bells" id="utility_hawk_bells"></a>**Hawk Bells**<br>Invisible foes within 3 tiles of you can be targeted.<br>`utility_hawk_bells` | — | — | **Hawk Bells** — Invisible foes within 3 tiles of you can be targeted. | — | `charm` | 7 | Rift only | [Hawk](Bestiary-Beast#hawk-character_hawk) |
+| <a name="utility_the_bristling" id="utility_the_bristling"></a>**The Bristling**<br>Every 15 damage taken, sprays quills at every adjacent foe, inflicting Quilled.<br>`utility_the_bristling` | — | — | **Bristle** — Every 15 damage taken, sprays quills at every foe within 2, inflicting Quilled. | [Quilled](Statuses#status_quilled) | `pierce` | 7 | Rift only | [Manticore](Bestiary-Beast#manticore) |
+| <a name="utility_patient_line" id="utility_patient_line"></a>**The Patient Line**<br>Every trap you have laid, and every trap you lay after, spreads a tile in each direction.<br>`utility_patient_line` | Skill 2 | Yourself · 10 stamina · speed 5 | — | — | `signature` `primal` | 7 | Signature relic | — |
+| <a name="utility_trap_sense" id="utility_trap_sense"></a>**Trap Sense Charm**<br>Reveals hidden enemy traps near you.<br>`utility_trap_sense` | Luck 2 | — | — | — | `detect traps` | 7 | Found | — |
+| <a name="utility_tremor_cord" id="utility_tremor_cord"></a>**Tremor Cord**<br>Abilities see a Rooted foe through cover.<br>`utility_tremor_cord` | — | — | **Tremor Cord** — Abilities see a Rooted foe through cover. | — | `charm` | 7 | Rift only | [The Larder Mother](Bestiary-Beast#the-larder-mother) |
 
 ## Abilities
 

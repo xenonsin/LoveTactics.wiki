@@ -8,7 +8,7 @@ An **earned crossing**, opened by Hunter 9 and Mage 9.
 
 **19 items** — [Weapons](#weapons) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 8
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -33,14 +33,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_bind_spirit" id="ability_bind_spirit"></a>**Bind Spirit**<br>Summons a wind spirit carrying a Gagging Storm that follows it.<br>`ability_bind_spirit` | — | Tile · reach 2 · speed 6 | `summon` `lightning` | 15 | 740g |
-| <a name="ability_call_spirit" id="ability_call_spirit"></a>**Call Spirit**<br>Summons a wind spirit that fights on its own. Reserves a fifth of your max mana.<br>`ability_call_spirit` | — | Tile · reach 2 · speed 5 | `summon` | 13 | 650g |
-| <a name="ability_lay_the_hex" id="ability_lay_the_hex"></a>**Lay the Hex**<br>Curses one piece of a foe's kit, and deals dark damage.<br>`ability_lay_the_hex` | Damage 13 → 23 | Enemy · reach 4 · 7 mana · speed 5 | `dark` `magical` | 11 | 565g |
-| <a name="ability_let_it_walk" id="ability_let_it_walk"></a>**Let It Walk**<br>Consumes a hex to summon a spirit. If it survives the fight, the hex returns.<br>`ability_let_it_walk` | — | Tile · reach 2 · 10 mana · speed 7 | `summon` `dark` | 9 | 390g |
-| <a name="ability_rebind" id="ability_rebind"></a>**Rebind**<br>Moves the caster's deepest hex onto an adjacent ally's kit.<br>`ability_rebind` | — | Ally · reach 1 · 6 mana · speed 4 | `dark` `magical` | 9 | 330g |
-| <a name="ability_rouse_the_binding" id="ability_rouse_the_binding"></a>**Rouse the Binding**<br>Wakes the caster's worst hex to strike: increase damage by 15% per point of depth.<br>`ability_rouse_the_binding` | Damage 12 → 22 | Enemy · reach 3 · 8 mana · speed 5 | `dark` `magical` | 10 | 520g |
-| <a name="ability_sink_the_anchor" id="ability_sink_the_anchor"></a>**Sink the Anchor**<br>Binds The Anchor into a foe's kit: that body cannot move at all.<br>`ability_sink_the_anchor` | — | Enemy · reach 2 · 16 mana · speed 10 | `dark` `magical` | 9 | 255g |
-| <a name="ability_speak_for_them" id="ability_speak_for_them"></a>**Speak for Them**<br>Silences every adjacent enemy for one turn per hex the caster carries.<br>`ability_speak_for_them` | — | Centred on you · square 1 · 9 mana · speed 6 | `dark` `magical` | 9 | 495g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_bind_spirit" id="ability_bind_spirit"></a>**Bind Spirit**<br>Summons a wind spirit carrying a Gagging Storm that follows it.<br>`ability_bind_spirit` | — | Tile · reach 2 · speed 6 | — | `summon` `lightning` | 15 | 740g |
+| <a name="ability_call_spirit" id="ability_call_spirit"></a>**Call Spirit**<br>Summons a wind spirit that fights on its own. Reserves a fifth of your max mana.<br>`ability_call_spirit` | — | Tile · reach 2 · speed 5 | — | `summon` | 13 | 650g |
+| <a name="ability_lay_the_hex" id="ability_lay_the_hex"></a>**Lay the Hex**<br>Curses one piece of a foe's kit, and deals dark damage.<br>`ability_lay_the_hex` | Damage 13 → 23 | Enemy · reach 4 · 7 mana · speed 5 | — | `dark` `magical` | 11 | 565g |
+| <a name="ability_let_it_walk" id="ability_let_it_walk"></a>**Let It Walk**<br>Consumes a hex to summon a spirit. If it survives the fight, the hex returns.<br>`ability_let_it_walk` | — | Tile · reach 2 · 10 mana · speed 7 | — | `summon` `dark` | 9 | 390g |
+| <a name="ability_rebind" id="ability_rebind"></a>**Rebind**<br>Moves the caster's deepest hex onto an adjacent ally's kit.<br>`ability_rebind` | — | Ally · reach 1 · 6 mana · speed 4 | — | `dark` `magical` | 9 | 330g |
+| <a name="ability_rouse_the_binding" id="ability_rouse_the_binding"></a>**Rouse the Binding**<br>Wakes the caster's worst hex to strike: increase damage by 15% per point of depth.<br>`ability_rouse_the_binding` | Damage 12 → 22 | Enemy · reach 3 · 8 mana · speed 5 | — | `dark` `magical` | 10 | 520g |
+| <a name="ability_sink_the_anchor" id="ability_sink_the_anchor"></a>**Sink the Anchor**<br>Binds The Anchor into a foe's kit: that body cannot move at all.<br>`ability_sink_the_anchor` | — | Enemy · reach 2 · 16 mana · speed 10 | — | `dark` `magical` | 9 | 255g |
+| <a name="ability_speak_for_them" id="ability_speak_for_them"></a>**Speak for Them**<br>Silences every adjacent enemy for one turn per hex the caster carries.<br>`ability_speak_for_them` | — | Centred on you · square 1 · 9 mana · speed 6 | [Silenced](Statuses#status_silenced) | `dark` `magical` | 9 | 495g |
 

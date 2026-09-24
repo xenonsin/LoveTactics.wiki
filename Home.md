@@ -11,47 +11,48 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 179 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 34
+- **[Bestiary](Bestiary)** — all 196 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 51
   - [Construct](Bestiary-Construct) — 14
   - [Demon](Bestiary-Demon) — 24
   - [Elemental](Bestiary-Elemental) — 11
   - [Humanoid](Bestiary-Humanoid) — 79
   - [Object](Bestiary-Object) — 9
   - [Undead](Bestiary-Undead) — 8
-- **[Items](Items)** — all 978 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 44
+- **[Statuses](Statuses)** — all 151 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1036 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 47
   - [Apothecary](Items-Apothecary) — 8
   - [Artificer](Items-Artificer) — 6
   - [Assassin](Items-Assassin) — 11
-  - [Barbarian](Items-Barbarian) — 13
+  - [Barbarian](Items-Barbarian) — 14
   - [Battlemage](Items-Battlemage) — 8
-  - [Beastmaster](Items-Beastmaster) — 10
-  - [Bombardier](Items-Bombardier) — 10
-  - [Bulwark](Items-Bulwark) — 12
+  - [Beastmaster](Items-Beastmaster) — 11
+  - [Bombardier](Items-Bombardier) — 11
+  - [Bulwark](Items-Bulwark) — 13
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 212
+  - [Creature](Items-Creature) — 234
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 20
   - [Duelist](Items-Duelist) — 7
   - [Elementalist](Items-Elementalist) — 13
   - [Exorcist](Items-Exorcist) — 9
-  - [Fighter](Items-Fighter) — 55
+  - [Fighter](Items-Fighter) — 58
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 59
+  - [Hunter](Items-Hunter) — 62
   - [Inquisitor](Items-Inquisitor) — 8
-  - [Knight](Items-Knight) — 69
-  - [Mage](Items-Mage) — 65
+  - [Knight](Items-Knight) — 78
+  - [Mage](Items-Mage) — 68
   - [Mammonite](Items-Mammonite) — 11
   - [Monk](Items-Monk) — 11
-  - [Necromancer](Items-Necromancer) — 12
+  - [Necromancer](Items-Necromancer) — 13
   - [Ninja](Items-Ninja) — 10
-  - [Paladin](Items-Paladin) — 11
+  - [Paladin](Items-Paladin) — 12
   - [Plague Knight](Items-Plague-Knight) — 8
   - [Poacher](Items-Poacher) — 11
   - [Poisoner](Items-Poisoner) — 8
-  - [Priest](Items-Priest) — 46
-  - [Rogue](Items-Rogue) — 40
+  - [Priest](Items-Priest) — 50
+  - [Rogue](Items-Rogue) — 43
   - [Saboteur](Items-Saboteur) — 7
   - [Sentinel](Items-Sentinel) — 12
   - [Shaman](Items-Shaman) — 19
@@ -61,8 +62,8 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Theurge](Items-Theurge) — 11
   - [Thief](Items-Thief) — 7
   - [Totemist](Items-Totemist) — 6
-  - [Trapper](Items-Trapper) — 9
+  - [Trapper](Items-Trapper) — 10
   - [Vanguard](Items-Vanguard) — 8
-  - [Warbrewer](Items-Warbrewer) — 7
+  - [Warbrewer](Items-Warbrewer) — 8
   - [Warden](Items-Warden) — 10
   - [Warlord](Items-Warlord) — 11

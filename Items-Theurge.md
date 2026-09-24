@@ -8,7 +8,7 @@ An **earned crossing**, opened by Mage 15 and Priest 15.
 
 **11 items** — [Weapons](#weapons) 1 · [Utility](#utility) 6 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -18,14 +18,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_pilgrims_sandals" id="utility_pilgrims_sandals"></a>**Pilgrim's Sandals**<br>Leaves Sanctuary on every tile you step off, and the walking heals you.<br>`utility_pilgrims_sandals` | Movement 1 | — | — | `boots` `holy` | 15 | Found | — |
-| <a name="utility_second_utterance" id="utility_second_utterance"></a>**Second Utterance**<br>When one of your channels resolves, your next channeled spell needs no wind-up.<br>`utility_second_utterance` | Magic Damage 1<br>Speed 1 | — | **Second Utterance** — When a channel of yours resolves, your next channeled spell needs no wind-up. | `charm` | 15 | Found | — |
-| <a name="utility_kept_vigil" id="utility_kept_vigil"></a>**The Kept Vigil**<br>Start each battle Blessed. Recover 4 mana after every fight you clear on an expedition.<br>`utility_kept_vigil` | — | — | — | `charm` | 15 | Found | opens the fight with a boon<br>acts between fights |
-| <a name="utility_poured_measure" id="utility_poured_measure"></a>**The Poured Measure**<br>Adjacent abilities heal you for half the mana they cost.<br>`utility_poured_measure` | Magic Defense 1<br>Mana Drawn Back 0.5 | — | — | `charm` `holy` | 15 | Found | — |
-| <a name="utility_unbroken_vigil" id="utility_unbroken_vigil"></a>**The Unbroken Vigil**<br>Channeled: heals your side and burns theirs, scaled by how long you hold it.<br>`utility_unbroken_vigil` | Damage 8 → 20<br>Luck 2 | Centred on you · square 3 · 14 mana · speed 6 · wind-up 1–6 | — | `signature` `holy` | 15 | Signature relic | — |
-| <a name="utility_vigil_beads" id="utility_vigil_beads"></a>**Vigil Beads**<br>Channelled spells cannot be interrupted, by anything.<br>`utility_vigil_beads` | Magic Defense 2 | — | **Vigil Beads** — Your channels cannot be interrupted, by anything. | `charm` `holy` | 15 | Found | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_pilgrims_sandals" id="utility_pilgrims_sandals"></a>**Pilgrim's Sandals**<br>Leaves Sanctuary on every tile you step off, and the walking heals you.<br>`utility_pilgrims_sandals` | Movement 1 | — | — | [Regeneration](Statuses#status_regen) | `boots` `holy` | 15 | Found | — |
+| <a name="utility_second_utterance" id="utility_second_utterance"></a>**Second Utterance**<br>When one of your channels resolves, your next channeled spell needs no wind-up.<br>`utility_second_utterance` | Magic Damage 1<br>Speed 1 | — | **Second Utterance** — When a channel of yours resolves, your next channeled spell needs no wind-up. | — | `charm` | 15 | Found | — |
+| <a name="utility_kept_vigil" id="utility_kept_vigil"></a>**The Kept Vigil**<br>Start each battle Blessed. Recover 4 mana after every fight you clear on an expedition.<br>`utility_kept_vigil` | — | — | — | [Blessing](Statuses#status_blessing) | `charm` | 15 | Found | opens the fight with a boon<br>acts between fights |
+| <a name="utility_poured_measure" id="utility_poured_measure"></a>**The Poured Measure**<br>Adjacent abilities heal you for half the mana they cost.<br>`utility_poured_measure` | Magic Defense 1<br>Mana Drawn Back 0.5 | — | — | — | `charm` `holy` | 15 | Found | — |
+| <a name="utility_unbroken_vigil" id="utility_unbroken_vigil"></a>**The Unbroken Vigil**<br>Channeled: heals your side and burns theirs, scaled by how long you hold it.<br>`utility_unbroken_vigil` | Damage 8 → 20<br>Luck 2 | Centred on you · square 3 · 14 mana · speed 6 · wind-up 1–6 | — | — | `signature` `holy` | 15 | Signature relic | — |
+| <a name="utility_vigil_beads" id="utility_vigil_beads"></a>**Vigil Beads**<br>Channelled spells cannot be interrupted, by anything.<br>`utility_vigil_beads` | Magic Defense 2 | — | **Vigil Beads** — Your channels cannot be interrupted, by anything. | — | `charm` `holy` | 15 | Found | — |
 
 ## Abilities
 

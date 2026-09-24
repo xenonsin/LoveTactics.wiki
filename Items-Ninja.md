@@ -8,7 +8,7 @@ An **earned crossing**, opened by Mage 11 and Rogue 11.
 
 **10 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -18,20 +18,20 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
-| <a name="utility_ambush_charm" id="utility_ambush_charm"></a>**Ambush Charm**<br>Adjacent weapons land a critical on a turn you open Invisible.<br>`utility_ambush_charm` | — | — | — | `illusion` | 11 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) | — |
-| <a name="utility_decoy" id="utility_decoy"></a>**Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | `trick` `illusion` | 15 | Found | — | — |
-| <a name="utility_substitution" id="utility_substitution"></a>**Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | `charm` `illusion` | 11 | Found | — | — |
-| <a name="utility_fourth_shadow" id="utility_fourth_shadow"></a>**The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | `signature` `shadow` | 11 | Signature relic | — | — |
-| <a name="utility_quick_draw" id="utility_quick_draw"></a>**The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | `trinket` | 12 | Found | — | rewrites a rule: staminaSurcharge |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_ambush_charm" id="utility_ambush_charm"></a>**Ambush Charm**<br>Adjacent weapons land a critical on a turn you open Invisible.<br>`utility_ambush_charm` | — | — | — | — | `illusion` | 11 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) | — |
+| <a name="utility_decoy" id="utility_decoy"></a>**Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | [Invisible](Statuses#status_invisible) | `trick` `illusion` | 15 | Found | — | — |
+| <a name="utility_substitution" id="utility_substitution"></a>**Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | — | `charm` `illusion` | 11 | Found | — | — |
+| <a name="utility_fourth_shadow" id="utility_fourth_shadow"></a>**The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | — | `signature` `shadow` | 11 | Signature relic | — | — |
+| <a name="utility_quick_draw" id="utility_quick_draw"></a>**The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | — | `trinket` | 12 | Found | — | rewrites a rule: staminaSurcharge |
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_mirror_image" id="ability_mirror_image"></a>**Mirror Image**<br>Plants a fragile double of you and turns you Invisible until your next turn.<br>`ability_mirror_image` | — | Tile · reach 1 · 8 mana · speed 4 | `illusion` `utility` | 14 | 695g |
-| <a name="ability_scatterlight" id="ability_scatterlight"></a>**Scatterlight**<br>Throws three doubles onto random nearby tiles, and swaps you into one of their places.<br>`ability_scatterlight` | — | Yourself · 14 mana · speed 5 | `illusion` `utility` | 12 | 610g |
-| <a name="ability_shadow_trade" id="ability_shadow_trade"></a>**Shadow Trade**<br>Trades places with one of your clones, at any distance.<br>`ability_shadow_trade` | — | Yourself · 6 mana · speed 2 | `illusion` `utility` | 11 | 300g |
-| <a name="ability_vanishing_strike" id="ability_vanishing_strike"></a>**Vanishing Strike**<br>Strikes a foe, slips back a tile, and turns you Invisible until your next turn.<br>`ability_vanishing_strike` | Damage 11 → 21 | Enemy · reach 1 · 7 stamina · speed 2 | `pierce` `physical` `guile` | 11 | 475g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_mirror_image" id="ability_mirror_image"></a>**Mirror Image**<br>Plants a fragile double of you and turns you Invisible until your next turn.<br>`ability_mirror_image` | — | Tile · reach 1 · 8 mana · speed 4 | [Invisible](Statuses#status_invisible) | `illusion` `utility` | 14 | 695g |
+| <a name="ability_scatterlight" id="ability_scatterlight"></a>**Scatterlight**<br>Throws three doubles onto random nearby tiles, and swaps you into one of their places.<br>`ability_scatterlight` | — | Yourself · 14 mana · speed 5 | — | `illusion` `utility` | 12 | 610g |
+| <a name="ability_shadow_trade" id="ability_shadow_trade"></a>**Shadow Trade**<br>Trades places with one of your clones, at any distance.<br>`ability_shadow_trade` | — | Yourself · 6 mana · speed 2 | — | `illusion` `utility` | 11 | 300g |
+| <a name="ability_vanishing_strike" id="ability_vanishing_strike"></a>**Vanishing Strike**<br>Strikes a foe, slips back a tile, and turns you Invisible until your next turn.<br>`ability_vanishing_strike` | Damage 11 → 21 | Enemy · reach 1 · 7 stamina · speed 2 | [Invisible](Statuses#status_invisible) | `pierce` `physical` `guile` | 11 | 475g |
 

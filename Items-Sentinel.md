@@ -8,32 +8,32 @@ An **earned subclass**, opened by Knight 5.
 
 **12 items** — [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | `signature` `shield` | 5 | Signature relic |
-| <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | `plate` | 5 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | --- | :--: | --- |
+| <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | [Defending](Statuses#status_defending)<br>[Taunt](Statuses#status_taunt) | `signature` `shield` | 5 | Signature relic |
+| <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | — | `plate` | 5 | Found |
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_the_answered_wish" id="utility_the_answered_wish"></a>**The Answered Wish**<br>Whoever damages you catches fire.<br>`utility_the_answered_wish` | — | — | **Wanting Costs** — Whoever damages it catches fire. | `charm` `fire` | 8 | Found | • [Fire Elemental](Bestiary-Elemental#fire-elemental)<br>• [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
-| <a name="utility_the_close_herd" id="utility_the_close_herd"></a>**The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | `charm` `nature` | 5 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) |
-| <a name="utility_held_line" id="utility_held_line"></a>**The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | `trinket` | 12 | Found | [Knight](Bestiary-Humanoid#knight) |
-| <a name="utility_lent_aegis" id="utility_lent_aegis"></a>**The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | `structure` | 5 | Found | — |
-| <a name="utility_the_slow_circle" id="utility_the_slow_circle"></a>**The Slow Circle**<br>Your melee blows tether a foe to you. It pays to end its turn away from you.<br>`utility_the_slow_circle` | — | — | **The Slow Circle** — Your melee blows tether a foe to you. It pays to end its turn away from you. | `charm` `dark` | 7 | Found | • [Elder Lamia](Bestiary-Demon#elder-lamia)<br>• [Lamia](Bestiary-Demon#lamia) |
-| <a name="utility_unyielding_seal" id="utility_unyielding_seal"></a>**Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | `charm` | 5 | Found | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_the_answered_wish" id="utility_the_answered_wish"></a>**The Answered Wish**<br>Whoever damages you catches fire.<br>`utility_the_answered_wish` | — | — | **Wanting Costs** — Whoever damages it catches fire. | [Burn](Statuses#status_burn) | `charm` `fire` | 8 | Found | • [Fire Elemental](Bestiary-Elemental#fire-elemental)<br>• [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
+| <a name="utility_the_close_herd" id="utility_the_close_herd"></a>**The Close Herd**<br>Recovers health each tick while at least one ally stands beside you.<br>`utility_the_close_herd` | — | — | **Herd Warmth** — Recovers health each tick while at least one ally stands beside you. | — | `charm` `nature` | 5 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) |
+| <a name="utility_held_line" id="utility_held_line"></a>**The Held Line**<br>Raises defense by 3 while an ally is adjacent. Lowers it by 3 while none is.<br>`utility_held_line` | — | — | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks.<br>**Standing Order** — Fights with less defense while no ally stands beside it. | — | `trinket` | 12 | Found | [Knight](Bestiary-Humanoid#knight) |
+| <a name="utility_lent_aegis" id="utility_lent_aegis"></a>**The Lent Aegis**<br>Braces an ally by stripping the bearer's own guard for as long as it holds.<br>`utility_lent_aegis` | Defense -1<br>Magic Defense 2 | Ally · reach 4 · 8 stamina · speed 3 | — | [Given Guard](Statuses#status_given_guard)<br>[Lent Guard](Statuses#status_lent_guard) | `structure` | 5 | Found | — |
+| <a name="utility_the_slow_circle" id="utility_the_slow_circle"></a>**The Slow Circle**<br>Your melee blows tether a foe to you. It pays to end its turn away from you.<br>`utility_the_slow_circle` | — | — | **The Slow Circle** — Your melee blows tether a foe to you. It pays to end its turn away from you. | [Coiled](Statuses#status_coiled) | `charm` `dark` | 7 | Found | • [Elder Lamia](Bestiary-Demon#elder-lamia)<br>• [Lamia](Bestiary-Demon#lamia) |
+| <a name="utility_unyielding_seal" id="utility_unyielding_seal"></a>**Unyielding Seal**<br>Spend mana to shrug off any debuff the moment it lands.<br>`utility_unyielding_seal` | Magic Defense 2 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | — | `charm` | 5 | Found | — |
 
 ## Abilities
 
-| Item | Use | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- |
-| <a name="ability_safeguard" id="ability_safeguard"></a>**Safeguard**<br>Trade places with an ally. Both of you brace, by a share of your own defense.<br>`ability_safeguard` | Ally · reach 2 · 7 stamina · speed 5 | `impact` | 5 | 300g |
-| <a name="ability_shared_burden" id="ability_shared_burden"></a>**Shared Burden**<br>Bonds an ally: half of every wound they take is borne by you instead, wherever you stand.<br>`ability_shared_burden` | unit · reach 3 · 10 stamina · speed 4 | `impact` | 5 | 210g |
-| <a name="ability_single_combat" id="ability_single_combat"></a>**Single Combat**<br>Inflicts Duelbound on the caster and a foe.<br>`ability_single_combat` | Enemy · reach 3 · 10 stamina · speed 3 | `physical` | 9 | 475g |
-| <a name="ability_straw_sentry" id="ability_straw_sentry"></a>**Straw Sentry**<br>Plants a lifeless dummy and inflicts Taunt on nearby foes, onto it instead of you.<br>`ability_straw_sentry` | Tile · reach 3 · 10 stamina · speed 5 | `decoy` `taunt` | 12 | 610g |
+| Item | Use | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | :--: | --- |
+| <a name="ability_safeguard" id="ability_safeguard"></a>**Safeguard**<br>Trade places with an ally. Both of you brace, by a share of your own defense.<br>`ability_safeguard` | Ally · reach 2 · 7 stamina · speed 5 | [Defending](Statuses#status_defending) | `impact` | 5 | 300g |
+| <a name="ability_shared_burden" id="ability_shared_burden"></a>**Shared Burden**<br>Bonds an ally: half of every wound they take is borne by you instead, wherever you stand.<br>`ability_shared_burden` | unit · reach 3 · 10 stamina · speed 4 | [Shared Burden](Statuses#status_shared_burden) | `impact` | 5 | 210g |
+| <a name="ability_single_combat" id="ability_single_combat"></a>**Single Combat**<br>Inflicts Duelbound on the caster and a foe.<br>`ability_single_combat` | Enemy · reach 3 · 10 stamina · speed 3 | [Duelbound](Statuses#status_duelbound) | `physical` | 9 | 475g |
+| <a name="ability_straw_sentry" id="ability_straw_sentry"></a>**Straw Sentry**<br>Plants a lifeless dummy and inflicts Taunt on nearby foes, onto it instead of you.<br>`ability_straw_sentry` | Tile · reach 3 · 10 stamina · speed 5 | [Taunt](Statuses#status_taunt) | `decoy` `taunt` | 12 | 610g |
 

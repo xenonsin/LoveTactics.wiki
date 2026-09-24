@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**34 bodies**, 23 of them fielded by the rift. Shallowest tier first.
+**51 bodies**, 38 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Sabertooth](#sabertooth) · [Slime](#slime) · [The Longfang](#the-longfang) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Gula, the Apex](#gula-the-apex) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Apex](#gula-the-apex) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -38,7 +38,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
 
-## Hawk
+## Hawk (`character_falconers_hawk`)
+
+`character_falconers_hawk` · tier 1
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 16 | — | 6 | 0 | 2 | 2 | 7 | 6 | 2 | 5 |
+
+| | |
+|---|---|
+| **Hide** | pierce −2 · slash +2 |
+| **Carries** | [Talons](Items-Creature#weapon_talons) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Hawk (`character_hawk`)
 
 `character_hawk` · tier 1
 
@@ -49,9 +63,24 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
-| **Carries** | [Talons](Items-Creature#weapon_talons) |
+| **Carries** | [Raking Talons](Items-Creature#weapon_raking_talons) *(opens with)* |
+| **Drops** | [Hawk Bells](Items-Trapper#utility_hawk_bells) |
 | **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
-| **Stands in** | The Sated |
+| **Stands in** | A Cast of Hawks · The Eyrie |
+
+## Moss Sloughling
+
+`character_moss_sloughling` · tier 1 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 12 | 0 | 10 | 2 | 6 | 0 | 1 | 1 | 4 | 5 | 3 | 2 |
+
+| | |
+|---|---|
+| **Hide** | acid +2 · ice −2 |
+| **Carries** | [Rejoin](Items-Creature#ability_rejoin) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Mossy Body](Items-Creature#utility_mossy_body) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Raven
 
@@ -111,8 +140,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Fangs](Items-Creature#weapon_wolf_fangs) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [Pack Presence](Items-Creature#utility_pack_presence) · [Howl](Items-Creature#ability_howl_lesser) |
 | **Drops** | [Ravener's Hide](Items-Hunter#armor_raveners_hide) · [In and Out](Items-Skirmisher#utility_in_and_out) |
-| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
-| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Where** | **on the stair** at [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Wolf Pack |
 
 ## Alpha Wyvern
@@ -193,6 +221,54 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | no natural weapon at all: it cannot strike |
 
+## Cinder Slime
+
+`character_cinder_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · water −3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Cinder Body](Items-Creature#utility_cinder_body) |
+| **Drops** | [Seething Core](Items-Fighter#utility_seething_core) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Caldera King · The Cinder Slimes |
+
+## Crystal Slime
+
+`character_crystal_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | dark −3 · holy +3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Crystal Body](Items-Creature#utility_crystal_body) |
+| **Drops** | [Pecking Order](Items-Mage#utility_pecking_order) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Apex Crystal · The Crystal Slimes |
+
+## Frost Slime
+
+`character_frost_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −3 · ice +3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Frost Body](Items-Creature#utility_frost_body) |
+| **Drops** | [Idle Hands](Items-Knight#utility_idle_hands) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Glacier King · The Still Slimes |
+
 ## Giant Spider
 
 `character_giant_spider` · tier 2 · aggressive posture
@@ -225,6 +301,54 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Manticores |
 
+## Mimic Slime
+
+`character_mimic_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | lightning +3 · water −3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Mimic Body](Items-Creature#utility_mimic_body) |
+| **Drops** | [Copycat](Items-Alchemist#utility_copycat) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Many-Faced King · The Mimic Slimes |
+
+## Moss Slime
+
+`character_moss_slime` · tier 2 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 40 | 0 | 16 | 2 | 11 | 0 | 1 | 2 | 3 | 3 | 3 | 2 |
+
+| | |
+|---|---|
+| **Hide** | acid +3 · ice −3 |
+| **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Coalesce](Items-Creature#ability_coalesce) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Mossy Body](Items-Creature#utility_mossy_body) |
+| **Drops** | [Mosswrap](Items-Hunter#armor_mosswrap) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Moss King · The Moss Slimes |
+
+## Rime Slime
+
+`character_rime_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −3 · ice +3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Rime Body](Items-Creature#utility_rime_body) |
+| **Drops** | [Unhurried Coat](Items-Knight#armor_unhurried_coat) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Glacier King · The Still Slimes |
+
 ## Sabertooth
 
 `character_sabertooth` · tier 2 · aggressive posture
@@ -253,9 +377,25 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | acid +3 · ice −3 |
 | **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Amorphous Body](Items-Creature#utility_amorphous_body) |
-| **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) |
+| **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) · [Ledger Coin](Items-Rogue#utility_ledger_coin) |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
+
+## Snowdrift Slime
+
+`character_snowdrift_slime` · tier 2 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −3 · ice +3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Snowdrift Body](Items-Creature#utility_snowdrift_body) |
+| **Drops** | [Snowbank](Items-Knight#utility_snowbank) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Still Slimes |
 
 ## The Longfang
 
@@ -272,6 +412,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Unbroken Stalk](Items-Assassin#utility_the_unbroken_stalk) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Pride |
+
+## Velvet Slime
+
+`character_velvet_slime` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 16 | 2 | 12 | 0 | 2 | 2 | 3 | 4 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · ice −3 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Velvet Body](Items-Creature#utility_velvet_body) |
+| **Drops** | [Velvet Glove](Items-Priest#utility_velvet_glove) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Velvet Queen · The Velvet Slimes |
 
 ## Wild Boar
 
@@ -321,6 +477,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Scorched Glade |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Griffin
+
+`character_griffin` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 112 | 0 | 24 | 3 | 15 | 0 | 7 | 5 | 6 | 5 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | pierce −3 · slash +3 · wind +3 |
+| **Carries** | [Beak and Claw](Items-Creature#weapon_beak_and_claw) *(opens with)* · [Griffin's Wings](Items-Creature#utility_griffin_wings) · [Griffin's Temper](Items-Creature#utility_griffin_temper) |
+| **Drops** | [Gorger's Beak](Items-Warbrewer#utility_gorgers_beak) · [Tithe Feather](Items-Beastmaster#utility_tithe_feather) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Eyrie |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Meandering Stag
 
@@ -394,14 +567,15 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 152 | 0 | 24 | 2 | 15 | 0 | 12 | 5 | 2 | 2 | 4 | 5 |
+| 152 | 0 | 30 | 3 | 9 | 0 | 4 | 5 | 4 | 5 | 4 | 5 |
 
 | | |
 |---|---|
 | **Hide** | impact +4 · slash −4 |
-| **Carries** | [Glutted Bulk](Items-Creature#weapon_glutted_bulk) *(opens with)* · [Distended Hide](Items-Creature#utility_distended_hide) |
-| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
-| **Stands in** | The Sated |
+| **Carries** | [Glutted Bulk](Items-Creature#weapon_glutted_bulk) *(opens with)* · [Distended Hide](Items-Creature#utility_distended_hide) · [Retch](Items-Creature#ability_retch) · [Settle](Items-Creature#ability_settle) |
+| **Drops** | [Bile Sac](Items-Bombardier#ability_bile_sac) · [Bottomless Gut](Items-Barbarian#utility_bottomless_gut) · [Distended Girth](Items-Bulwark#armor_distended_girth) · [Second Helping](Items-Necromancer#ability_second_helping) · [Sated](Items-Paladin#utility_sated_charm) |
+| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
+| **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## The Sow
@@ -515,6 +689,57 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Underbite](Items-Creature#weapon_underbite) *(opens with)* · [Tunnel](Items-Creature#ability_tunnel) · [Old Breath](Items-Creature#ability_old_breath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Apex Crystal
+
+`character_apex_crystal` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 24 | 2 | 16 | 0 | 3 | 3 | 3 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | dark −5 · holy +5 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Apex Facet](Items-Creature#utility_apex_facet) |
+| **Drops** | [Station](Items-Mage#utility_station) · [Above Reproach](Items-Mage#armor_above_reproach) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Apex Crystal |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Caldera King
+
+`character_caldera_king` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 24 | 2 | 16 | 0 | 3 | 3 | 3 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire +5 · water −5 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Caldera Heart](Items-Creature#utility_caldera_heart) |
+| **Drops** | [Caldera Plate](Items-Fighter#armor_caldera_plate) · [Flashpoint](Items-Fighter#utility_flashpoint) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Caldera King |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Glacier King
+
+`character_glacier_king` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 24 | 2 | 16 | 0 | 3 | 3 | 3 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −5 · ice +5 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Glacier Heart](Items-Creature#utility_glacier_heart) |
+| **Drops** | [The Slow Hour](Items-Knight#utility_the_slow_hour) · [Stillwater](Items-Knight#utility_stillwater) · [Heavy Lids](Items-Knight#utility_heavy_lids) · [Deep Sleep](Items-Knight#utility_deep_sleep) · [Snowslide](Items-Knight#utility_snowslide) · [Patient Blade](Items-Knight#utility_patient_blade) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Glacier King |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
 ## Gula, the Apex
 
 `character_gula_the_apex` · tier 4 · aggressive posture
@@ -542,8 +767,59 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | acid +5 · ice −5 |
 | **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Engulf](Items-Creature#ability_engulf) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Sovereign Mass](Items-Creature#utility_sovereign_mass) |
-| **Drops** | [The Unbroken Surface](Items-Alchemist#utility_unbroken_surface) · [Iron Plate](Items-Fighter#armor_iron_plate) · [Quicksilver Mantle](Items-Alchemist#armor_quicksilver_mantle) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) |
+| **Drops** | [The Unbroken Surface](Items-Alchemist#utility_unbroken_surface) · [Iron Plate](Items-Fighter#armor_iron_plate) · [Quicksilver Mantle](Items-Alchemist#armor_quicksilver_mantle) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Compound Purse](Items-Rogue#utility_compound_purse) · [Usurer's Scale](Items-Rogue#utility_usurers_scale) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The King Slime |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Many-Faced King
+
+`character_many_faced_king` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 24 | 2 | 16 | 0 | 3 | 3 | 3 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | lightning +5 · water −5 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Many Faces](Items-Creature#utility_many_faces) |
+| **Drops** | [Mirror Mask](Items-Alchemist#utility_mirror_mask) · [Second Self](Items-Alchemist#utility_second_self) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Many-Faced King |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Moss King
+
+`character_moss_king_slime` · tier 4 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 160 | 0 | 24 | 2 | 16 | 0 | 2 | 3 | 3 | 3 | 5 | 2 |
+
+| | |
+|---|---|
+| **Hide** | acid +5 · ice −5 |
+| **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Engulf](Items-Creature#ability_engulf) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Moss Crown](Items-Creature#utility_moss_crown) · [Coalesce](Items-Creature#ability_coalesce) |
+| **Drops** | [Crown of the Court](Items-Hunter#utility_crown_of_the_court) · [The Moss Heart](Items-Hunter#utility_moss_heart) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Moss King |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Velvet Queen
+
+`character_velvet_queen` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 24 | 2 | 16 | 0 | 3 | 3 | 3 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire +5 · ice −5 |
+| **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Velvet Train](Items-Creature#utility_velvet_train) |
+| **Drops** | [Kept Suitors](Items-Priest#utility_kept_suitors) · [Loosened Laces](Items-Priest#utility_loosened_laces) · [Silk Lining](Items-Priest#armor_silk_lining) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Velvet Queen |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

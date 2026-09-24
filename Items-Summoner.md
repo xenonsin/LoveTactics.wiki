@@ -8,14 +8,14 @@ An **earned subclass**, opened by Mage 7.
 
 **9 items** — [Utility](#utility) 2 · [Abilities](#abilities) 7
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="utility_mana_wellspring" id="utility_mana_wellspring"></a>**Mana Wellspring**<br>Mana slowly returns, alone of all the pools.<br>`utility_mana_wellspring` | Magic Damage 1 | — | **Arcane Reservoir** — Your mana slowly regenerates. The one pool that does. | `arcane` | 7 | Found |
-| <a name="utility_court_kept_waiting" id="utility_court_kept_waiting"></a>**The Court Kept Waiting**<br>Braces and hastens every summon you hold, each lent force by the others standing.<br>`utility_court_kept_waiting` | Magic Defense 2 | Yourself · 12 mana · speed 6 | — | `signature` `arcane` | 7 | Signature relic |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | --- | :--: | --- |
+| <a name="utility_mana_wellspring" id="utility_mana_wellspring"></a>**Mana Wellspring**<br>Mana slowly returns, alone of all the pools.<br>`utility_mana_wellspring` | Magic Damage 1 | — | **Arcane Reservoir** — Your mana slowly regenerates. The one pool that does. | — | `arcane` | 7 | Found |
+| <a name="utility_court_kept_waiting" id="utility_court_kept_waiting"></a>**The Court Kept Waiting**<br>Braces and hastens every summon you hold, each lent force by the others standing.<br>`utility_court_kept_waiting` | Magic Defense 2 | Yourself · 12 mana · speed 6 | — | [Defending](Statuses#status_defending)<br>[Empowered](Statuses#status_empowered) | `signature` `arcane` | 7 | Signature relic |
 
 ## Abilities
 

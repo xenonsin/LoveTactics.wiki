@@ -8,7 +8,7 @@ An **earned subclass**, opened by Priest 5.
 
 **11 items** — [Utility](#utility) 7 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
@@ -24,10 +24,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="ability_asura_strike" id="ability_asura_strike"></a>**Asura Strike**<br>Consume all your chi in one blow. Increase damage by 6 per chi.<br>`ability_asura_strike` | Damage 10 → 20 | Enemy · reach 1 · 10 stamina · speed 7 | — | `fist` `physical` | 5 | 300g |
-| <a name="ability_binding_grace" id="ability_binding_grace"></a>**Binding Grace**<br>Applies Magic Denied and Disarm.<br>`ability_binding_grace` | — | Ally · reach 4 · 13 mana · speed 3 | — | `holy` `magical` | 12 | 610g |
-| <a name="ability_flurry" id="ability_flurry"></a>**Flurry**<br>Throws three bare-handed strikes in one motion. Consume 3 chi.<br>`ability_flurry` | — | Enemy · reach 1 · 6 stamina · speed 5 | — | `fist` `physical` | 14 | 695g |
-| <a name="ability_keen_senses" id="ability_keen_senses"></a>**Keen Senses**<br>On being attacked: strike first before the blow lands.<br>`ability_keen_senses` | — | — | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `holy` `reaction` | 9 | 475g |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_asura_strike" id="ability_asura_strike"></a>**Asura Strike**<br>Consume all your chi in one blow. Increase damage by 6 per chi.<br>`ability_asura_strike` | Damage 10 → 20 | Enemy · reach 1 · 10 stamina · speed 7 | — | — | `fist` `physical` | 5 | 300g |
+| <a name="ability_binding_grace" id="ability_binding_grace"></a>**Binding Grace**<br>Applies Magic Denied and Disarm.<br>`ability_binding_grace` | — | Ally · reach 4 · 13 mana · speed 3 | — | [Disarmed](Statuses#status_disarmed)<br>[Magic Denied](Statuses#status_magic_denied) | `holy` `magical` | 12 | 610g |
+| <a name="ability_flurry" id="ability_flurry"></a>**Flurry**<br>Throws three bare-handed strikes in one motion. Consume 3 chi.<br>`ability_flurry` | — | Enemy · reach 1 · 6 stamina · speed 5 | — | — | `fist` `physical` | 14 | 695g |
+| <a name="ability_keen_senses" id="ability_keen_senses"></a>**Keen Senses**<br>On being attacked: strike first before the blow lands.<br>`ability_keen_senses` | — | — | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | — | `holy` `reaction` | 9 | 475g |
 

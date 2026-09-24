@@ -8,23 +8,23 @@ An **earned subclass**, opened by Alchemist 5.
 
 **8 items** — [Utility](#utility) 4 · [Consumables](#consumables) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_spiteful_ichor" id="utility_spiteful_ichor"></a>**Spiteful Ichor**<br>Melee attackers are Poisoned by the blood they draw.<br>`utility_spiteful_ichor` | Defense 2 | — | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | `charm` `poison` | 8 | Found | — |
-| <a name="utility_miasma_flask" id="utility_miasma_flask"></a>**The Miasma Flask**<br>Carries Choking Fumes with you, its wearer included.<br>`utility_miasma_flask` | Incense 4 → 14<br>Defense -1<br>Magic Damage 3 | — | — | `poison` | 7 | Found | — |
-| <a name="utility_mother_vat" id="utility_mother_vat"></a>**The Mother Vat**<br>Every poisoned body on the field pays its whole remaining debt at once.<br>`utility_mother_vat` | Magic Damage 2 | Yourself · 10 stamina · speed 6 | — | `signature` `poison` | 5 | Signature relic | — |
-| <a name="utility_open_wound" id="utility_open_wound"></a>**The Open Wound**<br>Statuses on you never expire, including Burn, Poison and curses.<br>`utility_open_wound` | — | — | — | `charm` | 14 | Found | rewrites a rule: statusesPersist |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_spiteful_ichor" id="utility_spiteful_ichor"></a>**Spiteful Ichor**<br>Melee attackers are Poisoned by the blood they draw.<br>`utility_spiteful_ichor` | Defense 2 | — | **Spiteful Ichor** — Melee attackers are Poisoned by the blood they draw. | [Poison](Statuses#status_poison) | `charm` `poison` | 8 | Found | — |
+| <a name="utility_miasma_flask" id="utility_miasma_flask"></a>**The Miasma Flask**<br>Carries Choking Fumes with you, its wearer included.<br>`utility_miasma_flask` | Incense 4 → 14<br>Defense -1<br>Magic Damage 3 | — | — | — | `poison` | 7 | Found | — |
+| <a name="utility_mother_vat" id="utility_mother_vat"></a>**The Mother Vat**<br>Every poisoned body on the field pays its whole remaining debt at once.<br>`utility_mother_vat` | Magic Damage 2 | Yourself · 10 stamina · speed 6 | — | [Poison](Statuses#status_poison) | `signature` `poison` | 5 | Signature relic | — |
+| <a name="utility_open_wound" id="utility_open_wound"></a>**The Open Wound**<br>Statuses on you never expire, including Burn, Poison and curses.<br>`utility_open_wound` | — | — | — | — | `charm` | 14 | Found | rewrites a rule: statusesPersist |
 
 ## Consumables
 
-| Item | Stats | Stack | Tags | Rank | Source |
-| --- | --- | :--: | --- | :--: | --- |
-| <a name="consumable_crawler_mucus" id="consumable_crawler_mucus"></a>**Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | 9 | `poison` `coating` | 6 | 140g |
-| <a name="consumable_envenom" id="consumable_envenom"></a>**Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | 9 | `poison` `coating` | 11 | 225g |
-| <a name="consumable_spiders_supper" id="consumable_spiders_supper"></a>**Spider's Supper**<br>Adjacent weapons inflict Digesting on a hit, healing you as it works. Spent as they are used.<br>`consumable_spiders_supper` | Aura Effect 2 → 12 | 4 | `poison` `coating` | 5 | 180g |
-| <a name="consumable_thinblood_rime" id="consumable_thinblood_rime"></a>**Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | 4 | `coating` `ice` | 14 | 280g |
+| Item | Stats | Statuses | Stack | Tags | Rank | Source |
+| --- | --- | --- | :--: | --- | :--: | --- |
+| <a name="consumable_crawler_mucus" id="consumable_crawler_mucus"></a>**Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | [Root](Statuses#status_root) | 9 | `poison` `coating` | 6 | 140g |
+| <a name="consumable_envenom" id="consumable_envenom"></a>**Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | [Poison](Statuses#status_poison) | 9 | `poison` `coating` | 11 | 225g |
+| <a name="consumable_spiders_supper" id="consumable_spiders_supper"></a>**Spider's Supper**<br>Adjacent weapons inflict Digesting on a hit, healing you as it works. Spent as they are used.<br>`consumable_spiders_supper` | Aura Effect 2 → 12 | [Digesting](Statuses#status_digesting) | 4 | `poison` `coating` | 5 | 180g |
+| <a name="consumable_thinblood_rime" id="consumable_thinblood_rime"></a>**Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | [Unclosing Wound](Statuses#status_unclosing_wound) | 4 | `coating` `ice` | 14 | 280g |
 

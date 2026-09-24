@@ -8,15 +8,15 @@ An **earned crossing**, opened by Alchemist 12 and Hunter 12.
 
 **8 items** — [Utility](#utility) 3 · [Abilities](#abilities) 2 · [Consumables](#consumables) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_cullers_kit" id="utility_cullers_kit"></a>**Culler's Kit**<br>Every enemy you fell leaves a field reagent in your satchel.<br>`utility_cullers_kit` | Skill 2 | — | **Culler's Kit** — A foe you fell leaves a reagent in your satchel. | `charm` | 12 | Found | — |
-| <a name="utility_cullers_basket" id="utility_cullers_basket"></a>**The Culler's Basket**<br>Consumes every hazard on the field. Each one heals your side and lifts one affliction.<br>`utility_cullers_basket` | Magic Defense 2 | Yourself · 9 stamina · speed 6 | — | `signature` `alchemy` | 12 | Signature relic | — |
-| <a name="utility_long_watch" id="utility_long_watch"></a>**The Long Watch**<br>Start each battle with Regen.<br>`utility_long_watch` | — | — | — | `charm` | 12 | Found | opens the fight with a boon |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_cullers_kit" id="utility_cullers_kit"></a>**Culler's Kit**<br>Every enemy you fell leaves a field reagent in your satchel.<br>`utility_cullers_kit` | Skill 2 | — | **Culler's Kit** — A foe you fell leaves a reagent in your satchel. | — | `charm` | 12 | Found | — |
+| <a name="utility_cullers_basket" id="utility_cullers_basket"></a>**The Culler's Basket**<br>Consumes every hazard on the field. Each one heals your side and lifts one affliction.<br>`utility_cullers_basket` | Magic Defense 2 | Yourself · 9 stamina · speed 6 | — | — | `signature` `alchemy` | 12 | Signature relic | — |
+| <a name="utility_long_watch" id="utility_long_watch"></a>**The Long Watch**<br>Start each battle with Regen.<br>`utility_long_watch` | — | — | — | [Regeneration](Statuses#status_regen) | `charm` | 12 | Found | opens the fight with a boon |
 
 ## Abilities
 
@@ -27,9 +27,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Consumables
 
-| Item | Stats | Use | Stack | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- | :--: | --- |
-| <a name="consumable_bitterroot_draught" id="consumable_bitterroot_draught"></a>**Bitterroot Draught**<br>Cleanses your afflictions and proofs you against hazards.<br>`consumable_bitterroot_draught` | — | Yourself · speed 2 | 3 | `draught` `restorative` | 12 | 245g |
-| <a name="consumable_wildcraft_poultice" id="consumable_wildcraft_poultice"></a>**Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | 9 | `restorative` | 12 | 120g |
-| <a name="consumable_wildcraft_reagent" id="consumable_wildcraft_reagent"></a>**Wildcraft Reagent**<br>Heals an ally and cleanses their afflictions.<br>`consumable_wildcraft_reagent` | Healing 18 → 28 | Ally · reach 1 · speed 2 | 5 | `draught` `restorative` | 12 | Found |
+| Item | Stats | Use | Statuses | Stack | Tags | Rank | Source |
+| --- | --- | --- | --- | :--: | --- | :--: | --- |
+| <a name="consumable_bitterroot_draught" id="consumable_bitterroot_draught"></a>**Bitterroot Draught**<br>Cleanses your afflictions and proofs you against hazards.<br>`consumable_bitterroot_draught` | — | Yourself · speed 2 | [Regeneration](Statuses#status_regen) | 3 | `draught` `restorative` | 12 | 245g |
+| <a name="consumable_wildcraft_poultice" id="consumable_wildcraft_poultice"></a>**Wildcraft Poultice**<br>Restores health and clears Poison.<br>`consumable_wildcraft_poultice` | Healing 20 → 40 | Ally · reach 1 · speed 2 | [Poison](Statuses#status_poison) | 9 | `restorative` | 12 | 120g |
+| <a name="consumable_wildcraft_reagent" id="consumable_wildcraft_reagent"></a>**Wildcraft Reagent**<br>Heals an ally and cleanses their afflictions.<br>`consumable_wildcraft_reagent` | Healing 18 → 28 | Ally · reach 1 · speed 2 | — | 5 | `draught` `restorative` | 12 | Found |
 

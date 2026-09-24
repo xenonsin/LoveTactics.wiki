@@ -12,7 +12,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Floor | Circle | Ground | Company | On the stair | The gate |
 | :--: | --- | --- | :--: | --- | --- |
-| **1** | Gluttony | Thornveil Wood | 2–5 | Alpha Wolf | Nothing may be left alive on this floor |
+| **1** | Gluttony | Thornveil Wood | 2–5 | The Sated | Nothing may be left alive on this floor |
 | **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
 | **3** | Lust | Thinwall Keep | 9–12 | Lamia | The ward holds |
 | **4** | Lust — her floor | Thinwall Keep | 12–15 | Luxuria, the Unbidden | The ward holds |
@@ -32,7 +32,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thornveil Wood** (`forest`) · company level **2–5** · gate: Nothing may be left alive on this floor
 
-**Boss** — Alpha Wolf: [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk) ×7
+**Boss** — The Sated: [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk-character_hawk) ×6
 
 **Ordinary**
 
@@ -41,9 +41,11 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
+| The Moss Slimes | [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
 | Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
 | The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 3 |
+| A Cast of Hawks | [Hawk](Bestiary-Beast#hawk-character_hawk) ×3 | 2 |
 | The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 2 |
 
 **Elite**
@@ -51,20 +53,23 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 10 |
+| The Eyrie | [Griffin](Bestiary-Beast#griffin) ×2, [Hawk](Bestiary-Beast#hawk-character_hawk) ×2 | 1.5 |
 | The Larder | [The Larder Mother](Bestiary-Beast#the-larder-mother), [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 1.5 |
+| The Moss King | [Moss King](Bestiary-Beast#moss-king), [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 1.5 |
 | The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
 
 ## Floor 2 — Gluttony
 
 > **Thornveil Wood** (`forest`) · company level **5–9** · gate: Nothing may be left alive on this floor
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk) ×3
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Manticores | [Manticore](Bestiary-Beast#manticore) ×2 | 4 |
+| The Moss Slimes | [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
 | The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
 | The Wyverns | [Wyvern](Bestiary-Beast#wyvern) ×2 | 4 |
 | The Flight | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern), [Wyvern](Bestiary-Beast#wyvern) ×2 | 3 |
@@ -74,16 +79,16 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Bear | [Bear](Bestiary-Beast#bear) ×3 | 0.45 |
 | The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 0.45 |
 | The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 0.45 |
+| A Cast of Hawks | [Hawk](Bestiary-Beast#hawk-character_hawk) ×3 | 0.3 |
 | The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 0.3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 10 |
+| The Scorched Glade | [Chimera](Bestiary-Beast#chimera) | 10 |
 | The High Glade | [The Highwing](Bestiary-Beast#the-highwing), [Wyvern](Bestiary-Beast#wyvern) ×2 | 1.5 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Scorched Glade | [Chimera](Bestiary-Beast#chimera) | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
 
 ## Floor 3 — Lust
@@ -109,6 +114,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
 | The Anchorhold | [Alraune Anchoress](Bestiary-Demon#alraune-anchoress), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 1.5 |
 | The Flue | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2 | 1.5 |
+| The Velvet Slimes | [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
 
 ## Floor 4 — Lust
 
@@ -139,6 +145,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
 | The Churchyard Yew | [Hamadryad](Bestiary-Demon#hamadryad), [Nymph](Bestiary-Demon#nymph) ×2 | 1.5 |
 | The Lady Chapel | [Succubus Abbess](Bestiary-Demon#succubus-abbess), [Succubus](Bestiary-Demon#succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 1.5 |
+| The Velvet Queen | [Velvet Queen](Bestiary-Beast#velvet-queen), [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
 
 ## Floor 5 — Greed
 
@@ -194,6 +201,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 10 |
+| The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 
 ## Floor 8 — Wrath
 
@@ -213,6 +221,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 10 |
+| The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 
 ## Floor 9 — Sloth
 
@@ -226,7 +235,9 @@ _Nothing is eligible here._
 
 **Elite**
 
-_Nothing is eligible here._
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| The Still Slimes | [Rime Slime](Bestiary-Beast#rime-slime), [Frost Slime](Bestiary-Beast#frost-slime), [Snowdrift Slime](Bestiary-Beast#snowdrift-slime) ×2 | 10 |
 
 ## Floor 10 — Sloth
 
@@ -243,6 +254,7 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×2 | 10 |
+| The Glacier King | [Glacier King](Bestiary-Beast#glacier-king), [Frost Slime](Bestiary-Beast#frost-slime), [Rime Slime](Bestiary-Beast#rime-slime) ×2 | 1.5 |
 
 ## Floor 11 — Envy
 
@@ -261,6 +273,7 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unwanted | [The Unwanted](Bestiary-Construct#the-unwanted), [Glass-Eater](Bestiary-Construct#glass-eater) ×2 | 10 |
+| The Mimic Slimes | [Mimic Slime](Bestiary-Beast#mimic-slime) ×3 | 1.5 |
 
 ## Floor 12 — Envy
 
@@ -279,6 +292,7 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Second Self | [The Second Self](Bestiary-Construct#the-second-self), [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash), [Glass-Mote](Bestiary-Elemental#glass-mote) ×4 | 10 |
+| The Many-Faced King | [Many-Faced King](Bestiary-Beast#many-faced-king), [Mimic Slime](Bestiary-Beast#mimic-slime) ×3 | 1.5 |
 
 ## Floor 13 — Pride
 
@@ -297,6 +311,7 @@ _Nothing is eligible here._
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Gallery | [The Gallery](Bestiary-Construct#the-gallery), [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Page](Bestiary-Construct#gilded-page) ×4 | 10 |
+| The Crystal Slimes | [Crystal Slime](Bestiary-Beast#crystal-slime) ×4 | 1.5 |
 
 ## Floor 14 — Pride
 
@@ -313,7 +328,9 @@ _Nothing is eligible here._
 
 **Elite**
 
-_Nothing is eligible here._
+| Encounter | Who stands in it | Weight |
+| --- | --- | :--: |
+| The Apex Crystal | [Apex Crystal](Bestiary-Beast#apex-crystal), [Crystal Slime](Bestiary-Beast#crystal-slime) ×4 | 10 |
 
 ## Floor 15 — The Hollow Crown
 

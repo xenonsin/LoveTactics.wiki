@@ -8,16 +8,16 @@ An **earned crossing**, opened by Alchemist 8 and Priest 8.
 
 **8 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 3
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_coveted_blood" id="utility_coveted_blood"></a>**Coveted Blood**<br>Inflicts Vulnerable: Pierce on adjacent foes.<br>`utility_coveted_blood` | Incense 8 → 18<br>Damage 2 | — | — | `charm` `poison` | 8 | Found | — |
-| <a name="utility_deep_larder" id="utility_deep_larder"></a>**The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | `pack` | 9 | Found | acts between fights |
-| <a name="utility_open_ward" id="utility_open_ward"></a>**The Open Ward**<br>Every heal you cast also lends its number back as a ward this battle.<br>`utility_open_ward` | Magic Defense 2 | Yourself · 10 mana · speed 5 | — | `signature` `holy` | 8 | Signature relic | — |
-| <a name="utility_shared_ledger" id="utility_shared_ledger"></a>**The Shared Ledger**<br>Anyone you heal also borrows a share of your own guard.<br>`utility_shared_ledger` | Magic Defense 2 | — | **The Shared Ledger** — Anyone you heal also borrows a share of your own guard. | `charm` | 8 | Found | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_coveted_blood" id="utility_coveted_blood"></a>**Coveted Blood**<br>Inflicts Vulnerable: Pierce on adjacent foes.<br>`utility_coveted_blood` | Incense 8 → 18<br>Damage 2 | — | — | — | `charm` `poison` | 8 | Found | — |
+| <a name="utility_deep_larder" id="utility_deep_larder"></a>**The Deep Larder**<br>Recover 6 health after every fight you clear on an expedition.<br>`utility_deep_larder` | — | — | — | — | `pack` | 9 | Found | acts between fights |
+| <a name="utility_open_ward" id="utility_open_ward"></a>**The Open Ward**<br>Every heal you cast also lends its number back as a ward this battle.<br>`utility_open_ward` | Magic Defense 2 | Yourself · 10 mana · speed 5 | — | [Lent Guard](Statuses#status_lent_guard) | `signature` `holy` | 8 | Signature relic | — |
+| <a name="utility_shared_ledger" id="utility_shared_ledger"></a>**The Shared Ledger**<br>Anyone you heal also borrows a share of your own guard.<br>`utility_shared_ledger` | Magic Defense 2 | — | **The Shared Ledger** — Anyone you heal also borrows a share of your own guard. | — | `charm` | 8 | Found | — |
 
 ## Abilities
 
@@ -27,9 +27,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Consumables
 
-| Item | Use | Stack | Tags | Rank | Source | Dropped by |
-| --- | --- | :--: | --- | :--: | --- | --- |
-| <a name="consumable_borrowed_hands" id="consumable_borrowed_hands"></a>**Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | 3 | `elixir` | 8 | 140g | — |
-| <a name="consumable_mandragora" id="consumable_mandragora"></a>**Mandragora**<br>Restores all health, and puts the drinker to sleep.<br>`consumable_mandragora` | Ally · reach 1 · speed 2 | 9 | `potion` `restorative` | 15 | Rift only | • [Alraune](Bestiary-Demon#alraune)<br>• [Alraune Anchoress](Bestiary-Demon#alraune-anchoress) |
-| <a name="consumable_the_tithe" id="consumable_the_tithe"></a>**The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | 3 | `elixir` | 11 | 225g | — |
+| Item | Use | Statuses | Stack | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="consumable_borrowed_hands" id="consumable_borrowed_hands"></a>**Borrowed Hands**<br>Raises your Magic Damage to the highest in your party this battle.<br>`consumable_borrowed_hands` | Yourself · speed 2 | — | 3 | `elixir` | 8 | 140g | — |
+| <a name="consumable_mandragora" id="consumable_mandragora"></a>**Mandragora**<br>Restores all health, and puts the drinker to sleep.<br>`consumable_mandragora` | Ally · reach 1 · speed 2 | [Sleep](Statuses#status_sleep) | 9 | `potion` `restorative` | 15 | Rift only | • [Alraune](Bestiary-Demon#alraune)<br>• [Alraune Anchoress](Bestiary-Demon#alraune-anchoress) |
+| <a name="consumable_the_tithe" id="consumable_the_tithe"></a>**The Tithe**<br>Copies every blessing your allies carry onto yourself, at half its remaining life.<br>`consumable_the_tithe` | Yourself · speed 2 | — | 3 | `elixir` | 11 | 225g | — |
 

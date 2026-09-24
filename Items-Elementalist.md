@@ -8,7 +8,7 @@ An **earned subclass**, opened by Mage 3.
 
 **13 items** — [Utility](#utility) 8 · [Abilities](#abilities) 5
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
@@ -25,11 +25,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_blizzard" id="ability_blizzard"></a>**Blizzard**<br>Inflicts Frozen in area.<br>`ability_blizzard` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `ice` `magical` | 15 | 740g |
-| <a name="ability_graven_circle" id="ability_graven_circle"></a>**Graven Circle**<br>Cuts sigils around you. While you stand within, your abilities and steps cost less time.<br>`ability_graven_circle` | — | Centred on you · square 1 · 10 mana · speed 5 | `magical` `arcane` | 4 | 255g |
-| <a name="ability_meteor_storm" id="ability_meteor_storm"></a>**Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 13 → 23 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | `fire` `magical` | 11 | 565g |
-| <a name="ability_answering_din" id="ability_answering_din"></a>**The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 11 → 21 | Centred on you · square 2 · 16 mana · speed 4 | `earth` `impact` `magical` | 8 | 430g |
-| <a name="ability_thunder_storm" id="ability_thunder_storm"></a>**Thunder Storm**<br>Inflicts Stun in area.<br>`ability_thunder_storm` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | `lightning` `magical` | 13 | 650g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_blizzard" id="ability_blizzard"></a>**Blizzard**<br>Inflicts Frozen in area.<br>`ability_blizzard` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | [Frozen](Statuses#status_freeze) | `ice` `magical` | 15 | 740g |
+| <a name="ability_graven_circle" id="ability_graven_circle"></a>**Graven Circle**<br>Cuts sigils around you. While you stand within, your abilities and steps cost less time.<br>`ability_graven_circle` | — | Centred on you · square 1 · 10 mana · speed 5 | — | `magical` `arcane` | 4 | 255g |
+| <a name="ability_meteor_storm" id="ability_meteor_storm"></a>**Meteor Storm**<br>Calls six meteors onto random tiles in area, each bursting over a 3x3 and leaving Fire.<br>`ability_meteor_storm` | Damage 13 → 23 | Tile · reach 4 · square 3 · 22 mana · speed 7 · wind-up 8 | — | `fire` `magical` | 11 | 565g |
+| <a name="ability_answering_din" id="ability_answering_din"></a>**The Answering Din**<br>Sends a shock through the ground. Increase damage by 3 per extra body caught.<br>`ability_answering_din` | Damage 11 → 21 | Centred on you · square 2 · 16 mana · speed 4 | — | `earth` `impact` `magical` | 8 | 430g |
+| <a name="ability_thunder_storm" id="ability_thunder_storm"></a>**Thunder Storm**<br>Inflicts Stun in area.<br>`ability_thunder_storm` | Damage 16 → 26 | Tile · reach 3 · square 1 · 16 mana · speed 5 · wind-up 6 | [Stun](Statuses#status_stun) | `lightning` `magical` | 13 | 650g |
 

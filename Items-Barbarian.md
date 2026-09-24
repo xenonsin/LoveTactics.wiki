@@ -6,9 +6,9 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**13 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 5
+**14 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 5
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
@@ -18,23 +18,24 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | `belt` | 8 | Found |
-| <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | `charm` | 5 | Found |
-| <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | `charm` | 5 | Found |
-| <a name="utility_keen_edge" id="utility_keen_edge"></a>**The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | `trinket` | 12 | Found |
-| <a name="utility_red_account" id="utility_red_account"></a>**The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | `signature` `physical` | 5 | Signature relic |
-| <a name="utility_red_thirst" id="utility_red_thirst"></a>**The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | `dark` | 5 | Found |
-| <a name="utility_vampiric_strike" id="utility_vampiric_strike"></a>**Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | `charm` | 6 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | --- | :--: | --- |
+| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | — | `belt` | 8 | Found |
+| <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | — | `charm` | 5 | Found |
+| <a name="utility_bottomless_gut" id="utility_bottomless_gut"></a>**Bottomless Gut**<br>A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3.<br>`utility_bottomless_gut` | — | — | **Bottomless Gut** — A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3. | [Full](Statuses#status_full) | `charm` | 5 | Rift only |
+| <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | — | `charm` | 5 | Found |
+| <a name="utility_keen_edge" id="utility_keen_edge"></a>**The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | — | `trinket` | 12 | Found |
+| <a name="utility_red_account" id="utility_red_account"></a>**The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | [Empowered](Statuses#status_empowered)<br>[Fury](Statuses#status_fury) | `signature` `physical` | 5 | Signature relic |
+| <a name="utility_red_thirst" id="utility_red_thirst"></a>**The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | [The Red Thirst](Statuses#status_red_thirst) | `dark` | 5 | Found |
+| <a name="utility_vampiric_strike" id="utility_vampiric_strike"></a>**Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | — | `charm` | 6 | Found |
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | :--: | --- | --- |
-| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | `slash` `physical` | 9 | 475g | — |
-| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | `physical` | 14 | 695g | — |
-| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | `impact` | 5 | 300g | — |
-| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | `slash` `physical` | 12 | 610g | — |
-| <a name="ability_whirlwind" id="ability_whirlwind"></a>**Whirlwind**<br>Rushes to a random tile up to four away, cutting all it passes; a body on that tile is thrown one tile.<br>`ability_whirlwind` | Damage 9 → 19 | Centred on you · area · 10 stamina · speed 5 | `wind` `slash` `physical` | 5 | Rift only | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | — | `slash` `physical` | 9 | 475g | — |
+| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | [Fury](Statuses#status_fury) | `physical` | 14 | 695g | — |
+| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | [Reckless](Statuses#status_reckless) | `impact` | 5 | 300g | — |
+| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | — | `slash` `physical` | 12 | 610g | — |
+| <a name="ability_whirlwind" id="ability_whirlwind"></a>**Whirlwind**<br>Rushes to a random tile up to four away, cutting all it passes; a body on that tile is thrown one tile.<br>`ability_whirlwind` | Damage 9 → 19 | Centred on you · area · 10 stamina · speed 5 | — | `wind` `slash` `physical` | 5 | Rift only | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
 
