@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 4
+**15 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 6
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -18,9 +18,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="armor_outriders_harness" id="armor_outriders_harness"></a>**Outrider's Harness**<br>If you have moved two tiles or more this turn, your attacks cannot be countered.<br>`armor_outriders_harness` | Defense 3 → 13<br>Movement -1 | **Outrider's Harness** — A blow you throw after covering two tiles or more cannot be answered. | `leather` | 11 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_outriders_harness" id="armor_outriders_harness"></a>**Outrider's Harness**<br>If you have moved two tiles or more this turn, your attacks cannot be countered.<br>`armor_outriders_harness` | Defense 3 → 13<br>Movement -1 | **Outrider's Harness** — A blow you throw after covering two tiles or more cannot be answered. | `leather` | 11 | Found | — |
+| <a name="armor_plummet_cloak" id="armor_plummet_cloak"></a>**Plummet Cloak**<br>A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more.<br>`armor_plummet_cloak` | Defense 1 → 11<br>Resist wind 1 → 11<br>Movement -1 | **Plummet** — A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more. | `cloth` | 11 | Rift only | [Wyvern](Bestiary-Beast#wyvern) |
 
 ## Utility
 
@@ -29,6 +30,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_ground_given" id="utility_ground_given"></a>**Ground Given**<br>Strike, take your whole movement, and strike again.<br>`utility_ground_given` | Damage 1<br>Movement 1 | Enemy · reach 1 · 8 stamina · speed 4 | — | `signature` `physical` | 11 | Signature relic | — |
 | <a name="utility_in_and_out" id="utility_in_and_out"></a>**In and Out**<br>After a melee blow lands, step back one tile. Answers a blow the same way.<br>`utility_in_and_out` | — | — | **In and Out** — After a melee blow, step back one tile. | `beast` | 11 | Rift only | [Alpha Wolf](Bestiary-Beast#alpha-wolf) |
 | <a name="utility_skirmishers_momentum" id="utility_skirmishers_momentum"></a>**Skirmisher's Momentum**<br>Increase damage by 5 on your first strike after moving.<br>`utility_skirmishers_momentum` | Damage 1<br>Movement 1 | — | **Skirmisher's Momentum** — Your first strike after moving deals extra damage. | `charm` | 11 | Found | — |
+| <a name="utility_tailwind_charm" id="utility_tailwind_charm"></a>**Tailwind Charm**<br>+15 Avoid while no foe is adjacent.<br>`utility_tailwind_charm` | — | — | **Tailwind** — +25 Avoid while no foe is adjacent. | `wind` | 11 | Rift only | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) |
 | <a name="utility_the_second_hound" id="utility_the_second_hound"></a>**The Second Hound**<br>Struck while two or more foes are on you, you give a step of ground.<br>`utility_the_second_hound` | — | — | **The Second Hound** — Struck while two or more foes are on you, you give a step of ground. | `charm` `nature` | 11 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) |
 | <a name="utility_the_updraught" id="utility_the_updraught"></a>**The Updraught**<br>Your melee blows drive what they hit back a tile.<br>`utility_the_updraught` | — | — | **Stooping Blow** — Your melee blows drive what they hit back a tile. | `charm` `wind` | 11 | Found | • [Harpy](Bestiary-Demon#harpy)<br>• [Harpy Matriarch](Bestiary-Demon#harpy-matriarch) |
 
@@ -36,8 +38,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_bear_away" id="ability_bear_away"></a>**Bear Away**<br>Carry an adjacent ally or foe up to three tiles: a foe away from its side, an ally back toward yours.<br>`ability_bear_away` | — | unit · reach 1 · 8 stamina · speed 4 | `wind` `movement` | 11 | Rift only | [The Highwing](Bestiary-Beast#the-highwing) |
 | <a name="ability_break_off" id="ability_break_off"></a>**Break Off**<br>Deals damage, then steps you one tile back from the target. Requires an adjacent bow.<br>`ability_break_off` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 4 | `pierce` `physical` | 14 | 695g | — |
 | <a name="ability_dragline" id="ability_dragline"></a>**Dragline**<br>Leap to open ground beside a Rooted or Marked foe.<br>`ability_dragline` | — | Enemy · reach 6 · 6 stamina · speed 3 | `silk` `movement` | 11 | Rift only | [Giant Spider](Bestiary-Beast#giant-spider) |
 | <a name="ability_harrying_strike" id="ability_harrying_strike"></a>**Harrying Strike**<br>Strikes a foe, then slips back a tile out of reach.<br>`ability_harrying_strike` | Damage 10 → 20 | Enemy · reach 1 · 6 stamina · speed 3 | `slash` `physical` | 11 | 345g | — |
 | <a name="ability_running_shot" id="ability_running_shot"></a>**Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 13 → 23 | Enemy · reach 4 · 7 stamina · speed 4 | `ranged` `physical` `pierce` | 11 | 565g | — |
+| <a name="ability_skyward" id="ability_skyward"></a>**Skyward**<br>Blows back adjacent foes and goes aloft, out of reach. Next turn, lands beside the marked foe and strikes it.<br>`ability_skyward` | Damage 10 → 20 | Enemy · reach 4 · 10 stamina · speed 4 · wind-up 5 | `wind` `impact` `physical` `movement` | 11 | Rift only | [The Highwing](Bestiary-Beast#the-highwing) |
 

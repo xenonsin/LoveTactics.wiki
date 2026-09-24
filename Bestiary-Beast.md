@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**25 bodies**, 17 of them fielded by the rift. Shallowest tier first.
+**31 bodies**, 21 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Slime](#slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -115,6 +115,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony) · **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Wolf Pack |
 
+## Alpha Wyvern
+
+`character_wyvern_alpha` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 54 | 0 | 24 | 3 | 15 | 0 | 5 | 4 | 5 | 7 | 5 | 8 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 · wind +3 |
+| **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [Tailwind](Items-Creature#utility_tailwind) · [Lead the Wind](Items-Creature#utility_lead_the_wind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Tailwind Charm](Items-Skirmisher#utility_tailwind_charm) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Flight |
+
 ## Ancient Stag
 
 `character_stag_beast` · tier 2 · aggressive posture
@@ -146,6 +162,36 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Great Claws](Items-Creature#weapon_great_claws) *(opens with)* · [The Same Wound](Items-Creature#utility_the_same_wound) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | Bear · The Sow |
+
+## Chimera's Goat
+
+`character_chimera_goat` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 32 | 0 | 22 | 4 | 6 | 0 | 5 | 6 | 0 | 3 | 4 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 |
+| **Carries** | [Goat's Breath](Items-Creature#ability_goats_breath) *(opens with)* · [Unfed Mouth](Items-Creature#utility_unfed_mouth) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no natural weapon at all: it cannot strike |
+
+## Chimera's Serpent
+
+`character_chimera_serpent` · tier 2 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 32 | 0 | 18 | 3 | 5 | 0 | 4 | 4 | 0 | 7 | 6 | 5 |
+
+| | |
+|---|---|
+| **Hide** | pierce +3 · slash −3 |
+| **Carries** | [Coil](Items-Creature#ability_coil) *(opens with)* |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no natural weapon at all: it cannot strike |
 
 ## Giant Spider
 
@@ -211,6 +257,39 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Meandering Stag · The Unseeing · Wild Boar |
 
+## Wyvern
+
+`character_wyvern` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 22 | 3 | 13 | 0 | 4 | 4 | 5 | 6 | 5 | 7 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 · wind +3 |
+| **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [Tailwind](Items-Creature#utility_tailwind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Plummet Cloak](Items-Skirmisher#armor_plummet_cloak) · [Gale Cut](Items-Hunter#ability_gale_cut) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Flight · The High Glade · The Wyverns |
+
+## Chimera
+
+`character_chimera` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 128 | 0 | 26 | 4 | 14 | 0 | 8 | 6 | 4 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · ice −3 · impact −3 · pierce +3 |
+| **Carries** | [Lion's Maw](Items-Creature#weapon_lions_maw) *(opens with)* · [The Goat](Items-Creature#utility_chimera_goat) · [The Serpent](Items-Creature#utility_chimera_serpent) · [It Eats What You Cut Off](Items-Creature#utility_eats_what_is_cut) · [Unfed Mouth](Items-Creature#utility_unfed_mouth) |
+| **Drops** | [Hearth Hunger](Items-Battlemage#utility_hearth_hunger) · [Serpent Head](Items-Beastmaster#utility_serpent_head) · [Goat Head](Items-Beastmaster#utility_goat_head) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The Scorched Glade |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
 ## Meandering Stag
 
 `character_meandering_stag` · tier 3 · quarry posture
@@ -242,6 +321,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | stands on 2×2 tiles |
+
+## The Highwing
+
+`character_the_highwing` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 112 | 0 | 28 | 4 | 17 | 0 | 7 | 6 | 6 | 6 | 6 | 8 |
+
+| | |
+|---|---|
+| **Hide** | impact −4 · slash +4 · wind +4 |
+| **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [High Wind](Items-Creature#ability_high_wind) · [Stoop](Items-Creature#ability_stoop) · [Tailwind](Items-Creature#utility_tailwind) · [Lead the Wind](Items-Creature#utility_lead_the_wind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Drops** | [Skyward](Items-Skirmisher#ability_skyward) · [Bear Away](Items-Skirmisher#ability_bear_away) |
+| **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
+| **Stands in** | The High Glade |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Larder Mother
 

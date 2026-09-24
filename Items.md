@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **942 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **963 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -16,7 +16,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 10 | 7 | 14 | **44** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 6 | 2 | 15 | 1 | **55** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 10 | 10 | 13 | 2 | **56** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 10 | 10 | 14 | 2 | **57** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 18 | 10 | 7 | 2 | **69** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 8 | 10 | 32 | — | **65** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 7 | 5 | 17 | 2 | **46** |
@@ -28,7 +28,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | — | 4 | 4 | — | **9** |
 | **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 7 | 5 | — | **13** |
-| **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 6 | 2 | — | **8** |
+| **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 8 | 2 | — | **10** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 4 | **10** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 4 | 5 | — | **12** |
 | **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 5 | 13 | — | **19** |
@@ -50,7 +50,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 4 | 1 | 3 | **8** |
 | **[Artificer](Items-Artificer)** | Builds machines that fight for you. | — | — | 2 | 4 | — | **6** |
-| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 6 | 1 | — | **7** |
+| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 7 | 1 | — | **8** |
 | **[Champion](Items-Champion)** | Draws the whole field onto you. | — | 2 | 4 | 3 | — | **9** |
 | **[Crusader](Items-Crusader)** | Strikes with holy damage. | — | 2 | 5 | 3 | — | **10** |
 | **[Duelist](Items-Duelist)** | Fights one foe at a time. | 2 | — | 3 | 2 | — | **7** |
@@ -62,7 +62,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Poacher](Items-Poacher)** | Traps first, kills second. | 1 | 2 | 5 | 3 | — | **11** |
 | **[Saboteur](Items-Saboteur)** | Plants charges and picks the moment. | — | — | 2 | 4 | 1 | **7** |
 | **[Shaman](Items-Shaman)** | Binds spirits into things and makes them stay. | 2 | — | 9 | 8 | — | **19** |
-| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 1 | 1 | 5 | 4 | — | **11** |
+| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 1 | 2 | 6 | 6 | — | **15** |
 | **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 6 | 4 | — | **13** |
 | **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 6 | 4 | — | **11** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 82 | 2 | 79 | 27 | — | **190** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 84 | 2 | 85 | 32 | — | **203** |
 

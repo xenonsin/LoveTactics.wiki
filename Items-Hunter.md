@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**56 items** — [Weapons](#weapons) 21 · [Armor](#armor) 10 · [Utility](#utility) 10 · [Abilities](#abilities) 13 · [Consumables](#consumables) 2
+**57 items** — [Weapons](#weapons) 21 · [Armor](#armor) 10 · [Utility](#utility) 10 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -73,6 +73,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_barbed_dart" id="ability_barbed_dart"></a>**Barbed Dart**<br>Inflicts Vulnerable: Pierce.<br>`ability_barbed_dart` | Damage 13 → 23 | Enemy · reach 4 · 8 stamina · speed 3 | `pierce` `physical` `ranged` | 10 | 520g | — |
 | <a name="ability_called_shot" id="ability_called_shot"></a>**Called Shot**<br>Doubles its damage against a Marked foe. Requires an adjacent bow.<br>`ability_called_shot` | Damage 11 → 21 | Enemy · reach 5 · 8 stamina · speed 4 | `pierce` `physical` | 7 | 390g | — |
 | <a name="ability_drowsing_air" id="ability_drowsing_air"></a>**Drowsing Air**<br>Puts everyone in a wide square under; any hit wakes the one it lands on.<br>`ability_drowsing_air` | — | Tile · reach 5 · square 2 · 14 mana · 8 stamina · speed 5 · wind-up 3 | `arcane` `magical` | 11 | 565g | — |
+| <a name="ability_gale_cut" id="ability_gale_cut"></a>**Gale Cut**<br>Cuts a foe two or three tiles away with the wind, then steps back a tile. Cannot reach an adjacent foe.<br>`ability_gale_cut` | Damage 8 → 18 | Enemy · reach 3 · 6 stamina · speed 4 | `wind` `slash` `physical` `ranged` | 3 | Rift only | [Wyvern](Bestiary-Beast#wyvern) |
 | <a name="ability_hobbling_shot" id="ability_hobbling_shot"></a>**Hobbling Shot**<br>Inflicts Cripple. Requires an adjacent bow.<br>`ability_hobbling_shot` | Damage 12 → 22 | Enemy · reach 4 · 7 stamina · speed 4 | `pierce` `physical` | 9 | 475g | — |
 | <a name="ability_seal_pierce" id="ability_seal_pierce"></a>**Immunity: Pierce**<br>Wards yourself or an ally with Immune: Pierce.<br>`ability_seal_pierce` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 4 | 255g | — |
 | <a name="ability_seal_water" id="ability_seal_water"></a>**Immunity: Water**<br>Wards yourself or an ally with Immune: Water.<br>`ability_seal_water` | — | Ally · reach 2 · 14 mana · speed 3 | `protective` | 4 | 255g | — |

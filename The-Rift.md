@@ -64,6 +64,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Manticores | [Manticore](Bestiary-Beast#manticore) ×2 | 4 |
 | The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
+| The Wyverns | [Wyvern](Bestiary-Beast#wyvern) ×2 | 4 |
+| The Flight | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern), [Wyvern](Bestiary-Beast#wyvern) ×2 | 3 |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |
 | Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 0.9 |
 | Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 0.75 |
@@ -75,7 +77,9 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Sated | [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk) ×2 | 10 |
+| The High Glade | [The Highwing](Bestiary-Beast#the-highwing), [Wyvern](Bestiary-Beast#wyvern) ×2 | 1.5 |
 | The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
+| The Scorched Glade | [Chimera](Bestiary-Beast#chimera) | 1.5 |
 | The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
 
 ## Floor 3 — Lust
