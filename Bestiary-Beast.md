@@ -4,13 +4,13 @@
 
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 
-**33 bodies**, 23 of them fielded by the rift. Shallowest tier first.
+**34 bodies**, 23 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Sabertooth](#sabertooth) · [Slime](#slime) · [The Longfang](#the-longfang) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [King Slime](#king-slime)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk](#hawk) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Sabertooth](#sabertooth) · [Slime](#slime) · [The Longfang](#the-longfang) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Gula, the Apex](#gula-the-apex) · [King Slime](#king-slime)
 
 ## Dire Bear
 
@@ -514,6 +514,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | pierce −4 · slash +4 |
 | **Carries** | [Underbite](Items-Creature#weapon_underbite) *(opens with)* · [Tunnel](Items-Creature#ability_tunnel) · [Old Breath](Items-Creature#ability_old_breath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Gula, the Apex
+
+`character_gula_the_apex` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 240 | 0 | 30 | 4 | 22 | 0 | 13 | 5 | 3 | 3 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire −3 · impact −4 · pierce +2 · slash +2 |
+| **Carries** | [Rending Maw](Items-Creature#weapon_rending_maw) *(opens with)* · [Devour](Items-Creature#ability_devour) · [The Breath](Items-Creature#ability_the_breath) · [Hunter's Read](Items-Creature#utility_hunters_read) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
 ## King Slime
 

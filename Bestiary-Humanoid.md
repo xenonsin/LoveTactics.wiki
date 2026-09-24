@@ -1081,12 +1081,12 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 240 | 20 | 18 | 3 | 20 | 0 | 15 | 8 | 4 | 4 | 5 | 4 |
+| 240 | 20 | 20 | 3 | 18 | 0 | 12 | 8 | 4 | 5 | 6 | 4 |
 
 | | |
 |---|---|
-| **Carries** | [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Summon Wolf](Items-Beastmaster#ability_summon_wolf) · [Gralloch Knife](Items-Creature#weapon_gralloch_knife) *(opens with)* · [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) |
-| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 3. [The Held Breath](Items-Hunter#weapon_held_breath) · 4. [The Last Word](Items-Hunter#weapon_last_word) |
+| **Carries** | [Gralloch Knife](Items-Creature#weapon_gralloch_knife) *(opens with)* · [Devour](Items-Creature#ability_devour) · [Hunter's Read](Items-Creature#utility_hunters_read) · [The Turning Hunger](Items-Creature#utility_the_turning_hunger) |
+| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Draw Breath](Items-Druid#ability_draw_breath) · 3. [Studied Hide](Items-Hunter#armor_studied_hide) · 4. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 5. [The Held Breath](Items-Hunter#weapon_held_breath) · 6. [The Last Word](Items-Hunter#weapon_last_word) |
 | **Where** | **on the stair** at [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **971 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **978 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -16,7 +16,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 10 | 7 | 14 | **44** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 6 | 2 | 15 | 1 | **55** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 10 | 11 | 14 | 2 | **58** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 11 | 11 | 14 | 2 | **59** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 18 | 10 | 7 | 2 | **69** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 8 | 10 | 32 | — | **65** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 7 | 5 | 17 | 2 | **46** |
@@ -31,7 +31,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 8 | 2 | — | **10** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 3 | 4 | **10** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 3 | 4 | 5 | — | **12** |
-| **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 5 | 13 | — | **19** |
+| **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 5 | 14 | — | **20** |
 | **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 8 | 5 | — | **13** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | — | — | 3 | 6 | — | **9** |
 | **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 4 | 6 | — | **11** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 85 | 2 | 88 | 32 | — | **207** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 86 | 2 | 90 | 34 | — | **212** |
 
