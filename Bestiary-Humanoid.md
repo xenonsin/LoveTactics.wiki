@@ -1031,7 +1031,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Desperate Strike](Items-Barbarian#ability_desperate_strike) · [Reckless Stance](Items-Barbarian#ability_reckless_stance) · [The Thane's Seal](Items-Creature#utility_the_thanes_seal) · [Hire a Hand](Items-Creature#ability_hire_hand) · [Grease Palms](Items-Mammonite#ability_grease_palms) · [Butcher's Tally](Items-Barbarian#utility_butchers_tally) |
 | **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
-| **Drops** | [Mithril Shirt](Items-Knight#utility_mithril_shirt) · [Gilder's Leaf](Items-Mammonite#ability_gilders_leaf) · [Delve](Items-Saboteur#ability_delve) · [Butcher's Tally](Items-Barbarian#utility_butchers_tally) |
+| **Drops** | [Mithril Shirt](Items-Knight#armor_mithril_shirt) · [Gilder's Leaf](Items-Mammonite#ability_gilders_leaf) · [Delve](Items-Saboteur#ability_delve) · [Butcher's Tally](Items-Barbarian#utility_butchers_tally) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Counting Hall |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |

@@ -17,7 +17,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 13 | 7 | 14 | **47** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 7 | 4 | 15 | 1 | **58** |
 | **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 12 | 13 | 14 | 2 | **62** |
-| **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 19 | 19 | 7 | 2 | **79** |
+| **[Knight](Items-Knight)** | Decides where the enemy stands. | 32 | 20 | 18 | 7 | 2 | **79** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 9 | 12 | 32 | — | **68** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 14 | 17 | 2 | **56** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 11 | 6 | 12 | 10 | 4 | **43** |
