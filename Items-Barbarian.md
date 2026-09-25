@@ -18,16 +18,16 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | --- | :--: | --- |
-| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | — | `belt` | 8 | Found |
-| <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | — | `charm` | 5 | Found |
-| <a name="utility_bottomless_gut" id="utility_bottomless_gut"></a>**Bottomless Gut**<br>A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3.<br>`utility_bottomless_gut` | — | — | **Bottomless Gut** — A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3. | [Full](Statuses#status_full) | `charm` | 5 | Rift only |
-| <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | — | `charm` | 5 | Found |
-| <a name="utility_keen_edge" id="utility_keen_edge"></a>**The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | — | `trinket` | 12 | Found |
-| <a name="utility_red_account" id="utility_red_account"></a>**The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | [Empowered](Statuses#status_empowered)<br>[Fury](Statuses#status_fury) | `signature` `physical` | 5 | Signature relic |
-| <a name="utility_red_thirst" id="utility_red_thirst"></a>**The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | [The Red Thirst](Statuses#status_red_thirst) | `dark` | 5 | Found |
-| <a name="utility_vampiric_strike" id="utility_vampiric_strike"></a>**Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | — | `charm` | 6 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | — | `belt` | 8 | Found | — |
+| <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | — | `charm` | 5 | Found | — |
+| <a name="utility_bottomless_gut" id="utility_bottomless_gut"></a>**Bottomless Gut**<br>A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3.<br>`utility_bottomless_gut` | — | — | **Bottomless Gut** — A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3. | [Full](Statuses#status_full) | `charm` | 5 | Rift only | — |
+| <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | — | `charm` | 5 | Found | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane) |
+| <a name="utility_keen_edge" id="utility_keen_edge"></a>**The Keen Edge**<br>Raises damage by 3. Lowers defense by 3.<br>`utility_keen_edge` | Defense -3<br>Damage 3 | — | — | — | `trinket` | 12 | Found | — |
+| <a name="utility_red_account" id="utility_red_account"></a>**The Red Account**<br>Casts Fury, and stores a blow worth one attack for every 1% of your health already spent.<br>`utility_red_account` | Defense -1<br>Damage 3 | Yourself · 8 stamina · speed 5 | — | [Empowered](Statuses#status_empowered)<br>[Fury](Statuses#status_fury) | `signature` `physical` | 5 | Signature relic | — |
+| <a name="utility_red_thirst" id="utility_red_thirst"></a>**The Red Thirst**<br>Grants the bearer The Red Thirst.<br>`utility_red_thirst` | Damage 2 | Yourself · 12 stamina · speed 2 | — | [The Red Thirst](Statuses#status_red_thirst) | `dark` | 5 | Found | — |
+| <a name="utility_vampiric_strike" id="utility_vampiric_strike"></a>**Vampiric Strike**<br>Adjacent weapons heal you on the damage they deal.<br>`utility_vampiric_strike` | Defense 1<br>Lifesteal 0.5 | — | — | — | `charm` | 6 | Found | — |
 
 ## Abilities
 

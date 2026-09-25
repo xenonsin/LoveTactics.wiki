@@ -6,7 +6,7 @@ An **earned subclass**, opened by Hunter 7.
 
 > Prepares the ground before the fight reaches it. Traps are placed on tiles in advance and inflict Root or damage on whoever walks in.
 
-**10 items** — [Utility](#utility) 6 · [Abilities](#abilities) 3 · [Consumables](#consumables) 1
+**11 items** — [Utility](#utility) 6 · [Abilities](#abilities) 4 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -23,11 +23,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Use | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- |
-| <a name="ability_bear_trap" id="ability_bear_trap"></a>**Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 300g |
-| <a name="ability_blightstake" id="ability_blightstake"></a>**The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 14 | 695g |
-| <a name="ability_snare_stake" id="ability_snare_stake"></a>**The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 12 | 610g |
+| Item | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | :--: | --- | --- |
+| <a name="ability_bear_trap" id="ability_bear_trap"></a>**Bear Trap**<br>Sets jaws on a nearby tile: they wound and Root the first enemy to cross it.<br>`ability_bear_trap` | Tile · reach 3 · 10 stamina · speed 4 | `trap` `utility` | 7 | 300g | — |
+| <a name="ability_fools_gold" id="ability_fools_gold"></a>**Fool's Gold**<br>Lays a false coin heap. The first foe to step on it catches Gold Fever toward the ally nearest the heap, not you.<br>`ability_fools_gold` | Tile · reach 3 · 4 stamina · speed 3 | `guile` | 7 | Rift only | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) |
+| <a name="ability_blightstake" id="ability_blightstake"></a>**The Blightstake**<br>Plants a stake that spits Poison at whatever comes nearest.<br>`ability_blightstake` | Tile · reach 4 · 12 stamina · speed 4 | `poison` | 14 | 695g | — |
+| <a name="ability_snare_stake" id="ability_snare_stake"></a>**The Snare Stake**<br>Plants a trap that inflicts Root on the first enemy across it.<br>`ability_snare_stake` | Tile · reach 3 · 7 stamina · speed 3 | `physical` | 12 | 610g | — |
 
 ## Consumables
 

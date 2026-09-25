@@ -6,9 +6,9 @@ An **earned crossing**, opened by Alchemist 14 and Rogue 14.
 
 > Plants charges and picks the moment. Explosives are placed on tiles unseen and set off on your own signal rather than on a timer.
 
-**7 items** — [Utility](#utility) 2 · [Abilities](#abilities) 4 · [Consumables](#consumables) 1
+**8 items** — [Utility](#utility) 2 · [Abilities](#abilities) 5 · [Consumables](#consumables) 1
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
@@ -19,12 +19,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="ability_bring_it_down" id="ability_bring_it_down"></a>**Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | `impact` | 14 | 255g |
-| <a name="ability_detonator" id="ability_detonator"></a>**Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | `utility` | 14 | 430g |
-| <a name="ability_ghost_kit" id="ability_ghost_kit"></a>**Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 13 → 23 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | `fire` `utility` | 14 | 650g |
-| <a name="ability_set_charge" id="ability_set_charge"></a>**Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | `utility` | 14 | 565g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_bring_it_down" id="ability_bring_it_down"></a>**Bring It Down**<br>Destroys a wall or object and leaves the rubble as treacherous ground.<br>`ability_bring_it_down` | — | Tile · reach 3 · 9 mana · speed 4 | — | `impact` | 14 | 255g | — |
+| <a name="ability_delve" id="ability_delve"></a>**Delve**<br>Surfaces a turn later on a tile up to 5 away, striking adjacent foes. Each Delve adds 1 Damage, to 3.<br>`ability_delve` | Damage 9 → 19 | Tile · reach 5 · 6 stamina · speed 4 · wind-up 5 | [Cave-In](Statuses#status_cave_in)<br>[Deeper](Statuses#status_deeper)<br>[Underground](Statuses#status_underground) | `earth` `impact` `physical` | 14 | Rift only | • [Dwarf Delver](Bestiary-Humanoid#dwarf-delver)<br>• [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane) |
+| <a name="ability_detonator" id="ability_detonator"></a>**Detonator**<br>Sets off every charge you have planted, wherever they are.<br>`ability_detonator` | — | Yourself · 4 stamina · speed 2 | — | `utility` | 14 | 430g | — |
+| <a name="ability_ghost_kit" id="ability_ghost_kit"></a>**Ghost Kit**<br>Leaves Fire in area.<br>`ability_ghost_kit` | Damage 13 → 23 | Tile · reach 4 · square 1 · 8 stamina · speed 4 | — | `fire` `utility` | 14 | 650g | — |
+| <a name="ability_set_charge" id="ability_set_charge"></a>**Set Charge**<br>Plants a blast charge on a tile: it detonates on the foe that crosses it.<br>`ability_set_charge` | — | Tile · reach 2 · 6 stamina · speed 4 | — | `utility` | 14 | 565g | — |
 
 ## Consumables
 

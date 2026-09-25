@@ -378,6 +378,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | acid +3 · ice −3 |
 | **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Amorphous Body](Items-Creature#utility_amorphous_body) |
 | **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) · [Ledger Coin](Items-Rogue#utility_ledger_coin) |
+| **As Greed's lieutenant, in queue order** | 1. [The Tally Stick](Items-Creature#utility_tally_stick) |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
 

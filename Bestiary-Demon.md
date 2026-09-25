@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**24 bodies**, 19 of them fielded by the rift. Shallowest tier first.
+**26 bodies**, 21 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -218,6 +218,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Cistern · The Drowned Stair |
 
+## Siren
+
+`character_siren` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 34 | 30 | 12 | — | 4 | 12 | 2 | 6 | 4 | 4 | 7 | 6 |
+
+| | |
+|---|---|
+| **Hide** | holy −6 · lightning −6 · water +3 |
+| **Carries** | [Siren Song](Items-Creature#ability_siren_song) · [Brine Bolt](Items-Mage#ability_brine_bolt) *(opens with)* · [Siren's Tail](Items-Creature#utility_sirens_tail) |
+| **Signature** | [Siren Song](Items-Creature#ability_siren_song) |
+| **Drops** | [Beeswax](Items-Priest#utility_beeswax) · [Siren's Comb](Items-Priest#utility_sirens_comb) · [Mast-Rope](Items-Priest#utility_mast_rope) · [Echo](Items-Priest#utility_echo) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Lorelei's Rock · The Reed Choir · The Undertow |
+
 ## Succubus
 
 `character_succubus` · tier 2 · skirmish posture
@@ -360,6 +377,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Charm](Items-Thief#ability_charm) · [The Congregation](Items-Thief#utility_the_congregation) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Lady Chapel |
+
+## The Lorelei
+
+`character_lorelei` · tier 3 · guard posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 88 | 40 | 16 | — | 6 | 16 | 4 | 8 | 0 | 5 | 8 | 7 |
+
+| | |
+|---|---|
+| **Hide** | holy −8 · lightning −8 · water +4 |
+| **Carries** | [Siren Song](Items-Creature#ability_siren_song) · [Brine Bolt](Items-Mage#ability_brine_bolt) *(opens with)* · [Siren's Tail](Items-Creature#utility_sirens_tail) · [The Lorelei's Rock](Items-Creature#utility_lorelei_rock) |
+| **Signature** | [Siren Song](Items-Creature#ability_siren_song) |
+| **Drops** | [Deaf Heart](Items-Priest#utility_deaf_heart) · [Held Note](Items-Priest#utility_held_note) |
+| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Stands in** | The Lorelei's Rock |
 
 ## Ira, Unbound
 

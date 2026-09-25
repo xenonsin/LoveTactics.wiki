@@ -12,10 +12,10 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Armor
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | --- | :--: | --- |
-| <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | [Defending](Statuses#status_defending)<br>[Taunt](Statuses#status_taunt) | `signature` `shield` | 5 | Signature relic |
-| <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | — | `plate` | 5 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | [Defending](Statuses#status_defending)<br>[Taunt](Statuses#status_taunt) | `signature` `shield` | 5 | Signature relic | — |
+| <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | — | `plate` | 5 | Found | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard) |
 
 ## Utility
 

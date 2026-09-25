@@ -14,10 +14,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | :--: | --- | --- | :--: | --- | --- |
 | **1** | Gluttony | Thornveil Wood | 2–5 | The Sated | Nothing may be left alive on this floor |
 | **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
-| **3** | Lust | Thinwall Keep | 9–12 | Lamia | The ward holds |
-| **4** | Lust — her floor | Thinwall Keep | 12–15 | Luxuria, the Unbidden | The ward holds |
-| **5** | Greed | Drowned Fen | 15–19 | Fen Lancer | The stair takes its share |
-| **6** | Greed — her floor | Drowned Fen | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
+| **3** | Lust | Drowned Fen | 9–12 | Lamia | The ward holds |
+| **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, the Unbidden | The ward holds |
+| **5** | Greed | Goldvein Deeps | 15–19 | Slime | The stair takes its share |
+| **6** | Greed — her floor | Goldvein Deeps | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
 | **7** | Wrath | Cinderfall Flows | 22–25 | Forge-Wretch | Unappeased |
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Ira, the Unappeased | Unappeased |
 | **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
@@ -93,7 +93,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 ## Floor 3 — Lust
 
-> **Thinwall Keep** (`castle`) · company level **9–12** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **9–12** · gate: The ward holds
 
 **Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×7
 
@@ -106,6 +106,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 | The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
+| The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 3 |
 
 **Elite**
 
@@ -114,11 +115,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
 | The Anchorhold | [Alraune Anchoress](Bestiary-Demon#alraune-anchoress), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 1.5 |
 | The Flue | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2 | 1.5 |
+| The Lorelei's Rock | [The Lorelei](Bestiary-Demon#the-lorelei), [Siren](Bestiary-Demon#siren) ×2, [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 1.5 |
 | The Velvet Slimes | [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
 
 ## Floor 4 — Lust
 
-> **Thinwall Keep** (`castle`) · company level **12–15** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **12–15** · gate: The ward holds
 
 **Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
 
@@ -132,11 +134,13 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
 | The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
 | The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
+| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
 | The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 0.75 |
 | The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 0.75 |
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 0.75 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 0.75 |
 | The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.6 |
+| The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 0.45 |
 
 **Elite**
 
@@ -145,19 +149,22 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
 | The Churchyard Yew | [Hamadryad](Bestiary-Demon#hamadryad), [Nymph](Bestiary-Demon#nymph) ×2 | 1.5 |
 | The Lady Chapel | [Succubus Abbess](Bestiary-Demon#succubus-abbess), [Succubus](Bestiary-Demon#succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 1.5 |
+| The Still Water | [Nethrys, the Still Water](Bestiary-Humanoid#nethrys-the-still-water), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2, [Shoalkin](Bestiary-Humanoid#shoalkin) | 1.5 |
+| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2 | 1.5 |
 | The Velvet Queen | [Velvet Queen](Bestiary-Beast#velvet-queen), [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
 
 ## Floor 5 — Greed
 
-> **Drowned Fen** (`swamp`) · company level **15–19** · gate: The stair takes its share
+> **Goldvein Deeps** (`cave`) · company level **15–19** · gate: The stair takes its share
 
-**Boss** — Fen Lancer: [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Slime](Bestiary-Beast#slime) ×5
+**Boss** — Slime: [Slime](Bestiary-Beast#slime) ×6
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
+| The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
 
 **Elite**
 
@@ -167,21 +174,24 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 ## Floor 6 — Greed
 
-> **Drowned Fen** (`swamp`) · company level **19–22** · gate: The stair takes its share
+> **Goldvein Deeps** (`cave`) · company level **19–22** · gate: The stair takes its share
 
-**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Slime](Bestiary-Beast#slime) ×4
+**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [Slime](Bestiary-Beast#slime) ×5
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| The Assay Office | [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
+| The Seam | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 3 |
+| The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×3 | 0.6 |
+| The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 0.45 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×3 | 10 |
+| The Counting Hall | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 10 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
 
 ## Floor 7 — Wrath
