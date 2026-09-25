@@ -6,7 +6,7 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**14 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 5
+**15 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 6
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -31,11 +31,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | — | `slash` `physical` | 9 | 475g | — |
-| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | [Fury](Statuses#status_fury) | `physical` | 14 | 695g | — |
-| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | [Reckless](Statuses#status_reckless) | `impact` | 5 | 300g | — |
-| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | — | `slash` `physical` | 12 | 610g | — |
-| <a name="ability_whirlwind" id="ability_whirlwind"></a>**Whirlwind**<br>Rushes to a random tile up to four away, cutting all it passes; a body on that tile is thrown one tile.<br>`ability_whirlwind` | Damage 9 → 19 | Centred on you · area · 10 stamina · speed 5 | — | `wind` `slash` `physical` | 5 | Rift only | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | — | — | `slash` `physical` | 9 | 475g | — |
+| <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | — | [Fury](Statuses#status_fury) | `physical` | 14 | 695g | — |
+| <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | — | [Reckless](Statuses#status_reckless) | `impact` | 5 | 300g | — |
+| <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | — | — | `slash` `physical` | 12 | 610g | — |
+| <a name="ability_the_gullet" id="ability_the_gullet"></a>**The Gullet**<br>Swallows an adjacent non-boss foe to digest for 2 turns; while it is inside, gain +3 damage and +3 defense.<br>`ability_the_gullet` | — | Enemy · reach 1 · 10 stamina · speed 5 | **Gullet** — A blow of a quarter of its health, a stun, or its death makes it spit out what it swallowed. | [Full](Statuses#status_full)<br>[Stun](Statuses#status_stun)<br>[Swallowed](Statuses#status_swallowed) | `physical` | 5 | Rift only | [Giant Toad](Bestiary-Beast#giant-toad) |
+| <a name="ability_whirlwind" id="ability_whirlwind"></a>**Whirlwind**<br>Rushes to a random tile up to four away, cutting all it passes; a body on that tile is thrown one tile.<br>`ability_whirlwind` | Damage 9 → 19 | Centred on you · area · 10 stamina · speed 5 | — | — | `wind` `slash` `physical` | 5 | Rift only | [Whirl Elemental](Bestiary-Elemental#whirl-elemental) |
 

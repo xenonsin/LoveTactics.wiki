@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1098 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1105 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -17,7 +17,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 14 | 7 | 14 | **48** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 7 | 4 | 15 | 1 | **58** |
 | **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 12 | 14 | 14 | 2 | **63** |
-| **[Knight](Items-Knight)** | Decides where the enemy stands. | 33 | 20 | 18 | 7 | 2 | **80** |
+| **[Knight](Items-Knight)** | Decides where the enemy stands. | 33 | 20 | 19 | 7 | 2 | **81** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 9 | 12 | 34 | — | **70** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 15 | 17 | 2 | **57** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 11 | 6 | 12 | 10 | 4 | **43** |
@@ -27,7 +27,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Assassin](Items-Assassin)** | Kills one target and leaves. | 1 | 1 | 5 | 4 | — | **11** |
-| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 8 | 5 | — | **14** |
+| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | — | 1 | 8 | 6 | — | **15** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 9 | 3 | — | **12** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 3 | 4 | 4 | **11** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 5 | 8 | 5 | — | **18** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 88 | 2 | 118 | 51 | — | **259** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 89 | 2 | 119 | 54 | — | **264** |
 

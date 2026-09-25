@@ -71,6 +71,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Manticores | [Manticore](Bestiary-Beast#manticore) ×2 | 4 |
 | The Moss Slimes | [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
 | The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
+| The Wallow | [Giant Toad](Bestiary-Beast#giant-toad), [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
 | The Wyverns | [Wyvern](Bestiary-Beast#wyvern) ×2 | 4 |
 | The Flight | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern), [Wyvern](Bestiary-Beast#wyvern) ×2 | 3 |
 | Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |

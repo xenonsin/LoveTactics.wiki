@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Decides where the enemy stands. Taunts pull attacks onto you, Knockback and Halt move foes off their tiles, and a guard takes an ally's hit onto your own plate.
 
-**80 items** — [Weapons](#weapons) 33 · [Armor](#armor) 20 · [Utility](#utility) 18 · [Abilities](#abilities) 7 · [Consumables](#consumables) 2
+**81 items** — [Weapons](#weapons) 33 · [Armor](#armor) 20 · [Utility](#utility) 19 · [Abilities](#abilities) 7 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -77,6 +77,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_bog_hopper_greaves" id="utility_bog_hopper_greaves"></a>**Bog-Hopper Greaves**<br>You move only by hopping: up to 3 tiles over anything, for 8 stamina a hop. Movement penalties no longer slow you.<br>`utility_bog_hopper_greaves` | — | — | — | — | `boots` | 3 | Rift only | [Giant Toad](Bestiary-Beast#giant-toad) |
 | <a name="utility_deep_sleep" id="utility_deep_sleep"></a>**Deep Sleep**<br>Once per battle, fully restore your stamina and mana. It takes your action.<br>`utility_deep_sleep` | — | Yourself · speed 5 | — | — | `utility` | 10 | Rift only | [Glacier King](Bestiary-Beast#glacier-king) |
 | <a name="utility_forty_one_marks" id="utility_forty_one_marks"></a>**Forty-One Marks**<br>Grants bonus damage.<br>`utility_forty_one_marks` | Damage 2 → 12 | — | — | — | `charm` | 3 | Found | **[Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved)**<br>Sloth general, #4 in the queue |
 | <a name="utility_greywatch_muster_roll" id="utility_greywatch_muster_roll"></a>**Greywatch Muster Roll**<br>Increase defense at battle start for each adjacent ally.<br>`utility_greywatch_muster_roll` | Magic Defense 2 | — | **The Muster** — Opens each battle with bonus defense for every ally already standing beside you. | — | `charm` | 6 | Found | — |

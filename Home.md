@@ -11,27 +11,27 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 213 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 55
+- **[Bestiary](Bestiary)** — all 214 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 56
   - [Construct](Bestiary-Construct) — 16
   - [Demon](Bestiary-Demon) — 27
   - [Elemental](Bestiary-Elemental) — 11
   - [Humanoid](Bestiary-Humanoid) — 86
   - [Object](Bestiary-Object) — 10
   - [Undead](Bestiary-Undead) — 8
-- **[Statuses](Statuses)** — all 186 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1098 items, by class and type.
+- **[Statuses](Statuses)** — all 187 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1105 items, by class and type.
   - [Alchemist](Items-Alchemist) — 48
   - [Apothecary](Items-Apothecary) — 8
   - [Artificer](Items-Artificer) — 6
   - [Assassin](Items-Assassin) — 11
-  - [Barbarian](Items-Barbarian) — 14
+  - [Barbarian](Items-Barbarian) — 15
   - [Battlemage](Items-Battlemage) — 8
   - [Beastmaster](Items-Beastmaster) — 12
   - [Bombardier](Items-Bombardier) — 11
   - [Bulwark](Items-Bulwark) — 18
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 259
+  - [Creature](Items-Creature) — 264
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 20
   - [Duelist](Items-Duelist) — 7
@@ -41,7 +41,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Herbalist](Items-Herbalist) — 8
   - [Hunter](Items-Hunter) — 63
   - [Inquisitor](Items-Inquisitor) — 8
-  - [Knight](Items-Knight) — 80
+  - [Knight](Items-Knight) — 81
   - [Mage](Items-Mage) — 70
   - [Mammonite](Items-Mammonite) — 19
   - [Monk](Items-Monk) — 11

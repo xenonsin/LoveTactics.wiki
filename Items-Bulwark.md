@@ -37,7 +37,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Statuses | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
-| <a name="ability_pull" id="ability_pull"></a>**Pull**<br>Hauls a body, barrel or trap you can see to an adjacent tile; a dragged body triggers all it crosses.<br>`ability_pull` | — | Tile · reach 4 · 6 stamina · speed 3 | — | `impact` `physical` | 4 | 255g |
+| <a name="ability_pull" id="ability_pull"></a>**Pull**<br>Hauls a body, barrel or trap in sight to an adjacent tile; a body triggers all it crosses, and a flier is Grounded.<br>`ability_pull` | — | Tile · reach 4 · 6 stamina · speed 3 | [Grounded](Statuses#status_grounded)<br>[On the Wing](Statuses#status_on_the_wing) | `impact` `physical` | 4 | 255g |
 | <a name="ability_push" id="ability_push"></a>**Push**<br>Knockback 3 on an adjacent body, barrel or trap; a collision hurts both sides.<br>`ability_push` | Damage 15 → 25 | Tile · reach 1 · 5 stamina · speed 3 | — | `impact` `physical` | 13 | 650g |
 | <a name="ability_shout" id="ability_shout"></a>**Shout**<br>Inflicts Taunt on nearby foes.<br>`ability_shout` | — | Tile · reach 1 · diamond 1 · 8 stamina · speed 3 | [Taunt](Statuses#status_taunt) | `impact` | 15 | 740g |
 | <a name="ability_stand_down" id="ability_stand_down"></a>**Stand Down**<br>Inflicts Halt.<br>`ability_stand_down` | — | unit · reach 2 · 6 stamina · 6 mana · speed 4 | [Halted](Statuses#status_halted) | `impact` | 8 | 430g |
