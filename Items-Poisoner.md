@@ -6,7 +6,7 @@ An **earned subclass**, opened by Alchemist 5.
 
 > Coats the blade before the swing. A weapon infusion adds its own damage and status to every hit, and is used up as it goes.
 
-**8 items** — [Utility](#utility) 4 · [Consumables](#consumables) 4
+**9 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -18,6 +18,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_miasma_flask" id="utility_miasma_flask"></a>**The Miasma Flask**<br>Carries Choking Fumes with you, its wearer included.<br>`utility_miasma_flask` | Incense 4 → 14<br>Defense -1<br>Magic Damage 3 | — | — | — | `poison` | 7 | Found | — |
 | <a name="utility_mother_vat" id="utility_mother_vat"></a>**The Mother Vat**<br>Every poisoned body on the field pays its whole remaining debt at once.<br>`utility_mother_vat` | Magic Damage 2 | Yourself · 10 stamina · speed 6 | — | [Poison](Statuses#status_poison) | `signature` `poison` | 5 | Signature relic | — |
 | <a name="utility_open_wound" id="utility_open_wound"></a>**The Open Wound**<br>Statuses on you never expire, including Burn, Poison and curses.<br>`utility_open_wound` | — | — | — | — | `charm` | 14 | Found | rewrites a rule: statusesPersist |
+
+## Abilities
+
+| Item | Stats | Use | Statuses | Tags | Rank | Source |
+| --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_wyrms_venom" id="ability_wyrms_venom"></a>**Wyrm's Venom**<br>Breathes a cone of venom: every foe caught is poisoned, and the ground chokes for 3 turns.<br>`ability_wyrms_venom` | Damage 16 → 26 | Tile · reach 1 · cone 3 · 8 mana · speed 5 | [Poison](Statuses#status_poison) | `poison` `magical` | 15 | Rift only |
 
 ## Consumables
 

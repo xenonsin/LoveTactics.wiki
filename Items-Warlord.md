@@ -6,15 +6,16 @@ An **earned subclass**, opened by Fighter 3.
 
 > Commands from inside the formation. Planted banners project auras that stack, and the party fights inside the field they make.
 
-**12 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
+**13 items** — [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- |
-| <a name="armor_rally_coat" id="armor_rally_coat"></a>**Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | `cloth` `banner` | 7 | Found |
+| Item | Stats | Traits | Tags | Rank | Source |
+| --- | --- | --- | --- | :--: | --- |
+| <a name="armor_aegishjalmur" id="armor_aegishjalmur"></a>**Aegishjalmur**<br>Foes within 2 of you move 2 fewer spaces.<br>`armor_aegishjalmur` | Defense 3 → 13<br>Movement -1 | **Helm of Terror** — Foes within 2 of you move 2 fewer spaces. | — | 9 | Rift only |
+| <a name="armor_rally_coat" id="armor_rally_coat"></a>**Rally Coat**<br>Grants Inspiration to adjacent allies.<br>`armor_rally_coat` | Defense 3 → 13<br>Movement -1 | — | `cloth` `banner` | 7 | Found |
 
 ## Utility
 

@@ -4,13 +4,13 @@
 
 > **Construct** — Built to fight, and built by somebody. None of it chose to be here.
 
-**14 bodies**, 8 of them fielded by the rift. Shallowest tier first.
+**16 bodies**, 10 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted)
+[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Earth Golem](#earth-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Gold Golem](#gold-golem)
 
 ## Reagent
 
@@ -80,6 +80,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | pierce −3 · poison +3 · slash +3 |
 | **Carries** | [Golem Fists](Items-Creature#weapon_golem_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Earth Golem
+
+`character_earth_golem` · tier 2
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 58 | 0 | 18 | 3 | 12 | 0 | 7 | 4 | 3 | 1 | 3 | 0 |
+
+| | |
+|---|---|
+| **Hide** | impact −4 · pierce +2 · slash +2 |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) *(opens with)* · [Delve](Items-Creature#ability_golem_delve) · [Living Rock](Items-Creature#utility_living_rock) |
+| **Signature** | [Stone Fists](Items-Creature#weapon_stone_fists) |
+| **Drops** | [Veinfinder](Items-Mammonite#ability_veinfinder) · [Shale Plating](Items-Bulwark#utility_shale_plating) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Gold Golem · The Workings |
 
 ## Gilded Sworn
 
@@ -219,4 +236,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Unwanted |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Gold Golem
+
+`character_gold_golem` · tier 4
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 200 | 0 | 24 | 3 | 16 | 0 | 9 | 5 | 3 | 2 | 5 | 0 |
+
+| | |
+|---|---|
+| **Hide** | impact −6 · lightning −3 · pierce +3 · slash +3 |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) *(opens with)* · [Delve](Items-Creature#ability_golem_delve) · [Living Gold](Items-Creature#utility_living_gold) |
+| **Signature** | [Stone Fists](Items-Creature#weapon_stone_fists) |
+| **Drops** | [Heart of Gold](Items-Mammonite#utility_heart_of_gold) · [Gilt Plating](Items-Mammonite#utility_gilt_plating) · [Lodestone](Items-Bulwark#utility_lodestone) · [Spilled Purse](Items-Mammonite#utility_spilled_purse) · [Golden Ballast](Items-Bulwark#utility_golden_ballast) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Gold Golem |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

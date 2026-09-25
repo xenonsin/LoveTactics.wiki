@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**53 bodies**, 40 of them fielded by the rift. Shallowest tier first.
+**55 bodies**, 41 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Gilt Wyrm](#gilt-wyrm) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -300,6 +300,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Gossamer Mantle](Items-Poacher#armor_gossamer_mantle) · [Dragline](Items-Skirmisher#ability_dragline) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Larder · The Tangle |
+
+## Gilt Wyrm
+
+`character_gilt_wyrm` · Dragon · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 70 | 10 | 24 | 3 | 15 | 10 | 5 | 4 | 4 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +1 · pierce −2 · slash +1 |
+| **Carries** | [Gilt Maw](Items-Creature#weapon_gilt_maw) *(opens with)* · [Venom Breath](Items-Creature#ability_venom_breath) · [Dread](Items-Creature#utility_wyrm_dread) · [Stout](Items-Creature#utility_stout) |
+| **Signature** | [Gilt Maw](Items-Creature#weapon_gilt_maw) |
+| **Drops** | [Gram](Items-Knight#weapon_gram) · [Aegishjalmur](Items-Warlord#armor_aegishjalmur) · [Wyrm's Venom](Items-Poisoner#ability_wyrms_venom) · [The Lindworm's Heart](Items-Hunter#utility_lindworm_heart) · [The Linden Leaf](Items-Bulwark#utility_linden_leaf) · [Every Hair Covered](Items-Mammonite#utility_every_hair_covered) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Manticore
 
@@ -740,6 +756,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Apex Crystal |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Avaritia, the Unspent
+
+`character_general_greed` · Dragon · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 380 | 60 | 40 | 4 | 20 | 20 | 14 | 10 | 3 | 3 | 8 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +2 · pierce −4 · slash +2 |
+| **Carries** | [Tail Sweep](Items-Creature#weapon_tail_sweep) *(opens with)* · [Dragonfire](Items-Mage#ability_dragonfire) · [Strafe](Items-Creature#ability_strafe) · [The Hoard](Items-Creature#utility_the_hoard) |
+| **Signature** | [Tail Sweep](Items-Creature#weapon_tail_sweep) |
+| **As Greed's general, in queue order** | 1. [Gilded Belly](Items-Creature#utility_gilded_belly) · 2. [Dragonfire](Items-Mage#ability_dragonfire) · 3. [Wingbeat Mantle](Items-Skirmisher#utility_wingbeat_mantle) · 4. [Gild](Items-Mammonite#ability_gild) · 5. [Emberwalk Greaves](Items-Bulwark#armor_emberwalk_greaves) · 6. [Fire from the Sky](Items-Mage#ability_fire_from_the_sky) · 7. [Hoard-Ledger](Items-Mammonite#utility_hoard_ledger) |
+| **Where** | **on the stair** at [floor 6](The-Rift#floor-6--greed) |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## Caldera King
 

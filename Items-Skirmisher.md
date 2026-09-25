@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**17 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 7 · [Abilities](#abilities) 7
+**18 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 7
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -34,6 +34,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_tailwind_charm" id="utility_tailwind_charm"></a>**Tailwind Charm**<br>+15 Avoid while no foe is adjacent.<br>`utility_tailwind_charm` | — | — | **Tailwind** — +25 Avoid while no foe is adjacent. | [Aloft](Statuses#status_aloft) | `wind` | 11 | Rift only | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) |
 | <a name="utility_the_second_hound" id="utility_the_second_hound"></a>**The Second Hound**<br>Struck while two or more foes are on you, you give a step of ground.<br>`utility_the_second_hound` | — | — | **The Second Hound** — Struck while two or more foes are on you, you give a step of ground. | — | `charm` `nature` | 11 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) |
 | <a name="utility_the_updraught" id="utility_the_updraught"></a>**The Updraught**<br>Your melee blows drive what they hit back a tile.<br>`utility_the_updraught` | — | — | **Stooping Blow** — Your melee blows drive what they hit back a tile. | — | `charm` `wind` | 11 | Found | • [Harpy](Bestiary-Demon#harpy)<br>• [Harpy Matriarch](Bestiary-Demon#harpy-matriarch) |
+| <a name="utility_wingbeat_mantle" id="utility_wingbeat_mantle"></a>**Wingbeat Mantle**<br>At the start of your turn, every foe beside you is knocked back 1.<br>`utility_wingbeat_mantle` | — | — | **Wingbeat** — At the start of your turn, every foe beside you is knocked back 1. | [Wing Buffet](Statuses#status_wing_buffet) | `wind` | 11 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #3 in the queue |
 
 ## Abilities
 

@@ -16,8 +16,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
 | **3** | Lust | Drowned Fen | 9–12 | Lamia | The ward holds |
 | **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, Queen of the Succubi | The ward holds |
-| **5** | Greed | Goldvein Deeps | 15–19 | Slime | The stair takes its share |
-| **6** | Greed — her floor | Goldvein Deeps | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
+| **5** | Greed | Goldvein Deeps | 15–19 | Slime | the stair stands open |
+| **6** | Greed — her floor | Goldvein Deeps | 19–22 | Avaritia, the Unspent | the stair stands open |
 | **7** | Wrath | Cinderfall Flows | 22–25 | Forge-Wretch | Unappeased |
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Ira, the Unappeased | Unappeased |
 | **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
@@ -155,7 +155,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 ## Floor 5 — Greed
 
-> **Goldvein Deeps** (`cave`) · company level **15–19** · gate: The stair takes its share
+> **Goldvein Deeps** (`cave`) · company level **15–19** · gate: the stair stands open
 
 **Boss** — Slime: [Slime](Bestiary-Beast#slime) ×6
 
@@ -167,18 +167,20 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | 3 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
 | The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
+| The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 3 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 10 |
+| The Gold Golem | [Gold Golem](Bestiary-Construct#gold-golem), [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 1.5 |
 
 ## Floor 6 — Greed
 
-> **Goldvein Deeps** (`cave`) · company level **19–22** · gate: The stair takes its share
+> **Goldvein Deeps** (`cave`) · company level **19–22** · gate: the stair stands open
 
-**Boss** — Aurea, the Ever-Owed: [Aurea, the Ever-Owed](Bestiary-Humanoid#aurea-the-ever-owed), [Slime](Bestiary-Beast#slime) ×5
+**Boss** — Avaritia, the Unspent: [Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Slime](Bestiary-Beast#slime) ×3, [Dragon Egg](Bestiary-Object#dragon-egg) ×2
 
 **Ordinary**
 
@@ -188,6 +190,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Choir | [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 | The Deadfall Run | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) ×2, [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 | The Seam | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 3 |
+| The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×3 | 3 |
 | The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×3 | 0.6 |
 | The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 0.45 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 0.45 |

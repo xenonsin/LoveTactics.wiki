@@ -47,7 +47,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Carries** | [Dragonblood](Items-Creature#utility_dragonblood) · [The Clutch](Items-Creature#utility_the_clutch) |
-| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Where** | **on the stair** at [floor 6](The-Rift#floor-6--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Choir · The Clutch · The Deadfall Run · The Warren |
 | **Notes** | **blueprint-exact**: it never grows with the company |
 
