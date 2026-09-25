@@ -15,7 +15,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **1** | Gluttony | Thornveil Wood | 2–5 | The Sated | Nothing may be left alive on this floor |
 | **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
 | **3** | Lust | Drowned Fen | 9–12 | Lamia | The ward holds |
-| **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, the Unbidden | The ward holds |
+| **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, Queen of the Succubi | The ward holds |
 | **5** | Greed | Goldvein Deeps | 15–19 | Slime | The stair takes its share |
 | **6** | Greed — her floor | Goldvein Deeps | 19–22 | Aurea, the Ever-Owed | The stair takes its share |
 | **7** | Wrath | Cinderfall Flows | 22–25 | Forge-Wretch | Unappeased |
@@ -122,7 +122,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Drowned Fen** (`swamp`) · company level **12–15** · gate: The ward holds
 
-**Boss** — Luxuria, the Unbidden: [Luxuria, the Unbidden](Bestiary-Humanoid#luxuria-the-unbidden), [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
+**Boss** — Luxuria, Queen of the Succubi: [Luxuria, Queen of the Succubi](Bestiary-Demon#luxuria-queen-of-the-succubi), [Knight](Bestiary-Humanoid#knight), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
 
 **Ward** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×4. The stair holds until it falls.
 
@@ -164,7 +164,9 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
+| The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | 3 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
+| The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 
 **Elite**
 
@@ -183,9 +185,13 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Assay Office | [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
+| The Choir | [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
+| The Deadfall Run | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) ×2, [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 | The Seam | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 3 |
 | The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×3 | 0.6 |
+| The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 0.45 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 0.45 |
+| The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×3 | 0.45 |
 
 **Elite**
 
@@ -193,6 +199,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Counting Hall | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 10 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
+| The Nest | [The Godling](Bestiary-Beast#the-godling), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 1.5 |
 
 ## Floor 7 — Wrath
 

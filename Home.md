@@ -11,27 +11,27 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 203 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 51
+- **[Bestiary](Bestiary)** — all 211 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 53
   - [Construct](Bestiary-Construct) — 14
-  - [Demon](Bestiary-Demon) — 26
+  - [Demon](Bestiary-Demon) — 27
   - [Elemental](Bestiary-Elemental) — 11
-  - [Humanoid](Bestiary-Humanoid) — 84
-  - [Object](Bestiary-Object) — 9
+  - [Humanoid](Bestiary-Humanoid) — 88
+  - [Object](Bestiary-Object) — 10
   - [Undead](Bestiary-Undead) — 8
-- **[Statuses](Statuses)** — all 163 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1056 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 47
+- **[Statuses](Statuses)** — all 171 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1073 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 48
   - [Apothecary](Items-Apothecary) — 8
   - [Artificer](Items-Artificer) — 6
   - [Assassin](Items-Assassin) — 11
   - [Barbarian](Items-Barbarian) — 14
   - [Battlemage](Items-Battlemage) — 8
-  - [Beastmaster](Items-Beastmaster) — 11
+  - [Beastmaster](Items-Beastmaster) — 12
   - [Bombardier](Items-Bombardier) — 11
   - [Bulwark](Items-Bulwark) — 13
   - [Champion](Items-Champion) — 9
-  - [Creature](Items-Creature) — 244
+  - [Creature](Items-Creature) — 253
   - [Crusader](Items-Crusader) — 10
   - [Druid](Items-Druid) — 20
   - [Duelist](Items-Duelist) — 7
@@ -51,19 +51,19 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Plague Knight](Items-Plague-Knight) — 8
   - [Poacher](Items-Poacher) — 11
   - [Poisoner](Items-Poisoner) — 8
-  - [Priest](Items-Priest) — 56
+  - [Priest](Items-Priest) — 57
   - [Rogue](Items-Rogue) — 43
   - [Saboteur](Items-Saboteur) — 8
   - [Sentinel](Items-Sentinel) — 12
-  - [Shaman](Items-Shaman) — 19
-  - [Skirmisher](Items-Skirmisher) — 15
+  - [Shaman](Items-Shaman) — 20
+  - [Skirmisher](Items-Skirmisher) — 17
   - [Spellbreaker](Items-Spellbreaker) — 13
   - [Summoner](Items-Summoner) — 9
   - [Theurge](Items-Theurge) — 11
   - [Thief](Items-Thief) — 7
   - [Totemist](Items-Totemist) — 6
-  - [Trapper](Items-Trapper) — 11
+  - [Trapper](Items-Trapper) — 12
   - [Vanguard](Items-Vanguard) — 8
   - [Warbrewer](Items-Warbrewer) — 8
   - [Warden](Items-Warden) — 10
-  - [Warlord](Items-Warlord) — 11
+  - [Warlord](Items-Warlord) — 12

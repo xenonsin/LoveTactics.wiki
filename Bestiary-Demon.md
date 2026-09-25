@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**26 bodies**, 21 of them fielded by the rift. Shallowest tier first.
+**27 bodies**, 22 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [Ira, Unbound](#ira-unbound) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -263,7 +263,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | holy −3 · impact +3 · poison +3 · slash −3 |
 | **Carries** | [Spore Bolt](Items-Creature#weapon_spore_bolt) *(opens with)* · [Sporebloom](Items-Creature#weapon_sporebloom) · [Mycelial Heal](Items-Creature#weapon_mycelial_heal) · [Thurifer's Cap](Items-Creature#weapon_thurifer_cap) |
-| **Drops** | [Spore Censer](Items-Priest#weapon_spore_censer) · [Puffball](Items-Bombardier#consumable_puffball) |
+| **Drops** | [Spore Censer](Items-Priest#weapon_spore_censer) · [Puffball](Items-Bombardier#consumable_puffball) · [Censer of the Hollow Dark](Items-Priest#weapon_censer_of_the_hollow_dark) · [Censer of the Unravelling](Items-Priest#weapon_censer_of_the_unravelling) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Ossuary |
 
@@ -295,7 +295,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | dark +4 · fire −6 · holy −4 · pierce +4 · slash −4 |
 | **Carries** | [Nightshade](Items-Creature#weapon_nightshade) *(opens with)* · [Honeyed Ground](Items-Creature#weapon_honeyed_ground) · [Gallows Bloom](Items-Creature#weapon_gallows_seed) · [Taproot](Items-Creature#weapon_taproot) · [Compline](Items-Creature#weapon_compline) · [The Anchorhold](Items-Creature#utility_the_anchorhold) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
-| **Drops** | [The Pit Grows](Items-Druid#utility_the_pit_grows) · [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) |
+| **Drops** | [The Pit Grows](Items-Druid#utility_the_pit_grows) · [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Censer of the Grasping Hollow](Items-Priest#weapon_censer_of_the_grasping_hollow) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Anchorhold |
 
@@ -342,7 +342,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −6 · holy −4 · impact −4 · slash +4 |
 | **Carries** | [The Grain Remembers](Items-Creature#weapon_through_the_grain) · [Bramble Lash](Items-Creature#weapon_thorn_whip) *(opens with)* · [Briar Spread](Items-Creature#weapon_briarfloor) · [Hedgerow](Items-Creature#weapon_quickset) · [Wild Growth](Items-Creature#weapon_wild_growth) · [Barkskin](Items-Creature#weapon_barkskin) · [Wisp-Light](Items-Creature#weapon_mistlight) · [Into the Green](Items-Creature#weapon_greenstep) · [Heartwood Bond](Items-Creature#utility_heartwood_bond) |
-| **Drops** | [Heartwood](Items-Druid#utility_heartwood) · [Churchyard Yew](Items-Hunter#weapon_churchyard_yew) · [Through the Grain](Items-Druid#ability_through_the_grain) · [Briarfloor](Items-Druid#ability_briarfloor) |
+| **Drops** | [Heartwood](Items-Druid#utility_heartwood) · [Churchyard Yew](Items-Hunter#weapon_churchyard_yew) · [Through the Grain](Items-Druid#ability_through_the_grain) · [Briarfloor](Items-Druid#ability_briarfloor) · [The Renewal Staff](Items-Priest#weapon_renewal_staff) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Churchyard Yew |
 
@@ -409,6 +409,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Run You Down](Items-Creature#ability_run_you_down) · [The Only Hour](Items-Creature#ability_the_only_hour) · [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) *(opens with)* · [The Unbound Heart](Items-Creature#utility_unbound_heart) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
+
+## Luxuria, Queen of the Succubi
+
+`character_general_lust` · tier 4 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 250 | 60 | 25 | 3 | 12 | 18 | 8 | 14 | 5 | 6 | 8 | 8 |
+
+| | |
+|---|---|
+| **Hide** | dark +4 · holy −4 |
+| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [Mark Target](Items-Hunter#ability_mark_target) · [Fallen Wings](Items-Creature#utility_fallen_wings) · [The Court](Items-Creature#utility_the_court) · [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) |
+| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · 2. [Changing Partners](Items-Skirmisher#ability_changing_partners) · 3. [Smelling Salts](Items-Alchemist#utility_smelling_salts) · 4. [The Saint's Chalice](Items-Priest#utility_saints_chalice) |
+| **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Hollow Crown
 

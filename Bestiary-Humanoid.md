@@ -4,15 +4,16 @@
 
 > **Dwarf** — Stout folk of the counting-house keep. You cannot move one, and you cannot rob one.
 > **Human** — The people of the city and the roads between them. They buy what they need.
+> **Kobold** — Small, quick, dog-faced folk who worship dragons. Dangerous in a pack, and fearless near their god.
 > **Naga** — Serpent-folk of the fen. They hold the water, and the water is what kills them.
 
-**84 bodies**, 20 of them fielded by the rift. Shallowest tier first.
+**88 bodies**, 23 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Mage](#mage) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Aurea, the Ever-Owed](#aurea-the-ever-owed) · [Gula, the Unsated](#gula-the-unsated) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Luxuria, the Unbidden](#luxuria-the-unbidden) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Aurea, the Ever-Owed](#aurea-the-ever-owed) · [Gula, the Unsated](#gula-the-unsated) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -69,6 +70,52 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Fool's Gold](Items-Trapper#ability_fools_gold) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Counting Hall · The Dig · The Seam · The Strongroom |
+
+## Kobold Devotee
+
+`character_kobold_devotee` · Kobold · tier 1 · devotee posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 10 | 2 | 4 | 0 | 0 | 0 | 5 | 5 | 4 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Kobold Skulker
+
+`character_kobold_skulker` · Kobold · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 20 | 0 | 16 | 3 | 9 | 0 | 1 | 1 | 5 | 6 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Scurry](Items-Skirmisher#utility_scurry) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Drops** | [Scurry](Items-Skirmisher#utility_scurry) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Choir · The Clutch · The Deadfall Run · The Nest · The Warren |
+
+## Kobold Trapwright
+
+`character_kobold_trapwright` · Kobold · tier 1 · skirmish posture · [Hunter](Items-Hunter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 0 | 22 | 3 | 7 | 0 | 1 | 2 | 5 | 5 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Deadfall](Items-Trapper#ability_deadfall) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Deadfall](Items-Trapper#ability_deadfall) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Deadfall Run · The Warren |
 
 ## Shoalkin
 
@@ -350,7 +397,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Chainmail](Items-Knight#armor_chainmail) · [Buckler](Items-Knight#armor_buckler) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Runed Plate](Items-Knight#armor_runed_plate) · [The Braced Stance](Items-Bulwark#armor_braced_stance) · [The Held Line](Items-Sentinel#utility_held_line) · [Warding Icon](Items-Paladin#utility_warding_icon) · [Marching Standard](Items-Knight#weapon_marching_standard) |
-| **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
+| **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Chapter House · The Lady Chapel · The Long Gallery |
 
 ## Knight in Grey
@@ -366,6 +413,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) |
 | **Drops** | [Shield of the Kept Wound](Items-Knight#armor_kept_wound_shield) · [The Martyr's Shield](Items-Knight#armor_martyrs_shield) · [Unyielding Harness](Items-Bulwark#armor_unyielding_harness) · [Wetstone Mace](Items-Knight#weapon_wetstone_mace) · [Knell-Point](Items-Knight#weapon_knell_point) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Kobold Broodkeeper
+
+`character_kobold_broodkeeper` · Kobold · tier 2 · defensive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 18 | 2 | 10 | 0 | 4 | 4 | 5 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Warden's Oath](Items-Sentinel#armor_wardens_oath) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Drops** | [Dragon Egg](Items-Beastmaster#ability_dragon_egg) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Choir · The Clutch |
+
+## Kobold Scale-Priest
+
+`character_kobold_scale_priest` · Kobold · tier 2 · support posture · [Mage](Items-Mage) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 36 | 48 | 12 | 2 | 5 | 11 | 2 | 6 | 5 | 5 | 5 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Borrowed Breath](Items-Shaman#ability_borrowed_breath) · [Scale Blessing](Items-Creature#ability_scale_blessing) · [Dragon's Call](Items-Creature#ability_dragons_call) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) |
+| **Drops** | [Borrowed Breath](Items-Shaman#ability_borrowed_breath) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Choir · The Deadfall Run · The Nest |
 
 ## Mage
 
@@ -1199,21 +1278,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) *(opens with)* · [The Envious Glass](Items-Creature#utility_envious_glass) |
 | **As Envy's general, in queue order** | 1. [The Envious Glass](Items-Creature#utility_envious_glass) |
 | **Where** | **on the stair** at [floor 12](The-Rift#floor-12--envy) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
-
-## Luxuria, the Unbidden
-
-`character_general_lust` · Human · tier 4
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 261 | 60 | 25 | 2 | 14 | 10 | 14 | 14 | 4 | 4 | 7 | 7 |
-
-| | |
-|---|---|
-| **Carries** | [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · [Censer of Ashes](Items-Priest#weapon_censer_of_ashes) |
-| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · 2. [Censer of the Grasping Hollow](Items-Priest#weapon_censer_of_the_grasping_hollow) · 3. [Censer of the Hollow Dark](Items-Priest#weapon_censer_of_the_hollow_dark) · 4. [Censer of the Unravelling](Items-Priest#weapon_censer_of_the_unravelling) · 5. [The Renewal Staff](Items-Priest#weapon_renewal_staff) |
-| **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Nethrys, the Still Water

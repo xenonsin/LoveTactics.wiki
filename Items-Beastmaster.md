@@ -6,7 +6,7 @@ An **earned subclass**, opened by Hunter 3.
 
 > Keeps a beast on the field. The bonded animal stands as a unit of its own and acts every turn on your orders.
 
-**11 items** — [Utility](#utility) 9 · [Abilities](#abilities) 2
+**12 items** — [Utility](#utility) 9 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -29,5 +29,6 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Use | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | :--: | --- | --- |
 | <a name="ability_brood_sac" id="ability_brood_sac"></a>**Brood Sac**<br>Hatch two Spiderlings beside you for three turns.<br>`ability_brood_sac` | Yourself · 12 stamina · speed 5 | `beast` `summon` | 6 | Rift only | [The Larder Mother](Bestiary-Beast#the-larder-mother) |
+| <a name="ability_dragon_egg" id="ability_dragon_egg"></a>**Dragon Egg**<br>Lays a dragon egg. An ally ending its turn beside it broods it; brooded three times, it hatches a Wyrmling for you.<br>`ability_dragon_egg` | Tile · reach 1 · 8 stamina · speed 4 | `summon` `beast` | 6 | Rift only | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) |
 | <a name="ability_summon_wolf" id="ability_summon_wolf"></a>**Summon Wolf**<br>Summons a wolf to your side. One at a time; reserves a quarter of your max mana while it lives.<br>`ability_summon_wolf` | Tile · reach 1 · speed 6 | `summon` `beast` | 11 | 565g | — |
 

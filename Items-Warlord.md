@@ -6,7 +6,7 @@ An **earned subclass**, opened by Fighter 3.
 
 > Commands from inside the formation. Planted banners project auras that stack, and the party fights inside the field they make.
 
-**11 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
+**12 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -22,6 +22,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
 | <a name="utility_battleborn" id="utility_battleborn"></a>**Battleborn**<br>Felling a foe that nothing had weakened hands your turn back, once a turn.<br>`utility_battleborn` | Damage 1 → 11 | — | **Battleborn** — Felling a foe that nothing had weakened hands your turn back, once a turn. | — | `charm` | 11 | Found | — |
 | <a name="utility_closed_ranks" id="utility_closed_ranks"></a>**Closed Ranks**<br>Raises damage by 1 for each ally adjacent to you.<br>`utility_closed_ranks` | — | — | **Close Ranks** — Gains damage for each ally standing beside it, as the line forms and as it breaks. | — | `trinket` | 12 | Found | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) *(carried)* |
+| <a name="utility_godlings_scale" id="utility_godlings_scale"></a>**Godling's Scale**<br>Resists fire. Allies within 2 of you gain damage and defense, and kobolds on your side treat you as their dragon.<br>`utility_godlings_scale` | Resist fire 2 → 12 | — | **You Are the Dragon** — Allies within 2 of you gain damage and defense.<br>**Dragonkin** — Kobolds who see you struck are driven to Fervor; kobolds who see you destroyed are Forsaken. | — | `trinket` | 6 | Rift only | [The Godling](Bestiary-Beast#the-godling) |
 | <a name="utility_pincer_banner" id="utility_pincer_banner"></a>**Pincer Banner**<br>When an ally strikes a foe beside you, you strike it too (a swing's stamina, escalating).<br>`utility_pincer_banner` | Damage 2 | — | **Follow-Up** — When an ally strikes a foe beside you, spend a swing's stamina to strike it too. | — | `banner` | 8 | Found | — |
 | <a name="utility_crimson_standard" id="utility_crimson_standard"></a>**The Crimson Standard**<br>Grants Bloodsong to adjacent allies.<br>`utility_crimson_standard` | Damage 0 → 10 | — | — | — | `banner` | 6 | Found | — |
 | <a name="utility_last_order" id="utility_last_order"></a>**The Last Order**<br>Every ally standing in ground you have planted takes a turn at once.<br>`utility_last_order` | Damage 1 | Yourself · 12 stamina · speed 6 | — | — | `signature` `banner` | 3 | Signature relic | — |
