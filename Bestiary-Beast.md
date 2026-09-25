@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**53 bodies**, 39 of them fielded by the rift. Shallowest tier first.
+**53 bodies**, 40 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Apex](#gula-the-apex) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -775,9 +775,9 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Stands in** | The Glacier King |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
-## Gula, the Apex
+## Gula, the Unsated
 
-`character_gula_the_apex` · tier 4 · aggressive posture
+`character_general_gluttony` · tier 4 · aggressive posture
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -787,7 +787,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −3 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Rending Maw](Items-Creature#weapon_rending_maw) *(opens with)* · [Devour](Items-Creature#ability_devour) · [The Breath](Items-Creature#ability_the_breath) · [Hunter's Read](Items-Creature#utility_hunters_read) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Draw Breath](Items-Druid#ability_draw_breath) · 3. [Studied Hide](Items-Hunter#armor_studied_hide) · 4. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 5. [The Held Breath](Items-Hunter#weapon_held_breath) · 6. [The Last Word](Items-Hunter#weapon_last_word) |
+| **Where** | **on the stair** at [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
 ## King Slime

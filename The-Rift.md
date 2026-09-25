@@ -62,7 +62,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thornveil Wood** (`forest`) · company level **5–9** · gate: Nothing may be left alive on this floor
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Humanoid#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Beast#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
 
 **Ordinary**
 

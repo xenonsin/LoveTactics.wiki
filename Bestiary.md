@@ -2,21 +2,21 @@
 
 # Bestiary
 
-Every one of the **211 bodies** in the game — what it is made of, what it is holding, what it leaves behind, and which floors it stands on.
+Every one of the **210 bodies** in the game — what it is made of, what it is holding, what it leaves behind, and which floors it stands on.
 
 Split by **kind** (`models/race.lua`), which is the coarse axis every rule in the bestiary reads: a race may be as fine as *wolf*, and it rolls up to *beast* here so a refinement never scatters a page.
 
-**101 of the 211 are fielded by the rift** — seated on a board by an encounter that really passes, or standing on a floor's stair. The rest say so on their own entry rather than being quietly left off: a name here is a thing you can meet, and the silence where there is none is an answer too.
+**101 of the 210 are fielded by the rift** — seated on a board by an encounter that really passes, or standing on a floor's stair. The rest say so on their own entry rather than being quietly left off: a name here is a thing you can meet, and the silence where there is none is an answer too.
 
 *Drops* is what a body is **known** for and the only list you can aim at. *Carries* is its own kit, which the spoils draw can also hand over — real, but never promised. A circle's lieutenant and general pay out of a **queue** instead, walked unowned-first, so a position on that list is a count of complete descents to that circle.
 
 | Kind | Races | What it is | Bodies | Fielded |
 | --- | --- | --- | :--: | :--: |
-| **[Beast](Bestiary-Beast)** | Beast, Dragon | Things that hunt without being taught to.<br>A young wyrm of the deep caves. | 53 | 39 |
+| **[Beast](Bestiary-Beast)** | Beast, Dragon | Things that hunt without being taught to.<br>A young wyrm of the deep caves. | 53 | 40 |
 | **[Construct](Bestiary-Construct)** | Construct | Built to fight, and built by somebody. | 14 | 8 |
 | **[Demon](Bestiary-Demon)** | Demon | The Host. | 27 | 22 |
 | **[Elemental](Bestiary-Elemental)** | Elemental | An element with an outline around it. | 11 | 8 |
-| **[Humanoid](Bestiary-Humanoid)** | Dwarf, Human, Kobold, Naga | Stout folk of the counting-house keep.<br>The people of the city and the roads between them.<br>Small, quick, dog-faced folk who worship dragons.<br>Serpent-folk of the fen. | 88 | 23 |
+| **[Humanoid](Bestiary-Humanoid)** | Dwarf, Human, Kobold, Naga | Stout folk of the counting-house keep.<br>The people of the city and the roads between them.<br>Small, quick, dog-faced folk who worship dragons.<br>Serpent-folk of the fen. | 87 | 22 |
 | **[Object](Bestiary-Object)** | Object | A thing on the board that is not a body. | 10 | 1 |
 | **[Undead](Bestiary-Undead)** | Undead | Bodies that did not stop. | 8 | 0 |
 
