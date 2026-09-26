@@ -53,7 +53,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
 | **Drops** | [Delve](Items-Saboteur#ability_delve) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Assay Office · The Counting Hall · The Dig · The Seam · The Strongroom |
+| **Stands in** | Scarabs in the Dig · The Assay Office · The Counting Hall · The Dig · The Seam · The Strongroom · The Tarnish |
 
 ## Dwarf Hornblower
 

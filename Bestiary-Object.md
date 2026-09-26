@@ -4,13 +4,13 @@
 
 > **Object** — A thing on the board that is not a body. It may be broken; it cannot be killed.
 
-**10 bodies**, 1 of them fielded by the rift. Shallowest tier first.
+**11 bodies**, 1 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed. A stat no body on this page carries is left off the table.
 
-[Banner](#banner) · [Caravan Driver](#caravan-driver) · [Dragon Egg](#dragon-egg) · [Gaunt Vigil](#gaunt-vigil) · [Heartwood Tree](#heartwood-tree) · [Larder Husk](#larder-husk) · [March Standard](#march-standard) · [Sapling](#sapling) · [Straw Sentry](#straw-sentry) · [Totem](#totem)
+[Banner](#banner) · [Caravan Driver](#caravan-driver) · [Dragon Egg](#dragon-egg) · [Gaunt Vigil](#gaunt-vigil) · [Heartwood Tree](#heartwood-tree) · [Larder Husk](#larder-husk) · [March Standard](#march-standard) · [Sapling](#sapling) · [Scarab Egg](#scarab-egg) · [Straw Sentry](#straw-sentry) · [Totem](#totem)
 
 ## Banner
 
@@ -112,6 +112,19 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | | |
 |---|---|
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Scarab Egg
+
+`character_scarab_egg` · tier 0
+
+| HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 12 | 0 | — | 0 | 2 | 2 | 0 | 0 |
+
+| | |
+|---|---|
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
 
 ## Straw Sentry
 

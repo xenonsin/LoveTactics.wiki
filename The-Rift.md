@@ -165,8 +165,11 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
+| Scarabs in the Dig | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2, [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×2 | 3 |
 | The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | 3 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
+| The Swarm | [Rust Mite](Bestiary-Beast#rust-mite), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 3 |
+| The Tarnish | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver), [Rust Mite](Bestiary-Beast#rust-mite) | 3 |
 | The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 | The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 3 |
 
@@ -175,6 +178,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 10 |
+| The Brood Queen | [Brood Queen](Bestiary-Beast#brood-queen), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 1.5 |
 | The Gold Golem | [Gold Golem](Bestiary-Construct#gold-golem), [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 1.5 |
 
 ## Floor 6 — Greed
@@ -193,8 +197,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Seam | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 3 |
 | The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×3 | 3 |
 | The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×3 | 0.6 |
+| Scarabs in the Dig | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2, [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 0.45 |
 | The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 0.45 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 0.45 |
+| The Swarm | [Rust Mite](Bestiary-Beast#rust-mite), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×4 | 0.45 |
 | The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×3 | 0.45 |
 
 **Elite**
