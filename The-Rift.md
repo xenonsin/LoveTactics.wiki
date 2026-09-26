@@ -107,7 +107,14 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
 | The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
+| The Censer | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 3 |
+| The Confessional | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Priest](Bestiary-Humanoid#priest) | 3 |
+| The Font | [Velvet Slime](Bestiary-Beast#velvet-slime), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| The Mere | [Tidecaller](Bestiary-Humanoid#tidecaller), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| The Nave | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 3 |
 | The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 3 |
+| The Rookery | [Harpy](Bestiary-Demon#harpy), [Nymph](Bestiary-Demon#nymph) ×2 | 3 |
+| The Weir | [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
 
 **Elite**
 
@@ -133,15 +140,27 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
 | The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
+| The Mandrake Bed | [Alraune](Bestiary-Demon#alraune) ×2, [Mandrake](Bestiary-Demon#mandrake) ×2 | 4 |
 | The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
 | The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
+| The Sacristy | [Succubus](Bestiary-Demon#succubus), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Priest](Bestiary-Humanoid#priest), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
+| The Tide Pool | [Tidecaller](Bestiary-Humanoid#tidecaller), [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 4 |
+| The Coilwater | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) | 3 |
 | The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| The Wildfire | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Wind Elemental](Bestiary-Elemental#wind-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) | 3 |
 | The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 0.75 |
 | The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 0.75 |
 | The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 0.75 |
 | The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 0.75 |
 | The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.6 |
+| The Censer | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.45 |
+| The Confessional | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Priest](Bestiary-Humanoid#priest) | 0.45 |
+| The Font | [Velvet Slime](Bestiary-Beast#velvet-slime), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
+| The Mere | [Tidecaller](Bestiary-Humanoid#tidecaller), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
+| The Nave | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 0.45 |
 | The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 0.45 |
+| The Rookery | [Harpy](Bestiary-Demon#harpy), [Nymph](Bestiary-Demon#nymph) ×2 | 0.45 |
+| The Weir | [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
 
 **Elite**
 
@@ -172,7 +191,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Ossuary | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) ×2, [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×3 | 3 |
 | The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
 | The Swarm | [Rust Mite](Bestiary-Beast#rust-mite), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 3 |
-| The Tarnish | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver), [Rust Mite](Bestiary-Beast#rust-mite) | 3 |
 | The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
 | The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 3 |
 
@@ -183,6 +201,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 10 |
 | The Brood Queen | [Brood Queen](Bestiary-Beast#brood-queen), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 1.5 |
 | The Gold Golem | [Gold Golem](Bestiary-Construct#gold-golem), [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 1.5 |
+| The Paymaster | [The Paymaster](Bestiary-Humanoid#the-paymaster), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 1.5 |
 
 ## Floor 6 — Greed
 
@@ -214,8 +233,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Counting Hall | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 10 |
+| The Gilded King | [The Gilded King](Bestiary-Undead#the-gilded-king), [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) ×2 | 1.5 |
 | The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
 | The Nest | [The Godling](Bestiary-Beast#the-godling), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 1.5 |
+| Too Deep | [The Thing Under the Seam](Bestiary-Demon#the-thing-under-the-seam) | 1.5 |
 
 ## Floor 7 — Wrath
 
@@ -228,6 +249,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
+| The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
+| The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
 
 **Elite**
 
@@ -235,6 +258,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 10 |
 | The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
+| The Hobgoblin's Mob | [Hobgoblin](Bestiary-Humanoid#hobgoblin), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Bugbear](Bestiary-Humanoid#bugbear), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
 
 ## Floor 8 — Wrath
 
@@ -247,7 +271,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
+| The Fanatics | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) ×2, [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | 3 |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 0.75 |
+| The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
+| The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
 
 **Elite**
 
@@ -255,6 +282,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 10 |
 | The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
+| The Goblin King's Court | [Goblin King](Bestiary-Humanoid#goblin-king), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
+| The Redcaps | [Redcap](Bestiary-Humanoid#redcap), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 1.5 |
 
 ## Floor 9 — Sloth
 

@@ -6,7 +6,7 @@ An **earned subclass**, opened by Knight 3.
 
 > Moves foes and holds ground. Knockback pushes a foe back and inflicts Halt where it lands, and your own stance makes you immovable.
 
-**19 items** — [Armor](#armor) 6 · [Utility](#utility) 8 · [Abilities](#abilities) 5
+**20 items** — [Armor](#armor) 6 · [Utility](#utility) 9 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -31,6 +31,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_lodestone" id="utility_lodestone"></a>**Lodestone**<br>At the start of your turn, every foe within 3 is dragged one tile toward you.<br>`utility_lodestone` | — | — | **Lodestone** — At the start of your turn, every foe within 3 is dragged one tile toward you. | [Lodestone](Statuses#status_lodestone) | `earth` | 5 | Rift only | [Gold Golem](Bestiary-Construct#gold-golem) | — |
 | <a name="utility_rooted_stance" id="utility_rooted_stance"></a>**Rooted Stance**<br>Immune to Stun.<br>`utility_rooted_stance` | Defense 1 → 11 | — | — | [Stun](Statuses#status_stun) | `charm` | 4 | Found | — | immune to [Stun](Statuses#status_stun) |
 | <a name="utility_shale_plating" id="utility_shale_plating"></a>**Shale Plating**<br>Opens each fight with three plates (+1 Defense each). An impact blow sheds one as a rubble wall behind you.<br>`utility_shale_plating` | — | — | **Shed Plate** — Opens the fight plated. An impact blow knocks a plate off beside you. | [Shale Plate](Statuses#status_shale_plate) | `earth` | 5 | Found | [Earth Golem](Bestiary-Construct#earth-golem) | — |
+| <a name="utility_the_gilded_crown" id="utility_the_gilded_crown"></a>**The Gilded Crown**<br>You open every fight Gilded.<br>`utility_the_gilded_crown` | — | — | — | [Gilded](Statuses#status_gilded) | `trinket` | 6 | Rift only | [The Gilded King](Bestiary-Undead#the-gilded-king) | opens the fight with a boon |
 | <a name="utility_linden_leaf" id="utility_linden_leaf"></a>**The Linden Leaf**<br>Resist slashing, piercing and impact hits. One of the three, chosen as a fight starts, leaves you Vulnerable.<br>`utility_linden_leaf` | Resist impact 3<br>Resist pierce 3<br>Resist slash 3 | — | **Linden Leaf** — When a fight starts, one physical tag is chosen: you are Vulnerable to it for the fight. | — | — | 3 | Rift only | — | — |
 | <a name="utility_the_unheld" id="utility_the_unheld"></a>**The Unheld**<br>You cannot be moved: no shove, drag, throw or charge shifts you.<br>`utility_the_unheld` | — | — | **Nothing to Hold** — Cannot be moved: no shove, drag, throw or charge shifts it. | [Unheld](Statuses#status_unheld) | `charm` `wind` | 5 | Found | [Wind Elemental](Bestiary-Elemental#wind-elemental) | — |
 

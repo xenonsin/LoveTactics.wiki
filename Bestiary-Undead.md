@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**13 bodies**, 5 of them fielded by the rift. Shallowest tier first.
+**16 bodies**, 6 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Miller's Ghost](#the-millers-ghost) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bone Wyrm](#bone-wyrm) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Miller's Ghost](#the-millers-ghost) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -40,7 +40,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
 | **Drops** | [Hollow Helm](Items-Bulwark#armor_hollow_helm) · [Nerveless Bones](Items-Fighter#utility_nerveless_bones) · [Delver's Skull-Lantern](Items-Saboteur#utility_skull_lantern) · [Deep-Delver's Pick](Items-Saboteur#weapon_deep_delvers_pick) |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Ossuary |
+| **Stands in** | The Gilded King · The Ossuary |
 
 ## Ghoul
 
@@ -105,6 +105,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Barrow · The Charnel |
 
+## Bone Wyrm
+
+`character_bone_wyrm` · Dragon · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 70 | 10 | 24 | 3 | 15 | 10 | 5 | 4 | 4 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +1 · pierce −2 · slash +1 |
+| **Carries** | [Gilt Maw](Items-Creature#weapon_gilt_maw) *(opens with)* · [Venom Breath](Items-Creature#ability_venom_breath) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Signature** | [Gilt Maw](Items-Creature#weapon_gilt_maw) |
+| **Drops** | [Gram](Items-Knight#weapon_gram) · [Aegishjalmur](Items-Warlord#armor_aegishjalmur) · [Wyrm's Venom](Items-Poisoner#ability_wyrms_venom) · [The Lindworm's Heart](Items-Hunter#utility_lindworm_heart) · [The Linden Leaf](Items-Bulwark#utility_linden_leaf) · [Every Hair Covered](Items-Mammonite#utility_every_hair_covered) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
 ## Skeleton Archer
 
 `character_skeleton_archer` · Human · tier 2 · skirmish posture · [Hunter](Items-Hunter) shelf
@@ -162,6 +178,37 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Barrow Binding](Items-Creature#utility_barrow_binding) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Marrowlight](Items-Necromancer#utility_marrowlight) · [The Turned Year](Items-Creature#utility_the_turned_year) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## The Gilded King
+
+`character_the_gilded_king` · Human · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 150 | 0 | 20 | 2 | 9 | 0 | 4 | 8 | 3 | 2 | 4 | 0 |
+
+| | |
+|---|---|
+| **Carries** | [Gold Sceptre](Items-Creature#weapon_gold_sceptre) *(opens with)* · [Gilded Flesh](Items-Creature#utility_gilded_flesh) · [The Gilded Crown](Items-Bulwark#utility_the_gilded_crown) |
+| **Signature** | [Gold Sceptre](Items-Creature#weapon_gold_sceptre) |
+| **Drops** | [The Gilded Crown](Items-Bulwark#utility_the_gilded_crown) · [Gilded Bread](Items-Mammonite#ability_gilded_bread) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Gilded King |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Lure
+
+`character_the_lure` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 30 | 16 | 2 | 6 | 15 | 10 | 3 | 4 | 5 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire −6 · holy −6 |
+| **Carries** | [Grave-Chill](Items-Creature#ability_grave_chill) *(opens with)* · [Held in Trust](Items-Creature#utility_held_in_trust) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## The Miller's Ghost

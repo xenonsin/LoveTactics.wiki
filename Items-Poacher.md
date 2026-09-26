@@ -6,7 +6,7 @@ An **earned crossing**, opened by Hunter 8 and Rogue 8.
 
 > Traps first, kills second. A snare leaves the quarry Rooted, and your strikes hit a Rooted foe far harder.
 
-**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 5 · [Abilities](#abilities) 3
+**12 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -25,13 +25,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_knapped_claw" id="utility_knapped_claw"></a>**Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | [Fury Swipes](Statuses#status_fury_swipes) | `trophy` `beast` | 8 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
-| <a name="utility_quarrys_due" id="utility_quarrys_due"></a>**Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | — | `charm` | 8 | Found | — |
-| <a name="utility_quarrys_end" id="utility_quarrys_end"></a>**Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | [Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `signature` `primal` | 8 | Signature relic | — |
-| <a name="utility_the_long_wait" id="utility_the_long_wait"></a>**The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | — | `charm` `guile` | 8 | Found | — |
-| <a name="utility_thrill_of_the_hunt" id="utility_thrill_of_the_hunt"></a>**The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | [Bleed](Statuses#status_bleed)<br>[Cripple](Statuses#status_cripple)<br>[Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `charm` | 8 | Found | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_ambushers_hood" id="utility_ambushers_hood"></a>**Ambusher's Hood**<br>Start each fight Invisible until you act.<br>`utility_ambushers_hood` | — | — | — | [Invisible](Statuses#status_invisible) | `trinket` | 8 | Rift only | [Bugbear](Bestiary-Humanoid#bugbear) | opens the fight with a boon |
+| <a name="utility_knapped_claw" id="utility_knapped_claw"></a>**Knapped Claw**<br>Each landed blow on the same body deepens Fury Swipes, up to 4.<br>`utility_knapped_claw` | — | — | **Fury Swipes** — Each landed blow on the same body deepens Fury Swipes, up to 4. | [Fury Swipes](Statuses#status_fury_swipes) | `trophy` `beast` | 8 | Rift only | [The Sow](Bestiary-Beast#the-sow) | — |
+| <a name="utility_quarrys_due" id="utility_quarrys_due"></a>**Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | — | `charm` | 8 | Found | — | — |
+| <a name="utility_quarrys_end" id="utility_quarrys_end"></a>**Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | [Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `signature` `primal` | 8 | Signature relic | — | — |
+| <a name="utility_the_long_wait" id="utility_the_long_wait"></a>**The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | — | `charm` `guile` | 8 | Found | — | — |
+| <a name="utility_thrill_of_the_hunt" id="utility_thrill_of_the_hunt"></a>**The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | [Bleed](Statuses#status_bleed)<br>[Cripple](Statuses#status_cripple)<br>[Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `charm` | 8 | Found | — | — |
 
 ## Abilities
 

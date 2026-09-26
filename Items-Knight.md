@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Decides where the enemy stands. Taunts pull attacks onto you, Knockback and Halt move foes off their tiles, and a guard takes an ally's hit onto your own plate.
 
-**82 items** — [Weapons](#weapons) 33 · [Armor](#armor) 21 · [Utility](#utility) 19 · [Abilities](#abilities) 7 · [Consumables](#consumables) 2
+**83 items** — [Weapons](#weapons) 34 · [Armor](#armor) 21 · [Utility](#utility) 19 · [Abilities](#abilities) 7 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -47,6 +47,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="weapon_tidesbreak" id="weapon_tidesbreak"></a>**Tidesbreak**<br>Knockback 1 and inflicts Wet on the far tile.<br>`weapon_tidesbreak` | Damage 15 → 25 | Tile · reach 1 · line 2 · 10 stamina · speed 4 | — | [Wet](Statuses#status_wet) | 2 | `spear` `pierce` `physical` `water` `melee` | 14 | Found | — | — |
 | <a name="weapon_undertow_pike" id="weapon_undertow_pike"></a>**Undertow Pike**<br>Skewers a 2-tile line and drags the far tile one step toward you.<br>`weapon_undertow_pike` | Damage 14 → 24 | Tile · reach 1 · line 2 · 11 stamina · speed 5 | — | — | 2 | `spear` `pierce` `physical` `water` `melee` | 13 | Found | • [Nethrys, the Still Water](Bestiary-Humanoid#nethrys-the-still-water)<br>• [The Undertow](Bestiary-Humanoid#the-undertow) *(carried)* | never in a starting kit |
 | <a name="weapon_wetstone_mace" id="weapon_wetstone_mace"></a>**Wetstone Mace**<br>Inflicts Wet and Knockback 2.<br>`weapon_wetstone_mace` | Damage 16 → 26 | Enemy · reach 1 · 9 stamina · speed 4 | — | [Wet](Statuses#status_wet) | — | `mace` `impact` `physical` `lightning` `melee` | 10 | Found | — | — |
+| <a name="weapon_whip_of_flame" id="weapon_whip_of_flame"></a>**Whip of Flame**<br>Lashes a foe up to 2 tiles away, Burns it and pulls it a tile toward you.<br>`weapon_whip_of_flame` | Damage 11 → 21 | Enemy · reach 2 · 10 stamina · speed 4 | — | [Burn](Statuses#status_burn) | — | `mace` `slash` `physical` `fire` `melee` | 6 | Rift only | [The Thing Under the Seam](Bestiary-Demon#the-thing-under-the-seam) | — |
 
 ## Armor
 

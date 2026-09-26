@@ -41,7 +41,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Flame Fists](Items-Creature#weapon_flame_fists) *(opens with)* · [Living Flame](Items-Creature#utility_living_flame) |
 | **Drops** | [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Flue · The Lamp Room |
+| **Stands in** | The Censer · The Flue · The Lamp Room · The Wildfire |
 
 ## Glass-Mote
 
@@ -129,7 +129,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Bellstroke](Items-Creature#weapon_bellstroke) · [Gale Fists](Items-Creature#weapon_gale_fists) *(opens with)* · [Moving Air](Items-Creature#utility_moving_air) |
 | **Drops** | [The Unheld](Items-Bulwark#utility_the_unheld) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Bell Loft |
+| **Stands in** | The Bell Loft · The Wildfire |
 
 ## Rift-Born
 
@@ -178,5 +178,5 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Chimney-Draw](Items-Creature#weapon_chimney_draw) · [Flashover](Items-Creature#weapon_flashover) *(opens with)* · [Gyre](Items-Creature#weapon_gyre) · [Flue Throat](Items-Creature#utility_flue_throat) |
 | **Drops** | [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) · [Whirlwind](Items-Barbarian#ability_whirlwind) · [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Flue |
+| **Stands in** | The Flue · The Wildfire |
 

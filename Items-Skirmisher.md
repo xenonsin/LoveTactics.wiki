@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**20 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 8
+**21 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 9
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -49,4 +49,5 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_running_shot" id="ability_running_shot"></a>**Running Shot**<br>Fires a shot. Increase damage by 3 per tile you covered this turn.<br>`ability_running_shot` | Damage 13 → 23 | Enemy · reach 4 · 7 stamina · speed 4 | — | `ranged` `physical` `pierce` | 11 | 565g | — |
 | <a name="ability_skyward" id="ability_skyward"></a>**Skyward**<br>Blows back adjacent foes and goes aloft, out of reach. Next turn, lands beside the marked foe and strikes it.<br>`ability_skyward` | Damage 10 → 20 | Enemy · reach 4 · 10 stamina · speed 4 · wind-up 5 | [Aloft](Statuses#status_aloft) | `wind` `impact` `physical` `movement` | 11 | Rift only | [The Highwing](Bestiary-Beast#the-highwing) |
 | <a name="ability_through_the_rock" id="ability_through_the_rock"></a>**Through the Rock**<br>Move to an empty tile up to 3 away, through walls and bodies.<br>`ability_through_the_rock` | — | Tile · reach 3 · 6 stamina · speed 3 | [Surfaced](Statuses#status_surfaced) | `dark` | 11 | Rift only | [Barrow-Wight](Bestiary-Undead#barrow-wight) |
+| <a name="ability_toss" id="ability_toss"></a>**Toss**<br>Throws the weapon beside it at a foe for that weapon's damage. It lands by the foe; walk over it to take it back.<br>`ability_toss` | — | Enemy · reach 4 · 6 stamina · speed 4 | — | `physical` `ranged` | 11 | Rift only | [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) |
 

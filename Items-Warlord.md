@@ -6,9 +6,15 @@ An **earned subclass**, opened by Fighter 3.
 
 > Commands from inside the formation. Planted banners project auras that stack, and the party fights inside the field they make.
 
-**13 items** — [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
+**14 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Weapons
+
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_hobgoblins_lash" id="weapon_hobgoblins_lash"></a>**Hobgoblin's Lash**<br>Whips a foe at reach 2. Or lash an ally: it loses 10% of its health and acts again at once (3-turn cooldown).<br>`weapon_hobgoblins_lash` | Damage 10 → 20 | unit · reach 2 · 7 stamina · speed 2 | `dagger` `slash` `physical` `melee` | 8 | Rift only | [Hobgoblin](Bestiary-Humanoid#hobgoblin) |
 
 ## Armor
 

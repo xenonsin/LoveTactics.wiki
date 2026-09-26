@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**27 bodies**, 22 of them fielded by the rift. Shallowest tier first.
+**28 bodies**, 23 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -56,7 +56,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [The Blooded](Items-Creature#utility_the_blooded) |
 | **Drops** | [Charm](Items-Thief#ability_charm) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Chapter House · The Long Gallery |
+| **Stands in** | The Chapter House · The Confessional · The Long Gallery |
 
 ## Mandrake
 
@@ -72,7 +72,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Taproot](Items-Creature#weapon_taproot) *(opens with)* · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
 | **Drops** | [Mandrake Sprout](Items-Druid#ability_mandrake_sprout) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Anchorhold · The Pit Garth |
+| **Stands in** | The Anchorhold · The Mandrake Bed · The Pit Garth |
 
 ## Nymph
 
@@ -88,7 +88,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Wisp-Light](Items-Creature#weapon_mistlight) *(opens with)* · [Yew-Seed](Items-Creature#weapon_seedfall) · [Into the Green](Items-Creature#weapon_greenstep) · [Springwater](Items-Creature#weapon_springwater) |
 | **Drops** | [Mistlight](Items-Druid#ability_mistlight) · [Seedfall](Items-Druid#ability_seedfall) · [Greenstep](Items-Druid#ability_greenstep) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Churchyard Yew · The Rood Loft |
+| **Stands in** | The Churchyard Yew · The Rood Loft · The Rookery |
 
 ## Swooncap Puffer
 
@@ -104,7 +104,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Pop](Items-Creature#ability_spore_pop) · [Spore Sac](Items-Creature#utility_spore_sac) |
 | **Drops** | [Puffball](Items-Bombardier#consumable_puffball) |
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Anchorhold · The Ossuary · The Pit Garth |
+| **Stands in** | The Anchorhold · The Censer · The Nave · The Ossuary · The Pit Garth · The Sacristy |
 | **Notes** | no downed window — it does not come back · no natural weapon at all: it cannot strike |
 
 ## Alraune
@@ -121,7 +121,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Nightshade](Items-Creature#weapon_nightshade) *(opens with)* · [Honeyed Ground](Items-Creature#weapon_honeyed_ground) · [Gallows Bloom](Items-Creature#weapon_gallows_seed) · [Taproot](Items-Creature#weapon_taproot) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) |
 | **Drops** | [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Mandrake Sprout](Items-Druid#ability_mandrake_sprout) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Pit Garth |
+| **Stands in** | The Mandrake Bed · The Pit Garth |
 
 ## Cinder-Kin
 
@@ -199,7 +199,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Harpy Talons](Items-Creature#weapon_harpy_talons) *(opens with)* · [Stooping Gust](Items-Creature#weapon_stooping_gust) |
 | **Drops** | [The Updraught](Items-Skirmisher#utility_the_updraught) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Eyrie · The Open Roof · The Rood Loft |
+| **Stands in** | The Eyrie · The Open Roof · The Rood Loft · The Rookery |
 
 ## Lamia
 
@@ -216,7 +216,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
 | **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Creature#utility_beggars_bowl) |
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Cistern · The Drowned Stair |
+| **Stands in** | The Cistern · The Coilwater · The Drowned Stair · The Weir |
 
 ## Siren
 
@@ -233,7 +233,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Siren Song](Items-Creature#ability_siren_song) |
 | **Drops** | [Beeswax](Items-Priest#utility_beeswax) · [Siren's Comb](Items-Priest#utility_sirens_comb) · [Mast-Rope](Items-Priest#utility_mast_rope) · [Echo](Items-Priest#utility_echo) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Lorelei's Rock · The Reed Choir · The Undertow |
+| **Stands in** | The Lorelei's Rock · The Reed Choir · The Tide Pool · The Undertow |
 
 ## Succubus
 
@@ -249,7 +249,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [The Blooded](Items-Creature#utility_the_blooded) · [Borrowed Blood](Items-Creature#utility_borrowed_blood) |
 | **Drops** | [Charm](Items-Thief#ability_charm) · [The Offered Place](Items-Assassin#utility_the_offered_place) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Chapter House · The Lady Chapel |
+| **Stands in** | The Chapter House · The Lady Chapel · The Sacristy |
 
 ## Swooncap Thurifer
 
@@ -265,7 +265,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Spore Bolt](Items-Creature#weapon_spore_bolt) *(opens with)* · [Sporebloom](Items-Creature#weapon_sporebloom) · [Mycelial Heal](Items-Creature#weapon_mycelial_heal) · [Thurifer's Cap](Items-Creature#weapon_thurifer_cap) |
 | **Drops** | [Spore Censer](Items-Priest#weapon_spore_censer) · [Puffball](Items-Bombardier#consumable_puffball) · [Censer of the Hollow Dark](Items-Priest#weapon_censer_of_the_hollow_dark) · [Censer of the Unravelling](Items-Priest#weapon_censer_of_the_unravelling) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Ossuary |
+| **Stands in** | The Ossuary · The Sacristy |
 
 ## Swooncap Verger
 
@@ -281,7 +281,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Cap-Staff](Items-Creature#weapon_cap_staff) *(opens with)* · [Call to Order](Items-Creature#weapon_call_to_order) · [Spongeflesh](Items-Creature#utility_spongeflesh) |
 | **Drops** | [Spongeflesh Mantle](Items-Knight#armor_spongeflesh_mantle) · [Puffball](Items-Bombardier#consumable_puffball) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Ossuary |
+| **Stands in** | The Nave · The Ossuary |
 
 ## Alraune Anchoress
 
@@ -328,7 +328,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) · [Serpent's Length](Items-Creature#utility_serpents_length) |
 | **Drops** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Drowned Stair |
+| **Stands in** | The Coilwater · The Drowned Stair |
 
 ## Hamadryad
 
@@ -394,6 +394,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Deaf Heart](Items-Priest#utility_deaf_heart) · [Held Note](Items-Priest#utility_held_note) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Lorelei's Rock |
+
+## The Thing Under the Seam
+
+`character_deep_bane` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 154 | 0 | 34 | 5 | 18 | 0 | 9 | 7 | 2 | 4 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · ice −4 |
+| **Carries** | [Lash of Flame](Items-Creature#weapon_lash_of_flame) *(opens with)* · [Shadow and Flame](Items-Creature#ability_shadow_and_flame) · [What Was Sleeping](Items-Creature#utility_what_was_sleeping) |
+| **Drops** | [Whip of Flame](Items-Knight#weapon_whip_of_flame) · [Shadow Mantle](Items-Assassin#utility_shadow_mantle) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | Too Deep |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 2×2 tiles |
 
 ## Ira, Unbound
 

@@ -3,17 +3,18 @@
 # Humanoid
 
 > **Dwarf** — Stout folk of the counting-house keep. You cannot move one, and you cannot rob one.
+> **Goblin** — Wiry, thick-skulled folk of the flows. Hit one, and all of them come for you.
 > **Human** — The people of the city and the roads between them. They buy what they need.
 > **Kobold** — Small, quick, dog-faced folk who worship dragons. Dangerous in a pack, and fearless near their god.
 > **Naga** — Serpent-folk of the fen. They hold the water, and the water is what kills them.
 
-**86 bodies**, 21 of them fielded by the rift. Shallowest tier first.
+**98 bodies**, 33 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -53,7 +54,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
 | **Drops** | [Delve](Items-Saboteur#ability_delve) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | Scarabs in the Dig · The Assay Office · The Counting Hall · The Dig · The Seam · The Strongroom · The Tarnish |
+| **Stands in** | Scarabs in the Dig · The Assay Office · The Counting Hall · The Dig · The Paymaster · The Seam · The Strongroom · The Tarnish |
 
 ## Dwarf Hornblower
 
@@ -69,7 +70,55 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
 | **Drops** | [Fool's Gold](Items-Trapper#ability_fools_gold) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Counting Hall · The Dig · The Seam · The Strongroom |
+| **Stands in** | The Counting Hall · The Dig · The Paymaster · The Seam · The Strongroom |
+
+## Goblin Cutter
+
+`character_goblin_cutter` · Goblin · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 0 | 18 | 3 | 9 | 0 | 2 | 1 | 4 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Toss](Items-Skirmisher#ability_toss) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
+| **Drops** | [Toss](Items-Skirmisher#ability_toss) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Fanatics · The Goblin King's Court · The Hobgoblin's Mob · The Red Mist · The Redcaps · The Warband |
+
+## Goblin Firebrand
+
+`character_goblin_firebrand` · Goblin · tier 1 · aggressive posture · [Alchemist](Items-Alchemist) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 20 | 14 | 3 | 8 | 9 | 1 | 3 | 4 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) · [Firewalker's Wraps](Items-Bombardier#utility_firewalkers_wraps) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Firewalker's Wraps](Items-Bombardier#utility_firewalkers_wraps) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Warband |
+
+## Goblin Sapper
+
+`character_goblin_sapper` · Goblin · tier 1 · skirmish posture · [Alchemist](Items-Alchemist) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 18 | 36 | 12 | 2 | 7 | 9 | 1 | 2 | 4 | 5 | 5 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Powder Keg](Items-Bombardier#ability_powder_keg) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Powder Keg](Items-Bombardier#ability_powder_keg) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Red Mist |
 
 ## Kobold Devotee
 
@@ -131,7 +180,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Silt Knife](Items-Rogue#weapon_silt_knife) |
 | **Drops** | [The Unlit Hood](Items-Rogue#armor_unlit_hood) · [Glutton's Purse](Items-Mammonite#utility_gluttons_purse) · [Skimmer's Cut](Items-Mammonite#utility_skimmers_cut) · [Still Hungry](Items-Mammonite#utility_still_hungry) · [Breaker's Harness](Items-Vanguard#armor_breakers_harness) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Lorelei's Rock · The Reed Choir · The Shoal · The Still Water |
+| **Stands in** | The Coilwater · The Font · The Lorelei's Rock · The Mere · The Reed Choir · The Shoal · The Still Water · The Tide Pool · *+1 more* |
 
 ## Alchemist
 
@@ -264,7 +313,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
 | **Drops** | [Warden's Oath](Items-Sentinel#armor_wardens_oath) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
-| **Stands in** | The Assay Office · The Counting Hall · The Strongroom |
+| **Stands in** | The Assay Office · The Counting Hall · The Paymaster · The Strongroom |
 
 ## Elementalist
 
@@ -308,7 +357,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Brackish Lance](Items-Knight#weapon_brackish_lance) |
 | **Drops** | [Scale Hauberk](Items-Knight#armor_scale_hauberk) · [Bellowing Edge](Items-Fighter#weapon_bellowing_edge) · [The Mired Maul](Items-Fighter#weapon_mired_maul) · [The Slow Verdict](Items-Fighter#weapon_slow_verdict) · [The Whetted Vow](Items-Crusader#utility_whetted_vow) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Lorelei's Rock · The Reed Choir · The Shoal · The Still Water · The Undertow |
+| **Stands in** | The Lorelei's Rock · The Reed Choir · The Shoal · The Still Water · The Tide Pool · The Undertow |
 
 ## Fighter
 
@@ -338,6 +387,69 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) |
 | **Drops** | [Buckler](Items-Knight#armor_buckler) · [The Given Guard](Items-Knight#armor_given_guard) · [The Shared Bulwark](Items-Knight#armor_shared_bulwark) · [The Long Fall](Items-Knight#weapon_long_fall) · [Exposing Pike](Items-Knight#weapon_exposing_pike) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Goblin Brute
+
+`character_goblin_brute` · Goblin · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 64 | 0 | 20 | 3 | 12 | 0 | 3 | 2 | 4 | 4 | 5 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) *(opens with)* · [Pent Up](Items-Creature#utility_pent_up) · [Bottled Rage](Items-Barbarian#ability_bottled_rage) |
+| **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
+| **Drops** | [Bottled Rage](Items-Barbarian#ability_bottled_rage) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Goblin King's Court · The Warband |
+
+## Goblin Fanatic
+
+`character_goblin_fanatic` · Goblin · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 40 | 0 | 30 | 5 | 12 | 0 | 2 | 1 | 3 | 5 | 4 | 2 |
+
+| | |
+|---|---|
+| **Carries** | [Spin Out](Items-Barbarian#ability_spin_out) · [Unsteered](Items-Creature#utility_unsteered) |
+| **Drops** | [Spin Out](Items-Barbarian#ability_spin_out) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Fanatics |
+
+## Goblin Hexer
+
+`character_goblin_hexer` · Goblin · tier 2 · skirmish posture · [Mage](Items-Mage) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 34 | 50 | 10 | 2 | 5 | 11 | 1 | 6 | 4 | 5 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Red Mist](Items-Shaman#ability_red_mist) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) |
+| **Drops** | [Red Mist](Items-Shaman#ability_red_mist) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Hobgoblin's Mob · The Red Mist |
+
+## Goblin Wolf-Rider
+
+`character_goblin_wolf_rider` · Goblin · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 18 | 3 | 12 | 0 | 3 | 2 | 6 | 6 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [War Saddle](Items-Creature#utility_war_saddle) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Drops** | [Endurance](Items-Hunter#utility_endurance) · [Runner's Hide](Items-Hunter#armor_runners_hide) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Fanatics |
 
 ## Gyeom
 
@@ -490,7 +602,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Censer](Items-Priest#weapon_censer) · [Heal](Items-Priest#ability_heal) |
 | **Drops** | [Censer-Cloth Habit](Items-Priest#armor_censer_cloth_habit) · [Robes Unbidden](Items-Priest#armor_robes_unbidden) · [Consecration](Items-Priest#utility_consecration) · [Hem of the Stayed Hand](Items-Priest#armor_hem_of_the_stayed_hand) · [Litany Staff](Items-Theurge#weapon_litany_staff) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Chapter House · The Lady Chapel |
+| **Stands in** | The Chapter House · The Confessional · The Lady Chapel · The Sacristy |
 
 ## Ren
 
@@ -651,7 +763,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Stormwake](Items-Mage#ability_stormwake) |
 | **Drops** | [Bloodstone Focus](Items-Mage#utility_bloodstone_focus) · [Marrowlight](Items-Necromancer#utility_marrowlight) · [The Sealed Coat](Items-Mage#armor_sealed_coat) · [The Reflecting Wand](Items-Mage#weapon_reflecting_wand) · [Riptide](Items-Mage#ability_riptide) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Undertow |
+| **Stands in** | The Mere · The Tide Pool · The Undertow |
 
 ## Trapper
 
@@ -786,6 +898,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
+## Bugbear
+
+`character_bugbear` · Goblin · tier 3 · aggressive posture · [Hunter](Items-Hunter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 0 | 22 | 3 | 15 | 0 | 5 | 3 | 5 | 5 | 7 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [From Hiding](Items-Creature#ability_from_hiding) · [Ambusher's Hood](Items-Poacher#utility_ambushers_hood) |
+| **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) |
+| **Drops** | [Ambusher's Hood](Items-Poacher#utility_ambushers_hood) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Hobgoblin's Mob |
+
 ## Bulwark
 
 `character_bulwark` · Human · tier 3 · defensive posture · [Knight](Items-Knight) shelf
@@ -860,6 +988,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) · [Warden's Oath](Items-Sentinel#armor_wardens_oath) |
 | **Drops** | [Bulwark](Items-Knight#armor_bulwark_shield) · [Reach of the Second Rank](Items-Knight#weapon_second_rank) · [Mirrorsilk](Items-Spellbreaker#armor_mirrorsilk) · [Empty Vessel](Items-Spellbreaker#utility_empty_vessel) · [The Rooted Oath](Items-Warden#utility_rooted_oath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Goblin King
+
+`character_goblin_king` · Goblin · tier 3 · defensive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 150 | 0 | 40 | 5 | 16 | 0 | 6 | 6 | 0 | 5 | 6 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) *(opens with)* · [The Rigged Hall](Items-Creature#ability_rigged_hall) · [Toss a Goblin](Items-Creature#ability_toss_a_goblin) · [The Cage Lever](Items-Creature#ability_cage_lever) |
+| **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
+| **Drops** | [The King's Lever](Items-Trapper#ability_kings_lever) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Goblin King's Court |
+
+## Hobgoblin
+
+`character_hobgoblin` · Goblin · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 104 | 0 | 28 | 4 | 14 | 0 | 6 | 4 | 4 | 5 | 7 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Hobgoblin's Lash](Items-Warlord#weapon_hobgoblins_lash) *(opens with)* · [Name the Enemy](Items-Creature#ability_name_the_enemy) · [The Lash](Items-Creature#ability_the_lash) |
+| **Signature** | [Hobgoblin's Lash](Items-Warlord#weapon_hobgoblins_lash) |
+| **Drops** | [Hobgoblin's Lash](Items-Warlord#weapon_hobgoblins_lash) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Hobgoblin's Mob |
 
 ## Inquisitor
 
@@ -994,6 +1154,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
+## Redcap
+
+`character_redcap` · Goblin · tier 3 · skirmish posture · [Rogue](Items-Rogue) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 88 | 0 | 26 | 4 | 14 | 0 | 4 | 4 | 5 | 6 | 9 | 6 |
+
+| | |
+|---|---|
+| **Carries** | [Redcap's Pike](Items-Assassin#weapon_redcaps_pike) *(opens with)* · [Blood Scent](Items-Creature#ability_blood_scent) · [The Drying Cap](Items-Creature#utility_drying_cap) · [The Dipped Cap](Items-Assassin#utility_dipped_cap) |
+| **Signature** | [Redcap's Pike](Items-Assassin#weapon_redcaps_pike) |
+| **Drops** | [The Dipped Cap](Items-Assassin#utility_dipped_cap) · [Redcap's Pike](Items-Assassin#weapon_redcaps_pike) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Redcaps |
+
 ## Saber (`character_saber`)
 
 `character_saber` · Human · tier 3 · [Fighter](Items-Fighter) shelf
@@ -1114,6 +1290,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Counting Hall |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Paymaster
+
+`character_the_paymaster` · Dwarf · tier 3 · support posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 30 | 16 | 2 | 4 | 0 | 4 | 4 | 4 | 4 | 4 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Paymaster's Pick](Items-Creature#weapon_paymasters_pick) *(opens with)* · [Pay Out](Items-Creature#utility_pay_out) · [The Payroll](Items-Creature#utility_the_payroll) |
+| **Drops** | [Thrown Wages](Items-Mammonite#ability_thrown_wages) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Paymaster |
 
 ## The Peerless
 

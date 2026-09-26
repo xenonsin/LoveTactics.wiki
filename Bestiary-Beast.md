@@ -507,7 +507,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Velvet Body](Items-Creature#utility_velvet_body) |
 | **Drops** | [Velvet Glove](Items-Priest#utility_velvet_glove) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
-| **Stands in** | The Velvet Queen · The Velvet Slimes |
+| **Stands in** | The Font · The Velvet Queen · The Velvet Slimes |
 
 ## Wild Boar
 
