@@ -42,7 +42,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 ## Skeleton Archer
 
-`character_skeleton_archer` · tier 2 · skirmish posture
+`character_skeleton_archer` · Human · tier 2 · skirmish posture · [Hunter](Items-Hunter) shelf
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -50,15 +50,14 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | holy −6 · impact −6 · pierce +3 · slash +3 |
-| **Carries** | [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Carries** | [Spike Trap](Items-Poacher#ability_spike_trap) · [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) |
 | **Drops** | [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [The Unravelling Shaft](Items-Hunter#weapon_unravelling_shaft) · [The Hexbrand](Items-Shaman#weapon_hexbrand) · [The Yoked Company](Items-Shaman#utility_yoked_company) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Skeleton Knight
 
-`character_skeleton_knight` · tier 2 · aggressive posture
+`character_skeleton_knight` · Human · tier 2 · aggressive posture · [Knight](Items-Knight) shelf
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -66,8 +65,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | holy −6 · impact −6 · pierce +3 · slash +3 |
-| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Runed Plate](Items-Knight#armor_runed_plate) · [The Braced Stance](Items-Bulwark#armor_braced_stance) · [The Held Line](Items-Sentinel#utility_held_line) · [Warding Icon](Items-Paladin#utility_warding_icon) · [Marching Standard](Items-Knight#weapon_marching_standard) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
@@ -88,7 +86,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 ## Barrow Lord
 
-`character_barrow_lord` · tier 3 · aggressive posture
+`character_barrow_lord` · Human · tier 3 · aggressive posture · [Knight](Items-Knight) shelf
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -96,8 +94,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | holy −8 · impact −8 · pierce +4 · slash +4 |
-| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Barrow Binding](Items-Creature#utility_barrow_binding) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Barrow Binding](Items-Creature#utility_barrow_binding) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Marrowlight](Items-Necromancer#utility_marrowlight) · [The Turned Year](Items-Creature#utility_the_turned_year) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
@@ -127,7 +124,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | holy −10 · impact −10 · pierce +5 · slash +5 |
+| **Hide** | holy −4 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Call the Court](Items-Creature#ability_call_the_court) · [The King's Reach](Items-Creature#weapon_the_kings_reach) *(opens with)* · [The Barrow Crown](Items-Creature#utility_the_barrow_crown) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Drops** | [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Iron Plate](Items-Fighter#armor_iron_plate) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
