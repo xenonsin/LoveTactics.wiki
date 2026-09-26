@@ -6,19 +6,20 @@ An **earned subclass**, opened by Knight 3.
 
 > Moves foes and holds ground. Knockback pushes a foe back and inflicts Halt where it lands, and your own stance makes you immovable.
 
-**18 items** — [Armor](#armor) 5 · [Utility](#utility) 8 · [Abilities](#abilities) 5
+**19 items** — [Armor](#armor) 6 · [Utility](#utility) 8 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="armor_distended_girth" id="armor_distended_girth"></a>**Distended Girth**<br>Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff.<br>`armor_distended_girth` | Defense 2<br>Movement -1 | — | **Distended Girth** — Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff. | [Full](Statuses#status_full) | `hide` | 4 | Rift only | — |
-| <a name="armor_emberwalk_greaves" id="armor_emberwalk_greaves"></a>**Emberwalk Greaves**<br>Fire and molten gold on the ground do not harm you.<br>`armor_emberwalk_greaves` | Defense 2 → 12<br>Movement -1 | — | **Emberwalk** — Fire and molten gold on the ground do not harm you. | — | `plate` | 6 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #5 in the queue |
-| <a name="armor_braced_stance" id="armor_braced_stance"></a>**The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | — | `plate` | 12 | Found | [Knight](Bestiary-Humanoid#knight) |
-| <a name="armor_halting_rank" id="armor_halting_rank"></a>**The Halting Rank**<br>Inflicts Halt on adjacent foes.<br>`armor_halting_rank` | Defense 3 → 13<br>Movement -2<br>Resist impact 2<br>Resist physical 3 | Tile · reach 1 · square 1 · 8 stamina · 6 mana · speed 5 | — | [Halted](Statuses#status_halted) | `heavy` `plate` | 3 | Found | — |
-| <a name="armor_unyielding_harness" id="armor_unyielding_harness"></a>**Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | — | `heavy` `plate` | 6 | Found | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="armor_distended_girth" id="armor_distended_girth"></a>**Distended Girth**<br>Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff.<br>`armor_distended_girth` | Defense 2<br>Movement -1 | — | **Distended Girth** — Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff. | [Full](Statuses#status_full) | `hide` | 4 | Rift only | — | — |
+| <a name="armor_emberwalk_greaves" id="armor_emberwalk_greaves"></a>**Emberwalk Greaves**<br>Fire and molten gold on the ground do not harm you.<br>`armor_emberwalk_greaves` | Defense 2 → 12<br>Movement -1 | — | **Emberwalk** — Fire and molten gold on the ground do not harm you. | — | `plate` | 6 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #5 in the queue | — |
+| <a name="armor_hollow_helm" id="armor_hollow_helm"></a>**Hollow Helm**<br>You cannot be Charmed, Taunted or made to Cower.<br>`armor_hollow_helm` | Defense 2 → 12<br>Movement -1 | — | — | [Charm](Statuses#status_charm)<br>[Cowering](Statuses#status_cowering)<br>[Taunt](Statuses#status_taunt) | `helm` | 5 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | immune to [Charm](Statuses#status_charm), [Cowering](Statuses#status_cowering), [Taunt](Statuses#status_taunt) |
+| <a name="armor_braced_stance" id="armor_braced_stance"></a>**The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | — | `plate` | 12 | Found | [Knight](Bestiary-Humanoid#knight) | — |
+| <a name="armor_halting_rank" id="armor_halting_rank"></a>**The Halting Rank**<br>Inflicts Halt on adjacent foes.<br>`armor_halting_rank` | Defense 3 → 13<br>Movement -2<br>Resist impact 2<br>Resist physical 3 | Tile · reach 1 · square 1 · 8 stamina · 6 mana · speed 5 | — | [Halted](Statuses#status_halted) | `heavy` `plate` | 3 | Found | — | — |
+| <a name="armor_unyielding_harness" id="armor_unyielding_harness"></a>**Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | — | `heavy` `plate` | 6 | Found | — | — |
 
 ## Utility
 

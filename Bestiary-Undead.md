@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**8 bodies**, 0 of them fielded by the rift. Shallowest tier first.
+**13 bodies**, 5 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Zombie](#zombie) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Miller's Ghost](#the-millers-ghost) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Miller's Ghost](#the-millers-ghost) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -26,6 +26,55 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Blight Spitter](Items-Creature#weapon_blight_spitter) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Dwarf Skeleton
+
+`character_dwarf_skeleton` · Dwarf · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 18 | 0 | 18 | 3 | 11 | 0 | 3 | 2 | 4 | 3 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) *(opens with)* · [Delve](Items-Saboteur#ability_delve) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
+| **Drops** | [Hollow Helm](Items-Bulwark#armor_hollow_helm) · [Nerveless Bones](Items-Fighter#utility_nerveless_bones) · [Delver's Skull-Lantern](Items-Saboteur#utility_skull_lantern) · [Deep-Delver's Pick](Items-Saboteur#weapon_deep_delvers_pick) |
+| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Ossuary |
+
+## Ghoul
+
+`character_ghoul` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 30 | 0 | 18 | 3 | 11 | 0 | 2 | 2 | 4 | 5 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −2 · holy −2 · impact +2 · pierce +2 · slash −4 |
+| **Carries** | [Ghoul Claws](Items-Creature#weapon_ghoul_claws) *(opens with)* · [Grave-Robber](Items-Creature#ability_grave_rob) |
+| **Signature** | [Ghoul Claws](Items-Creature#weapon_ghoul_claws) |
+| **Drops** | [Ghoul-Nail Paste](Items-Poisoner#consumable_ghoul_nail_paste) · [Ghoul's Bite](Items-Barbarian#ability_ghouls_bite) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Charnel |
+
+## Kobold Skeleton
+
+`character_kobold_skeleton` · Kobold · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 16 | 3 | 9 | 0 | 1 | 1 | 5 | 6 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Scurry](Items-Skirmisher#utility_scurry) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Drops** | [Offering Bone](Items-Summoner#ability_offering_bone) |
+| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed) · **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Barrow · The Ossuary |
+
 ## Zombie
 
 `character_zombie` · tier 1
@@ -39,6 +88,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire −4 · holy −4 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Rotting Claws](Items-Creature#weapon_rotting_claws) · [Grave-Cold](Items-Creature#utility_grave_cold) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Barrow-Wight
+
+`character_barrow_wight` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 32 | 30 | 14 | 2 | 6 | 14 | 0 | 8 | 5 | 5 | 4 | 3 |
+
+| | |
+|---|---|
+| **Hide** | dark +3 · holy −6 |
+| **Carries** | [Barrow-Touch](Items-Creature#ability_wight_touch) *(opens with)* · [Barrow-Shade](Items-Creature#utility_wight_body) |
+| **Drops** | [Wight's Shroud](Items-Skirmisher#utility_wights_shroud) · [Through the Rock](Items-Skirmisher#ability_through_the_rock) · [Barrow Touch](Items-Shaman#ability_barrow_touch) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Barrow · The Charnel |
 
 ## Skeleton Archer
 
@@ -112,6 +177,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −8 · pierce +4 · slash +4 |
 | **Carries** | [Fireball](Items-Mage#ability_fireball) · [Grave-Cold](Items-Creature#utility_grave_cold) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Vesh, the Hollow King
+
+`character_vesh` · Human · tier 3 · skirmish posture · [Mage](Items-Mage) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 124 | 120 | 20 | 2 | 8 | 20 | 3 | 12 | 3 | 4 | 5 | 2 |
+
+| | |
+|---|---|
+| **Carries** | [Grave-Chill](Items-Creature#ability_grave_chill) *(opens with)* · [Foreclosure](Items-Necromancer#ability_foreclosure) · [Call the Lured](Items-Summoner#ability_call_the_lured) · [The Offering](Items-Creature#ability_the_offering) · [The Dead Hand](Items-Mage#utility_the_dead_hand) · [The Last Rite](Items-Creature#utility_the_last_rite) |
+| **Drops** | [Foreclosure](Items-Necromancer#ability_foreclosure) · [Raise the Owing](Items-Necromancer#ability_raise_the_owing) · [The Dead Hand](Items-Mage#utility_the_dead_hand) · [Ledger of the Lured](Items-Summoner#utility_ledger_of_the_lured) · [Call the Lured](Items-Summoner#ability_call_the_lured) |
+| **As Greed's lieutenant, in queue order** | 1. [The Tally Stick](Items-Creature#utility_tally_stick) · 2. [Foreclosure](Items-Necromancer#ability_foreclosure) · 3. [Raise the Owing](Items-Necromancer#ability_raise_the_owing) · 4. [The Dead Hand](Items-Mage#utility_the_dead_hand) · 5. [Ledger of the Lured](Items-Summoner#utility_ledger_of_the_lured) · 6. [Call the Lured](Items-Summoner#ability_call_the_lured) |
+| **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Skeleton King

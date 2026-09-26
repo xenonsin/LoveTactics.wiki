@@ -6,9 +6,9 @@ An **earned subclass**, opened by Alchemist 5.
 
 > Coats the blade before the swing. A weapon infusion adds its own damage and status to every hit, and is used up as it goes.
 
-**9 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 4
+**10 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 5
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Utility
 
@@ -27,10 +27,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Consumables
 
-| Item | Stats | Statuses | Stack | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- | :--: | --- |
-| <a name="consumable_crawler_mucus" id="consumable_crawler_mucus"></a>**Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | [Root](Statuses#status_root) | 9 | `poison` `coating` | 6 | 140g |
-| <a name="consumable_envenom" id="consumable_envenom"></a>**Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | [Poison](Statuses#status_poison) | 9 | `poison` `coating` | 11 | 225g |
-| <a name="consumable_spiders_supper" id="consumable_spiders_supper"></a>**Spider's Supper**<br>Adjacent weapons inflict Digesting on a hit, healing you as it works. Spent as they are used.<br>`consumable_spiders_supper` | Aura Effect 2 → 12 | [Digesting](Statuses#status_digesting) | 4 | `poison` `coating` | 5 | 180g |
-| <a name="consumable_thinblood_rime" id="consumable_thinblood_rime"></a>**Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | [Unclosing Wound](Statuses#status_unclosing_wound) | 4 | `coating` `ice` | 14 | 280g |
+| Item | Stats | Statuses | Stack | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="consumable_crawler_mucus" id="consumable_crawler_mucus"></a>**Crawler Mucus**<br>Adjacent weapons and abilities inflict Root on a hit. Spent as they are used.<br>`consumable_crawler_mucus` | — | [Root](Statuses#status_root) | 9 | `poison` `coating` | 6 | 140g | — |
+| <a name="consumable_envenom" id="consumable_envenom"></a>**Envenom**<br>Adjacent weapons and abilities inflict Poison on a hit. Spent as they are used.<br>`consumable_envenom` | Aura Effect 3 → 13 | [Poison](Statuses#status_poison) | 9 | `poison` `coating` | 11 | 225g | — |
+| <a name="consumable_ghoul_nail_paste" id="consumable_ghoul_nail_paste"></a>**Ghoul-Nail Paste**<br>Coats adjacent weapons: their hits inflict a small Stun.<br>`consumable_ghoul_nail_paste` | Aura Effect 3 | [Stun](Statuses#status_stun) | 3 | `coating` | 5 | Rift only | [Ghoul](Bestiary-Undead#ghoul) |
+| <a name="consumable_spiders_supper" id="consumable_spiders_supper"></a>**Spider's Supper**<br>Adjacent weapons inflict Digesting on a hit, healing you as it works. Spent as they are used.<br>`consumable_spiders_supper` | Aura Effect 2 → 12 | [Digesting](Statuses#status_digesting) | 4 | `poison` `coating` | 5 | 180g | — |
+| <a name="consumable_thinblood_rime" id="consumable_thinblood_rime"></a>**Thinblood Rime**<br>Coats adjacent weapons: their hits slow the target and stop it being healed.<br>`consumable_thinblood_rime` | — | [Unclosing Wound](Statuses#status_unclosing_wound) | 4 | `coating` `ice` | 14 | 280g | — |
 

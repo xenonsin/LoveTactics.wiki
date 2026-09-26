@@ -6,7 +6,7 @@ An **earned subclass**, opened by Mage 5.
 
 > Raises the dead. A foe that falls on the board gets back up fighting on your side, and a corpse you do not raise can be burst where it lies.
 
-**13 items** — [Weapons](#weapons) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 7
+**15 items** — [Weapons](#weapons) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 9
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -28,13 +28,15 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="ability_corpse_burst" id="ability_corpse_burst"></a>**Corpse Burst**<br>For each corpse in area consume it. Increase damage by 6 per corpse.<br>`ability_corpse_burst` | Damage 13 → 23 | Tile · reach 5 · square 1 · 16 mana · speed 6 | — | `dark` `magical` | 11 | 565g |
-| <a name="ability_early_rites" id="ability_early_rites"></a>**Early Rites**<br>Inflicts Interred on one foe.<br>`ability_early_rites` | — | Enemy · reach 4 · 20 mana · speed 5 | [Interred](Statuses#status_interred) | `magical` `dark` | 7 | 390g |
-| <a name="ability_raise_dead" id="ability_raise_dead"></a>**Raise Dead**<br>For each corpse in area, summon an allied, uncontrollable zombie.<br>`ability_raise_dead` | — | Tile · reach 3 · square 1 · 16 mana · speed 6 | — | `dark` `magical` | 5 | 300g |
-| <a name="ability_second_helping" id="ability_second_helping"></a>**Second Helping**<br>Devour a fallen body beside you: gain 2 meals (+2 damage, +2 defense, -1 movement). Full, you cannot be moved.<br>`ability_second_helping` | — | Tile · reach 1 · 8 mana · speed 4 | [Full](Statuses#status_full) | `dark` `magical` | 5 | Rift only |
-| <a name="ability_sever_the_thread" id="ability_sever_the_thread"></a>**Sever the Thread**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`ability_sever_the_thread` | Damage 12 → 27 | Enemy · reach 6 · 15 mana · speed 6 | — | `dark` `magical` | 10 | 520g |
-| <a name="ability_knell" id="ability_knell"></a>**Toll the Knell**<br>Inflicts Knell on one foe.<br>`ability_knell` | — | Enemy · reach 5 · 28 mana · speed 6 · wind-up 3 | [Knell](Statuses#status_knell) | `magical` `dark` | 13 | 650g |
-| <a name="ability_veil_of_night" id="ability_veil_of_night"></a>**Veil of Night**<br>Leaves Darkness in area.<br>`ability_veil_of_night` | — | Tile · reach 5 · square 1 · 14 mana · speed 5 | — | `magical` `dark` | 5 | 255g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_corpse_burst" id="ability_corpse_burst"></a>**Corpse Burst**<br>For each corpse in area consume it. Increase damage by 6 per corpse.<br>`ability_corpse_burst` | Damage 13 → 23 | Tile · reach 5 · square 1 · 16 mana · speed 6 | — | `dark` `magical` | 11 | 565g | — |
+| <a name="ability_early_rites" id="ability_early_rites"></a>**Early Rites**<br>Inflicts Interred on one foe.<br>`ability_early_rites` | — | Enemy · reach 4 · 20 mana · speed 5 | [Interred](Statuses#status_interred) | `magical` `dark` | 7 | 390g | — |
+| <a name="ability_foreclosure" id="ability_foreclosure"></a>**Foreclosure**<br>After a turn's wind-up, deals heavy dark damage. A foe it fells rises as a skeleton on your side.<br>`ability_foreclosure` | Damage 24 → 40 | Enemy · reach 4 · 30 mana · speed 6 · wind-up 5 | — | `dark` `magical` | 5 | Rift only | **[Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king)**<br>Greed lieutenant, #2 in the queue |
+| <a name="ability_raise_dead" id="ability_raise_dead"></a>**Raise Dead**<br>For each corpse in area, summon an allied, uncontrollable zombie.<br>`ability_raise_dead` | — | Tile · reach 3 · square 1 · 16 mana · speed 6 | — | `dark` `magical` | 5 | 300g | — |
+| <a name="ability_raise_the_owing" id="ability_raise_the_owing"></a>**Raise the Owing**<br>Raises a corpse as a skeleton of itself on your side. Reserves a quarter of your max mana.<br>`ability_raise_the_owing` | — | Tile · reach 3 · speed 6 | — | `dark` `summon` | 5 | Rift only | **[Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king)**<br>Greed lieutenant, #3 in the queue |
+| <a name="ability_second_helping" id="ability_second_helping"></a>**Second Helping**<br>Devour a fallen body beside you: gain 2 meals (+2 damage, +2 defense, -1 movement). Full, you cannot be moved.<br>`ability_second_helping` | — | Tile · reach 1 · 8 mana · speed 4 | [Full](Statuses#status_full) | `dark` `magical` | 5 | Rift only | — |
+| <a name="ability_sever_the_thread" id="ability_sever_the_thread"></a>**Sever the Thread**<br>Deals damage. A foe it kills leaves a corpse at once and cannot be revived this battle.<br>`ability_sever_the_thread` | Damage 12 → 27 | Enemy · reach 6 · 15 mana · speed 6 | — | `dark` `magical` | 10 | 520g | — |
+| <a name="ability_knell" id="ability_knell"></a>**Toll the Knell**<br>Inflicts Knell on one foe.<br>`ability_knell` | — | Enemy · reach 5 · 28 mana · speed 6 · wind-up 3 | [Knell](Statuses#status_knell) | `magical` `dark` | 13 | 650g | — |
+| <a name="ability_veil_of_night" id="ability_veil_of_night"></a>**Veil of Night**<br>Leaves Darkness in area.<br>`ability_veil_of_night` | — | Tile · reach 5 · square 1 · 14 mana · speed 5 | — | `magical` `dark` | 5 | 255g | — |
 
