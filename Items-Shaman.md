@@ -6,7 +6,7 @@ An **earned crossing**, opened by Hunter 9 and Mage 9.
 
 > Binds spirits into things and makes them stay. Into the ground, where each one fights on its own -- or into a body's gear, where it becomes a curse.
 
-**22 items** — [Weapons](#weapons) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 11
+**23 items** — [Weapons](#weapons) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 12
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -37,6 +37,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | --- | :--: | --- | --- |
 | <a name="ability_barrow_touch" id="ability_barrow_touch"></a>**Barrow Touch**<br>A cold touch that deals dark damage and puts an adjacent foe to Sleep.<br>`ability_barrow_touch` | Damage 9 → 19 | Enemy · reach 1 · 8 mana · speed 4 | [Sleep](Statuses#status_sleep) | `dark` `magical` | 9 | Rift only | [Barrow-Wight](Bestiary-Undead#barrow-wight) |
 | <a name="ability_bind_spirit" id="ability_bind_spirit"></a>**Bind Spirit**<br>Summons a wind spirit carrying a Gagging Storm that follows it.<br>`ability_bind_spirit` | — | Tile · reach 2 · speed 6 | — | `summon` `lightning` | 15 | 740g | — |
+| <a name="ability_blood_offering" id="ability_blood_offering"></a>**Blood Offering**<br>Pay 15% of your max health. The target heals that much and is Proven.<br>`ability_blood_offering` | — | Ally · reach 4 · 8 mana · speed 3 | [Proven](Statuses#status_proven) | `blood` `magical` | 9 | Rift only | [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller) |
 | <a name="ability_borrowed_breath" id="ability_borrowed_breath"></a>**Borrowed Breath**<br>Breathes a cone of fire. Increase its damage by 3 for each ally standing beside you.<br>`ability_borrowed_breath` | Damage 9 → 19 | Tile · reach 2 · cone 3 · 10 mana · speed 5 | — | `fire` `magical` `breath` | 9 | Rift only | • [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest)<br>• [The Godling](Bestiary-Beast#the-godling) |
 | <a name="ability_call_spirit" id="ability_call_spirit"></a>**Call Spirit**<br>Summons a wind spirit that fights on its own. Reserves a fifth of your max mana.<br>`ability_call_spirit` | — | Tile · reach 2 · speed 5 | — | `summon` | 13 | 650g | — |
 | <a name="ability_lay_the_hex" id="ability_lay_the_hex"></a>**Lay the Hex**<br>Curses one piece of a foe's kit, and deals dark damage.<br>`ability_lay_the_hex` | Damage 13 → 23 | Enemy · reach 4 · 7 mana · speed 5 | — | `dark` `magical` | 11 | 565g | — |

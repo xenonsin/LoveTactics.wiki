@@ -6,7 +6,7 @@ An **earned subclass**, opened by Fighter 3.
 
 > Commands from inside the formation. Planted banners project auras that stack, and the party fights inside the field they make.
 
-**14 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 2 · [Consumables](#consumables) 1
+**16 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 4 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -38,10 +38,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Use | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- |
-| <a name="ability_muster_banner" id="ability_muster_banner"></a>**Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | `banner` | 14 | 695g |
-| <a name="ability_rally_banner" id="ability_rally_banner"></a>**Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | `banner` `rally` | 11 | 565g |
+| Item | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_marching_drum" id="ability_marching_drum"></a>**Marching Drum**<br>Every ally takes one step toward its nearest foe.<br>`ability_marching_drum` | Yourself · 6 stamina · speed 3 | — | — | `command` | 7 | Rift only | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) |
+| <a name="ability_muster_banner" id="ability_muster_banner"></a>**Muster Banner**<br>Plants a destructible banner: allies stand braced in its square, enemies stand open.<br>`ability_muster_banner` | Tile · reach 3 · 14 stamina · speed 5 | — | — | `banner` | 14 | 695g | — |
+| <a name="ability_rally_banner" id="ability_rally_banner"></a>**Rally Banner**<br>Plants a destructible banner that grants Inspiration to nearby allies while it stands.<br>`ability_rally_banner` | Tile · reach 3 · 12 stamina · speed 5 | — | — | `banner` `rally` | 11 | 565g | — |
+| <a name="ability_the_strongest_leads" id="ability_the_strongest_leads"></a>**The Strongest Leads**<br>Once this fight, if you fall, your boons pass to the ally with the most health, who heals 50%.<br>`ability_the_strongest_leads` | Yourself · 4 stamina · speed 2 | **Succession** — Once cast, if you fall this fight, your boons pass to the ally with the most health, who heals half. | [Succession](Statuses#status_succession) | `command` | 8 | Rift only | [Orc Warchief](Bestiary-Humanoid#orc-warchief) |
 
 ## Consumables
 

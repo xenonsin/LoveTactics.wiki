@@ -7,14 +7,15 @@
 > **Human** — The people of the city and the roads between them. They buy what they need.
 > **Kobold** — Small, quick, dog-faced folk who worship dragons. Dangerous in a pack, and fearless near their god.
 > **Naga** — Serpent-folk of the fen. They hold the water, and the water is what kills them.
+> **Orc** — Heavy, scarred folk of the flows. Every kill makes one stronger.
 
-**98 bodies**, 33 of them fielded by the rift. Shallowest tier first.
+**107 bodies**, 42 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -86,7 +87,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
 | **Drops** | [Toss](Items-Skirmisher#ability_toss) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Fanatics · The Goblin King's Court · The Hobgoblin's Mob · The Red Mist · The Redcaps · The Warband |
+| **Stands in** | The Driven Mob · The Fanatics · The Frenzy · The Goblin King's Court · The Hobgoblin's Mob · The Red Mist · The Redcaps · The Warband |
 
 ## Goblin Firebrand
 
@@ -165,6 +166,53 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Deadfall](Items-Trapper#ability_deadfall) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Deadfall Run · The Warren |
+
+## Orc Grunt
+
+`character_orc_grunt` · Orc · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 28 | 0 | 18 | 3 | 9 | 0 | 4 | 1 | 4 | 3 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Shieldbreak](Items-Vanguard#ability_shieldbreak) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
+| **Drops** | [Orc Scars](Items-Fighter#utility_orc_scars) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Offering · The Blood Ring · The Chained Ogre · The Driven Mob · The Drums of War · The March · The Raiding Party · The Warchief's Band |
+
+## Orc Spear-Hurler
+
+`character_orc_spear_hurler` · Orc · tier 1 · skirmish posture · [Hunter](Items-Hunter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 0 | 20 | 3 | 8 | 0 | 3 | 1 | 4 | 3 | 6 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Hooked Spear](Items-Creature#ability_hooked_spear) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Driven Mob · The March · The Raiding Party |
+
+## Orc Veteran
+
+`character_orc_veteran` · Orc · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 28 | 0 | 18 | 3 | 9 | 0 | 4 | 1 | 4 | 3 | 5 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Shieldbreak](Items-Vanguard#ability_shieldbreak) · [Old Scars](Items-Creature#utility_old_scars) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
+| **Drops** | [Orc Scars](Items-Fighter#utility_orc_scars) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Veterans |
 
 ## Shoalkin
 
@@ -433,7 +481,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Staff](Items-Mage#weapon_staff) |
 | **Drops** | [Red Mist](Items-Shaman#ability_red_mist) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Hobgoblin's Mob · The Red Mist |
+| **Stands in** | The Frenzy · The Hobgoblin's Mob · The Red Mist |
 
 ## Goblin Wolf-Rider
 
@@ -572,6 +620,70 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) |
 | **Drops** | [Gaunt Vigil Plate](Items-Mage#armor_gaunt_vigil_plate) · [The Pale Vesture](Items-Mage#utility_pale_vesture) · [Wand of the Sealed Ward](Items-Mage#weapon_sealed_ward_wand) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) · [Vigil Beads](Items-Theurge#utility_vigil_beads) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Orc Beast-Handler
+
+`character_orc_beast_handler` · Orc · tier 2 · skirmish posture · [Hunter](Items-Hunter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 24 | 3 | 10 | 0 | 5 | 2 | 4 | 4 | 6 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Goad](Items-Beastmaster#ability_goad) · [Holding the Chain](Items-Creature#utility_holding_the_chain) |
+| **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
+| **Drops** | [Goad](Items-Beastmaster#ability_goad) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Chained Ogre |
+
+## Orc Berserker
+
+`character_orc_berserker` · Orc · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 58 | 0 | 26 | 4 | 12 | 0 | 4 | 2 | 4 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Axe](Items-Fighter#weapon_iron_axe) *(opens with)* · [Blood Up](Items-Creature#utility_blood_up) · [Bloodlock Bracing](Items-Barbarian#utility_bloodlock_bracing) |
+| **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
+| **Drops** | [Unbroken Axe](Items-Barbarian#weapon_unbroken_axe) · [Warpaint](Items-Barbarian#utility_warpaint) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Offering · The Drums of War · The Frenzy · The Raiding Party · The Veterans · The Warchief's Band |
+
+## Orc Blood-Caller
+
+`character_orc_blood_caller` · Orc · tier 2 · support posture · [Mage](Items-Mage) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 42 | 50 | 10 | 2 | 5 | 10 | 3 | 6 | 4 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [The Iron Crook](Items-Mage#weapon_iron_crook) *(opens with)* · [Blood Offering](Items-Shaman#ability_blood_offering) |
+| **Signature** | [The Iron Crook](Items-Mage#weapon_iron_crook) |
+| **Drops** | [Blood Offering](Items-Shaman#ability_blood_offering) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Offering · The Warchief's Band |
+
+## Orc War-Drummer
+
+`character_orc_war_drummer` · Orc · tier 2 · support posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 48 | 0 | 22 | 3 | 9 | 0 | 5 | 3 | 4 | 3 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [The March](Items-Creature#utility_the_march) · [War Drums](Items-Warlord#consumable_war_drums) |
+| **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) |
+| **Drops** | [Marching Drum](Items-Warlord#ability_marching_drum) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Drums of War · The March |
 
 ## Poacher
 
@@ -1108,6 +1220,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Vanishing Strike](Items-Ninja#ability_vanishing_strike) · [Mirror Image](Items-Ninja#ability_mirror_image) · [Scatterlight](Items-Ninja#ability_scatterlight) · [Shadow Trade](Items-Ninja#ability_shadow_trade) · [Substitution](Items-Ninja#utility_substitution) · [Smoke Mantle](Items-Ninja#armor_smoke_mantle) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Fourth Shadow](Items-Ninja#utility_fourth_shadow) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Orc Pit-Fighter
+
+`character_orc_pit_fighter` · Orc · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 0 | 28 | 4 | 15 | 0 | 6 | 4 | 4 | 4 | 8 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Defiant Stand](Items-Champion#ability_defiant_stand) · [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Signature** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) |
+| **Drops** | [Pit-Fighter's Belt](Items-Champion#utility_pit_fighters_belt) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Ring |
+
+## Orc Warchief
+
+`character_orc_warchief` · Orc · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 150 | 0 | 32 | 5 | 16 | 0 | 7 | 5 | 4 | 3 | 7 | 6 |
+
+| | |
+|---|---|
+| **Carries** | [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) *(opens with)* · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) · [Heir's Torc](Items-Fighter#utility_heirs_torc) |
+| **Signature** | [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) |
+| **Drops** | [Heir's Torc](Items-Fighter#utility_heirs_torc) · [The Strongest Leads](Items-Warlord#ability_the_strongest_leads) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Warchief's Band |
 
 ## Paladin
 

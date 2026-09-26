@@ -249,7 +249,11 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
+| The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
+| The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 3 |
+| The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
 | The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
+| The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 3 |
 | The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
 
 **Elite**
@@ -257,6 +261,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 10 |
+| The Blood Ring | [Orc Pit-Fighter](Bestiary-Humanoid#orc-pit-fighter), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×5 | 1.5 |
 | The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Hobgoblin's Mob | [Hobgoblin](Bestiary-Humanoid#hobgoblin), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Bugbear](Bestiary-Humanoid#bugbear), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
 
@@ -271,9 +276,17 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
+| The Blood Offering | [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
+| The Drums of War | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) | 3 |
 | The Fanatics | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) ×2, [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | 3 |
+| The Frenzy | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
+| The Chained Ogre | [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler), [War Ogre](Bestiary-Beast#war-ogre), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 2 |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 0.75 |
+| The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 0.45 |
+| The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 0.45 |
+| The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 0.45 |
 | The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
+| The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 0.45 |
 | The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
 
 **Elite**
@@ -284,6 +297,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Goblin King's Court | [Goblin King](Bestiary-Humanoid#goblin-king), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
 | The Redcaps | [Redcap](Bestiary-Humanoid#redcap), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 1.5 |
+| The Warchief's Band | [Orc Warchief](Bestiary-Humanoid#orc-warchief), [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 1.5 |
 
 ## Floor 9 — Sloth
 

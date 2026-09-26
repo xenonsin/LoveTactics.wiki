@@ -2,7 +2,7 @@
 
 # Statuses
 
-Every one of the **198 statuses** a body can wear in a fight — 63 debuffs and 135 others. A duration is measured in **ticks** of the initiative clock, 5 to a typical turn, so a slow body sits through more of one between its turns than a fast one does.
+Every one of the **210 statuses** a body can wear in a fight — 63 debuffs and 147 others. A duration is measured in **ticks** of the initiative clock, 5 to a typical turn, so a slow body sits through more of one between its turns than a fast one does.
 
 Each entry names every piece that touches it, **read off the blueprints themselves**: *Applied by* puts it on a body, *Removed by* ends it, *Warded by* keeps it off the bearer, and *Plays off it* is a piece that does something more to a body already wearing it. A piece that does it through a trait names the trait beside it. Every item links to its shelf; see [Items](Items) for the catalogue.
 
@@ -867,7 +867,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 ## Boons and conditions
 
-[Above Reproach](Statuses#status_above_reproach) · [Aegis](Statuses#status_aegis) · [Aloft](Statuses#status_aloft) · [Arcane Cultivation](Statuses#status_arcane_cultivation) · [Ballast Worn](Statuses#status_ballast_worn) · [Bear Shape](Statuses#status_wild_shape_bear) · [Blessing](Statuses#status_blessing) · [Bloodsong](Statuses#status_bloodsong) · [Bottled Rage](Statuses#status_bottled_rage) · [Brood](Statuses#status_brood) · [Burst Lung](Statuses#status_burst_lung) · [Cave-In](Statuses#status_cave_in) · [Channeling](Statuses#status_channeling) · [Consort](Statuses#status_consort) · [Covered in Gold](Statuses#status_every_hair_covered) · [Cracked Ribs](Statuses#status_cracked_ribs) · [Deeper](Statuses#status_deeper) · [Defending](Statuses#status_defending) · [Dipped](Statuses#status_dipped) · [Downed](Statuses#status_downed) · [Dragon-Sickness](Statuses#status_dragon_sickness) · [Dragonscale](Statuses#status_dragonscale) · [Drift](Statuses#status_drift) · [Drunk](Statuses#status_drunk) · [Empowered](Statuses#status_empowered) · [Enraged](Statuses#status_enraged) · [Every Coin Counted](Statuses#status_every_coin_counted) · [Fervor](Statuses#status_fervor) · [Full](Statuses#status_full) · [Fury](Statuses#status_fury) · [Giant's Vigour](Statuses#status_giants_vigour) · [Gilded](Statuses#status_gilded) · [Gilt Plate](Statuses#status_gilt_plate) · [Glut](Statuses#status_glut) · [Gold Calls to Gold](Statuses#status_gold_calls) · [Gold Plate](Statuses#status_gold_plate) · [Gorged](Statuses#status_gorged) · [Graven](Statuses#status_graven) · [Grounded](Statuses#status_grounded) · [Hasted](Statuses#status_hasted) · [Hatching](Statuses#status_scarab_hatch) · [Heart Fed](Statuses#status_heart_fed) · [Heartbound](Statuses#status_heartbound) · [Heroism](Statuses#status_heroism) · [High Wind](Statuses#status_high_wind) · [Hoard](Statuses#status_hoard) · [Hollowed](Statuses#status_hollowed) · [Honeyed](Statuses#status_honeyed) · [Horn Call](Statuses#status_horn_call) · [Idle](Statuses#status_idle) · [Immune: Acid](Statuses#status_immune_acid) · [Immune: Dark](Statuses#status_immune_dark) · [Immune: Fire](Statuses#status_immune_fire) · [Immune: Holy](Statuses#status_immune_holy) · [Immune: Ice](Statuses#status_immune_ice) · [Immune: Impact](Statuses#status_immune_impact) · [Immune: Lightning](Statuses#status_immune_lightning) · [Immune: Pierce](Statuses#status_immune_pierce) · [Immune: Poison](Statuses#status_immune_poison) · [Immune: Slash](Statuses#status_immune_slash) · [Immune: Water](Statuses#status_immune_water) · [Inheritance](Statuses#status_inheritance) · [Inspiration](Statuses#status_inspiration) · [Intercession](Statuses#status_intercession) · [Interest](Statuses#status_interest) · [Invisible](Statuses#status_invisible) · [Kept Wound](Statuses#status_kept_wound) · [Lent Guard](Statuses#status_lent_guard) · [Lodestone](Statuses#status_lodestone) · [Magic Denied](Statuses#status_magic_denied) · [Magical Barrier](Statuses#status_magical_barrier) · [Mantled](Statuses#status_mantled) · [Mantling](Statuses#status_mantling) · [Not Yet](Statuses#status_not_yet) · [On Account](Statuses#status_open_account) · [On the Web](Statuses#status_on_the_web) · [On the Wing](Statuses#status_on_the_wing) · [Over the Deeps](Statuses#status_over_the_deeps) · [Overpowered](Statuses#status_overpowered) · [Patient](Statuses#status_patient) · [Pay Out](Statuses#status_pay_out) · [Physical Barrier](Statuses#status_physical_barrier) · [Poised Tail](Statuses#status_tail_poised) · [Primed](Statuses#status_primed) · [Rattled](Statuses#status_rattled) · [Raven Shape](Statuses#status_wild_shape_raven) · [Reflect Magic](Statuses#status_reflect_magic) · [Reflect Steel](Statuses#status_reflect_physical) · [Regeneration](Statuses#status_regen) · [Resistant: Acid](Statuses#status_resistant_acid) · [Resistant: Dark](Statuses#status_resistant_dark) · [Resistant: Fire](Statuses#status_resistant_fire) · [Resistant: Holy](Statuses#status_resistant_holy) · [Resistant: Ice](Statuses#status_resistant_ice) · [Resistant: Impact](Statuses#status_resistant_impact) · [Resistant: Lightning](Statuses#status_resistant_lightning) · [Resistant: Pierce](Statuses#status_resistant_pierce) · [Resistant: Poison](Statuses#status_resistant_poison) · [Resistant: Slash](Statuses#status_resistant_slash) · [Resistant: Water](Statuses#status_resistant_water) · [Resistant: Wind](Statuses#status_resistant_wind) · [Roaring](Statuses#status_roaring) · [Ruptured Font](Statuses#status_ruptured_font) · [Sealed Hour](Statuses#status_sealed_hour) · [Sealed Ward](Statuses#status_sealed_ward) · [Second Utterance](Statuses#status_second_utterance) · [Seething](Statuses#status_seething) · [Shale Plate](Statuses#status_shale_plate) · [Shared Burden](Statuses#status_shared_burden) · [Shattered Leg](Statuses#status_shattered_leg) · [Simmering](Statuses#status_simmering) · [Singing](Statuses#status_singing) · [Snowbank](Statuses#status_snowbank) · [Splitglass](Statuses#status_splitglass) · [Starving](Statuses#status_starving) · [Still Hunt](Statuses#status_still_hunt) · [Stillwater](Statuses#status_stillwater) · [Stolen Strength](Statuses#status_stolen_strength) · [Stone Plate](Statuses#status_stone_plate) · [Surfaced](Statuses#status_surfaced) · [Swallowed](Statuses#status_swallowed) · [Sworn](Statuses#status_sworn) · [Tarnished](Statuses#status_tarnished) · [The Court](Statuses#status_the_court) · [The Mountain Burns](Statuses#status_the_mountain_burns) · [The Red Thirst](Statuses#status_red_thirst) · [Torn Shoulder](Statuses#status_torn_shoulder) · [Under the Banner](Statuses#status_under_the_banner) · [Underground](Statuses#status_underground) · [Unheld](Statuses#status_unheld) · [Veins Struck](Statuses#status_veins_struck) · [Wing Buffet](Statuses#status_wing_buffet) · [Wolf Shape](Statuses#status_wild_shape_wolf) · [Wrath](Statuses#status_wrath) · [Wyrm Shape](Statuses#status_wild_shape_wyrm)
+[Above Reproach](Statuses#status_above_reproach) · [Aegis](Statuses#status_aegis) · [Aloft](Statuses#status_aloft) · [Arcane Cultivation](Statuses#status_arcane_cultivation) · [Ballast Worn](Statuses#status_ballast_worn) · [Bear Shape](Statuses#status_wild_shape_bear) · [Blessing](Statuses#status_blessing) · [Blood Up](Statuses#status_blood_up) · [Bloodsong](Statuses#status_bloodsong) · [Bottled Rage](Statuses#status_bottled_rage) · [Brood](Statuses#status_brood) · [Burst Lung](Statuses#status_burst_lung) · [Cave-In](Statuses#status_cave_in) · [Challenger](Statuses#status_challenger) · [Channeling](Statuses#status_channeling) · [Consort](Statuses#status_consort) · [Covered in Gold](Statuses#status_every_hair_covered) · [Cracked Ribs](Statuses#status_cracked_ribs) · [Deeper](Statuses#status_deeper) · [Defending](Statuses#status_defending) · [Dipped](Statuses#status_dipped) · [Downed](Statuses#status_downed) · [Dragon-Sickness](Statuses#status_dragon_sickness) · [Dragonscale](Statuses#status_dragonscale) · [Drift](Statuses#status_drift) · [Drumbeat](Statuses#status_drumbeat) · [Drunk](Statuses#status_drunk) · [Empowered](Statuses#status_empowered) · [Enraged](Statuses#status_enraged) · [Every Coin Counted](Statuses#status_every_coin_counted) · [Fervor](Statuses#status_fervor) · [Full](Statuses#status_full) · [Fury](Statuses#status_fury) · [Giant's Vigour](Statuses#status_giants_vigour) · [Gilded](Statuses#status_gilded) · [Gilt Plate](Statuses#status_gilt_plate) · [Glut](Statuses#status_glut) · [Gold Calls to Gold](Statuses#status_gold_calls) · [Gold Plate](Statuses#status_gold_plate) · [Gorged](Statuses#status_gorged) · [Graven](Statuses#status_graven) · [Grounded](Statuses#status_grounded) · [Hasted](Statuses#status_hasted) · [Hatching](Statuses#status_scarab_hatch) · [Heart Fed](Statuses#status_heart_fed) · [Heartbound](Statuses#status_heartbound) · [Heroism](Statuses#status_heroism) · [High Wind](Statuses#status_high_wind) · [Hoard](Statuses#status_hoard) · [Hollowed](Statuses#status_hollowed) · [Honeyed](Statuses#status_honeyed) · [Horn Call](Statuses#status_horn_call) · [Idle](Statuses#status_idle) · [Immune: Acid](Statuses#status_immune_acid) · [Immune: Dark](Statuses#status_immune_dark) · [Immune: Fire](Statuses#status_immune_fire) · [Immune: Holy](Statuses#status_immune_holy) · [Immune: Ice](Statuses#status_immune_ice) · [Immune: Impact](Statuses#status_immune_impact) · [Immune: Lightning](Statuses#status_immune_lightning) · [Immune: Pierce](Statuses#status_immune_pierce) · [Immune: Poison](Statuses#status_immune_poison) · [Immune: Slash](Statuses#status_immune_slash) · [Immune: Water](Statuses#status_immune_water) · [Inheritance](Statuses#status_inheritance) · [Inspiration](Statuses#status_inspiration) · [Intercession](Statuses#status_intercession) · [Interest](Statuses#status_interest) · [Invisible](Statuses#status_invisible) · [Kept Wound](Statuses#status_kept_wound) · [Lent Guard](Statuses#status_lent_guard) · [Lodestone](Statuses#status_lodestone) · [Magic Denied](Statuses#status_magic_denied) · [Magical Barrier](Statuses#status_magical_barrier) · [Mantled](Statuses#status_mantled) · [Mantling](Statuses#status_mantling) · [Not Yet](Statuses#status_not_yet) · [On Account](Statuses#status_open_account) · [On the Web](Statuses#status_on_the_web) · [On the Wing](Statuses#status_on_the_wing) · [Over the Deeps](Statuses#status_over_the_deeps) · [Overpowered](Statuses#status_overpowered) · [Patient](Statuses#status_patient) · [Pay Out](Statuses#status_pay_out) · [Physical Barrier](Statuses#status_physical_barrier) · [Poised Tail](Statuses#status_tail_poised) · [Primed](Statuses#status_primed) · [Proven](Statuses#status_proven) · [Rattled](Statuses#status_rattled) · [Raven Shape](Statuses#status_wild_shape_raven) · [Reflect Magic](Statuses#status_reflect_magic) · [Reflect Steel](Statuses#status_reflect_physical) · [Regeneration](Statuses#status_regen) · [Resistant: Acid](Statuses#status_resistant_acid) · [Resistant: Dark](Statuses#status_resistant_dark) · [Resistant: Fire](Statuses#status_resistant_fire) · [Resistant: Holy](Statuses#status_resistant_holy) · [Resistant: Ice](Statuses#status_resistant_ice) · [Resistant: Impact](Statuses#status_resistant_impact) · [Resistant: Lightning](Statuses#status_resistant_lightning) · [Resistant: Pierce](Statuses#status_resistant_pierce) · [Resistant: Poison](Statuses#status_resistant_poison) · [Resistant: Slash](Statuses#status_resistant_slash) · [Resistant: Water](Statuses#status_resistant_water) · [Resistant: Wind](Statuses#status_resistant_wind) · [Roaring](Statuses#status_roaring) · [Ruptured Font](Statuses#status_ruptured_font) · [Sealed Hour](Statuses#status_sealed_hour) · [Sealed Ward](Statuses#status_sealed_ward) · [Second Utterance](Statuses#status_second_utterance) · [Seething](Statuses#status_seething) · [Shale Plate](Statuses#status_shale_plate) · [Shared Burden](Statuses#status_shared_burden) · [Shattered Leg](Statuses#status_shattered_leg) · [Simmering](Statuses#status_simmering) · [Singing](Statuses#status_singing) · [Single Combat](Statuses#status_single_combat) · [Snowbank](Statuses#status_snowbank) · [Spectating](Statuses#status_spectating) · [Spent](Statuses#status_spent) · [Splitglass](Statuses#status_splitglass) · [Starving](Statuses#status_starving) · [Still Hunt](Statuses#status_still_hunt) · [Stillwater](Statuses#status_stillwater) · [Stolen Strength](Statuses#status_stolen_strength) · [Stone Plate](Statuses#status_stone_plate) · [Succession](Statuses#status_succession) · [Surfaced](Statuses#status_surfaced) · [Swallowed](Statuses#status_swallowed) · [Sworn](Statuses#status_sworn) · [Taken Up](Statuses#status_taken_up) · [Tarnished](Statuses#status_tarnished) · [The Challenge](Statuses#status_the_challenge) · [The Court](Statuses#status_the_court) · [The Mountain Burns](Statuses#status_the_mountain_burns) · [The Red Thirst](Statuses#status_red_thirst) · [Torn Shoulder](Statuses#status_torn_shoulder) · [Unbroken](Statuses#status_unbroken) · [Unchained](Statuses#status_unchained) · [Under the Banner](Statuses#status_under_the_banner) · [Underground](Statuses#status_underground) · [Unheld](Statuses#status_unheld) · [Veins Struck](Statuses#status_veins_struck) · [Wing Buffet](Statuses#status_wing_buffet) · [Wolf Shape](Statuses#status_wild_shape_wolf) · [Wrath](Statuses#status_wrath) · [Wyrm Shape](Statuses#status_wild_shape_wyrm)
 
 <a name="status_above_reproach" id="status_above_reproach"></a>
 
@@ -960,6 +960,21 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Applied by** | [Blessing](Items-Priest#ability_blessing) · [The Kept Vigil](Items-Theurge#utility_kept_vigil) · Ground: Incense · Ground: Sacred Ground |
 | **Rules** | +5 damage · +5 magicDamage · +4 skill |
 
+<a name="status_blood_up" id="status_blood_up"></a>
+
+### Blood Up
+
+`status_blood_up` · badge **Up** · not a debuff · lasts until lifted · magnitude 1
+
+> Blood Up: more damage for each turn in a row it has landed a hit. It must strike every turn.
+
+| | |
+|---|---|
+| **Applied by** | [Blood Up](Items-Creature#utility_blood_up) |
+| **Removed by** | [Blood Up](Items-Creature#utility_blood_up) |
+| **Plays off it** | [Blood Up](Items-Creature#utility_blood_up) |
+| **Rules** | +3 damage · stacks |
+
 <a name="status_bloodsong" id="status_bloodsong"></a>
 
 ### Bloodsong
@@ -1023,6 +1038,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | [Delve](Items-Saboteur#ability_delve) |
+
+<a name="status_challenger" id="status_challenger"></a>
+
+### Challenger
+
+`status_challenger` · badge **Chlr** · not a debuff · lasts until lifted
+
+> Named by the Pit-Fighter: only your blows land on it in full.
+
+| | |
+|---|---|
+| **Applied by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Plays off it** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
 
 <a name="status_channeling" id="status_channeling"></a>
 
@@ -1167,6 +1195,20 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Plays off it** | [Glacier Heart](Items-Creature#utility_glacier_heart) *(Drift)* · [Snowdrift Body](Items-Creature#utility_snowdrift_body) *(Drift)* |
 | **Rules** | +2 damage · +2 defense |
 
+<a name="status_drumbeat" id="status_drumbeat"></a>
+
+### Drumbeat
+
+`status_drumbeat` · badge **Drum** · not a debuff · lasts until lifted
+
+> The drum sounds at the end of its next turn: every orc steps toward its nearest foe.
+
+| | |
+|---|---|
+| **Applied by** | [The March](Items-Creature#utility_the_march) |
+| **Removed by** | [The March](Items-Creature#utility_the_march) |
+| **Plays off it** | [The March](Items-Creature#utility_the_march) |
+
 <a name="status_drunk" id="status_drunk"></a>
 
 ### Drunk
@@ -1190,7 +1232,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Flashpoint](Items-Fighter#utility_flashpoint) · [Last Call](Items-Warbrewer#utility_last_call) · [Snowslide](Items-Knight#utility_snowslide) · [The Court Kept Waiting](Items-Summoner#utility_court_kept_waiting) · [The Folded Word](Items-Battlemage#utility_folded_word) · [The Red Account](Items-Barbarian#utility_red_account) · [The Second Leash](Items-Beastmaster#utility_second_leash) · [The Standing Order](Items-Artificer#utility_standing_order) |
+| **Applied by** | [Flashpoint](Items-Fighter#utility_flashpoint) · [Goad](Items-Beastmaster#ability_goad) · [Last Call](Items-Warbrewer#utility_last_call) · [Snowslide](Items-Knight#utility_snowslide) · [The Court Kept Waiting](Items-Summoner#utility_court_kept_waiting) · [The Folded Word](Items-Battlemage#utility_folded_word) · [The Red Account](Items-Barbarian#utility_red_account) · [The Second Leash](Items-Beastmaster#utility_second_leash) · [The Standing Order](Items-Artificer#utility_standing_order) |
 
 <a name="status_enraged" id="status_enraged"></a>
 
@@ -1948,6 +1990,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Applied by** | [Pent Up](Items-Creature#utility_pent_up) |
 | **Plays off it** | [Pent Up](Items-Creature#utility_pent_up) |
 
+<a name="status_proven" id="status_proven"></a>
+
+### Proven
+
+`status_proven` · badge **Prvn** · not a debuff · lasts until lifted · magnitude 1
+
+> Proven by a kill: increase damage and defense for the rest of the fight.
+
+| | |
+|---|---|
+| **Applied by** | [Blood Offering](Items-Shaman#ability_blood_offering) · [Old Scars](Items-Creature#utility_old_scars) · [Orc Scars](Items-Fighter#utility_orc_scars) *(Proven)* · [Proven](Items-Creature#utility_proven) · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) *(The Strongest Leads)* |
+| **Rules** | +2 damage · +2 defense · stacks |
+
 <a name="status_rattled" id="status_rattled"></a>
 
 ### Rattled
@@ -2305,6 +2360,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Siren Song](Items-Creature#ability_siren_song) |
 
+<a name="status_single_combat" id="status_single_combat"></a>
+
+### Single Combat
+
+`status_single_combat` · badge **Sngl** · not a debuff · lasts until lifted
+
+> Take half damage from every foe except the one you last struck.
+
+| | |
+|---|---|
+| **Applied by** | [Pit-Fighter's Belt](Items-Champion#utility_pit_fighters_belt) |
+| **Plays off it** | [Pit-Fighter's Belt](Items-Champion#utility_pit_fighters_belt) |
+
 <a name="status_snowbank" id="status_snowbank"></a>
 
 ### Snowbank
@@ -2318,6 +2386,33 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Applied by** | [Snowbank](Items-Knight#utility_snowbank) |
 | **Plays off it** | [Snowbank](Items-Knight#utility_snowbank) · [Snowslide](Items-Knight#utility_snowslide) |
 | **Rules** | +2 defense |
+
+<a name="status_spectating" id="status_spectating"></a>
+
+### Spectating
+
+`status_spectating` · badge **Crwd** · not a debuff · lasts until lifted
+
+> Watching the ring. Steps in when a body falls. Ending a turn beside it gets you shoved back in.
+
+| | |
+|---|---|
+| **Applied by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Removed by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Plays off it** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+
+<a name="status_spent" id="status_spent"></a>
+
+### Spent
+
+`status_spent` · badge **Spnt** · not a debuff · lasts 5 ticks (~1 turn) · magnitude 5
+
+> Spent: the next turn comes later.
+
+| | |
+|---|---|
+| **Applied by** | [Blood Up](Items-Creature#utility_blood_up) |
+| **Rules** | cannot react |
 
 <a name="status_splitglass" id="status_splitglass"></a>
 
@@ -2397,6 +2492,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Applied by** | [Living Rock](Items-Creature#utility_living_rock) |
 | **Rules** | +2 defense · stacks |
 
+<a name="status_succession" id="status_succession"></a>
+
+### Succession
+
+`status_succession` · badge **Succ** · not a debuff · lasts until lifted
+
+> If you fall this fight, your boons pass to the ally with the most health, who heals.
+
+| | |
+|---|---|
+| **Applied by** | [The Strongest Leads](Items-Warlord#ability_the_strongest_leads) · [The Strongest Leads](Items-Warlord#ability_the_strongest_leads) *(Succession)* |
+| **Plays off it** | [The Strongest Leads](Items-Warlord#ability_the_strongest_leads) *(Succession)* |
+
 <a name="status_surfaced" id="status_surfaced"></a>
 
 ### Surfaced
@@ -2434,6 +2542,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [The Forsworn Pike](Items-Creature#weapon_forsworn_pike) *(The Unrelieved)* · [The Sworn Lance](Items-Knight#weapon_sworn_lance) · [Unkept Watch](Items-Creature#utility_unkept_watch) *(Torpor)* |
 
+<a name="status_taken_up" id="status_taken_up"></a>
+
+### Taken Up
+
+`status_taken_up` · badge **Heir** · not a debuff · lasts until lifted · magnitude 1
+
+> Taken up a fallen ally's fight: increase damage for the rest of the fight.
+
+| | |
+|---|---|
+| **Applied by** | [Heir's Torc](Items-Fighter#utility_heirs_torc) |
+| **Rules** | +3 damage · stacks |
+
 <a name="status_tarnished" id="status_tarnished"></a>
 
 ### Tarnished
@@ -2446,6 +2567,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Rust Hide](Items-Creature#utility_rust_hide) · [Rustcoat](Items-Knight#armor_rustcoat) *(Rust Hide)* |
 | **Plays off it** | [Rust Hide](Items-Creature#utility_rust_hide) · [Rustcoat](Items-Knight#armor_rustcoat) *(Rust Hide)* |
+
+<a name="status_the_challenge" id="status_the_challenge"></a>
+
+### The Challenge
+
+`status_the_challenge` · badge **Chlg** · not a debuff · lasts until lifted
+
+> Takes half damage from everyone but its challenger.
+
+| | |
+|---|---|
+| **Applied by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Plays off it** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
 
 <a name="status_the_court" id="status_the_court"></a>
 
@@ -2495,6 +2629,32 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | Injury: Torn Shoulder |
 | **Rules** | −3 damage |
+
+<a name="status_unbroken" id="status_unbroken"></a>
+
+### Unbroken
+
+`status_unbroken` · badge **Unbr** · not a debuff · lasts until lifted · magnitude 1
+
+> Unbroken: more damage for each turn in a row you have landed a hit.
+
+| | |
+|---|---|
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
+| **Rules** | +2 damage · stacks |
+
+<a name="status_unchained" id="status_unchained"></a>
+
+### Unchained
+
+`status_unchained` · badge **Unch** · not a debuff · lasts until lifted
+
+> Unchained: increase damage. It attacks the nearest body, whichever side it is on.
+
+| | |
+|---|---|
+| **Applied by** | [The Chain](Items-Creature#utility_the_chain) |
+| **Plays off it** | [The Chain](Items-Creature#utility_the_chain) |
 
 <a name="status_under_the_banner" id="status_under_the_banner"></a>
 
