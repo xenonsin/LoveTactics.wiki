@@ -196,7 +196,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* |
 | **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
-| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) · **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | Blade and Shadow · The Black-Flame Court · The Greatblade · The Lesson · The Master's Shadow · The Oni Twins · The Shadow · The Shrine · *+2 more* |
 
 ## Orc Grunt
@@ -1362,7 +1362,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) · [Call to Vengeance](Items-Creature#ability_call_to_vengeance) · [Bestow](Items-Creature#ability_bestow) · [The Clan Stands](Items-Creature#utility_the_clan_stands) |
 | **Signature** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) |
 | **Drops** | [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) |
-| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **As Wrath's lieutenant, in queue order** | 1. [The Anvil's Face](Items-Creature#utility_anvils_face) |
+| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) · **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Black-Flame Court |
 
 ## Oni Swordmaster

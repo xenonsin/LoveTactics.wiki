@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**28 bodies**, 23 of them fielded by the rift. Shallowest tier first.
+**26 bodies**, 21 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cinder-Kin](#cinder-kin) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Forge-Wretch](#forge-wretch) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -123,21 +123,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Mandrake Bed · The Pit Garth |
 
-## Cinder-Kin
-
-`character_cinder_kin` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 56 | 0 | 20 | 2 | 13 | 0 | 6 | 7 | 4 | 4 | 6 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire +3 · holy −6 · impact +3 · slash −3 |
-| **Carries** | [Cinder Brand](Items-Creature#weapon_cinder_brand) *(opens with)* · [Ember Husk](Items-Creature#utility_ember_husk) |
-| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) · **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | Rift-Born · The Ember Line · The Forge Pit |
-
 ## Demon Grunt
 
 `character_demon_grunt_tutorial` · tier 2
@@ -168,22 +153,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Briarfloor](Items-Druid#ability_briarfloor) · [Thorn Whip](Items-Druid#ability_thorn_whip) · [Quickset](Items-Druid#ability_quickset) · [Mistlight](Items-Druid#ability_mistlight) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Rood Loft |
-
-## Forge-Wretch
-
-`character_forge_wretch` · tier 2 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 64 | 0 | 22 | 2 | 11 | 0 | 7 | 6 | 4 | 3 | 6 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire +3 · holy −6 · impact +3 · pierce −3 |
-| **Carries** | [Cinder Brand](Items-Creature#weapon_cinder_brand) *(opens with)* · [Forge Scar](Items-Creature#utility_forge_scar) |
-| **As Wrath's lieutenant, in queue order** | 1. [The Anvil's Face](Items-Creature#utility_anvils_face) |
-| **Where** | **on the stair** at [floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath) · **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Forge Pit |
 
 ## Harpy
 

@@ -18,7 +18,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, Queen of the Succubi | The ward holds |
 | **5** | Greed | Goldvein Deeps | 15–19 | Vesh, the Hollow King | the stair stands open |
 | **6** | Greed — her floor | Goldvein Deeps | 19–22 | Avaritia, the Unspent | the stair stands open |
-| **7** | Wrath | Cinderfall Flows | 22–25 | Forge-Wretch | Unappeased |
+| **7** | Wrath | Cinderfall Flows | 22–25 | Oni General | Unappeased |
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Ira, the Unappeased | Unappeased |
 | **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
 | **10** | Sloth — her floor | Meltwater Reach | 32–35 | Acedia, the Unrelieved | the stair stands open |
@@ -242,13 +242,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Cinderfall Flows** (`volcanic`) · company level **22–25** · gate: Unappeased
 
-**Boss** — Forge-Wretch: [Forge-Wretch](Bestiary-Demon#forge-wretch), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×5
+**Boss** — Oni General: [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×6
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
 | The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
 | The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 3 |
 | The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 3 |
@@ -266,7 +265,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Unquenched | [The Unquenched](Bestiary-Beast#the-unquenched), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 10 |
 | The Blood Ring | [Orc Pit-Fighter](Bestiary-Humanoid#orc-pit-fighter), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×5 | 1.5 |
 | The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Hobgoblin's Mob | [Hobgoblin](Bestiary-Humanoid#hobgoblin), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Bugbear](Bestiary-Humanoid#bugbear), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
@@ -279,13 +277,12 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Cinderfall Flows** (`volcanic`) · company level **25–28** · gate: Unappeased
 
-**Boss** — Ira, the Unappeased: [Ira, the Unappeased](Bestiary-Humanoid#ira-the-unappeased), [Forge-Wretch](Bestiary-Demon#forge-wretch), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×4
+**Boss** — Ira, the Unappeased: [Ira, the Unappeased](Bestiary-Humanoid#ira-the-unappeased), [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×4
 
 **Ordinary**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
 | Bad Blood | [Goblin Fledgling](Bestiary-Undead#goblin-fledgling), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
 | Blade and Shadow | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 | The Blood Mass | [Communicant](Bestiary-Undead#communicant), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Fledgling](Bestiary-Undead#fledgling) ×2 | 3 |
@@ -298,7 +295,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Master's Shadow | [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 | The Ward | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 | The Chained Ogre | [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler), [War Ogre](Bestiary-Beast#war-ogre), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 2 |
-| The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 0.75 |
 | The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 0.45 |
 | The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 0.45 |
 | The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 0.45 |
@@ -316,7 +312,6 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
-| Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 10 |
 | The Black-Flame Court | [Oni General](Bestiary-Humanoid#oni-general), [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 1.5 |
 | The Blood Countess | [The Blood Countess](Bestiary-Undead#the-blood-countess), [Blood Basin](Bestiary-Object#blood-basin), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
 | The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |

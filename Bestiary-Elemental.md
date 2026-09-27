@@ -4,28 +4,13 @@
 
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**11 bodies**, 8 of them fielded by the rift. Shallowest tier first.
+**9 bodies**, 6 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Ember-Spit](#ember-spit) · [Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [Rift-Born](#rift-born) · [The Long Winter](#the-long-winter) · [Whirl Elemental](#whirl-elemental)
-
-## Ember-Spit
-
-`character_ember_spit` · tier 1 · skirmish posture
-
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 11 | 14 | 3 | 3 | 7 | 1 | 3 | 4 | 5 | 3 | 6 |
-
-| | |
-|---|---|
-| **Hide** | fire +2 · pierce +2 · slash −2 · water −4 |
-| **Carries** | [Ember Spit](Items-Creature#weapon_ember_spit) *(opens with)* · [Ember Husk](Items-Creature#utility_ember_husk) |
-| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Ember Line · The Unquenched |
+[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [The Long Winter](#the-long-winter) · [Whirl Elemental](#whirl-elemental)
 
 ## Fire Elemental
 
@@ -130,22 +115,6 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Drops** | [The Unheld](Items-Bulwark#utility_the_unheld) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Bell Loft · The Wildfire |
-
-## Rift-Born
-
-`character_rift_born` · tier 3 · aggressive posture
-
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 132 | 24 | 2 | 15 | 6 | 9 | 13 | 3 | 3 | 4 | 6 |
-
-| | |
-|---|---|
-| **Hide** | fire +4 · ice −8 · impact +4 · slash −4 |
-| **Carries** | [Rift Jaws](Items-Creature#weapon_rift_jaws) *(opens with)* · [Riftline](Items-Creature#utility_riftline) |
-| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | Rift-Born |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## The Long Winter
 
