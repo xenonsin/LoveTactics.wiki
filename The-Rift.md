@@ -317,6 +317,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Goblin King's Court | [Goblin King](Bestiary-Humanoid#goblin-king), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
 | The Gorged | [The Gorged](Bestiary-Undead#the-gorged), [Fledgling](Bestiary-Undead#fledgling) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
+| The Labyrinth | [Minotaur](Bestiary-Humanoid#minotaur) | 1.5 |
 | The Redcaps | [Redcap](Bestiary-Humanoid#redcap), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 1.5 |
 | The Warchief's Band | [Orc Warchief](Bestiary-Humanoid#orc-warchief), [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 1.5 |
 

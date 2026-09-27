@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1235 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1238 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -27,7 +27,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Assassin](Items-Assassin)** | Kills one target and leaves. | 2 | 1 | 7 | 4 | — | **14** |
-| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | 2 | 1 | 10 | 9 | 1 | **23** |
+| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | 3 | 1 | 10 | 9 | 1 | **24** |
 | **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 9 | 5 | — | **14** |
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 4 | 4 | 4 | **12** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 6 | 9 | 5 | — | **20** |
@@ -66,7 +66,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 6 | 4 | — | **13** |
 | **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 6 | 4 | — | **11** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
-| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | — | 1 | 5 | 2 | — | **8** |
+| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | — | 1 | 6 | 2 | — | **9** |
 | **[Warbrewer](Items-Warbrewer)** | Drinks in the middle of the swing. | — | — | 6 | — | 2 | **8** |
 | **[Warden](Items-Warden)** | Marks a zone and holds it. | — | — | 6 | 4 | — | **10** |
 
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 93 | 2 | 154 | 80 | — | **329** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 93 | 2 | 155 | 80 | — | **330** |
 

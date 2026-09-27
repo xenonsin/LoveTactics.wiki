@@ -6,7 +6,7 @@ An **earned crossing**, opened by Knight 12 and Rogue 12.
 
 > Opens a hole in the enemy line. Knockback strips guard and armor from the foe it pushes, leaving the gap for the rest of the party.
 
-**8 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 2
+**9 items** — [Armor](#armor) 1 · [Utility](#utility) 6 · [Abilities](#abilities) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -21,6 +21,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
 | <a name="utility_breakers_wedge" id="utility_breakers_wedge"></a>**Breaker's Wedge**<br>Every knockback you throw also inflicts Sunder on the body it moved.<br>`utility_breakers_wedge` | Damage 2 | — | **Breaker's Wedge** — Every shove you throw also Sunders the body it moved. | — | `charm` | 12 | Found | — | — |
+| <a name="utility_bulls_brow" id="utility_bulls_brow"></a>**Bull's Brow**<br>Move 2+ tiles in a straight line, then strike: the foe is driven back 1 tile for every 2 run, up to 3.<br>`utility_bulls_brow` | — | — | **The Run** — Move 2+ tiles in a straight line, then strike: the foe is driven back 1 tile for every 2 run, up to 3. | — | `physical` | 12 | Rift only | [Minotaur](Bestiary-Humanoid#minotaur) | — |
 | <a name="utility_honed_edge" id="utility_honed_edge"></a>**Honed Edge**<br>Start each battle Emboldened.<br>`utility_honed_edge` | — | — | — | [Heroism](Statuses#status_heroism) | `trinket` | 12 | Found | — | opens the fight with a boon |
 | <a name="utility_stripped_plate" id="utility_stripped_plate"></a>**Stripped Plate**<br>Every foe you Sunder leaves armour behind; you wear it this battle.<br>`utility_stripped_plate` | Defense 2 | — | **Stripped Plate** — Every body you Sunder leaves you wearing its plate: defense kept for the battle. | [Sundered](Statuses#status_sundered) | `charm` | 12 | Found | — | — |
 | <a name="utility_lowered_crown" id="utility_lowered_crown"></a>**The Lowered Crown**<br>Struck in melee, you throw the attacker back a tile. A collision hurts them.<br>`utility_lowered_crown` | — | — | **Antler Toss** — Melee attackers are thrown back a tile. A collision hurts them. | — | `charm` `nature` | 12 | Rift only | [Ancient Stag](Bestiary-Beast#ancient-stag) | — |

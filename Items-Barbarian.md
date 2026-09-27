@@ -6,7 +6,7 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**23 items** — [Weapons](#weapons) 2 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 9 · [Consumables](#consumables) 1
+**24 items** — [Weapons](#weapons) 3 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 9 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -14,20 +14,21 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_labrys" id="weapon_labrys"></a>**Labrys**<br>Deals damage in area, in front of you and behind you.<br>`weapon_labrys` | Damage 9 → 19 | Tile · reach 1 · front · 12 stamina · speed 4 | — | — | `axe` `slash` `physical` `melee` | 8 | Rift only | [Minotaur](Bestiary-Humanoid#minotaur) |
 | <a name="weapon_odachi" id="weapon_odachi"></a>**Odachi**<br>Channeled. Strikes a line of 3 tiles. A miss is rolled again once.<br>`weapon_odachi` | Damage 36 → 60 | Tile · reach 1 · line 3 · 16 stamina · speed 7 · wind-up 2 | — | 2 | `greatsword` `slash` `physical` `melee` | 7 | Rift only | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) |
 | <a name="weapon_unbroken_axe" id="weapon_unbroken_axe"></a>**Unbroken Axe**<br>Deals damage in area. Each turn in a row it lands a hit, increase damage by 2, up to 10.<br>`weapon_unbroken_axe` | Damage 10 → 22 | Tile · reach 1 · front · 10 stamina · speed 4 | **Unbroken** — Each turn in a row this axe lands a hit, increase damage by 2, up to 10. A turn without one resets it. | — | `axe` `slash` `physical` `melee` | 7 | Rift only | [Orc Berserker](Bestiary-Humanoid#orc-berserker) |
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="armor_unspent_heart" id="armor_unspent_heart"></a>**The Unspent Heart**<br>Heals its wearer hard while untouched; any wound stops it for several turns.<br>`armor_unspent_heart` | Defense 2 → 12<br>Health 10 → 30<br>Movement -2 | **Unspent Heart** — Heals while untouched. Any wound shuts it for 25 ticks. | `heavy` | 8 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_unspent_heart" id="armor_unspent_heart"></a>**The Unspent Heart**<br>Heals its wearer hard while untouched; any wound stops it for several turns.<br>`armor_unspent_heart` | Defense 2 → 12<br>Health 10 → 30<br>Movement -2 | **Unspent Heart** — Heals while untouched. Any wound shuts it for 25 ticks. | `heavy` | 8 | Found | [Minotaur](Bestiary-Humanoid#minotaur) *(carried)* |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | — | `belt` | 8 | Found | — |
+| <a name="utility_adrenal_surge" id="utility_adrenal_surge"></a>**Adrenaline**<br>Every blow you take pulls your next turn sooner.<br>`utility_adrenal_surge` | Speed 2 | — | **Adrenal Surge** — Taking a hit pulls your next turn sooner. The beating is the approach. | — | `belt` | 8 | Found | [Minotaur](Bestiary-Humanoid#minotaur) *(carried)* |
 | <a name="utility_bloodlock_bracing" id="utility_bloodlock_bracing"></a>**Bloodlock Bracing**<br>Reserves health to raise your Defense and Magic Defense.<br>`utility_bloodlock_bracing` | Defense 3 → 13<br>Magic Defense 3 → 13 | — | — | — | `charm` | 5 | Found | [Orc Berserker](Bestiary-Humanoid#orc-berserker) *(carried)* |
 | <a name="utility_bottomless_gut" id="utility_bottomless_gut"></a>**Bottomless Gut**<br>A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3.<br>`utility_bottomless_gut` | — | — | **Bottomless Gut** — A foe that dies beside you is eaten: gain a meal (+2 damage, +2 defense, -1 movement), up to 3. | [Full](Statuses#status_full) | `charm` | 5 | Rift only | — |
 | <a name="utility_butchers_tally" id="utility_butchers_tally"></a>**Butcher's Tally**<br>Increase damage by 2 per death on the field, either side, up to 5 deaths this battle.<br>`utility_butchers_tally` | Defense 1 | — | **Blood Fever** — Every body that hits the ground, on either side, permanently raises your Damage this battle. | — | `charm` | 5 | Found | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane) |
