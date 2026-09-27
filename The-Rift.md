@@ -34,29 +34,27 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — The Sated: [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk-character_hawk) ×6
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 6 |
-| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 6 |
-| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 5 |
-| The Moss Slimes | [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
-| Bear | [Bear](Bestiary-Beast#bear) ×2 | 3 |
-| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 3 |
-| The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 3 |
-| A Cast of Hawks | [Hawk](Bestiary-Beast#hawk-character_hawk) ×3 | 2 |
-| The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 2 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Wolf](Bestiary-Beast#wolf) | Beast | 32% | 63% | 3 |
+| [Wild Boar](Bestiary-Beast#wild-boar) | Beast | 18% | 9% | 3 |
+| [Alpha Wolf](Bestiary-Beast#alpha-wolf) | Beast | 15% | — | 1 |
+| [Sabertooth](Bestiary-Beast#sabertooth) | Beast | 15% | — | 2 |
+| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 12% | 9% | 2 |
+| [Ancient Stag](Bestiary-Beast#ancient-stag) | Beast | 9% | — | 3 |
+| [Bear](Bestiary-Beast#bear) | Beast | 9% | — | 2 |
+| [Hawk](Bestiary-Beast#hawk-character_hawk) | Beast | 6% | 9% | 3 |
+| [The Longfang](Bestiary-Beast#the-longfang) | Beast | 6% | — | 1 |
+| [The White Wolf](Bestiary-Beast#the-white-wolf) | Beast | — | 63% | 1 |
+| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | — | 9% | 2 |
+| [Griffin](Bestiary-Beast#griffin) | Beast | — | 9% | 2 |
+| [Moss King](Bestiary-Beast#moss-king) | Beast | — | 9% | 1 |
+| [The Larder Mother](Bestiary-Beast#the-larder-mother) | Beast | — | 9% | 1 |
+| [The Unseeing](Bestiary-Beast#the-unseeing) | Beast | — | 9% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The White Wolf | [The White Wolf](Bestiary-Beast#the-white-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 10 |
-| The Eyrie | [Griffin](Bestiary-Beast#griffin) ×2, [Hawk](Bestiary-Beast#hawk-character_hawk) ×2 | 1.5 |
-| The Larder | [The Larder Mother](Bestiary-Beast#the-larder-mother), [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 1.5 |
-| The Moss King | [Moss King](Bestiary-Beast#moss-king), [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 1.5 |
-| The Unseeing | [The Unseeing](Bestiary-Beast#the-unseeing), [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 2 — Gluttony
 
@@ -64,33 +62,30 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Beast#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Manticores | [Manticore](Bestiary-Beast#manticore) ×2 | 4 |
-| The Moss Slimes | [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
-| The Tangle | [Giant Spider](Bestiary-Beast#giant-spider) ×2 | 4 |
-| The Wallow | [Giant Toad](Bestiary-Beast#giant-toad), [Moss Slime](Bestiary-Beast#moss-slime) ×2 | 4 |
-| The Wyverns | [Wyvern](Bestiary-Beast#wyvern) ×2 | 4 |
-| The Flight | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern), [Wyvern](Bestiary-Beast#wyvern) ×2 | 3 |
-| Dire Wolf | [Wolf](Bestiary-Beast#wolf) ×3 | 0.9 |
-| Wild Boar | [Wild Boar](Bestiary-Beast#wild-boar) ×3 | 0.9 |
-| Wolf Pack | [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Wolf](Bestiary-Beast#wolf) ×3 | 0.75 |
-| Bear | [Bear](Bestiary-Beast#bear) ×3 | 0.45 |
-| The Herd | [Ancient Stag](Bestiary-Beast#ancient-stag) ×3 | 0.45 |
-| The Sabertooths | [Sabertooth](Bestiary-Beast#sabertooth) ×2 | 0.45 |
-| A Cast of Hawks | [Hawk](Bestiary-Beast#hawk-character_hawk) ×3 | 0.3 |
-| The Pride | [The Longfang](Bestiary-Beast#the-longfang), [Sabertooth](Bestiary-Beast#sabertooth) | 0.3 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 29% | — | 2 |
+| [Wyvern](Bestiary-Beast#wyvern) | Beast | 25% | 10% | 2 |
+| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | 15% | — | 2 |
+| [Giant Toad](Bestiary-Beast#giant-toad) | Beast | 15% | — | 1 |
+| [Manticore](Bestiary-Beast#manticore) | Beast | 15% | — | 2 |
+| [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) | Beast | 11% | — | 1 |
+| [Wolf](Bestiary-Beast#wolf) | Beast | 6% | 10% | 3 |
+| [Wild Boar](Bestiary-Beast#wild-boar) | Beast | 3% | 10% | 3 |
+| [Alpha Wolf](Bestiary-Beast#alpha-wolf) | Beast | 3% | — | 1 |
+| [Sabertooth](Bestiary-Beast#sabertooth) | Beast | 3% | — | 2 |
+| [Bear](Bestiary-Beast#bear) | Beast | 2% | 10% | 3 |
+| [Ancient Stag](Bestiary-Beast#ancient-stag) | Beast | 2% | — | 3 |
+| [Hawk](Bestiary-Beast#hawk-character_hawk) | Beast | 1% | — | 3 |
+| [The Longfang](Bestiary-Beast#the-longfang) | Beast | 1% | — | 1 |
+| [Chimera](Bestiary-Beast#chimera) | Beast | — | 69% | 1 |
+| [Meandering Stag](Bestiary-Beast#meandering-stag) | Beast | — | 10% | 1 |
+| [The Highwing](Bestiary-Beast#the-highwing) | Beast | — | 10% | 1 |
+| [The Sow](Bestiary-Beast#the-sow) | Beast | — | 10% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Scorched Glade | [Chimera](Bestiary-Beast#chimera) | 10 |
-| The High Glade | [The Highwing](Bestiary-Beast#the-highwing), [Wyvern](Bestiary-Beast#wyvern) ×2 | 1.5 |
-| The Meandering Stag | [Meandering Stag](Bestiary-Beast#meandering-stag), [Wolf](Bestiary-Beast#wolf) ×2, [Wild Boar](Bestiary-Beast#wild-boar) | 1.5 |
-| The Sow | [The Sow](Bestiary-Beast#the-sow), [Bear](Bestiary-Beast#bear) | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 3 — Lust
 
@@ -98,33 +93,33 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×7
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 5 |
-| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 5 |
-| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 5 |
-| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 5 |
-| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
-| The Censer | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 3 |
-| The Confessional | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Priest](Bestiary-Humanoid#priest) | 3 |
-| The Font | [Velvet Slime](Bestiary-Beast#velvet-slime), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
-| The Mere | [Tidecaller](Bestiary-Humanoid#tidecaller), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
-| The Nave | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 3 |
-| The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 3 |
-| The Rookery | [Harpy](Bestiary-Demon#harpy), [Nymph](Bestiary-Demon#nymph) ×2 | 3 |
-| The Weir | [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Shoalkin](Bestiary-Humanoid#shoalkin) | Humanoid | 25% | 9% | 2 |
+| [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | Demon | 21% | 9% | 2 |
+| [Lamia](Bestiary-Demon#lamia) | Demon | 17% | 63% | 2 |
+| [Harpy](Bestiary-Demon#harpy) | Demon | 17% | — | 3 |
+| [Lesser Succubus](Bestiary-Demon#lesser-succubus) | Demon | 17% | — | 1 |
+| [Knight](Bestiary-Humanoid#knight) | Humanoid | 10% | — | 2 |
+| [Wind Elemental](Bestiary-Elemental#wind-elemental) | Elemental | 10% | — | 3 |
+| [Mandrake](Bestiary-Demon#mandrake) | Demon | 8% | 9% | 2 |
+| [Alraune](Bestiary-Demon#alraune) | Demon | 8% | — | 1 |
+| [Fen Lancer](Bestiary-Humanoid#fen-lancer) | Humanoid | 6% | 9% | 1 |
+| [Fire Elemental](Bestiary-Elemental#fire-elemental) | Elemental | 6% | 9% | 2 |
+| [Siren](Bestiary-Demon#siren) | Demon | 6% | 9% | 2 |
+| [Velvet Slime](Bestiary-Beast#velvet-slime) | Beast | 6% | 9% | 2 |
+| [Nymph](Bestiary-Demon#nymph) | Demon | 6% | — | 2 |
+| [Priest](Bestiary-Humanoid#priest) | Humanoid | 6% | — | 1 |
+| [Swooncap Verger](Bestiary-Demon#swooncap-verger) | Demon | 6% | — | 1 |
+| [Tidecaller](Bestiary-Humanoid#tidecaller) | Humanoid | 6% | — | 1 |
+| [Elder Lamia](Bestiary-Demon#elder-lamia) | Demon | — | 63% | 1 |
+| [Alraune Anchoress](Bestiary-Demon#alraune-anchoress) | Demon | — | 9% | 1 |
+| [The Lorelei](Bestiary-Demon#the-lorelei) | Demon | — | 9% | 1 |
+| [Whirl Elemental](Bestiary-Elemental#whirl-elemental) | Elemental | — | 9% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Drowned Stair | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia) ×2 | 10 |
-| The Anchorhold | [Alraune Anchoress](Bestiary-Demon#alraune-anchoress), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 1.5 |
-| The Flue | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2 | 1.5 |
-| The Lorelei's Rock | [The Lorelei](Bestiary-Demon#the-lorelei), [Siren](Bestiary-Demon#siren) ×2, [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 1.5 |
-| The Velvet Slimes | [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 4 — Lust
 
@@ -134,44 +129,40 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Ward** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×4. The stair holds until it falls.
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Lamp Room | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×4 | 5 |
-| The Chapter House | [Succubus](Bestiary-Demon#succubus), [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 4 |
-| The Mandrake Bed | [Alraune](Bestiary-Demon#alraune) ×2, [Mandrake](Bestiary-Demon#mandrake) ×2 | 4 |
-| The Ossuary | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 4 |
-| The Rood Loft | [Dryad](Bestiary-Demon#dryad), [Nymph](Bestiary-Demon#nymph) ×2, [Harpy](Bestiary-Demon#harpy) | 4 |
-| The Sacristy | [Succubus](Bestiary-Demon#succubus), [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer), [Priest](Bestiary-Humanoid#priest), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 4 |
-| The Tide Pool | [Tidecaller](Bestiary-Humanoid#tidecaller), [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 4 |
-| The Coilwater | [Elder Lamia](Bestiary-Demon#elder-lamia), [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) | 3 |
-| The Shoal | [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 3 |
-| The Wildfire | [Whirl Elemental](Bestiary-Elemental#whirl-elemental), [Wind Elemental](Bestiary-Elemental#wind-elemental), [Fire Elemental](Bestiary-Elemental#fire-elemental) | 3 |
-| The Bell Loft | [Wind Elemental](Bestiary-Elemental#wind-elemental) ×3 | 0.75 |
-| The Cistern | [Lamia](Bestiary-Demon#lamia) ×2 | 0.75 |
-| The Long Gallery | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Knight](Bestiary-Humanoid#knight) ×2 | 0.75 |
-| The Open Roof | [Harpy](Bestiary-Demon#harpy) ×3 | 0.75 |
-| The Pit Garth | [Alraune](Bestiary-Demon#alraune), [Mandrake](Bestiary-Demon#mandrake) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.6 |
-| The Censer | [Fire Elemental](Bestiary-Elemental#fire-elemental) ×2, [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | 0.45 |
-| The Confessional | [Lesser Succubus](Bestiary-Demon#lesser-succubus), [Priest](Bestiary-Humanoid#priest) | 0.45 |
-| The Font | [Velvet Slime](Bestiary-Beast#velvet-slime), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
-| The Mere | [Tidecaller](Bestiary-Humanoid#tidecaller), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
-| The Nave | [Swooncap Verger](Bestiary-Demon#swooncap-verger), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×2 | 0.45 |
-| The Reed Choir | [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer), [Shoalkin](Bestiary-Humanoid#shoalkin) | 0.45 |
-| The Rookery | [Harpy](Bestiary-Demon#harpy), [Nymph](Bestiary-Demon#nymph) ×2 | 0.45 |
-| The Weir | [Lamia](Bestiary-Demon#lamia), [Shoalkin](Bestiary-Humanoid#shoalkin) ×2 | 0.45 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Shoalkin](Bestiary-Humanoid#shoalkin) | Humanoid | 26% | 9% | 2 |
+| [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) | Demon | 21% | — | 2 |
+| [Priest](Bestiary-Humanoid#priest) | Humanoid | 19% | 9% | 1 |
+| [Fire Elemental](Bestiary-Elemental#fire-elemental) | Elemental | 19% | — | 4 |
+| [Succubus](Bestiary-Demon#succubus) | Demon | 18% | 9% | 1 |
+| [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer) | Demon | 18% | — | 1 |
+| [Fen Lancer](Bestiary-Humanoid#fen-lancer) | Humanoid | 16% | 17% | 2 |
+| [Harpy](Bestiary-Demon#harpy) | Demon | 12% | 57% | 3 |
+| [Lesser Succubus](Bestiary-Demon#lesser-succubus) | Demon | 12% | — | 1 |
+| [Knight](Bestiary-Humanoid#knight) | Humanoid | 11% | 9% | 2 |
+| [Alraune](Bestiary-Demon#alraune) | Demon | 10% | — | 2 |
+| [Mandrake](Bestiary-Demon#mandrake) | Demon | 10% | — | 2 |
+| [Nymph](Bestiary-Demon#nymph) | Demon | 10% | 9% | 2 |
+| [Siren](Bestiary-Demon#siren) | Demon | 10% | 9% | 1 |
+| [Tidecaller](Bestiary-Humanoid#tidecaller) | Humanoid | 10% | 9% | 1 |
+| [Swooncap Verger](Bestiary-Demon#swooncap-verger) | Demon | 10% | — | 1 |
+| [Lamia](Bestiary-Demon#lamia) | Demon | 9% | — | 2 |
+| [Dryad](Bestiary-Demon#dryad) | Demon | 9% | — | 1 |
+| [Wind Elemental](Bestiary-Elemental#wind-elemental) | Elemental | 8% | — | 3 |
+| [Elder Lamia](Bestiary-Demon#elder-lamia) | Demon | 7% | — | 1 |
+| [Whirl Elemental](Bestiary-Elemental#whirl-elemental) | Elemental | 7% | — | 1 |
+| [Velvet Slime](Bestiary-Beast#velvet-slime) | Beast | 1% | 9% | 2 |
+| [Harpy Matriarch](Bestiary-Demon#harpy-matriarch) | Demon | — | 57% | 1 |
+| [Hamadryad](Bestiary-Demon#hamadryad) | Demon | — | 9% | 1 |
+| [Nethrys, the Still Water](Bestiary-Humanoid#nethrys-the-still-water) | Humanoid | — | 9% | 1 |
+| [Succubus Abbess](Bestiary-Demon#succubus-abbess) | Demon | — | 9% | 1 |
+| [The Undertow](Bestiary-Humanoid#the-undertow) | Humanoid | — | 9% | 1 |
+| [Velvet Queen](Bestiary-Beast#velvet-queen) | Beast | — | 9% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Eyrie | [Harpy Matriarch](Bestiary-Demon#harpy-matriarch), [Harpy](Bestiary-Demon#harpy) ×2 | 10 |
-| The Churchyard Yew | [Hamadryad](Bestiary-Demon#hamadryad), [Nymph](Bestiary-Demon#nymph) ×2 | 1.5 |
-| The Lady Chapel | [Succubus Abbess](Bestiary-Demon#succubus-abbess), [Succubus](Bestiary-Demon#succubus), [Knight](Bestiary-Humanoid#knight), [Priest](Bestiary-Humanoid#priest) | 1.5 |
-| The Still Water | [Nethrys, the Still Water](Bestiary-Humanoid#nethrys-the-still-water), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2, [Shoalkin](Bestiary-Humanoid#shoalkin) | 1.5 |
-| The Undertow | [The Undertow](Bestiary-Humanoid#the-undertow), [Tidecaller](Bestiary-Humanoid#tidecaller), [Siren](Bestiary-Demon#siren), [Fen Lancer](Bestiary-Humanoid#fen-lancer) ×2 | 1.5 |
-| The Velvet Queen | [Velvet Queen](Bestiary-Beast#velvet-queen), [Velvet Slime](Bestiary-Beast#velvet-slime) ×2 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 5 — Greed
 
@@ -179,29 +170,30 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Vesh, the Hollow King: [Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king), [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton), [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×4
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
-| Scarabs in the Dig | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2, [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×2 | 3 |
-| The Barrow | [Barrow-Wight](Bestiary-Undead#barrow-wight) ×2, [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×2 | 3 |
-| The Charnel | [Barrow-Wight](Bestiary-Undead#barrow-wight), [Ghoul](Bestiary-Undead#ghoul) ×3 | 3 |
-| The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | 3 |
-| The Ossuary | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) ×2, [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×3 | 3 |
-| The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | 3 |
-| The Swarm | [Rust Mite](Bestiary-Beast#rust-mite), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 3 |
-| The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
-| The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 3 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | Humanoid | 32% | 10% | 2 |
+| [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) | Humanoid | 23% | 10% | 1 |
+| [Gilded Scarab](Bestiary-Beast#gilded-scarab) | Beast | 19% | 10% | 3 |
+| [Barrow-Wight](Bestiary-Undead#barrow-wight) | Undead | 19% | — | 2 |
+| [Dragon Egg](Bestiary-Object#dragon-egg) | Object | 19% | — | 2 |
+| [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) | Undead | 19% | — | 3 |
+| [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | Humanoid | 19% | — | 2 |
+| [Earth Golem](Bestiary-Construct#earth-golem) | Construct | 10% | 10% | 2 |
+| [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard) | Humanoid | 10% | — | 1 |
+| [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | Undead | 10% | — | 2 |
+| [Ghoul](Bestiary-Undead#ghoul) | Undead | 10% | — | 3 |
+| [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) | Humanoid | 10% | — | 1 |
+| [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) | Humanoid | 10% | — | 1 |
+| [Rust Mite](Bestiary-Beast#rust-mite) | Beast | 10% | — | 1 |
+| [Slime](Bestiary-Beast#slime) | Beast | — | 69% | 3 |
+| [Brood Queen](Bestiary-Beast#brood-queen) | Beast | — | 10% | 1 |
+| [Gold Golem](Bestiary-Construct#gold-golem) | Construct | — | 10% | 1 |
+| [The Paymaster](Bestiary-Humanoid#the-paymaster) | Humanoid | — | 10% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Fen Ooze | [Slime](Bestiary-Beast#slime) ×3 | 10 |
-| The Brood Queen | [Brood Queen](Bestiary-Beast#brood-queen), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 1.5 |
-| The Gold Golem | [Gold Golem](Bestiary-Construct#gold-golem), [Earth Golem](Bestiary-Construct#earth-golem) ×2 | 1.5 |
-| The Paymaster | [The Paymaster](Bestiary-Humanoid#the-paymaster), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 6 — Greed
 
@@ -209,34 +201,34 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Avaritia, the Unspent: [Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest) ×4, [Dragon Egg](Bestiary-Object#dragon-egg) ×2
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Assay Office | [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 4 |
-| The Choir | [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
-| The Deadfall Run | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) ×2, [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 3 |
-| The Seam | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 3 |
-| The Workings | [Earth Golem](Bestiary-Construct#earth-golem) ×3 | 3 |
-| The Dig | [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×3 | 0.6 |
-| Scarabs in the Dig | [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2, [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×3 | 0.45 |
-| The Barrow | [Barrow-Wight](Bestiary-Undead#barrow-wight) ×2, [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×2 | 0.45 |
-| The Charnel | [Barrow-Wight](Bestiary-Undead#barrow-wight), [Ghoul](Bestiary-Undead#ghoul) ×3 | 0.45 |
-| The Clutch | [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper), [Dragon Egg](Bestiary-Object#dragon-egg) ×2, [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 0.45 |
-| The Ossuary | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) ×2, [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×4 | 0.45 |
-| The Strongroom | [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 0.45 |
-| The Swarm | [Rust Mite](Bestiary-Beast#rust-mite), [Gilded Scarab](Bestiary-Beast#gilded-scarab) ×4 | 0.45 |
-| The Warren | [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright), [Dragon Egg](Bestiary-Object#dragon-egg), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×3 | 0.45 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | Humanoid | 42% | 63% | 3 |
+| [Dwarf Goldsmith](Bestiary-Humanoid#dwarf-goldsmith) | Humanoid | 35% | — | 1 |
+| [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | Humanoid | 34% | 9% | 3 |
+| [Dragon Egg](Bestiary-Object#dragon-egg) | Object | 34% | — | 2 |
+| [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest) | Humanoid | 30% | 9% | 1 |
+| [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard) | Humanoid | 22% | 63% | 1 |
+| [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) | Humanoid | 20% | 63% | 1 |
+| [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) | Humanoid | 17% | — | 1 |
+| [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) | Humanoid | 17% | — | 2 |
+| [Earth Golem](Bestiary-Construct#earth-golem) | Construct | 15% | — | 3 |
+| [Barrow-Wight](Bestiary-Undead#barrow-wight) | Undead | 4% | — | 2 |
+| [Gilded Scarab](Bestiary-Beast#gilded-scarab) | Beast | 4% | — | 4 |
+| [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) | Undead | 4% | — | 4 |
+| [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | Undead | 2% | 9% | 2 |
+| [Ghoul](Bestiary-Undead#ghoul) | Undead | 2% | — | 3 |
+| [Rust Mite](Bestiary-Beast#rust-mite) | Beast | 2% | — | 1 |
+| [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane) | Humanoid | — | 63% | 1 |
+| [King Slime](Bestiary-Beast#king-slime) | Beast | — | 9% | 1 |
+| [Slime](Bestiary-Beast#slime) | Beast | — | 9% | 2 |
+| [The Gilded King](Bestiary-Undead#the-gilded-king) | Undead | — | 9% | 1 |
+| [The Godling](Bestiary-Beast#the-godling) | Beast | — | 9% | 1 |
+| [The Thing Under the Seam](Bestiary-Demon#the-thing-under-the-seam) | Demon | — | 9% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Counting Hall | [The Hoard-Thane](Bestiary-Humanoid#the-hoard-thane), [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard), [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower), [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) ×2 | 10 |
-| The Gilded King | [The Gilded King](Bestiary-Undead#the-gilded-king), [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) ×2 | 1.5 |
-| The King Slime | [King Slime](Bestiary-Beast#king-slime), [Slime](Bestiary-Beast#slime) ×2 | 1.5 |
-| The Nest | [The Godling](Bestiary-Beast#the-godling), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest), [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) ×2 | 1.5 |
-| Too Deep | [The Thing Under the Seam](Bestiary-Demon#the-thing-under-the-seam) | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 7 — Wrath
 
@@ -244,34 +236,40 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Oni General: [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×6
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
-| The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 3 |
-| The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 3 |
-| The Kept | [Fledgling](Bestiary-Undead#fledgling), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2 | 3 |
-| The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 3 |
-| The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
-| The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
-| The Shadow | [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Shrine | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 3 |
-| The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
-| Two Swords | [Oni](Bestiary-Humanoid#oni) ×2, [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 33% | 14% | 2 |
+| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 25% | 14% | 3 |
+| [Oni](Bestiary-Humanoid#oni) | Humanoid | 25% | 14% | 2 |
+| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 25% | 14% | 5 |
+| [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler) | Humanoid | 25% | — | 1 |
+| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 17% | — | 2 |
+| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 17% | — | 1 |
+| [Familiar](Bestiary-Beast#familiar) | Beast | 8% | 29% | 4 |
+| [Fledgling](Bestiary-Undead#fledgling) | Undead | 8% | 29% | 2 |
+| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 8% | 14% | 1 |
+| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 8% | — | 1 |
+| [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand) | Humanoid | 8% | — | 1 |
+| [Goblin Sapper](Bestiary-Humanoid#goblin-sapper) | Humanoid | 8% | — | 1 |
+| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 8% | — | 1 |
+| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 8% | — | 1 |
+| [Oni Shadow](Bestiary-Humanoid#oni-shadow) | Humanoid | 8% | — | 1 |
+| [Orc Veteran](Bestiary-Humanoid#orc-veteran) | Humanoid | 8% | — | 3 |
+| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 8% | — | 1 |
+| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 8% | — | 1 |
+| [Bugbear](Bestiary-Humanoid#bugbear) | Humanoid | — | 14% | 1 |
+| [Cinder Slime](Bestiary-Beast#cinder-slime) | Beast | — | 14% | 3 |
+| [Hemomancer](Bestiary-Undead#hemomancer) | Undead | — | 14% | 1 |
+| [Hobgoblin](Bestiary-Humanoid#hobgoblin) | Humanoid | — | 14% | 1 |
+| [Horned Twin](Bestiary-Humanoid#horned-twin) | Humanoid | — | 14% | 1 |
+| [Hornless Twin](Bestiary-Humanoid#hornless-twin) | Humanoid | — | 14% | 1 |
+| [Orc Pit-Fighter](Bestiary-Humanoid#orc-pit-fighter) | Humanoid | — | 14% | 1 |
+| [Swarm Familiar](Bestiary-Beast#swarm-familiar) | Beast | — | 14% | 8 |
+| [The Sire](Bestiary-Undead#the-sire) | Undead | — | 14% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Blood Ring | [Orc Pit-Fighter](Bestiary-Humanoid#orc-pit-fighter), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×5 | 1.5 |
-| The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
-| The Hobgoblin's Mob | [Hobgoblin](Bestiary-Humanoid#hobgoblin), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Bugbear](Bestiary-Humanoid#bugbear), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
-| The Night Flight | [Fledgling](Bestiary-Undead#fledgling), [Familiar](Bestiary-Beast#familiar) ×4 | 1.5 |
-| The Oni Twins | [Horned Twin](Bestiary-Humanoid#horned-twin), [Hornless Twin](Bestiary-Humanoid#hornless-twin), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 1.5 |
-| The Sire's Brood | [The Sire](Bestiary-Undead#the-sire), [Fledgling](Bestiary-Undead#fledgling) ×2, [Hemomancer](Bestiary-Undead#hemomancer), [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
-| The Thousand-Winged | [Swarm Familiar](Bestiary-Beast#swarm-familiar) ×8 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 8 — Wrath
 
@@ -279,47 +277,50 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — Ira, the Unappeased: [Ira, the Unappeased](Bestiary-Humanoid#ira-the-unappeased), [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×4
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| Bad Blood | [Goblin Fledgling](Bestiary-Undead#goblin-fledgling), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
-| Blade and Shadow | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Blood Mass | [Communicant](Bestiary-Undead#communicant), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Fledgling](Bestiary-Undead#fledgling) ×2 | 3 |
-| The Blood Offering | [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
-| The Drums of War | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) | 3 |
-| The Fanatics | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) ×2, [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | 3 |
-| The Frenzy | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
-| The Lesson | [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Masque | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Hemomancer](Bestiary-Undead#hemomancer), [Familiar](Bestiary-Beast#familiar) ×2 | 3 |
-| The Master's Shadow | [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Ward | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
-| The Chained Ogre | [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler), [War Ogre](Bestiary-Beast#war-ogre), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 2 |
-| The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 0.45 |
-| The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 0.45 |
-| The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 0.45 |
-| The Kept | [Fledgling](Bestiary-Undead#fledgling), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2 | 0.45 |
-| The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 0.45 |
-| The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 0.45 |
-| The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
-| The Shadow | [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
-| The Shrine | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
-| The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 0.45 |
-| The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
-| Two Swords | [Oni](Bestiary-Humanoid#oni) ×2, [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 34% | 13% | 2 |
+| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 26% | 25% | 3 |
+| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 25% | 13% | 2 |
+| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 23% | 13% | 3 |
+| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 16% | 13% | 1 |
+| [Oni Shadow](Bestiary-Humanoid#oni-shadow) | Humanoid | 16% | — | 1 |
+| [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster) | Humanoid | 15% | 13% | 1 |
+| [Oni](Bestiary-Humanoid#oni) | Humanoid | 11% | — | 2 |
+| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 10% | 13% | 2 |
+| [Familiar](Bestiary-Beast#familiar) | Beast | 9% | 25% | 3 |
+| [Fledgling](Bestiary-Undead#fledgling) | Undead | 9% | 13% | 2 |
+| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 9% | 13% | 1 |
+| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 9% | — | 1 |
+| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 9% | — | 1 |
+| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 9% | — | 1 |
+| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 9% | — | 1 |
+| [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller) | Humanoid | 7% | 13% | 1 |
+| [Communicant](Bestiary-Undead#communicant) | Undead | 7% | — | 1 |
+| [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) | Humanoid | 7% | — | 2 |
+| [Goblin Fledgling](Bestiary-Undead#goblin-fledgling) | Undead | 7% | — | 1 |
+| [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider) | Humanoid | 7% | — | 1 |
+| [Hemomancer](Bestiary-Undead#hemomancer) | Undead | 7% | — | 1 |
+| [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler) | Humanoid | 5% | — | 1 |
+| [War Ogre](Bestiary-Beast#war-ogre) | Beast | 5% | — | 1 |
+| [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler) | Humanoid | 3% | — | 1 |
+| [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand) | Humanoid | 1% | — | 1 |
+| [Goblin Sapper](Bestiary-Humanoid#goblin-sapper) | Humanoid | 1% | — | 1 |
+| [Orc Veteran](Bestiary-Humanoid#orc-veteran) | Humanoid | 1% | — | 3 |
+| [Blood Basin](Bestiary-Object#blood-basin) | Object | — | 13% | 1 |
+| [Caldera King](Bestiary-Beast#caldera-king) | Beast | — | 13% | 1 |
+| [Cinder Slime](Bestiary-Beast#cinder-slime) | Beast | — | 13% | 3 |
+| [Goblin King](Bestiary-Humanoid#goblin-king) | Humanoid | — | 13% | 1 |
+| [Minotaur](Bestiary-Humanoid#minotaur) | Humanoid | — | 13% | 1 |
+| [Oni General](Bestiary-Humanoid#oni-general) | Humanoid | — | 13% | 1 |
+| [Orc Warchief](Bestiary-Humanoid#orc-warchief) | Humanoid | — | 13% | 1 |
+| [Redcap](Bestiary-Humanoid#redcap) | Humanoid | — | 13% | 1 |
+| [The Blood Countess](Bestiary-Undead#the-blood-countess) | Undead | — | 13% | 1 |
+| [The Gorged](Bestiary-Undead#the-gorged) | Undead | — | 13% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Black-Flame Court | [Oni General](Bestiary-Humanoid#oni-general), [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 1.5 |
-| The Blood Countess | [The Blood Countess](Bestiary-Undead#the-blood-countess), [Blood Basin](Bestiary-Object#blood-basin), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
-| The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
-| The Goblin King's Court | [Goblin King](Bestiary-Humanoid#goblin-king), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
-| The Gorged | [The Gorged](Bestiary-Undead#the-gorged), [Fledgling](Bestiary-Undead#fledgling) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
-| The Labyrinth | [Minotaur](Bestiary-Humanoid#minotaur) | 1.5 |
-| The Redcaps | [Redcap](Bestiary-Humanoid#redcap), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 1.5 |
-| The Warchief's Band | [Orc Warchief](Bestiary-Humanoid#orc-warchief), [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 9 — Sloth
 
@@ -327,15 +328,15 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 **Boss** — The Long Winter: [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×6
 
-**Ordinary**
+**Who you meet**
 
-_Nothing is eligible here._
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 100% | 1 |
+| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 100% | 1 |
+| [Snowdrift Slime](Bestiary-Beast#snowdrift-slime) | Beast | — | 100% | 2 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Still Slimes | [Rime Slime](Bestiary-Beast#rime-slime), [Frost Slime](Bestiary-Beast#frost-slime), [Snowdrift Slime](Bestiary-Beast#snowdrift-slime) ×2 | 10 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 10 — Sloth
 
@@ -343,16 +344,17 @@ _Nothing is eligible here._
 
 **Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×5
 
-**Ordinary**
+**Who you meet**
 
-_Nothing is eligible here._
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Ice Elemental](Bestiary-Elemental#ice-elemental) | Elemental | — | 87% | 2 |
+| [The Long Winter](Bestiary-Elemental#the-long-winter) | Elemental | — | 87% | 1 |
+| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 13% | 1 |
+| [Glacier King](Bestiary-Beast#glacier-king) | Beast | — | 13% | 1 |
+| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 13% | 2 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Long Winter | [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×2 | 10 |
-| The Glacier King | [Glacier King](Bestiary-Beast#glacier-king), [Frost Slime](Bestiary-Beast#frost-slime), [Rime Slime](Bestiary-Beast#rime-slime) ×2 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 11 — Envy
 
@@ -360,18 +362,16 @@ _Nothing is eligible here._
 
 **Boss** — Glass-Eater: [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Glass Field | [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×5 | 5 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 100% | 87% | 2 |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 100% | — | 5 |
+| [The Unwanted](Bestiary-Construct#the-unwanted) | Construct | — | 87% | 1 |
+| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 13% | 3 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Unwanted | [The Unwanted](Bestiary-Construct#the-unwanted), [Glass-Eater](Bestiary-Construct#glass-eater) ×2 | 10 |
-| The Mimic Slimes | [Mimic Slime](Bestiary-Beast#mimic-slime) ×3 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 12 — Envy
 
@@ -379,18 +379,18 @@ _Nothing is eligible here._
 
 **Boss** — Livia, the Unborn: [Livia, the Unborn](Bestiary-Humanoid#livia-the-unborn), [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Glass Field | [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×5 | 5 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 100% | 87% | 5 |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 100% | — | 1 |
+| [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash) | Construct | — | 87% | 1 |
+| [The Second Self](Bestiary-Construct#the-second-self) | Construct | — | 87% | 1 |
+| [Many-Faced King](Bestiary-Beast#many-faced-king) | Beast | — | 13% | 1 |
+| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 13% | 3 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Second Self | [The Second Self](Bestiary-Construct#the-second-self), [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash), [Glass-Mote](Bestiary-Elemental#glass-mote) ×4 | 10 |
-| The Many-Faced King | [Many-Faced King](Bestiary-Beast#many-faced-king), [Mimic Slime](Bestiary-Beast#mimic-slime) ×3 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 13 — Pride
 
@@ -398,18 +398,17 @@ _Nothing is eligible here._
 
 **Boss** — Gilded Sworn: [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×8
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Rank | [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×5 | 5 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 100% | 87% | 5 |
+| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 100% | — | 1 |
+| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | — | 87% | 1 |
+| [The Gallery](Bestiary-Construct#the-gallery) | Construct | — | 87% | 1 |
+| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 13% | 4 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Gallery | [The Gallery](Bestiary-Construct#the-gallery), [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Page](Bestiary-Construct#gilded-page) ×4 | 10 |
-| The Crystal Slimes | [Crystal Slime](Bestiary-Beast#crystal-slime) ×4 | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 14 — Pride
 
@@ -417,18 +416,17 @@ _Nothing is eligible here._
 
 **Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×7
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Colours | [Standard-Bearer](Bestiary-Construct#standard-bearer), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×3 | 4 |
-| The Rank | [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×5 | 0.75 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 100% | — | 5 |
+| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 100% | — | 1 |
+| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | 84% | — | 1 |
+| [Apex Crystal](Bestiary-Beast#apex-crystal) | Beast | — | 100% | 1 |
+| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 100% | 4 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Apex Crystal | [Apex Crystal](Bestiary-Beast#apex-crystal), [Crystal Slime](Bestiary-Beast#crystal-slime) ×4 | 10 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
 ## Floor 15 — The Hollow Crown
 
@@ -436,16 +434,14 @@ _Nothing is eligible here._
 
 **Boss** — The Hollow Crown: [The Hollow Crown](Bestiary-Demon#the-hollow-crown), [Champion](Bestiary-Humanoid#champion) ×8
 
-**Ordinary**
+**Who you meet**
 
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Bone Orchard | [Skeleton Knight](Bestiary-Undead#skeleton-knight) ×2, [Skeleton Archer](Bestiary-Undead#skeleton-archer) | 5 |
+| Body | Kind | Ordinary fights | Elite fights | Most at once |
+| --- | --- | :--: | :--: | :--: |
+| [Skeleton Knight](Bestiary-Undead#skeleton-knight) | Undead | 100% | 100% | 4 |
+| [Skeleton Archer](Bestiary-Undead#skeleton-archer) | Undead | 100% | 50% | 1 |
+| [Barrow Lord](Bestiary-Undead#barrow-lord) | Undead | — | 50% | 1 |
+| [The Skeleton King](Bestiary-Undead#the-skeleton-king) | Undead | — | 50% | 1 |
 
-**Elite**
-
-| Encounter | Who stands in it | Weight |
-| --- | --- | :--: |
-| The Barrow Lord | [Barrow Lord](Bestiary-Undead#barrow-lord), [Skeleton Knight](Bestiary-Undead#skeleton-knight) ×4 | 1.5 |
-| The Skeleton King | [The Skeleton King](Bestiary-Undead#the-skeleton-king), [Skeleton Knight](Bestiary-Undead#skeleton-knight) ×2, [Skeleton Archer](Bestiary-Undead#skeleton-archer) | 1.5 |
+_A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
