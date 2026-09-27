@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Casts the elements and remakes the ground. Spells are channelled over a turn or two, hazards are laid on tiles, and sigils reshape whatever is cast beside them.
 
-**71 items** — [Weapons](#weapons) 15 · [Armor](#armor) 9 · [Utility](#utility) 13 · [Abilities](#abilities) 34
+**73 items** — [Weapons](#weapons) 15 · [Armor](#armor) 9 · [Utility](#utility) 13 · [Abilities](#abilities) 36
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -67,6 +67,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
 | <a name="ability_blink" id="ability_blink"></a>**Blink**<br>Toggle: your movement becomes a teleport, paid in mana per jump.<br>`ability_blink` | — | — | — | `arcane` | 8 | 430g | — | — |
+| <a name="ability_boiling_blood" id="ability_boiling_blood"></a>**Boiling Blood**<br>End a bleeding foe's Bleed and deal 5 times its magnitude as fire damage.<br>`ability_boiling_blood` | — | Enemy · reach 4 · 10 mana · speed 4 | [Bleed](Statuses#status_bleed) | `fire` `blood` `magical` | 8 | Rift only | [Hemomancer](Bestiary-Undead#hemomancer) | — |
 | <a name="ability_breaker" id="ability_breaker"></a>**Breaker**<br>Drives every body in a 3-tile line one step away from you.<br>`ability_breaker` | Damage 15 → 25 | Tile · reach 1 · line 3 · 9 mana · speed 5 | — | `water` `magical` | 14 | Found | • [Nethrys, the Still Water](Bestiary-Humanoid#nethrys-the-still-water) *(carried)*<br>• [The Undertow](Bestiary-Humanoid#the-undertow) *(carried)* | never in a starting kit |
 | <a name="ability_brine_bolt" id="ability_brine_bolt"></a>**Brine Bolt**<br>A lash of black water. Soaks the target.<br>`ability_brine_bolt` | Damage 11 → 21 | Enemy · reach 4 · 6 mana · speed 4 | [Wet](Statuses#status_wet) | `water` `magical` | 7 | Found | • [The Lorelei](Bestiary-Demon#the-lorelei) *(carried)*<br>• [Siren](Bestiary-Demon#siren) *(carried)*<br>• [Tidecaller](Bestiary-Humanoid#tidecaller) *(carried)* | never in a starting kit |
 | <a name="ability_collapse" id="ability_collapse"></a>**Collapse**<br>Drags every foe in area up against you, over everything in the way.<br>`ability_collapse` | — | Yourself · 16 mana · speed 6 | — | `magical` `arcane` | 1 | 125g | — | — |
@@ -83,6 +84,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_indrawn_breath" id="ability_indrawn_breath"></a>**Indrawn Breath**<br>Drags every body in a wide circle to the caster's side, then strikes them all.<br>`ability_indrawn_breath` | Damage 15 → 25 | Tile · reach 4 · square 2 · 20 mana · speed 5 · wind-up 3 | — | `arcane` `magical` | 14 | 695g | — | — |
 | <a name="ability_jolt" id="ability_jolt"></a>**Jolt**<br>Inflicts Stun.<br>`ability_jolt` | Damage 15 → 25<br>Stun 10 → 20 | Enemy · reach 3 · 5 mana · speed 4 | [Stun](Statuses#status_stun) | `lightning` `magical` | 14 | 695g | — | — |
 | <a name="ability_minor_shock" id="ability_minor_shock"></a>**Minor Shock**<br>Inflicts Stun.<br>`ability_minor_shock` | Damage 6 → 16<br>Stun 6 → 16 | Enemy · reach 3 · 5 mana · speed 4 | [Stun](Statuses#status_stun) | `lightning` `magical` | 0 | 80g | — | — |
+| <a name="ability_open_veins" id="ability_open_veins"></a>**Open Veins**<br>Every foe in a 3x3 area Bleeds.<br>`ability_open_veins` | — | Tile · reach 4 · square 1 · 10 mana · speed 4 | [Bleed](Statuses#status_bleed) | `blood` `magical` | 8 | Rift only | [Hemomancer](Bestiary-Undead#hemomancer) | — |
 | <a name="ability_polymorph" id="ability_polymorph"></a>**Polymorph**<br>Inflicts Polymorph. Bosses are unmoved.<br>`ability_polymorph` | — | Enemy · reach 3 · 20 mana · speed 7 | [Polymorph](Statuses#status_polymorph) | `arcane` `magical` `illusion` `utility` | 3 | 210g | — | — |
 | <a name="ability_quicksand" id="ability_quicksand"></a>**Quicksand**<br>Churns an area into quicksand: units within move and act at double the time cost.<br>`ability_quicksand` | — | Tile · reach 3 · square 1 · 12 mana · speed 4 | — | `earth` `magical` | 8 | 430g | — | — |
 | <a name="ability_rain" id="ability_rain"></a>**Rain**<br>Inflicts Wet on an area and douses fire.<br>`ability_rain` | — | Tile · reach 3 · square 1 · 12 mana · speed 4 | — | `water` `magical` | 6 | 345g | — | — |

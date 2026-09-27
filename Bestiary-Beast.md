@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**60 bodies**, 46 of them fielded by the rift. Shallowest tier first.
+**62 bodies**, 48 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unquenched](#the-unquenched) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -38,6 +38,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
+
+## Familiar
+
+`character_familiar` · tier 1 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 16 | — | 4 | 0 | 1 | 2 | 6 | 6 | 3 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Bat Fangs](Items-Creature#weapon_bat_fangs) *(opens with)* · [Blood Courier](Items-Creature#utility_blood_courier) |
+| **Drops** | [Familiar's Whistle](Items-Summoner#ability_familiars_whistle) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Countess · The Duel at Dusk · The Gorged · The Masque · The Night Flight · The Sire's Brood |
 
 ## Gilded Scarab
 
@@ -127,6 +143,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Spider Fangs](Items-Creature#weapon_spider_fangs) *(opens with)* · [Brood Hunger](Items-Creature#utility_brood_hunger) · [Silkfoot](Items-Creature#utility_silkfoot) |
 | **Drops** | [Spider's Supper](Items-Poisoner#consumable_spiders_supper) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Swarm Familiar
+
+`character_swarm_familiar` · tier 1 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 16 | — | 4 | 0 | 1 | 2 | 6 | 6 | 3 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Bat Fangs](Items-Creature#weapon_bat_fangs) *(opens with)* · [Blood Courier](Items-Creature#utility_blood_courier) · [The Swarm](Items-Creature#utility_the_swarm) |
+| **Drops** | [Swarm Form](Items-Skirmisher#ability_swarm_form) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Thousand-Winged |
 
 ## Wolf
 

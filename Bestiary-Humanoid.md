@@ -7,15 +7,16 @@
 > **Human** — The people of the city and the roads between them. They buy what they need.
 > **Kobold** — Small, quick, dog-faced folk who worship dragons. Dangerous in a pack, and fearless near their god.
 > **Naga** — Serpent-folk of the fen. They hold the water, and the water is what kills them.
+> **Oni** — Horned clan of the flows. Kill one, and the rest come for you.
 > **Orc** — Heavy, scarred folk of the flows. Every kill makes one stronger.
 
-**107 bodies**, 42 of them fielded by the rift. Shallowest tier first.
+**117 bodies**, 52 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Blood-Ghoul](#blood-ghoul) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Oni Student](#oni-student) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Oni](#oni) · [Oni Greatblade](#oni-greatblade) · [Oni Priestess](#oni-priestess) · [Oni Shadow](#oni-shadow) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Horned Twin](#horned-twin) · [Hornless Twin](#hornless-twin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Oni General](#oni-general) · [Oni Swordmaster](#oni-swordmaster) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Summoner](#summoner) · [The Hoard-Thane](#the-hoard-thane) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Undertow](#the-undertow) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Ira, the Unappeased](#ira-the-unappeased) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -40,6 +41,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Blood-Ghoul
+
+`character_blood_ghoul` · Human · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 26 | 0 | 16 | 3 | 8 | 0 | 2 | 1 | 4 | 3 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Thrall](Items-Creature#utility_thrall) |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
+| **Drops** | [Vitae](Items-Alchemist#consumable_vitae) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Blood Countess · The Blood Mass · The Duel at Dusk · The Kept |
 
 ## Dwarf Delver
 
@@ -87,7 +104,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Axe](Items-Fighter#weapon_iron_axe) |
 | **Drops** | [Toss](Items-Skirmisher#ability_toss) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Driven Mob · The Fanatics · The Frenzy · The Goblin King's Court · The Hobgoblin's Mob · The Red Mist · The Redcaps · The Warband |
+| **Stands in** | Bad Blood · The Driven Mob · The Fanatics · The Frenzy · The Goblin King's Court · The Hobgoblin's Mob · The Red Mist · The Redcaps · *+1 more* |
 
 ## Goblin Firebrand
 
@@ -166,6 +183,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Deadfall](Items-Trapper#ability_deadfall) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Deadfall Run · The Warren |
+
+## Oni Student
+
+`character_oni_student` · Oni · tier 1 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 26 | 0 | 18 | 3 | 8 | 0 | 2 | 1 | 4 | 4 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | Blade and Shadow · The Black-Flame Court · The Greatblade · The Lesson · The Master's Shadow · The Oni Twins · The Shadow · The Shrine · *+2 more* |
 
 ## Orc Grunt
 
@@ -450,7 +482,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Hammer](Items-Fighter#weapon_iron_hammer) |
 | **Drops** | [Bottled Rage](Items-Barbarian#ability_bottled_rage) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
-| **Stands in** | The Goblin King's Court · The Warband |
+| **Stands in** | Bad Blood · The Goblin King's Court · The Warband |
 
 ## Goblin Fanatic
 
@@ -620,6 +652,70 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) |
 | **Drops** | [Gaunt Vigil Plate](Items-Mage#armor_gaunt_vigil_plate) · [The Pale Vesture](Items-Mage#utility_pale_vesture) · [Wand of the Sealed Ward](Items-Mage#weapon_sealed_ward_wand) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) · [Vigil Beads](Items-Theurge#utility_vigil_beads) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Oni
+
+`character_oni` · Oni · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 58 | 0 | 22 | 3 | 11 | 0 | 4 | 2 | 4 | 3 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
+| **Drops** | [Oni Horn](Items-Barbarian#utility_oni_horn) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Lesson · The Oni Twins · The Shadow · The Shrine · Two Swords |
+
+## Oni Greatblade
+
+`character_oni_greatblade` · Oni · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 70 | 0 | 26 | 4 | 12 | 0 | 4 | 2 | 3 | 2 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Odachi](Items-Barbarian#weapon_odachi) *(opens with)* · [Unmoved](Items-Creature#utility_unmoved) |
+| **Signature** | [Odachi](Items-Barbarian#weapon_odachi) |
+| **Drops** | [Odachi](Items-Barbarian#weapon_odachi) · [Questionable Stew](Items-Barbarian#consumable_questionable_stew) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | Blade and Shadow · The Black-Flame Court · The Greatblade · The Ward |
+
+## Oni Priestess
+
+`character_oni_priestess` · Oni · tier 2 · support posture · [Priest](Items-Priest) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 42 | 34 | 14 | 2 | 6 | 9 | 2 | 5 | 4 | 3 | 4 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Purifying Bell](Items-Priest#ability_purifying_bell) · [Unblessing](Items-Creature#ability_unblessing) · [Keeper of Horns](Items-Creature#utility_keeper_of_horns) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) |
+| **Drops** | [Purifying Bell](Items-Priest#ability_purifying_bell) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Shrine · The Ward |
+
+## Oni Shadow
+
+`character_oni_shadow` · Oni · tier 2 · aggressive posture · [Rogue](Items-Rogue) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 16 | 22 | 3 | 10 | 4 | 2 | 3 | 4 | 4 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Steel Thread](Items-Ninja#ability_steel_thread) · [Shadow Step](Items-Rogue#ability_shadow_step) · [Mirror Image](Items-Ninja#ability_mirror_image) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Steel Thread](Items-Ninja#ability_steel_thread) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | Blade and Shadow · The Master's Shadow · The Shadow |
 
 ## Orc Beast-Handler
 
@@ -1133,6 +1229,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Hobgoblin's Mob |
 
+## Horned Twin
+
+`character_oni_horned_twin` · Oni · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 36 | 24 | 3 | 13 | 8 | 5 | 4 | 4 | 3 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Morning Star](Items-Knight#weapon_morning_star) *(opens with)* · [The Sweep](Items-Creature#ability_the_sweep) · [Water Ball](Items-Mage#ability_water_ball) · [The Horned Sister](Items-Creature#utility_the_horned_sister) |
+| **Signature** | [Morning Star](Items-Knight#weapon_morning_star) |
+| **Drops** | [Morning Star](Items-Knight#weapon_morning_star) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Oni Twins |
+
+## Hornless Twin
+
+`character_oni_hornless_twin` · Oni · tier 3 · skirmish posture · [Mage](Items-Mage) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 82 | 16 | 14 | 2 | 6 | 12 | 3 | 6 | 4 | 4 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Wind Blades](Items-Creature#ability_wind_blades) *(opens with)* · [Borrowed Eyes](Items-Elementalist#utility_borrowed_eyes) · [Staff](Items-Mage#weapon_staff) · [The Hornless Sister](Items-Creature#utility_the_hornless_sister) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) |
+| **Drops** | [Borrowed Eyes](Items-Elementalist#utility_borrowed_eyes) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Oni Twins |
+
 ## Inquisitor
 
 `character_inquisitor` · Human · tier 3 · aggressive posture · [Rogue](Items-Rogue) shelf
@@ -1220,6 +1348,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Vanishing Strike](Items-Ninja#ability_vanishing_strike) · [Mirror Image](Items-Ninja#ability_mirror_image) · [Scatterlight](Items-Ninja#ability_scatterlight) · [Shadow Trade](Items-Ninja#ability_shadow_trade) · [Substitution](Items-Ninja#utility_substitution) · [Smoke Mantle](Items-Ninja#armor_smoke_mantle) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Fourth Shadow](Items-Ninja#utility_fourth_shadow) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Oni General
+
+`character_oni_general` · Oni · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 110 | 26 | 28 | 4 | 14 | 9 | 6 | 5 | 4 | 3 | 7 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) · [Call to Vengeance](Items-Creature#ability_call_to_vengeance) · [Bestow](Items-Creature#ability_bestow) · [The Clan Stands](Items-Creature#utility_the_clan_stands) |
+| **Signature** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) |
+| **Drops** | [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Black-Flame Court |
+
+## Oni Swordmaster
+
+`character_oni_swordmaster` · Oni · tier 3 · aggressive posture · [Rogue](Items-Rogue) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 88 | 0 | 26 | 4 | 14 | 0 | 5 | 4 | 3 | 4 | 8 | 6 |
+
+| | |
+|---|---|
+| **Carries** | [Instant-Draw Katana](Items-Duelist#weapon_instant_draw_katana) *(opens with)* · [The Lesson](Items-Creature#utility_the_lesson) · [En Garde](Items-Duelist#ability_en_garde) |
+| **Signature** | [Instant-Draw Katana](Items-Duelist#weapon_instant_draw_katana) |
+| **Drops** | [Instant-Draw Katana](Items-Duelist#weapon_instant_draw_katana) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | The Black-Flame Court · The Lesson · The Master's Shadow |
 
 ## Orc Pit-Fighter
 

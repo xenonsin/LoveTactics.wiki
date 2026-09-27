@@ -250,11 +250,17 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | --- | --- | :--: |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 5 |
 | The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
+| The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 3 |
+| The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 3 |
+| The Kept | [Fledgling](Bestiary-Undead#fledgling), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2 | 3 |
 | The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 3 |
 | The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
 | The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
+| The Shadow | [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
+| The Shrine | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 | The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 3 |
 | The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
+| Two Swords | [Oni](Bestiary-Humanoid#oni) ×2, [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 
 **Elite**
 
@@ -264,6 +270,10 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | The Blood Ring | [Orc Pit-Fighter](Bestiary-Humanoid#orc-pit-fighter), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×5 | 1.5 |
 | The Cinder Slimes | [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Hobgoblin's Mob | [Hobgoblin](Bestiary-Humanoid#hobgoblin), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Bugbear](Bestiary-Humanoid#bugbear), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
+| The Night Flight | [Fledgling](Bestiary-Undead#fledgling), [Familiar](Bestiary-Beast#familiar) ×4 | 1.5 |
+| The Oni Twins | [Horned Twin](Bestiary-Humanoid#horned-twin), [Hornless Twin](Bestiary-Humanoid#hornless-twin), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 1.5 |
+| The Sire's Brood | [The Sire](Bestiary-Undead#the-sire), [Fledgling](Bestiary-Undead#fledgling) ×2, [Hemomancer](Bestiary-Undead#hemomancer), [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
+| The Thousand-Winged | [Swarm Familiar](Bestiary-Beast#swarm-familiar) ×8 | 1.5 |
 
 ## Floor 8 — Wrath
 
@@ -276,26 +286,42 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | The Forge Pit | [Forge-Wretch](Bestiary-Demon#forge-wretch) ×3, [Cinder-Kin](Bestiary-Demon#cinder-kin) | 4 |
+| Bad Blood | [Goblin Fledgling](Bestiary-Undead#goblin-fledgling), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 3 |
+| Blade and Shadow | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
+| The Blood Mass | [Communicant](Bestiary-Undead#communicant), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Fledgling](Bestiary-Undead#fledgling) ×2 | 3 |
 | The Blood Offering | [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 3 |
 | The Drums of War | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Berserker](Bestiary-Humanoid#orc-berserker) ×2, [Orc Grunt](Bestiary-Humanoid#orc-grunt) | 3 |
 | The Fanatics | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) ×2, [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | 3 |
 | The Frenzy | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 3 |
+| The Lesson | [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
+| The Masque | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Hemomancer](Bestiary-Undead#hemomancer), [Familiar](Bestiary-Beast#familiar) ×2 | 3 |
+| The Master's Shadow | [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
+| The Ward | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) | 3 |
 | The Chained Ogre | [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler), [War Ogre](Bestiary-Beast#war-ogre), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 2 |
 | The Ember Line | [Cinder-Kin](Bestiary-Demon#cinder-kin), [Ember-Spit](Bestiary-Elemental#ember-spit) ×4 | 0.75 |
 | The Driven Mob | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2, [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 0.45 |
+| The Duel at Dusk | [Vampire Duelist](Bestiary-Undead#vampire-duelist), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul), [Familiar](Bestiary-Beast#familiar) ×2 | 0.45 |
+| The Greatblade | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 0.45 |
+| The Kept | [Fledgling](Bestiary-Undead#fledgling), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2 | 0.45 |
 | The March | [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 0.45 |
 | The Raiding Party | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×2 | 0.45 |
 | The Red Mist | [Goblin Hexer](Bestiary-Humanoid#goblin-hexer), [Goblin Sapper](Bestiary-Humanoid#goblin-sapper), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
+| The Shadow | [Oni Shadow](Bestiary-Humanoid#oni-shadow), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
+| The Shrine | [Oni Priestess](Bestiary-Humanoid#oni-priestess), [Oni](Bestiary-Humanoid#oni), [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
 | The Veterans | [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Veteran](Bestiary-Humanoid#orc-veteran) ×3 | 0.45 |
 | The Warband | [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 0.45 |
+| Two Swords | [Oni](Bestiary-Humanoid#oni) ×2, [Oni Student](Bestiary-Humanoid#oni-student) | 0.45 |
 
 **Elite**
 
 | Encounter | Who stands in it | Weight |
 | --- | --- | :--: |
 | Rift-Born | [Rift-Born](Bestiary-Elemental#rift-born), [Cinder-Kin](Bestiary-Demon#cinder-kin) ×2 | 10 |
+| The Black-Flame Court | [Oni General](Bestiary-Humanoid#oni-general), [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster), [Oni Greatblade](Bestiary-Humanoid#oni-greatblade), [Oni Student](Bestiary-Humanoid#oni-student) ×2 | 1.5 |
+| The Blood Countess | [The Blood Countess](Bestiary-Undead#the-blood-countess), [Blood Basin](Bestiary-Object#blood-basin), [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
 | The Caldera King | [Caldera King](Bestiary-Beast#caldera-king), [Cinder Slime](Bestiary-Beast#cinder-slime) ×3 | 1.5 |
 | The Goblin King's Court | [Goblin King](Bestiary-Humanoid#goblin-king), [Goblin Brute](Bestiary-Humanoid#goblin-brute), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×3 | 1.5 |
+| The Gorged | [The Gorged](Bestiary-Undead#the-gorged), [Fledgling](Bestiary-Undead#fledgling) ×2, [Familiar](Bestiary-Beast#familiar) ×3 | 1.5 |
 | The Redcaps | [Redcap](Bestiary-Humanoid#redcap), [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) ×2 | 1.5 |
 | The Warchief's Band | [Orc Warchief](Bestiary-Humanoid#orc-warchief), [Orc Berserker](Bestiary-Humanoid#orc-berserker), [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller), [Orc Grunt](Bestiary-Humanoid#orc-grunt) ×3 | 1.5 |
 

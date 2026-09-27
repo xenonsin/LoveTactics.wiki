@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Fights with what it brews. Throws bombs and acid, drinks elixirs that raise a stat for a few turns, and coats blades in poison between swings.
 
-**48 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 14 · [Abilities](#abilities) 7 · [Consumables](#consumables) 14
+**49 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 14 · [Abilities](#abilities) 7 · [Consumables](#consumables) 15
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -66,20 +66,21 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Consumables
 
-| Item | Stats | Use | Statuses | Stack | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- | :--: | --- |
-| <a name="consumable_clearwater_vial" id="consumable_clearwater_vial"></a>**Clearwater Vial**<br>Removes every debuff from yourself.<br>`consumable_clearwater_vial` | — | Yourself · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g |
-| <a name="consumable_elixir_of_heroism" id="consumable_elixir_of_heroism"></a>**Elixir of Heroism**<br>Grants Heroism.<br>`consumable_elixir_of_heroism` | — | Ally · reach 1 · speed 3 | [Heroism](Statuses#status_heroism) | 9 | `potion` `elixir` `restorative` | 7 | 155g |
-| <a name="consumable_elixir_of_the_adept" id="consumable_elixir_of_the_adept"></a>**Elixir of the Adept**<br>Grants Arcane Cultivation.<br>`consumable_elixir_of_the_adept` | — | Ally · reach 1 · speed 3 | [Arcane Cultivation](Statuses#status_arcane_cultivation) | 9 | `potion` `elixir` `restorative` | 5 | 120g |
-| <a name="consumable_elixir_of_the_giant" id="consumable_elixir_of_the_giant"></a>**Elixir of the Giant**<br>Grants Giant's Vigour.<br>`consumable_elixir_of_the_giant` | — | Ally · reach 1 · speed 3 | [Giant's Vigour](Statuses#status_giants_vigour) | 9 | `potion` `elixir` `restorative` | 6 | 140g |
-| <a name="consumable_fire_bomb" id="consumable_fire_bomb"></a>**Fire Bomb**<br>Inflicts Burn in area.<br>`consumable_fire_bomb` | Damage 10 → 20 | Tile · reach 3 · square 1 · 4 stamina · speed 4 | [Burn](Statuses#status_burn) | 9 | `fire` | 11 | 225g |
-| <a name="consumable_fire_stone" id="consumable_fire_stone"></a>**Fire Stone**<br>Adjacent weapons and abilities gain fire and inflict Burn. Spent as they are used.<br>`consumable_fire_stone` | Aura Effect 4 → 14 | — | [Burn](Statuses#status_burn) | 9 | `fire` `coating` | 8 | 175g |
-| <a name="consumable_flask_of_liquid_fire" id="consumable_flask_of_liquid_fire"></a>**Flask of Liquid Fire**<br>Leaves Fire in area.<br>`consumable_flask_of_liquid_fire` | Damage 12 → 24 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | — | 9 | `fire` | 12 | 245g |
-| <a name="consumable_healing_potion" id="consumable_healing_potion"></a>**Healing Potion**<br>Restores health.<br>`consumable_healing_potion` | Healing 30 → 60 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g |
-| <a name="consumable_mana_potion" id="consumable_mana_potion"></a>**Mana Potion**<br>Restores mana.<br>`consumable_mana_potion` | Restore 12 → 24 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g |
-| <a name="consumable_oil_flask" id="consumable_oil_flask"></a>**Oil Flask**<br>Inflicts Vulnerable: Fire in area.<br>`consumable_oil_flask` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Vulnerable: Fire](Statuses#status_vulnerable_fire) | 9 | `oil` | 3 | 85g |
-| <a name="consumable_panacea" id="consumable_panacea"></a>**Panacea**<br>Removes every debuff from an ally.<br>`consumable_panacea` | — | Ally · reach 1 · speed 3 | — | 9 | `potion` `restorative` | 0 | 30g |
-| <a name="consumable_reviving_salts" id="consumable_reviving_salts"></a>**Reviving Salts**<br>Revives an adjacent fallen ally at low health, while its body can still be saved.<br>`consumable_reviving_salts` | Revive 25 → 45 | Tile · reach 1 · speed 3 | — | 9 | `salts` `restorative` | 11 | 225g |
-| <a name="consumable_stamina_potion" id="consumable_stamina_potion"></a>**Stamina Potion**<br>Restores stamina.<br>`consumable_stamina_potion` | Restore 25 → 45 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g |
-| <a name="consumable_witchlight_flare" id="consumable_witchlight_flare"></a>**Witchlight Flare**<br>Throws a hard light: nothing standing in it can hide from being targeted.<br>`consumable_witchlight_flare` | — | Tile · reach 4 · square 1 · speed 2 | — | 3 | `light` | 0 | 30g |
+| Item | Stats | Use | Statuses | Stack | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="consumable_clearwater_vial" id="consumable_clearwater_vial"></a>**Clearwater Vial**<br>Removes every debuff from yourself.<br>`consumable_clearwater_vial` | — | Yourself · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
+| <a name="consumable_elixir_of_heroism" id="consumable_elixir_of_heroism"></a>**Elixir of Heroism**<br>Grants Heroism.<br>`consumable_elixir_of_heroism` | — | Ally · reach 1 · speed 3 | [Heroism](Statuses#status_heroism) | 9 | `potion` `elixir` `restorative` | 7 | 155g | — |
+| <a name="consumable_elixir_of_the_adept" id="consumable_elixir_of_the_adept"></a>**Elixir of the Adept**<br>Grants Arcane Cultivation.<br>`consumable_elixir_of_the_adept` | — | Ally · reach 1 · speed 3 | [Arcane Cultivation](Statuses#status_arcane_cultivation) | 9 | `potion` `elixir` `restorative` | 5 | 120g | — |
+| <a name="consumable_elixir_of_the_giant" id="consumable_elixir_of_the_giant"></a>**Elixir of the Giant**<br>Grants Giant's Vigour.<br>`consumable_elixir_of_the_giant` | — | Ally · reach 1 · speed 3 | [Giant's Vigour](Statuses#status_giants_vigour) | 9 | `potion` `elixir` `restorative` | 6 | 140g | — |
+| <a name="consumable_fire_bomb" id="consumable_fire_bomb"></a>**Fire Bomb**<br>Inflicts Burn in area.<br>`consumable_fire_bomb` | Damage 10 → 20 | Tile · reach 3 · square 1 · 4 stamina · speed 4 | [Burn](Statuses#status_burn) | 9 | `fire` | 11 | 225g | — |
+| <a name="consumable_fire_stone" id="consumable_fire_stone"></a>**Fire Stone**<br>Adjacent weapons and abilities gain fire and inflict Burn. Spent as they are used.<br>`consumable_fire_stone` | Aura Effect 4 → 14 | — | [Burn](Statuses#status_burn) | 9 | `fire` `coating` | 8 | 175g | — |
+| <a name="consumable_flask_of_liquid_fire" id="consumable_flask_of_liquid_fire"></a>**Flask of Liquid Fire**<br>Leaves Fire in area.<br>`consumable_flask_of_liquid_fire` | Damage 12 → 24 | Tile · reach 3 · square 1 · 5 stamina · speed 4 | — | 9 | `fire` | 12 | 245g | — |
+| <a name="consumable_healing_potion" id="consumable_healing_potion"></a>**Healing Potion**<br>Restores health.<br>`consumable_healing_potion` | Healing 30 → 60 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
+| <a name="consumable_mana_potion" id="consumable_mana_potion"></a>**Mana Potion**<br>Restores mana.<br>`consumable_mana_potion` | Restore 12 → 24 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
+| <a name="consumable_oil_flask" id="consumable_oil_flask"></a>**Oil Flask**<br>Inflicts Vulnerable: Fire in area.<br>`consumable_oil_flask` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Vulnerable: Fire](Statuses#status_vulnerable_fire) | 9 | `oil` | 3 | 85g | — |
+| <a name="consumable_panacea" id="consumable_panacea"></a>**Panacea**<br>Removes every debuff from an ally.<br>`consumable_panacea` | — | Ally · reach 1 · speed 3 | — | 9 | `potion` `restorative` | 0 | 30g | — |
+| <a name="consumable_reviving_salts" id="consumable_reviving_salts"></a>**Reviving Salts**<br>Revives an adjacent fallen ally at low health, while its body can still be saved.<br>`consumable_reviving_salts` | Revive 25 → 45 | Tile · reach 1 · speed 3 | — | 9 | `salts` `restorative` | 11 | 225g | — |
+| <a name="consumable_stamina_potion" id="consumable_stamina_potion"></a>**Stamina Potion**<br>Restores stamina.<br>`consumable_stamina_potion` | Restore 25 → 45 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
+| <a name="consumable_vitae" id="consumable_vitae"></a>**Vitae**<br>Heal 60% of your max health and increase damage by 3 for 3 turns. Then you carry the Thirst for 3 turns.<br>`consumable_vitae` | — | Yourself · speed 3 | [Vitae](Statuses#status_vitae) | 3 | `restorative` `blood` | 7 | Rift only | [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) |
+| <a name="consumable_witchlight_flare" id="consumable_witchlight_flare"></a>**Witchlight Flare**<br>Throws a hard light: nothing standing in it can hide from being targeted.<br>`consumable_witchlight_flare` | — | Tile · reach 4 · square 1 · speed 2 | — | 3 | `light` | 0 | 30g | — |
 

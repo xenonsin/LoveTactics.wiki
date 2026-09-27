@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**63 items** — [Weapons](#weapons) 21 · [Armor](#armor) 12 · [Utility](#utility) 14 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
+**64 items** — [Weapons](#weapons) 21 · [Armor](#armor) 12 · [Utility](#utility) 15 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -58,6 +58,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
 | <a name="utility_barbed_fletching" id="utility_barbed_fletching"></a>**Barbed Fletching**<br>Your weapon blows inflict Quilled on the foe they strike.<br>`utility_barbed_fletching` | — | — | **Barbed Fletching** — Your weapon blows inflict Quilled on the foe they strike. | [Quilled](Statuses#status_quilled) | `pierce` | 3 | Rift only | [Manticore](Bestiary-Beast#manticore) | — |
+| <a name="utility_bloodhounds_scent" id="utility_bloodhounds_scent"></a>**Bloodhound's Scent**<br>Move 2 further when the move ends next to a bleeding foe. Deal 20% more damage to bleeding foes.<br>`utility_bloodhounds_scent` | — | — | **Bloodhound's Scent** — Move 2 further when the move ends next to a bleeding foe. Deal 20% more damage to bleeding foes. | — | `trinket` | 7 | Rift only | • [Fledgling](Bestiary-Undead#fledgling)<br>• [Goblin Fledgling](Bestiary-Undead#goblin-fledgling) | — |
 | <a name="utility_crown_of_the_court" id="utility_crown_of_the_court"></a>**Crown of the Court**<br>Two moss sloughlings stand up beside you. Each that rejoins you returns its health.<br>`utility_crown_of_the_court` | — | Yourself · 10 stamina · speed 5 | — | — | `summon` | 2 | Rift only | [Moss King](Bestiary-Beast#moss-king) | — |
 | <a name="utility_endurance" id="utility_endurance"></a>**Endurance**<br>Raises your maximum stamina.<br>`utility_endurance` | Max Stamina 15 → 30<br>Defense 1 | — | — | — | `charm` | 0 | Found | • [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider)<br>• [Wolf](Bestiary-Beast#wolf) | — |
 | <a name="utility_executioners_eye" id="utility_executioners_eye"></a>**Executioner's Eye**<br>When you Stun or Freeze a foe, it is also Marked. Then it goes on cooldown.<br>`utility_executioners_eye` | Skill 2 | — | **Executioner's Eye** — When you stun or freeze a foe, mark it for the kill. Then it goes on cooldown. | [Frozen](Statuses#status_freeze)<br>[Mark](Statuses#status_mark)<br>[Stun](Statuses#status_stun) | `charm` | 0 | Found | — | — |
