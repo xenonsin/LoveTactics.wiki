@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**26 bodies**, 21 of them fielded by the rift. Shallowest tier first.
+**25 bodies**, 21 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Ira, Unbound](#ira-unbound) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -380,21 +380,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | Too Deep |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 2×2 tiles |
-
-## Ira, Unbound
-
-`character_general_wrath_demon` · tier 4 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 180 | 0 | 30 | — | 30 | 0 | 14 | 6 | 5 | 6 | 8 | 1 |
-
-| | |
-|---|---|
-| **Hide** | fire +5 · holy −10 · impact +5 · pierce −5 |
-| **Carries** | [Run You Down](Items-Creature#ability_run_you_down) · [The Only Hour](Items-Creature#ability_the_only_hour) · [Crimson Greataxe](Items-Fighter#weapon_crimson_greataxe) *(opens with)* · [The Unbound Heart](Items-Creature#utility_unbound_heart) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
 ## Luxuria, Queen of the Succubi
 

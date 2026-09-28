@@ -2,11 +2,11 @@
 
 # Bestiary
 
-Every one of the **270 bodies** in the game — what it is made of, what it is holding, what it leaves behind, and which floors it stands on.
+Every one of the **274 bodies** in the game — what it is made of, what it is holding, what it leaves behind, and which floors it stands on.
 
 Split by **kind** (`models/race.lua`), which is the coarse axis every rule in the bestiary reads: a race may be as fine as *wolf*, and it rolls up to *beast* here so a refinement never scatters a page.
 
-**155 of the 270 are fielded by the rift** — seated on a board by an encounter that really passes, or standing on a floor's stair. The rest say so on their own entry rather than being quietly left off: a name here is a thing you can meet, and the silence where there is none is an answer too.
+**160 of the 274 are fielded by the rift** — seated on a board by an encounter that really passes, or standing on a floor's stair. The rest say so on their own entry rather than being quietly left off: a name here is a thing you can meet, and the silence where there is none is an answer too.
 
 *Drops* is what a body is **known** for and the only list you can aim at. *Carries* is its own kit, which the spoils draw can also hand over — real, but never promised. A circle's lieutenant and general pay out of a **queue** instead, walked unowned-first, so a position on that list is a count of complete descents to that circle.
 
@@ -14,9 +14,9 @@ Split by **kind** (`models/race.lua`), which is the coarse axis every rule in th
 | --- | --- | --- | :--: | :--: |
 | **[Beast](Bestiary-Beast)** | Beast, Dragon | Things that hunt without being taught to.<br>A young wyrm of the deep caves. | 61 | 47 |
 | **[Construct](Bestiary-Construct)** | Construct | Built to fight, and built by somebody. | 16 | 10 |
-| **[Demon](Bestiary-Demon)** | Demon | The Host. | 26 | 21 |
+| **[Demon](Bestiary-Demon)** | Demon | The Host. | 25 | 21 |
 | **[Elemental](Bestiary-Elemental)** | Elemental | An element with an outline around it. | 12 | 8 |
-| **[Humanoid](Bestiary-Humanoid)** | Dwarf, Goblin, Human, Kobold, Minotaur, Naga, Oni, Orc | Stout folk of the counting-house keep.<br>Wiry, thick-skulled folk of the flows.<br>The people of the city and the roads between them.<br>Small, quick, dog-faced folk who worship dragons.<br>A man's body under a bull's head, alone at the heart of its maze.<br>Serpent-folk of the fen.<br>Horned clan of the flows.<br>Heavy, scarred folk of the flows. | 118 | 53 |
+| **[Humanoid](Bestiary-Humanoid)** | Asura, Dwarf, Goblin, Human, Kobold, Minotaur, Naga, Oni, Orc | Monks who turned their discipline to war.<br>Stout folk of the counting-house keep.<br>Wiry, thick-skulled folk of the flows.<br>The people of the city and the roads between them.<br>Small, quick, dog-faced folk who worship dragons.<br>A man's body under a bull's head, alone at the heart of its maze.<br>Serpent-folk of the fen.<br>Horned clan of the flows.<br>Heavy, scarred folk of the flows. | 123 | 58 |
 | **[Object](Bestiary-Object)** | Object | A thing on the board that is not a body. | 12 | 2 |
 | **[Undead](Bestiary-Undead)** | Undead | Bodies that did not stop. | 25 | 14 |
 

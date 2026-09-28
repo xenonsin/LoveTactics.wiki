@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1252 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1259 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -15,7 +15,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 14 | 7 | 15 | **49** |
-| **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 7 | 7 | 16 | 1 | **62** |
+| **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 7 | 7 | 17 | 1 | **63** |
 | **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 12 | 15 | 14 | 2 | **64** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 35 | 22 | 19 | 7 | 2 | **85** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 9 | 14 | 37 | — | **76** |
@@ -35,7 +35,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 10 | 5 | — | **15** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | — | — | 3 | 6 | — | **9** |
 | **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 9 | 11 | — | **21** |
-| **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 7 | 4 | — | **11** |
+| **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 9 | 5 | — | **14** |
 | **[Necromancer](Items-Necromancer)** | Raises the dead. | 1 | — | 6 | 9 | — | **16** |
 | **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | — | 4 | 1 | 5 | **10** |
 | **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | — | 2 | 6 | 4 | — | **12** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 95 | 2 | 158 | 80 | — | **335** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 95 | 2 | 162 | 79 | — | **338** |
 
