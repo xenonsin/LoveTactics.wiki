@@ -240,25 +240,27 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 33% | 14% | 2 |
-| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 25% | 14% | 3 |
-| [Oni](Bestiary-Humanoid#oni) | Humanoid | 25% | 14% | 2 |
-| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 25% | 14% | 5 |
-| [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler) | Humanoid | 25% | — | 1 |
-| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 17% | — | 2 |
-| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 17% | — | 1 |
-| [Familiar](Bestiary-Beast#familiar) | Beast | 8% | 29% | 4 |
-| [Fledgling](Bestiary-Undead#fledgling) | Undead | 8% | 29% | 2 |
-| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 8% | 14% | 1 |
-| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 8% | — | 1 |
-| [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand) | Humanoid | 8% | — | 1 |
-| [Goblin Sapper](Bestiary-Humanoid#goblin-sapper) | Humanoid | 8% | — | 1 |
-| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 8% | — | 1 |
-| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 8% | — | 1 |
-| [Oni Shadow](Bestiary-Humanoid#oni-shadow) | Humanoid | 8% | — | 1 |
-| [Orc Veteran](Bestiary-Humanoid#orc-veteran) | Humanoid | 8% | — | 3 |
-| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 8% | — | 1 |
-| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 8% | — | 1 |
+| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 29% | 14% | 2 |
+| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 21% | 14% | 3 |
+| [Oni](Bestiary-Humanoid#oni) | Humanoid | 21% | 14% | 2 |
+| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 21% | 14% | 5 |
+| [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler) | Humanoid | 21% | — | 1 |
+| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 14% | — | 2 |
+| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 14% | — | 1 |
+| [Familiar](Bestiary-Beast#familiar) | Beast | 7% | 29% | 4 |
+| [Fledgling](Bestiary-Undead#fledgling) | Undead | 7% | 29% | 2 |
+| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 7% | 14% | 1 |
+| [Arc](Bestiary-Elemental#arc) | Elemental | 7% | — | 3 |
+| [Blaze](Bestiary-Elemental#blaze) | Elemental | 7% | — | 3 |
+| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 7% | — | 1 |
+| [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand) | Humanoid | 7% | — | 1 |
+| [Goblin Sapper](Bestiary-Humanoid#goblin-sapper) | Humanoid | 7% | — | 1 |
+| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 7% | — | 1 |
+| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 7% | — | 1 |
+| [Oni Shadow](Bestiary-Humanoid#oni-shadow) | Humanoid | 7% | — | 1 |
+| [Orc Veteran](Bestiary-Humanoid#orc-veteran) | Humanoid | 7% | — | 3 |
+| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 7% | — | 1 |
+| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 7% | — | 1 |
 | [Bugbear](Bestiary-Humanoid#bugbear) | Humanoid | — | 14% | 1 |
 | [Cinder Slime](Bestiary-Beast#cinder-slime) | Beast | — | 14% | 3 |
 | [Hemomancer](Bestiary-Undead#hemomancer) | Undead | — | 14% | 1 |
@@ -281,23 +283,23 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 34% | 13% | 2 |
-| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 26% | 25% | 3 |
-| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 25% | 13% | 2 |
-| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 23% | 13% | 3 |
-| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 16% | 13% | 1 |
+| [Oni Student](Bestiary-Humanoid#oni-student) | Humanoid | 33% | 11% | 2 |
+| [Goblin Cutter](Bestiary-Humanoid#goblin-cutter) | Humanoid | 25% | 22% | 3 |
+| [Orc Berserker](Bestiary-Humanoid#orc-berserker) | Humanoid | 24% | 11% | 2 |
+| [Orc Grunt](Bestiary-Humanoid#orc-grunt) | Humanoid | 23% | 11% | 3 |
 | [Oni Shadow](Bestiary-Humanoid#oni-shadow) | Humanoid | 16% | — | 1 |
-| [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster) | Humanoid | 15% | 13% | 1 |
+| [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) | Humanoid | 16% | 11% | 1 |
+| [Oni Swordmaster](Bestiary-Humanoid#oni-swordmaster) | Humanoid | 15% | 11% | 1 |
 | [Oni](Bestiary-Humanoid#oni) | Humanoid | 11% | — | 2 |
-| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 10% | 13% | 2 |
-| [Familiar](Bestiary-Beast#familiar) | Beast | 9% | 25% | 3 |
-| [Fledgling](Bestiary-Undead#fledgling) | Undead | 9% | 13% | 2 |
-| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 9% | 13% | 1 |
-| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 9% | — | 1 |
-| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 9% | — | 1 |
-| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 9% | — | 1 |
-| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 9% | — | 1 |
-| [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller) | Humanoid | 7% | 13% | 1 |
+| [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) | Humanoid | 9% | 11% | 2 |
+| [Familiar](Bestiary-Beast#familiar) | Beast | 8% | 22% | 3 |
+| [Fledgling](Bestiary-Undead#fledgling) | Undead | 8% | 11% | 2 |
+| [Goblin Brute](Bestiary-Humanoid#goblin-brute) | Humanoid | 8% | 11% | 1 |
+| [Goblin Hexer](Bestiary-Humanoid#goblin-hexer) | Humanoid | 8% | — | 1 |
+| [Oni Priestess](Bestiary-Humanoid#oni-priestess) | Humanoid | 8% | — | 1 |
+| [Orc War-Drummer](Bestiary-Humanoid#orc-war-drummer) | Humanoid | 8% | — | 1 |
+| [Vampire Duelist](Bestiary-Undead#vampire-duelist) | Undead | 8% | — | 1 |
+| [Orc Blood-Caller](Bestiary-Humanoid#orc-blood-caller) | Humanoid | 7% | 11% | 1 |
 | [Communicant](Bestiary-Undead#communicant) | Undead | 7% | — | 1 |
 | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) | Humanoid | 7% | — | 2 |
 | [Goblin Fledgling](Bestiary-Undead#goblin-fledgling) | Undead | 7% | — | 1 |
@@ -306,19 +308,21 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 | [Orc Beast-Handler](Bestiary-Humanoid#orc-beast-handler) | Humanoid | 5% | — | 1 |
 | [War Ogre](Bestiary-Beast#war-ogre) | Beast | 5% | — | 1 |
 | [Orc Spear-Hurler](Bestiary-Humanoid#orc-spear-hurler) | Humanoid | 3% | — | 1 |
+| [Arc](Bestiary-Elemental#arc) | Elemental | 1% | 11% | 3 |
+| [Blaze](Bestiary-Elemental#blaze) | Elemental | 1% | 11% | 3 |
 | [Goblin Firebrand](Bestiary-Humanoid#goblin-firebrand) | Humanoid | 1% | — | 1 |
 | [Goblin Sapper](Bestiary-Humanoid#goblin-sapper) | Humanoid | 1% | — | 1 |
 | [Orc Veteran](Bestiary-Humanoid#orc-veteran) | Humanoid | 1% | — | 3 |
-| [Blood Basin](Bestiary-Object#blood-basin) | Object | — | 13% | 1 |
-| [Caldera King](Bestiary-Beast#caldera-king) | Beast | — | 13% | 1 |
-| [Cinder Slime](Bestiary-Beast#cinder-slime) | Beast | — | 13% | 3 |
-| [Goblin King](Bestiary-Humanoid#goblin-king) | Humanoid | — | 13% | 1 |
-| [Minotaur](Bestiary-Humanoid#minotaur) | Humanoid | — | 13% | 1 |
-| [Oni General](Bestiary-Humanoid#oni-general) | Humanoid | — | 13% | 1 |
-| [Orc Warchief](Bestiary-Humanoid#orc-warchief) | Humanoid | — | 13% | 1 |
-| [Redcap](Bestiary-Humanoid#redcap) | Humanoid | — | 13% | 1 |
-| [The Blood Countess](Bestiary-Undead#the-blood-countess) | Undead | — | 13% | 1 |
-| [The Gorged](Bestiary-Undead#the-gorged) | Undead | — | 13% | 1 |
+| [Blood Basin](Bestiary-Object#blood-basin) | Object | — | 11% | 1 |
+| [Caldera King](Bestiary-Beast#caldera-king) | Beast | — | 11% | 1 |
+| [Cinder Slime](Bestiary-Beast#cinder-slime) | Beast | — | 11% | 3 |
+| [Goblin King](Bestiary-Humanoid#goblin-king) | Humanoid | — | 11% | 1 |
+| [Minotaur](Bestiary-Humanoid#minotaur) | Humanoid | — | 11% | 1 |
+| [Oni General](Bestiary-Humanoid#oni-general) | Humanoid | — | 11% | 1 |
+| [Orc Warchief](Bestiary-Humanoid#orc-warchief) | Humanoid | — | 11% | 1 |
+| [Redcap](Bestiary-Humanoid#redcap) | Humanoid | — | 11% | 1 |
+| [The Blood Countess](Bestiary-Undead#the-blood-countess) | Undead | — | 11% | 1 |
+| [The Gorged](Bestiary-Undead#the-gorged) | Undead | — | 11% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 

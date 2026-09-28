@@ -6,7 +6,7 @@ An **earned subclass**, opened by Mage 3.
 
 > Lays sigils that change spells. A sigil tile reshapes any spell cast beside it, making it twinned, farther, faster or safer.
 
-**14 items** — [Utility](#utility) 9 · [Abilities](#abilities) 5
+**15 items** — [Utility](#utility) 10 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -18,6 +18,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_careful_sigil" id="utility_careful_sigil"></a>**Careful Sigil**<br>Adjacent magic spares your own side. Though not the ground it leaves behind.<br>`utility_careful_sigil` | Skill 2 | — | — | — | `arcane` `sigil` | 6 | Found | — | — |
 | <a name="utility_cinderstride_boots" id="utility_cinderstride_boots"></a>**Cinderstride Boots**<br>Sets the tile you step off alight.<br>`utility_cinderstride_boots` | Movement 1 | — | — | — | `boots` `fire` | 6 | Found | — | — |
 | <a name="utility_distant_sigil" id="utility_distant_sigil"></a>**Distant Sigil**<br>Adjacent magic reaches further.<br>`utility_distant_sigil` | Aura Range 1 → 3<br>Magic Damage 1 | — | — | — | `arcane` `sigil` | 6 | Found | — | — |
+| <a name="utility_heart_of_the_wildfire" id="utility_heart_of_the_wildfire"></a>**Heart of the Wildfire**<br>At the end of your turn, fire within 2 of you spreads one tile into plain ground.<br>`utility_heart_of_the_wildfire` | — | — | **Wildfire** — At the end of your turn, fire within 2 of you spreads one tile into plain ground. | — | `fire` | 7 | Rift only | [Blaze](Bestiary-Elemental#blaze) | — |
 | <a name="utility_quickened_sigil" id="utility_quickened_sigil"></a>**Quickened Sigil**<br>Adjacent magic costs less time. The caster comes back around sooner.<br>`utility_quickened_sigil` | Aura Tempo -1 → -4<br>Speed 2 | — | — | — | `arcane` `sigil` | 6 | Found | — | — |
 | <a name="utility_ninth_sigil" id="utility_ninth_sigil"></a>**The Ninth Sigil**<br>Copies every working you have laid beneath every foe on the field.<br>`utility_ninth_sigil` | Magic Damage 3 | Yourself · 14 mana · speed 6 | — | — | `signature` `arcane` | 3 | Signature relic | — | — |
 | <a name="utility_overreach" id="utility_overreach"></a>**The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | — | — | `charm` | 12 | Found | — | rewrites a rule: manaSurcharge |

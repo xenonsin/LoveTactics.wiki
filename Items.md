@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1238 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1252 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -18,7 +18,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 31 | 7 | 7 | 16 | 1 | **62** |
 | **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 21 | 12 | 15 | 14 | 2 | **64** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 35 | 22 | 19 | 7 | 2 | **85** |
-| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 15 | 9 | 13 | 36 | — | **73** |
+| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 9 | 14 | 37 | — | **76** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 17 | 18 | 2 | **60** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 12 | 10 | 4 | **44** |
 
@@ -32,7 +32,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 4 | 4 | 4 | **12** |
 | **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 6 | 9 | 5 | — | **20** |
 | **[Druid](Items-Druid)** | Changes shape mid-fight. | — | 1 | 5 | 14 | — | **20** |
-| **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 9 | 5 | — | **14** |
+| **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 10 | 5 | — | **15** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | — | — | 3 | 6 | — | **9** |
 | **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 9 | 11 | — | **21** |
 | **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 7 | 4 | — | **11** |
@@ -50,7 +50,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
 | **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 4 | 1 | 3 | **8** |
 | **[Artificer](Items-Artificer)** | Builds machines that fight for you. | — | — | 2 | 4 | — | **6** |
-| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 7 | 1 | — | **8** |
+| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 9 | 2 | — | **11** |
 | **[Champion](Items-Champion)** | Draws the whole field onto you. | — | 2 | 5 | 3 | — | **10** |
 | **[Crusader](Items-Crusader)** | Strikes with holy damage. | — | 2 | 5 | 3 | — | **10** |
 | **[Duelist](Items-Duelist)** | Fights one foe at a time. | 3 | 1 | 3 | 3 | — | **10** |
@@ -62,17 +62,17 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Poacher](Items-Poacher)** | Traps first, kills second. | 1 | 2 | 6 | 3 | — | **12** |
 | **[Saboteur](Items-Saboteur)** | Plants charges and picks the moment. | 1 | — | 3 | 5 | 1 | **10** |
 | **[Shaman](Items-Shaman)** | Binds spirits into things and makes them stay. | 2 | — | 9 | 12 | — | **23** |
-| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 1 | 2 | 9 | 10 | — | **22** |
+| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 1 | 2 | 10 | 10 | — | **23** |
 | **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 6 | 4 | — | **13** |
 | **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 6 | 4 | — | **11** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
 | **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | — | 1 | 6 | 2 | — | **9** |
 | **[Warbrewer](Items-Warbrewer)** | Drinks in the middle of the swing. | — | — | 6 | — | 2 | **8** |
-| **[Warden](Items-Warden)** | Marks a zone and holds it. | — | — | 6 | 4 | — | **10** |
+| **[Warden](Items-Warden)** | Marks a zone and holds it. | — | — | 7 | 4 | — | **11** |
 
 ## Not a career
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 93 | 2 | 155 | 80 | — | **330** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 95 | 2 | 158 | 80 | — | **335** |
 

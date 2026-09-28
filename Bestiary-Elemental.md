@@ -4,21 +4,21 @@
 
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**9 bodies**, 6 of them fielded by the rift. Shallowest tier first.
+**12 bodies**, 8 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
-Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
+Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [The Long Winter](#the-long-winter) · [Whirl Elemental](#whirl-elemental)
+[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
 
 ## Fire Elemental
 
 `character_fire_elemental` · tier 1 · defensive posture
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 22 | 15 | 2 | 4 | 14 | 2 | 10 | 4 | 4 | 2 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 22 | 0 | 15 | 2 | 4 | 14 | 2 | 10 | 4 | 4 | 2 | 6 |
 
 | | |
 |---|---|
@@ -32,9 +32,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_glass_mote` · tier 1 · aggressive posture
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10 | 12 | 3 | 4 | 0 | 1 | 4 | 5 | 5 | 2 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 10 | 0 | 12 | 3 | 4 | 0 | 1 | 4 | 5 | 5 | 2 | 6 |
 
 | | |
 |---|---|
@@ -47,9 +47,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_ice_elemental` · tier 1
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 30 | 15 | 2 | 4 | 12 | 5 | 12 | 4 | 3 | 2 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 30 | 0 | 15 | 2 | 4 | 12 | 5 | 12 | 4 | 3 | 2 | 6 |
 
 | | |
 |---|---|
@@ -62,9 +62,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_lightning_elemental` · tier 1
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 18 | 15 | 2 | 4 | 16 | 2 | 8 | 5 | 6 | 2 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 18 | 0 | 15 | 2 | 4 | 16 | 2 | 8 | 5 | 6 | 2 | 6 |
 
 | | |
 |---|---|
@@ -76,9 +76,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_water_elemental` · tier 1
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 28 | 15 | 2 | 4 | 11 | 4 | 9 | 4 | 4 | 2 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 28 | 0 | 15 | 2 | 4 | 11 | 4 | 9 | 4 | 4 | 2 | 6 |
 
 | | |
 |---|---|
@@ -86,13 +86,45 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Carries** | [Tide Fists](Items-Creature#weapon_tide_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Arc
+
+`character_arc` · tier 2 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 34 | 0 | 20 | 4 | 2 | 16 | 2 | 8 | 5 | 7 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · lightning +3 · slash +2 · water −4 |
+| **Carries** | [Arc Bolt](Items-Creature#weapon_arc_bolt) *(opens with)* · [The Arc](Items-Creature#utility_the_arc) |
+| **Drops** | [Forked Rod](Items-Mage#weapon_forked_rod) · [Flashpan](Items-Mage#utility_flashpan) · [Static Coil](Items-Battlemage#utility_static_coil) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | Dirty Thunder · Heat Lightning |
+
+## Blaze
+
+`character_blaze` · tier 2 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 20 | 3 | 10 | 12 | 4 | 6 | 4 | 5 | 4 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · ice −4 · impact −2 · slash +2 · water −6 |
+| **Carries** | [Blaze Fists](Items-Creature#weapon_blaze_fists) *(opens with)* · [Of the Flows](Items-Creature#utility_of_the_flows) |
+| **Drops** | [Flowwalker's Soles](Items-Skirmisher#utility_flowwalkers_soles) · [Heart of the Wildfire](Items-Elementalist#utility_heart_of_the_wildfire) · [Coal in the Fist](Items-Battlemage#utility_coal_in_the_fist) |
+| **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
+| **Stands in** | Dirty Thunder · Up from the Flows |
+
 ## Earth Elemental
 
 `character_earth_elemental` · tier 2
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 42 | 15 | 2 | 12 | 2 | 10 | 6 | 4 | 2 | 3 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 42 | 0 | 15 | 2 | 12 | 2 | 10 | 6 | 4 | 2 | 3 | 6 |
 
 | | |
 |---|---|
@@ -104,9 +136,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_wind_elemental` · tier 2 · skirmish posture
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 44 | 22 | 3 | 10 | 10 | 3 | 9 | 6 | 6 | 7 | 8 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 22 | 3 | 10 | 10 | 3 | 9 | 6 | 6 | 7 | 8 |
 
 | | |
 |---|---|
@@ -120,9 +152,9 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 `character_the_long_winter` · tier 3 · aggressive posture
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 128 | 22 | 2 | 12 | 10 | 9 | 14 | 2 | 2 | 4 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 128 | 0 | 22 | 2 | 12 | 10 | 9 | 14 | 2 | 2 | 4 | 6 |
 
 | | |
 |---|---|
@@ -133,13 +165,29 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Stands in** | The Long Winter |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
+## Thunderhead
+
+`character_thunderhead` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 140 | 40 | 30 | 4 | 4 | 18 | 6 | 10 | 4 | 6 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · lightning +4 · water −6 |
+| **Carries** | [Arc Bolt](Items-Creature#weapon_arc_bolt) *(opens with)* · [Pyroclast](Items-Mage#ability_pyroclast) · [Flashpan](Items-Mage#utility_flashpan) · [The Thunderhead](Items-Creature#utility_the_thunderhead) |
+| **Drops** | [Pyroclast](Items-Mage#ability_pyroclast) · [Eruption Stone](Items-Warden#utility_eruption_stone) · [Ball Lightning](Items-Battlemage#ability_ball_lightning) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
 ## Whirl Elemental
 
 `character_whirl_elemental` · tier 3 · aggressive posture
 
-| HP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 118 | 28 | 3 | 15 | 15 | 8 | 13 | 5 | 5 | 8 | 6 |
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 0 | 28 | 3 | 15 | 15 | 8 | 13 | 5 | 5 | 8 | 6 |
 
 | | |
 |---|---|

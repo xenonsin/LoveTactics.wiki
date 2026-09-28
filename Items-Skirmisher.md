@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**22 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 10
+**23 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 10 · [Abilities](#abilities) 10
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -27,6 +27,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_flowwalkers_soles" id="utility_flowwalkers_soles"></a>**Flowwalker's Soles**<br>You walk lava as if it were ground, and may stand in it.<br>`utility_flowwalkers_soles` | — | — | — | — | `lavawalk` | 11 | Rift only | [Blaze](Bestiary-Elemental#blaze) |
 | <a name="utility_ground_given" id="utility_ground_given"></a>**Ground Given**<br>Strike, take your whole movement, and strike again.<br>`utility_ground_given` | Damage 1<br>Movement 1 | Enemy · reach 1 · 8 stamina · speed 4 | — | — | `signature` `physical` | 11 | Signature relic | — |
 | <a name="utility_in_and_out" id="utility_in_and_out"></a>**In and Out**<br>After a melee blow lands, step back one tile. Answers a blow the same way.<br>`utility_in_and_out` | — | — | **In and Out** — After a melee blow, step back one tile. | — | `beast` | 11 | Rift only | [Alpha Wolf](Bestiary-Beast#alpha-wolf) |
 | <a name="utility_scurry" id="utility_scurry"></a>**Scurry**<br>After a melee blow lands, step back one tile, and inflict Harried on the foe you struck.<br>`utility_scurry` | — | — | **Scurry** — After a melee blow, step back one tile, and the foe you struck is Harried. | [Harried](Statuses#status_harried) | `trinket` | 11 | Rift only | • [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) *(carried)*<br>• [Kobold Skulker](Bestiary-Humanoid#kobold-skulker)<br>• [The Godling](Bestiary-Beast#the-godling) |
