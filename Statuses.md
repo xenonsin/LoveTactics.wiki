@@ -443,6 +443,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | [Borrowed Eyes](Items-Elementalist#utility_borrowed_eyes) · [Limning Bow](Items-Hunter#weapon_limning_bow) · Ground: Witchlight |
+| **Plays off it** | [By Starlight](Items-Creature#utility_by_starlight) |
 
 <a name="status_longing" id="status_longing"></a>
 

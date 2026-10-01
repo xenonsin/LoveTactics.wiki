@@ -124,7 +124,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) |
 | **Drops** | [Livery of the House](Items-Knight#armor_livery_of_the_house) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
-| **Stands in** | Elf Patrol · On the Span · The Elf-Lord · The Ring |
+| **Stands in** | Elf Patrol · Starlight Watch · The Elf-Lord · The Ring |
 
 ## Goblin Cutter
 
@@ -517,11 +517,11 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Wand](Items-Mage#weapon_wand) *(opens with)* · [Ice Bolt](Items-Mage#ability_ice_bolt) · [Born to the Height](Items-Creature#utility_born_to_the_height) |
+| **Carries** | [Wand](Items-Mage#weapon_wand) *(opens with)* · [Ice Bolt](Items-Mage#ability_ice_bolt) · [Starlight](Items-Creature#ability_starlight) · [By Starlight](Items-Creature#utility_by_starlight) |
 | **Signature** | [Wand](Items-Mage#weapon_wand) |
 | **Drops** | [Skywalker's Sandals](Items-Mage#armor_skywalkers_sandals) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
-| **Stands in** | On the Span |
+| **Stands in** | Starlight Watch |
 
 ## Exorcist
 
