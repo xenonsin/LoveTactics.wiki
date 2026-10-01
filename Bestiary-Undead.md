@@ -364,7 +364,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Grave-Chill](Items-Creature#ability_grave_chill) *(opens with)* · [Foreclosure](Items-Necromancer#ability_foreclosure) · [Call the Lured](Items-Summoner#ability_call_the_lured) · [The Offering](Items-Creature#ability_the_offering) · [The Dead Hand](Items-Mage#utility_the_dead_hand) · [The Last Rite](Items-Creature#utility_the_last_rite) |
 | **Drops** | [Foreclosure](Items-Necromancer#ability_foreclosure) · [Raise the Owing](Items-Necromancer#ability_raise_the_owing) · [The Dead Hand](Items-Mage#utility_the_dead_hand) · [Ledger of the Lured](Items-Summoner#utility_ledger_of_the_lured) · [Call the Lured](Items-Summoner#ability_call_the_lured) |
-| **As Greed's lieutenant, in queue order** | 1. [The Tally Stick](Items-Creature#utility_tally_stick) · 2. [Foreclosure](Items-Necromancer#ability_foreclosure) · 3. [Raise the Owing](Items-Necromancer#ability_raise_the_owing) · 4. [The Dead Hand](Items-Mage#utility_the_dead_hand) · 5. [Ledger of the Lured](Items-Summoner#utility_ledger_of_the_lured) · 6. [Call the Lured](Items-Summoner#ability_call_the_lured) |
+| **As Greed's lieutenant, in queue order** | 1. [The Tally Stick](Items-Mammonite#utility_tally_stick) · 2. [Foreclosure](Items-Necromancer#ability_foreclosure) · 3. [Raise the Owing](Items-Necromancer#ability_raise_the_owing) · 4. [The Dead Hand](Items-Mage#utility_the_dead_hand) · 5. [Ledger of the Lured](Items-Summoner#utility_ledger_of_the_lured) · 6. [Call the Lured](Items-Summoner#ability_call_the_lured) |
 | **Where** | **on the stair** at [floor 5](The-Rift#floor-5--greed) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

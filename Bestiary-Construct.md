@@ -36,7 +36,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
-| **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | Gilt and Smoke · Gilt and Wing · Smoke and Gale · The Colours · The Display · The Gallery · The Rank · The Tide · *+2 more* |
 
 ## Homunculus
@@ -110,8 +110,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | pierce −3 · slash +3 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
-| **As Pride's lieutenant, in queue order** | 1. [Marginal Gloss](Items-Creature#utility_marginal_gloss) |
-| **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | Gilt and Wing · The Chained · The Colours · The Rank |
 
 ## Glass-Eater
@@ -126,7 +125,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* |
-| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Creature#utility_second_vessel) |
+| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Alchemist#utility_second_vessel) |
 | **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) · **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Glass Field · The Unwanted |
 

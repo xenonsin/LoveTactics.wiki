@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 6 and Priest 6.
 
 > Strikes with holy damage. Blows land for extra damage against demons and undead, and a killing blow heals the one who dealt it.
 
-**11 items** — [Armor](#armor) 3 · [Utility](#utility) 5 · [Abilities](#abilities) 3
+**12 items** — [Armor](#armor) 4 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -15,6 +15,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
 | <a name="armor_crusaders_tabard" id="armor_crusaders_tabard"></a>**Crusader's Tabard**<br>On kill: heal, more for the Zeal held. Banks Zeal on every kill and heal.<br>`armor_crusaders_tabard` | Defense 4 → 14<br>Movement -1 | — | **Zealot's Mercy** — When a foe falls within 3 tiles, heal 4 plus 1 per point of Zeal held. | — | `medium` `holy` | 6 | Found | — |
+| <a name="armor_halo_of_the_morning" id="armor_halo_of_the_morning"></a>**Halo of the Morning**<br>Foes that start their turn able to see you have reduced accuracy until it ends.<br>`armor_halo_of_the_morning` | Defense 3 → 13<br>Movement -1 | — | **Light-Bearer** — Foes that start their turn able to see you are Blinded until it ends. | — | `medium` `holy` | 13 | Rift only | **[Superbia, the Morning Star](Bestiary-Humanoid#superbia-the-morning-star)**<br>Pride general, #2 in the queue |
 | <a name="armor_seraphs_wing" id="armor_seraphs_wing"></a>**Seraph's Wing**<br>Foes that start their turn next to you Burn.<br>`armor_seraphs_wing` | Defense 3 → 13<br>Movement -1 | — | **The Burning One** — Foes that start their turn next to you Burn. | [Burn](Statuses#status_burn) | `medium` `holy` `fire` | 8 | Rift only | [Seraph](Bestiary-Humanoid#seraph) |
 | <a name="armor_marching_vow" id="armor_marching_vow"></a>**The Marching Vow**<br>Consume Zeal to leave Sacred Ground around you, healing your side and burning theirs.<br>`armor_marching_vow` | Defense 2 → 12<br>Movement -1 | Centred on you · square 2 · 10 stamina · speed 6 | — | — | `signature` `holy` | 6 | Signature relic | — |
 

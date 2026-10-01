@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Trades health and tempo for damage. Heavy axes and hammers sweep the tiles in front of you, stun what they hit, and cost you something to swing.
 
-**63 items** — [Weapons](#weapons) 31 · [Armor](#armor) 7 · [Utility](#utility) 7 · [Abilities](#abilities) 17 · [Consumables](#consumables) 1
+**64 items** — [Weapons](#weapons) 31 · [Armor](#armor) 7 · [Utility](#utility) 8 · [Abilities](#abilities) 17 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -60,15 +60,16 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Traits | Statuses | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_duelists_reflex" id="utility_duelists_reflex"></a>**Duelist's Reflex**<br>On a physical attack: deflect it, then go on cooldown.<br>`utility_duelists_reflex` | Defense 2 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | — | `charm` | 0 | Found | — |
-| <a name="utility_flashpoint" id="utility_flashpoint"></a>**Flashpoint**<br>Every third time you're hit, your next hit deals +8 Damage.<br>`utility_flashpoint` | — | **Flashpoint** — Every third time you're hit, your next hit deals +8 Damage. | [Empowered](Statuses#status_empowered) | `offensive` | 8 | Rift only | [Caldera King](Bestiary-Beast#caldera-king) |
-| <a name="utility_heirs_torc" id="utility_heirs_torc"></a>**Heir's Torc**<br>When an ally falls, heal 25% of your max health and increase damage by 3 for the fight, up to 3 times.<br>`utility_heirs_torc` | — | **Heir's Torc** — When an ally falls, heal 25% of your max health and increase damage by 3 for the fight, up to 3 times. | [Taken Up](Statuses#status_taken_up) | `trinket` | 8 | Rift only | [Orc Warchief](Bestiary-Humanoid#orc-warchief) |
-| <a name="utility_nerveless_bones" id="utility_nerveless_bones"></a>**Nerveless Bones**<br>Stun and Sleep do not delay your turn.<br>`utility_nerveless_bones` | — | **Nerveless** — Stun and Sleep do not delay your turn. | — | `charm` | 5 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) |
-| <a name="utility_orc_scars" id="utility_orc_scars"></a>**Orc Scars**<br>A kill makes you Proven, up to 3 times.<br>`utility_orc_scars` | — | **Proven** — A kill makes you Proven, up to 3 times. | [Proven](Statuses#status_proven) | `trinket` | 7 | Rift only | • [Orc Grunt](Bestiary-Humanoid#orc-grunt)<br>• [Orc Veteran](Bestiary-Humanoid#orc-veteran) |
-| <a name="utility_seething_core" id="utility_seething_core"></a>**Seething Core**<br>When you're hit, +1 Damage for the fight, up to +5.<br>`utility_seething_core` | — | **Seething Core** — When you're hit, +1 Damage for the fight, up to +5. | [Simmering](Statuses#status_simmering) | `offensive` | 7 | Rift only | [Cinder Slime](Bestiary-Beast#cinder-slime) |
-| <a name="utility_toughness" id="utility_toughness"></a>**Toughness**<br>Raises your maximum health.<br>`utility_toughness` | Max Health 20 → 40<br>Defense 1 | — | — | `charm` | 2 | Found | — |
+| Item | Stats | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_duelists_reflex" id="utility_duelists_reflex"></a>**Duelist's Reflex**<br>On a physical attack: deflect it, then go on cooldown.<br>`utility_duelists_reflex` | Defense 2 | **Dodge** — Automatically evade a physical attack, then go on cooldown before evading again. | — | `charm` | 0 | Found | — | — |
+| <a name="utility_flashpoint" id="utility_flashpoint"></a>**Flashpoint**<br>Every third time you're hit, your next hit deals +8 Damage.<br>`utility_flashpoint` | — | **Flashpoint** — Every third time you're hit, your next hit deals +8 Damage. | [Empowered](Statuses#status_empowered) | `offensive` | 8 | Rift only | [Caldera King](Bestiary-Beast#caldera-king) | — |
+| <a name="utility_heirs_torc" id="utility_heirs_torc"></a>**Heir's Torc**<br>When an ally falls, heal 25% of your max health and increase damage by 3 for the fight, up to 3 times.<br>`utility_heirs_torc` | — | **Heir's Torc** — When an ally falls, heal 25% of your max health and increase damage by 3 for the fight, up to 3 times. | [Taken Up](Statuses#status_taken_up) | `trinket` | 8 | Rift only | [Orc Warchief](Bestiary-Humanoid#orc-warchief) | — |
+| <a name="utility_nerveless_bones" id="utility_nerveless_bones"></a>**Nerveless Bones**<br>Stun and Sleep do not delay your turn.<br>`utility_nerveless_bones` | — | **Nerveless** — Stun and Sleep do not delay your turn. | — | `charm` | 5 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | — |
+| <a name="utility_orc_scars" id="utility_orc_scars"></a>**Orc Scars**<br>A kill makes you Proven, up to 3 times.<br>`utility_orc_scars` | — | **Proven** — A kill makes you Proven, up to 3 times. | [Proven](Statuses#status_proven) | `trinket` | 7 | Rift only | • [Orc Grunt](Bestiary-Humanoid#orc-grunt)<br>• [Orc Veteran](Bestiary-Humanoid#orc-veteran) | — |
+| <a name="utility_seething_core" id="utility_seething_core"></a>**Seething Core**<br>When you're hit, +1 Damage for the fight, up to +5.<br>`utility_seething_core` | — | **Seething Core** — When you're hit, +1 Damage for the fight, up to +5. | [Simmering](Statuses#status_simmering) | `offensive` | 7 | Rift only | [Cinder Slime](Bestiary-Beast#cinder-slime) | — |
+| <a name="utility_anvils_face" id="utility_anvils_face"></a>**The Anvil's Face**<br>Hardens with every blow you take, and faster while Rising Wrath is on you.<br>`utility_anvils_face` | Defense 2 → 12 | **Anvil's Face** — Hardens with every blow it takes, and faster while Rising Wrath is on it. | [Wrath](Statuses#status_wrath) | `relic` | 9 | Rift only | **[Oni General](Bestiary-Humanoid#oni-general)**<br>Wrath lieutenant, #1 in the queue | cannot be stolen |
+| <a name="utility_toughness" id="utility_toughness"></a>**Toughness**<br>Raises your maximum health.<br>`utility_toughness` | Max Health 20 → 40<br>Defense 1 | — | — | `charm` | 2 | Found | — | — |
 
 ## Abilities
 

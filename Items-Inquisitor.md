@@ -6,7 +6,7 @@ An **earned crossing**, opened by Priest 9 and Rogue 9.
 
 > Marks a foe and executes it. The mark strips their blessings, and the strike that follows lands as holy damage.
 
-**10 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 6
+**11 items** — [Weapons](#weapons) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 6
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -20,6 +20,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_beggars_bowl" id="utility_beggars_bowl"></a>**Beggar's Bowl**<br>Increase damage by 4 if the target's stamina is 0. Increase damage by 4 if the target's mana is 0.<br>`utility_beggars_bowl` | Magic Defense 2 → 12 | — | **Beggar's Due** — Increase damage by 4 if the target's stamina is 0. Increase damage by 4 if the target's mana is 0. | — | `relic` | 9 | Rift only | **[Lamia](Bestiary-Demon#lamia)**<br>Lust lieutenant, #1 in the queue | cannot be stolen |
 | <a name="utility_sphinxs_riddle" id="utility_sphinxs_riddle"></a>**Sphinx's Riddle**<br>Each turn names a riddle for your side. Meet it by your next turn and gain Empowered.<br>`utility_sphinxs_riddle` | — | — | **The Riddle** — Asks a riddle each turn. Unanswered, takes no damage; met, can be hurt until its next turn; failed, heals 10%. | [Empowered](Statuses#status_empowered) | `charm` | 13 | Rift only | [Sphinx](Bestiary-Beast#sphinx) | — |
 | <a name="utility_unpaid_tithe" id="utility_unpaid_tithe"></a>**The Unpaid Tithe**<br>Deal 50% more damage. You recover nothing between fights.<br>`utility_unpaid_tithe` | — | — | — | — | `charm` | 14 | Found | — | rewrites a rule: noRecovery, damageMultiplier |
 | <a name="utility_written_charge" id="utility_written_charge"></a>**The Written Charge**<br>Every Marked foe is judged at once, and each blow grows with the number accused.<br>`utility_written_charge` | Skill 2 | Yourself · 14 mana · speed 6 | — | [Mark](Statuses#status_mark) | `signature` `holy` | 9 | Signature relic | — | — |

@@ -183,7 +183,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire +3 · holy −6 · impact −3 · slash +3 |
 | **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) |
 | **Drops** | [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
-| **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Creature#utility_beggars_bowl) |
+| **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Inquisitor#utility_beggars_bowl) |
 | **Where** | **on the stair** at [floor 3](The-Rift#floor-3--lust) · **warding the stair** at [floor 4](The-Rift#floor-4--lust) · **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Cistern · The Coilwater · The Drowned Stair · The Weir |
 
@@ -392,8 +392,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | dark +4 · holy −4 |
-| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [Mark Target](Items-Hunter#ability_mark_target) · [Fallen Wings](Items-Creature#utility_fallen_wings) · [The Court](Items-Creature#utility_the_court) · [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) |
-| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Creature#utility_reliquary_unbidden) · 2. [Changing Partners](Items-Skirmisher#ability_changing_partners) · 3. [Smelling Salts](Items-Alchemist#utility_smelling_salts) · 4. [The Saint's Chalice](Items-Priest#utility_saints_chalice) |
+| **Carries** | [Parting Kiss](Items-Creature#weapon_parting_kiss) *(opens with)* · [The Anointing](Items-Creature#weapon_the_anointing) · [Mark Target](Items-Hunter#ability_mark_target) · [Fallen Wings](Items-Creature#utility_fallen_wings) · [The Court](Items-Creature#utility_the_court) · [Reliquary of the Unbidden](Items-Rogue#utility_reliquary_unbidden) |
+| **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Rogue#utility_reliquary_unbidden) · 2. [Changing Partners](Items-Skirmisher#ability_changing_partners) · 3. [Smelling Salts](Items-Alchemist#utility_smelling_salts) · 4. [The Saint's Chalice](Items-Priest#utility_saints_chalice) |
 | **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

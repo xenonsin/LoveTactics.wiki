@@ -227,7 +227,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −8 · ice +4 · impact −4 · slash +4 |
 | **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [The Long Dark](Items-Creature#utility_long_dark) |
-| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Creature#utility_unblown_horn) |
+| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Knight#utility_unblown_horn) |
 | **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Long Winter |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |

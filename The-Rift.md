@@ -24,8 +24,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **10** | Sloth — her floor | Meltwater Reach | 32–35 | Acedia, the Unrelieved | the stair stands open |
 | **11** | Envy | Ribstone Waste | 35–38 | Glass-Eater | She wants what you are carrying |
 | **12** | Envy — her floor | Ribstone Waste | 38–41 | Livia, the Unborn | She wants what you are carrying |
-| **13** | Pride | Gallowglass Spire | 41–44 | Gilded Sworn | She will not fight beneath herself |
-| **14** | Pride — her floor | Gallowglass Spire | 44–48 | Sublimitas, the Unequalled | She will not fight beneath herself |
+| **13** | Pride | Gallowglass Spire | 41–44 | Sublimitas, the Unequalled | She will not fight beneath herself |
+| **14** | Pride — her floor | Gallowglass Spire | 44–48 | Superbia, the Morning Star | She will not fight beneath herself |
 | **15** | The Hollow Crown | The Underworld | 48–50 | The Hollow Crown | — |
 
 ## Floor 1 — Gluttony
@@ -407,7 +407,7 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Gallowglass Spire** (`spire`) · company level **41–44** · gate: She will not fight beneath herself
 
-**Boss** — Gilded Sworn: [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×8
+**Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
 
 **Who you meet**
 
@@ -440,7 +440,7 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Gallowglass Spire** (`spire`) · company level **44–48** · gate: She will not fight beneath herself
 
-**Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Gilded Sworn](Bestiary-Construct#gilded-sworn), [Gilded Page](Bestiary-Construct#gilded-page) ×7
+**Boss** — Superbia, the Morning Star: [Superbia, the Morning Star](Bestiary-Humanoid#superbia-the-morning-star), [Seraph](Bestiary-Humanoid#seraph), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
 
 **Who you meet**
 

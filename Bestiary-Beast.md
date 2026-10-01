@@ -802,7 +802,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact +4 · slash −4 |
 | **Carries** | [Glutted Bulk](Items-Creature#weapon_glutted_bulk) *(opens with)* · [Distended Hide](Items-Creature#utility_distended_hide) · [Retch](Items-Creature#ability_retch) · [Settle](Items-Creature#ability_settle) |
 | **Drops** | [Bile Sac](Items-Bombardier#ability_bile_sac) · [Bottomless Gut](Items-Barbarian#utility_bottomless_gut) · [Distended Girth](Items-Bulwark#armor_distended_girth) · [Second Helping](Items-Necromancer#ability_second_helping) · [Sated](Items-Paladin#utility_sated_charm) |
-| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Creature#utility_larder_hook) |
+| **As Gluttony's lieutenant, in queue order** | 1. [Larder Hook](Items-Hunter#utility_larder_hook) |
 | **Where** | **on the stair** at [floor 1](The-Rift#floor-1--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -964,7 +964,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact +2 · pierce −4 · slash +2 |
 | **Carries** | [Tail Sweep](Items-Creature#weapon_tail_sweep) *(opens with)* · [Dragonfire](Items-Mage#ability_dragonfire) · [Strafe](Items-Creature#ability_strafe) · [The Hoard](Items-Creature#utility_the_hoard) |
 | **Signature** | [Tail Sweep](Items-Creature#weapon_tail_sweep) |
-| **As Greed's general, in queue order** | 1. [Gilded Belly](Items-Creature#utility_gilded_belly) · 2. [Dragonfire](Items-Mage#ability_dragonfire) · 3. [Wingbeat Mantle](Items-Skirmisher#utility_wingbeat_mantle) · 4. [Gild](Items-Mammonite#ability_gild) · 5. [Emberwalk Greaves](Items-Bulwark#armor_emberwalk_greaves) · 6. [Fire from the Sky](Items-Mage#ability_fire_from_the_sky) · 7. [Hoard-Ledger](Items-Mammonite#utility_hoard_ledger) |
+| **As Greed's general, in queue order** | 1. [Gilded Belly](Items-Mammonite#utility_gilded_belly) · 2. [Dragonfire](Items-Mage#ability_dragonfire) · 3. [Wingbeat Mantle](Items-Skirmisher#utility_wingbeat_mantle) · 4. [Gild](Items-Mammonite#ability_gild) · 5. [Emberwalk Greaves](Items-Bulwark#armor_emberwalk_greaves) · 6. [Fire from the Sky](Items-Mage#ability_fire_from_the_sky) · 7. [Hoard-Ledger](Items-Mammonite#utility_hoard_ledger) |
 | **Where** | **on the stair** at [floor 6](The-Rift#floor-6--greed) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
@@ -1014,7 +1014,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −3 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Rending Maw](Items-Creature#weapon_rending_maw) *(opens with)* · [Devour](Items-Creature#ability_devour) · [The Breath](Items-Creature#ability_the_breath) · [Hunter's Read](Items-Creature#utility_hunters_read) |
-| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Creature#utility_maw_of_the_unfed) · 2. [Draw Breath](Items-Druid#ability_draw_breath) · 3. [Studied Hide](Items-Hunter#armor_studied_hide) · 4. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 5. [The Held Breath](Items-Hunter#weapon_held_breath) · 6. [The Last Word](Items-Hunter#weapon_last_word) |
+| **As Gluttony's general, in queue order** | 1. [Maw of the Unfed](Items-Hunter#utility_maw_of_the_unfed) · 2. [Draw Breath](Items-Druid#ability_draw_breath) · 3. [Studied Hide](Items-Hunter#armor_studied_hide) · 4. [Ravener's Hide](Items-Hunter#armor_raveners_hide) · 5. [The Held Breath](Items-Hunter#weapon_held_breath) · 6. [The Last Word](Items-Hunter#weapon_last_word) |
 | **Where** | **on the stair** at [floor 2](The-Rift#floor-2--gluttony) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
