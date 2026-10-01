@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**61 bodies**, 47 of them fielded by the rift. Shallowest tier first.
+**67 bodies**, 53 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Griffin](#griffin) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Lioness](#lioness) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Peacock-Basilisk](#peacock-basilisk) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Griffin](#griffin) · [Lion](#lion) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [Phoenix](#phoenix) · [Sphinx](#sphinx) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Unicorn](#unicorn) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -381,6 +381,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Gram](Items-Knight#weapon_gram) · [Aegishjalmur](Items-Warlord#armor_aegishjalmur) · [Wyrm's Venom](Items-Poisoner#ability_wyrms_venom) · [The Lindworm's Heart](Items-Hunter#utility_lindworm_heart) · [The Linden Leaf](Items-Bulwark#utility_linden_leaf) · [Every Hair Covered](Items-Mammonite#utility_every_hair_covered) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Lioness
+
+`character_lioness` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 22 | 3 | 12 | 0 | 5 | 3 | 5 | 4 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · slash +2 |
+| **Carries** | [Fangs](Items-Creature#weapon_fangs) *(opens with)* · [The King Eats First](Items-Creature#utility_the_king_eats_first) |
+| **Drops** | [Hold the Quarry](Items-Hunter#utility_hold_the_quarry) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Hunt |
+
 ## Manticore
 
 `character_manticore` · tier 2 · aggressive posture
@@ -428,6 +444,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Mosswrap](Items-Hunter#armor_mosswrap) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Moss King · The Moss Slimes · The Wallow |
+
+## Peacock-Basilisk
+
+`character_peacock_basilisk` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 40 | 0 | 18 | 3 | 7 | 0 | 4 | 6 | 4 | 4 | 5 | 6 |
+
+| | |
+|---|---|
+| **Hide** | pierce +2 · slash −2 |
+| **Carries** | [Talons](Items-Creature#weapon_talons) *(opens with)* · [The Gaze That Is Admired](Items-Creature#utility_the_admired_gaze) |
+| **Drops** | [Peacock's Train](Items-Rogue#utility_peacocks_train) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Display |
 
 ## Rime Slime
 
@@ -623,6 +655,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Stands in** | The Eyrie |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
+## Lion
+
+`character_lion` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 92 | 0 | 28 | 4 | 16 | 0 | 7 | 4 | 4 | 4 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | pierce −3 · slash +3 |
+| **Carries** | [Rending Maw](Items-Creature#weapon_rending_maw) *(opens with)* · [The Lion's Share](Items-Creature#utility_the_lions_share) |
+| **Drops** | [Golden Mane](Items-Knight#armor_golden_mane) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Hunt |
+
 ## Meandering Stag
 
 `character_meandering_stag` · tier 3 · quarry posture
@@ -654,6 +702,40 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | stands on 2×2 tiles |
+
+## Phoenix
+
+`character_phoenix` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 100 | 0 | 30 | 4 | 14 | 0 | 6 | 8 | 5 | 3 | 7 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · ice −4 |
+| **Carries** | [Ember Talons](Items-Creature#weapon_ember_talons) *(opens with)* · [Never Repents](Items-Creature#utility_never_repents) |
+| **Drops** | [Phoenix Feather](Items-Priest#utility_phoenix_feather) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Phoenix |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Sphinx
+
+`character_sphinx` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 130 | 0 | 30 | 4 | 15 | 0 | 8 | 8 | 4 | 4 | 8 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +2 · pierce −2 |
+| **Carries** | [Lion's Paw](Items-Creature#weapon_lions_paw) *(opens with)* · [The Riddle](Items-Creature#utility_the_riddle) |
+| **Drops** | [Sphinx's Riddle](Items-Inquisitor#utility_sphinxs_riddle) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Sphinx |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Godling
 
@@ -789,6 +871,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The White Wolf |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Unicorn
+
+`character_unicorn` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 120 | 0 | 30 | 4 | 15 | 0 | 7 | 9 | 5 | 3 | 7 | 6 |
+
+| | |
+|---|---|
+| **Hide** | dark −4 · holy +4 |
+| **Carries** | [Spiral Horn](Items-Creature#weapon_spiral_horn) *(opens with)* · [Purity](Items-Creature#utility_purity) |
+| **Drops** | [Horn of Purity](Items-Exorcist#weapon_horn_of_purity) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Unicorn |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Vengeful Spirit
 

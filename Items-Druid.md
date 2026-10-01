@@ -6,7 +6,7 @@ An **earned subclass**, opened by Hunter 5.
 
 > Changes shape mid-fight. Wild Shape trades your whole grid for a beast form for a few turns. Bear holds ground, wolf covers it.
 
-**20 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 14
+**21 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 15
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -35,6 +35,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_gallows_seed" id="ability_gallows_seed"></a>**Gallows Seed**<br>Plants a seed in a foe: every heal it receives comes to you instead.<br>`ability_gallows_seed` | Damage 9 → 19 | Enemy · reach 4 · 10 mana · speed 4 | [Gallows Seed](Statuses#status_gallows_seed) | `nature` `magical` | 5 | Rift only | • [Alraune](Bestiary-Demon#alraune)<br>• [Alraune Anchoress](Bestiary-Demon#alraune-anchoress) |
 | <a name="ability_greenstep" id="ability_greenstep"></a>**Greenstep**<br>Teleport to a free tile beside one of your plants, up to 6 tiles away.<br>`ability_greenstep` | — | Tile · reach 6 · 8 mana · speed 3 | — | `nature` `movement` | 5 | 300g | — |
 | <a name="ability_mandrake_sprout" id="ability_mandrake_sprout"></a>**Mandrake Sprout**<br>Plants a Mandrake of yours. It inflicts Root, and Stuns everything within 2 tiles when it dies.<br>`ability_mandrake_sprout` | — | Tile · reach 2 · 14 mana · speed 5 | — | `nature` `summon` | 15 | Rift only | • [Alraune](Bestiary-Demon#alraune)<br>• [Mandrake](Bestiary-Demon#mandrake) |
+| <a name="ability_marids_tide" id="ability_marids_tide"></a>**Marid's Tide**<br>Flood a 3x3 area: every body inside is Wet, and you heal for each Wet foe.<br>`ability_marids_tide` | Damage 15 → 25 | Tile · reach 3 · square 1 · 12 mana · speed 4 | [Wet](Statuses#status_wet) | `water` `magical` | 13 | Rift only | [Marid](Bestiary-Elemental#marid) |
 | <a name="ability_mistlight" id="ability_mistlight"></a>**Mistlight**<br>Lights a foe: it cannot hide, and the next shove throws it one tile further.<br>`ability_mistlight` | — | Enemy · reach 4 · 6 mana · speed 3 | [Mistlit](Statuses#status_mistlit) | `nature` `utility` | 5 | 210g | — |
 | <a name="ability_quickset" id="ability_quickset"></a>**Quickset**<br>Grows a three-tile hedge across the lane behind a foe.<br>`ability_quickset` | — | Enemy · reach 4 · 10 mana · speed 3 | — | `nature` `earth` | 11 | 565g | — |
 | <a name="ability_seedfall" id="ability_seedfall"></a>**Seedfall**<br>Plants a sapling on an empty tile: a small blocking plant.<br>`ability_seedfall` | — | Tile · reach 3 · 6 mana · speed 3 | — | `nature` `summon` | 5 | 255g | — |

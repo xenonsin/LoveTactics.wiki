@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 10 and Rogue 10.
 
 > Fights one foe at a time. A stance builds a bonus that grows for every turn you stay locked with the same opponent.
 
-**10 items** — [Weapons](#weapons) 3 · [Armor](#armor) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 3
+**11 items** — [Weapons](#weapons) 3 · [Armor](#armor) 2 · [Utility](#utility) 3 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -22,6 +22,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_dancers_veil" id="armor_dancers_veil"></a>**Dancer's Veil**<br>While at full health, evade the first attack each round that rolls to hit.<br>`armor_dancers_veil` | Defense 1 → 11<br>Movement -1 | **Dancer's Veil** — While at full health, evade the first attack each round that rolls to hit. | `cloth` | 13 | Rift only | [Elf Bladedancer](Bestiary-Humanoid#elf-bladedancer) |
 | <a name="armor_mistcloak" id="armor_mistcloak"></a>**Mistcloak**<br>The first blow each fight does no damage: you turn to mist and re-form 2 tiles away from the attacker.<br>`armor_mistcloak` | Defense 1 → 11<br>Movement -1 | **Mistcloak** — The first blow each fight does no damage: you re-form 2 tiles away, as far from the attacker as you can. | `cloak` | 10 | Rift only | [Vampire Duelist](Bestiary-Undead#vampire-duelist) |
 
 ## Utility

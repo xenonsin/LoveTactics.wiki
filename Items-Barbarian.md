@@ -6,17 +6,19 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**24 items** — [Weapons](#weapons) 3 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 9 · [Consumables](#consumables) 1
+**26 items** — [Weapons](#weapons) 5 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 9 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
-| Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
-| <a name="weapon_labrys" id="weapon_labrys"></a>**Labrys**<br>Deals damage in area, in front of you and behind you.<br>`weapon_labrys` | Damage 9 → 19 | Tile · reach 1 · front · 12 stamina · speed 4 | — | — | `axe` `slash` `physical` `melee` | 8 | Rift only | [Minotaur](Bestiary-Humanoid#minotaur) |
-| <a name="weapon_odachi" id="weapon_odachi"></a>**Odachi**<br>Channeled. Strikes a line of 3 tiles. A miss is rolled again once.<br>`weapon_odachi` | Damage 36 → 60 | Tile · reach 1 · line 3 · 16 stamina · speed 7 · wind-up 2 | — | 2 | `greatsword` `slash` `physical` `melee` | 7 | Rift only | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) |
-| <a name="weapon_unbroken_axe" id="weapon_unbroken_axe"></a>**Unbroken Axe**<br>Deals damage in area. Each turn in a row it lands a hit, increase damage by 2, up to 10.<br>`weapon_unbroken_axe` | Damage 10 → 22 | Tile · reach 1 · front · 10 stamina · speed 4 | **Unbroken** — Each turn in a row this axe lands a hit, increase damage by 2, up to 10. A turn without one resets it. | — | `axe` `slash` `physical` `melee` | 7 | Rift only | [Orc Berserker](Bestiary-Humanoid#orc-berserker) |
+| Item | Stats | Use | Traits | Statuses | Hands | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_babel_maul" id="weapon_babel_maul"></a>**Babel Maul**<br>Gain a stack of Ambition each turn. Your next hit consumes them all: increase its damage by 3 for each.<br>`weapon_babel_maul` | Damage 23 → 34 | Enemy · reach 1 · 12 stamina · speed 7 | **Ambition** — Gain a stack of Ambition at the end of each of your turns. | [Ambition](Statuses#status_ambition) | 2 | `hammer` `impact` `physical` `melee` | 14 | Rift only | [Tower-Giant](Bestiary-Construct#tower-giant) |
+| <a name="weapon_labrys" id="weapon_labrys"></a>**Labrys**<br>Deals damage in area, in front of you and behind you.<br>`weapon_labrys` | Damage 9 → 19 | Tile · reach 1 · front · 12 stamina · speed 4 | — | — | — | `axe` `slash` `physical` `melee` | 8 | Rift only | [Minotaur](Bestiary-Humanoid#minotaur) |
+| <a name="weapon_odachi" id="weapon_odachi"></a>**Odachi**<br>Channeled. Strikes a line of 3 tiles. A miss is rolled again once.<br>`weapon_odachi` | Damage 36 → 60 | Tile · reach 1 · line 3 · 16 stamina · speed 7 · wind-up 2 | — | — | 2 | `greatsword` `slash` `physical` `melee` | 7 | Rift only | [Oni Greatblade](Bestiary-Humanoid#oni-greatblade) |
+| <a name="weapon_titans_chain" id="weapon_titans_chain"></a>**Titan's Chain**<br>Hits every foe within 2 and shoves it 1; a collision deals the hit again. Below half: +2 move, +4 damage, shoves 2.<br>`weapon_titans_chain` | Damage 9 → 19 | Tile · reach 2 · area · 14 stamina · speed 5 | **The Chains Break** — Below half health: +2 movement and +4 damage. | — | 2 | `mace` `impact` `physical` `melee` | 13 | Rift only | [Titan](Bestiary-Humanoid#titan) |
+| <a name="weapon_unbroken_axe" id="weapon_unbroken_axe"></a>**Unbroken Axe**<br>Deals damage in area. Each turn in a row it lands a hit, increase damage by 2, up to 10.<br>`weapon_unbroken_axe` | Damage 10 → 22 | Tile · reach 1 · front · 10 stamina · speed 4 | **Unbroken** — Each turn in a row this axe lands a hit, increase damage by 2, up to 10. A turn without one resets it. | — | — | `axe` `slash` `physical` `melee` | 7 | Rift only | [Orc Berserker](Bestiary-Humanoid#orc-berserker) |
 
 ## Armor
 

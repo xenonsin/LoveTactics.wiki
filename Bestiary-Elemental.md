@@ -2,15 +2,16 @@
 
 # Elemental
 
+> **Djinn** — Spirits of the spire with no master in this world. They cast, and they will not stoop to fight.
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**12 bodies**, 8 of them fielded by the rift. Shallowest tier first.
+**16 bodies**, 11 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Earth Elemental](#earth-elemental) · [Wind Elemental](#wind-elemental) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
+[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Djinni](#djinni) · [Earth Elemental](#earth-elemental) · [Ifrit](#ifrit) · [Wind Elemental](#wind-elemental) · [Great Djinn](#great-djinn) · [Marid](#marid) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
 
 ## Fire Elemental
 
@@ -118,6 +119,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | Dirty Thunder · Up from the Flows |
 
+## Djinni
+
+`character_djinni` · Djinn · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 42 | 40 | 10 | 2 | 0 | 12 | 3 | 6 | 4 | 4 | 4 | 5 |
+
+| | |
+|---|---|
+| **Hide** | ice −3 · impact −2 · pierce +2 · wind +3 |
+| **Carries** | [Djinni's Breath](Items-Mage#ability_djinnis_breath) *(opens with)* |
+| **Drops** | [Djinni's Breath](Items-Mage#ability_djinnis_breath) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | Smoke and Gale · The Tide |
+| **Notes** | no natural weapon at all: it cannot strike |
+
 ## Earth Elemental
 
 `character_earth_elemental` · tier 2
@@ -131,6 +149,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −5 · lightning +3 · pierce +2 · slash +3 |
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Ifrit
+
+`character_ifrit` · Djinn · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 40 | 10 | 2 | 0 | 13 | 3 | 6 | 4 | 4 | 4 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −2 · pierce +1 · slash +1 · water −4 |
+| **Carries** | [Ifrit's Flame](Items-Creature#ability_ifrits_flame) *(opens with)* |
+| **Drops** | [Ifrit's Coal](Items-Elementalist#utility_ifrits_coal) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | Gilt and Smoke · Smoke and Gale |
+| **Notes** | no natural weapon at all: it cannot strike |
 
 ## Wind Elemental
 
@@ -147,6 +182,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Unheld](Items-Bulwark#utility_the_unheld) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Bell Loft · The Wildfire |
+
+## Great Djinn
+
+`character_great_djinn` · Djinn · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 130 | 70 | 12 | 2 | 0 | 17 | 4 | 9 | 5 | 4 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −2 · pierce +1 · slash +1 · water +3 · wind +3 |
+| **Carries** | [Ifrit's Flame](Items-Creature#ability_ifrits_flame) *(opens with)* · [Marid's Flood](Items-Creature#ability_marids_flood) · [Djinni's Breath](Items-Mage#ability_djinnis_breath) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no natural weapon at all: it cannot strike |
+
+## Marid
+
+`character_marid` · Djinn · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 92 | 54 | 12 | 2 | 0 | 14 | 4 | 8 | 4 | 4 | 5 | 5 |
+
+| | |
+|---|---|
+| **Hide** | fire +2 · impact +2 · lightning −6 · pierce −1 · slash −1 · water +4 |
+| **Carries** | [Marid's Flood](Items-Creature#ability_marids_flood) *(opens with)* |
+| **Drops** | [Marid's Tide](Items-Druid#ability_marids_tide) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Tide |
+| **Notes** | no natural weapon at all: it cannot strike |
 
 ## The Long Winter
 

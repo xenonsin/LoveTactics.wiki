@@ -413,11 +413,26 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 100% | 87% | 5 |
-| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 100% | — | 1 |
-| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | — | 87% | 1 |
-| [The Gallery](Bestiary-Construct#the-gallery) | Construct | — | 87% | 1 |
-| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 13% | 4 |
+| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 44% | 19% | 5 |
+| [Elf Retainer](Bestiary-Humanoid#elf-retainer) | Humanoid | 33% | 63% | 3 |
+| [Elf Longbow](Bestiary-Humanoid#elf-longbow) | Humanoid | 23% | 63% | 2 |
+| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 18% | — | 2 |
+| [Djinni](Bestiary-Elemental#djinni) | Elemental | 15% | — | 1 |
+| [Ifrit](Bestiary-Elemental#ifrit) | Elemental | 15% | — | 1 |
+| [Elf Bladedancer](Bestiary-Humanoid#elf-bladedancer) | Humanoid | 10% | 63% | 1 |
+| [Elf Highborn](Bestiary-Humanoid#elf-highborn) | Humanoid | 10% | — | 1 |
+| [Elf Starcaller](Bestiary-Humanoid#elf-starcaller) | Humanoid | 10% | — | 1 |
+| [Lion](Bestiary-Beast#lion) | Beast | 8% | — | 1 |
+| [Lioness](Bestiary-Beast#lioness) | Beast | 8% | — | 2 |
+| [Marid](Bestiary-Elemental#marid) | Elemental | 8% | — | 1 |
+| [Peacock-Basilisk](Bestiary-Beast#peacock-basilisk) | Beast | 8% | — | 1 |
+| [Titan](Bestiary-Humanoid#titan) | Humanoid | 5% | — | 1 |
+| [The Elf-Lord](Bestiary-Humanoid#the-elf-lord) | Humanoid | — | 63% | 1 |
+| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 9% | 4 |
+| [Sphinx](Bestiary-Beast#sphinx) | Beast | — | 9% | 1 |
+| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | — | 9% | 1 |
+| [The Gallery](Bestiary-Construct#the-gallery) | Construct | — | 9% | 1 |
+| [Unicorn](Bestiary-Beast#unicorn) | Beast | — | 9% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
@@ -431,11 +446,32 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 100% | — | 5 |
-| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 100% | — | 1 |
-| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | 84% | — | 1 |
-| [Apex Crystal](Bestiary-Beast#apex-crystal) | Beast | — | 100% | 1 |
-| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 100% | 4 |
+| [Herald](Bestiary-Humanoid#herald) | Humanoid | 53% | 63% | 3 |
+| [Gilded Page](Bestiary-Construct#gilded-page) | Construct | 46% | 9% | 5 |
+| [Gilded Sworn](Bestiary-Construct#gilded-sworn) | Construct | 39% | — | 2 |
+| [Seraph](Bestiary-Humanoid#seraph) | Humanoid | 29% | — | 2 |
+| [Standard-Bearer](Bestiary-Construct#standard-bearer) | Construct | 19% | — | 1 |
+| [Virtue](Bestiary-Humanoid#virtue) | Humanoid | 14% | — | 1 |
+| [Ophan](Bestiary-Humanoid#ophan) | Humanoid | 10% | 63% | 2 |
+| [Elf Retainer](Bestiary-Humanoid#elf-retainer) | Humanoid | 9% | — | 3 |
+| [Elf Longbow](Bestiary-Humanoid#elf-longbow) | Humanoid | 6% | — | 2 |
+| [Djinni](Bestiary-Elemental#djinni) | Elemental | 4% | — | 1 |
+| [Ifrit](Bestiary-Elemental#ifrit) | Elemental | 4% | — | 1 |
+| [Elf Bladedancer](Bestiary-Humanoid#elf-bladedancer) | Humanoid | 3% | — | 1 |
+| [Elf Highborn](Bestiary-Humanoid#elf-highborn) | Humanoid | 3% | — | 1 |
+| [Elf Starcaller](Bestiary-Humanoid#elf-starcaller) | Humanoid | 3% | — | 1 |
+| [Lion](Bestiary-Beast#lion) | Beast | 2% | — | 1 |
+| [Lioness](Bestiary-Beast#lioness) | Beast | 2% | — | 2 |
+| [Marid](Bestiary-Elemental#marid) | Elemental | 2% | — | 1 |
+| [Peacock-Basilisk](Bestiary-Beast#peacock-basilisk) | Beast | 2% | — | 1 |
+| [Titan](Bestiary-Humanoid#titan) | Humanoid | 1% | — | 1 |
+| [The Throne](Bestiary-Humanoid#the-throne) | Humanoid | — | 63% | 1 |
+| [Apex Crystal](Bestiary-Beast#apex-crystal) | Beast | — | 9% | 1 |
+| [Crystal Slime](Bestiary-Beast#crystal-slime) | Beast | — | 9% | 4 |
+| [Phoenix](Bestiary-Beast#phoenix) | Beast | — | 9% | 1 |
+| [The Lamp](Bestiary-Object#the-lamp) | Object | — | 9% | 1 |
+| [The Wishmaker](Bestiary-Humanoid#the-wishmaker) | Humanoid | — | 9% | 1 |
+| [Tower-Giant](Bestiary-Construct#tower-giant) | Construct | — | 9% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 

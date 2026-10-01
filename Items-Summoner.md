@@ -6,7 +6,7 @@ An **earned subclass**, opened by Mage 7.
 
 > Fields elementals instead of spells. Mana is banked and spent to summon bodies that take turns of their own.
 
-**13 items** — [Utility](#utility) 3 · [Abilities](#abilities) 10
+**14 items** — [Utility](#utility) 4 · [Abilities](#abilities) 10
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -17,6 +17,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_ledger_of_the_lured" id="utility_ledger_of_the_lured"></a>**Ledger of the Lured**<br>Your summons reserve half as much of your pool.<br>`utility_ledger_of_the_lured` | — | — | **Ledger of the Lured** — Your summons reserve half as much of your pool. | — | `dark` | 7 | Rift only | **[Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king)**<br>Greed lieutenant, #5 in the queue |
 | <a name="utility_mana_wellspring" id="utility_mana_wellspring"></a>**Mana Wellspring**<br>Mana slowly returns, alone of all the pools.<br>`utility_mana_wellspring` | Magic Damage 1 | — | **Arcane Reservoir** — Your mana slowly regenerates. The one pool that does. | — | `arcane` | 7 | Found | — |
 | <a name="utility_court_kept_waiting" id="utility_court_kept_waiting"></a>**The Court Kept Waiting**<br>Braces and hastens every summon you hold, each lent force by the others standing.<br>`utility_court_kept_waiting` | Magic Defense 2 | Yourself · 12 mana · speed 6 | — | [Defending](Statuses#status_defending)<br>[Empowered](Statuses#status_empowered) | `signature` `arcane` | 7 | Signature relic | — |
+| <a name="utility_the_last_lamp" id="utility_the_last_lamp"></a>**The Last Lamp**<br>Once a fight, below a third of your health: become a djinn for 3 turns. +4 magic damage; blink from foes beside you.<br>`utility_the_last_lamp` | — | — | **The Last Lamp** — Once per fight, when you fall below a third of your health, become a djinn for 3 turns. | [Djinn Form](Statuses#status_djinn_form) | `charm` | 14 | Rift only | [The Wishmaker](Bestiary-Humanoid#the-wishmaker) |
 
 ## Abilities
 

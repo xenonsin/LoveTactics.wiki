@@ -6,9 +6,15 @@ An **earned subclass**, opened by Priest 3.
 
 > Undoes what the enemy has built. Banish removes a summon from the field outright, and rites strip enemy buffs and clear hazards.
 
-**9 items** — [Utility](#utility) 3 · [Abilities](#abilities) 6
+**10 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 6
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Weapons
+
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_horn_of_purity" id="weapon_horn_of_purity"></a>**Horn of Purity**<br>Inflicts Blighted. Increase damage by 3 while you carry no debuff.<br>`weapon_horn_of_purity` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | [Blighted](Statuses#status_blighted) | `dagger` `pierce` `physical` `holy` `melee` | 13 | Rift only | [Unicorn](Bestiary-Beast#unicorn) |
 
 ## Utility
 

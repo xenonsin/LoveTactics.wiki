@@ -6,15 +6,16 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**23 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 10 · [Abilities](#abilities) 10
+**24 items** — [Weapons](#weapons) 2 · [Armor](#armor) 2 · [Utility](#utility) 10 · [Abilities](#abilities) 10
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
-| Item | Stats | Use | Hands | Tags | Rank | Source |
-| --- | --- | --- | :--: | --- | :--: | --- |
-| <a name="weapon_harriers_bow" id="weapon_harriers_bow"></a>**Harrier's Bow**<br>Fires without ending your turn, leaving your move to spend.<br>`weapon_harriers_bow` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 3 | 2 | `bow` `pierce` `physical` `ranged` | 14 | Found |
+| Item | Stats | Use | Hands | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_harriers_bow" id="weapon_harriers_bow"></a>**Harrier's Bow**<br>Fires without ending your turn, leaving your move to spend.<br>`weapon_harriers_bow` | Damage 13 → 23 | Enemy · reach 4 · 6 stamina · speed 3 | 2 | `bow` `pierce` `physical` `ranged` | 14 | Found | — |
+| <a name="weapon_wheel_of_eyes" id="weapon_wheel_of_eyes"></a>**Wheel of Eyes**<br>Hits every adjacent foe. Can't be avoided.<br>`weapon_wheel_of_eyes` | Damage 14 → 24 | Tile · reach 1 · area · 8 stamina · speed 4 | 2 | `mace` `impact` `physical` `melee` | 11 | Rift only | [Ophan](Bestiary-Humanoid#ophan) |
 
 ## Armor
 

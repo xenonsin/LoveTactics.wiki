@@ -4,13 +4,13 @@
 
 > **Construct** — Built to fight, and built by somebody. None of it chose to be here.
 
-**16 bodies**, 10 of them fielded by the rift. Shallowest tier first.
+**17 bodies**, 11 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Earth Golem](#earth-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Gold Golem](#gold-golem)
+[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Earth Golem](#earth-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Tower-Giant](#tower-giant) · [Gold Golem](#gold-golem)
 
 ## Reagent
 
@@ -37,7 +37,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | pierce −2 · slash +2 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
-| **Stands in** | The Colours · The Gallery · The Rank |
+| **Stands in** | Gilt and Smoke · Gilt and Wing · Smoke and Gale · The Colours · The Display · The Gallery · The Rank · The Tide · *+2 more* |
 
 ## Homunculus
 
@@ -112,7 +112,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **As Pride's lieutenant, in queue order** | 1. [Marginal Gloss](Items-Creature#utility_marginal_gloss) |
 | **Where** | **on the stair** at [floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride) · **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
-| **Stands in** | The Colours · The Rank |
+| **Stands in** | Gilt and Wing · The Chained · The Colours · The Rank |
 
 ## Glass-Eater
 
@@ -236,6 +236,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | The Unwanted |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Tower-Giant
+
+`character_tower_giant` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 150 | 0 | 30 | 4 | 17 | 0 | 10 | 5 | 3 | 2 | 5 | 0 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Masonry Fist](Items-Creature#weapon_masonry_fist) *(opens with)* · [The Unfinished Tower](Items-Creature#utility_the_unfinished_tower) |
+| **Drops** | [Babel Maul](Items-Barbarian#weapon_babel_maul) |
+| **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
+| **Stands in** | The Tower-Giant |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Gold Golem
 
