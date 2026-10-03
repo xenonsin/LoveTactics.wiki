@@ -6,7 +6,7 @@ An **earned subclass**, opened by Fighter 5.
 
 > Hits harder the worse you are hurt. Damage climbs as your own health falls, and the heaviest strikes cost health to swing.
 
-**26 items** — [Weapons](#weapons) 5 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 9 · [Consumables](#consumables) 1
+**27 items** — [Weapons](#weapons) 5 · [Armor](#armor) 1 · [Utility](#utility) 10 · [Abilities](#abilities) 10 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -49,6 +49,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_desperate_strike" id="ability_desperate_strike"></a>**Desperate Strike**<br>Increase damage by 1% per 1% of missing health.<br>`ability_desperate_strike` | Damage 12 → 22 | Enemy · reach 1 · 8 stamina · speed 4 | — | — | `slash` `physical` | 9 | 475g | — |
 | <a name="ability_fury" id="ability_fury"></a>**Fury**<br>Drops you to 1 health and makes you unkillable, then heals half the damage you dealt.<br>`ability_fury` | — | Yourself · 10 stamina · speed 5 | — | [Fury](Statuses#status_fury) | `physical` | 14 | 695g | — |
 | <a name="ability_ghouls_bite" id="ability_ghouls_bite"></a>**Ghoul's Bite**<br>Bites an adjacent foe, Stunning it hard, and heals you for half the damage dealt.<br>`ability_ghouls_bite` | Damage 9 → 19 | Enemy · reach 1 · 10 stamina · speed 4 | — | [Stun](Statuses#status_stun) | `physical` `slash` | 5 | Rift only | [Ghoul](Bestiary-Undead#ghoul) |
+| <a name="ability_jealous_roar" id="ability_jealous_roar"></a>**Jealous Roar**<br>Every foe within 2 is shoved 2 tiles away from its nearest ally.<br>`ability_jealous_roar` | — | Centred on you · diamond 2 · 10 stamina · speed 4 | — | — | `fear` | 11 | Rift only | [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) |
 | <a name="ability_reckless_stance" id="ability_reckless_stance"></a>**Reckless Stance**<br>Applies Reckless.<br>`ability_reckless_stance` | — | Yourself · 4 stamina · speed 2 | — | [Reckless](Statuses#status_reckless) | `impact` | 5 | 300g | — |
 | <a name="ability_spin_out" id="ability_spin_out"></a>**Spin Out**<br>Winds up for a turn, then spins 3 tiles in a line, striking every body beside the path, allies included.<br>`ability_spin_out` | Damage 10 → 24 | Tile · reach 1 · line 3 · 8 stamina · speed 4 · wind-up 5 | — | — | `impact` `physical` `melee` | 8 | Rift only | [Goblin Fanatic](Bestiary-Humanoid#goblin-fanatic) |
 | <a name="ability_culling_stroke" id="ability_culling_stroke"></a>**The Culling Stroke**<br>Kills outright below a health threshold, and a kill hands the turn straight back.<br>`ability_culling_stroke` | Damage 14 → 24 | Enemy · reach 1 · 8 stamina · speed 3 | — | — | `slash` `physical` | 12 | 610g | — |

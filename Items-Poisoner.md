@@ -6,9 +6,15 @@ An **earned subclass**, opened by Alchemist 5.
 
 > Coats the blade before the swing. A weapon infusion adds its own damage and status to every hit, and is used up as it goes.
 
-**10 items** — [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 5
+**11 items** — [Armor](#armor) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 1 · [Consumables](#consumables) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Armor
+
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_serpent_locks" id="armor_serpent_locks"></a>**Serpent Locks**<br>When a slashing blow strikes you, an adder springs up beside you.<br>`armor_serpent_locks` | Defense 4 → 14<br>Movement -1 | **Gorgon's Blood** — When a slashing blow strikes it, an adder springs up beside it. | `leather` | 11 | Rift only | [Medusa, the Gorgon](Bestiary-Humanoid#medusa-the-gorgon) |
 
 ## Utility
 

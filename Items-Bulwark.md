@@ -6,7 +6,7 @@ An **earned subclass**, opened by Knight 3.
 
 > Moves foes and holds ground. Knockback pushes a foe back and inflicts Halt where it lands, and your own stance makes you immovable.
 
-**20 items** — [Armor](#armor) 6 · [Utility](#utility) 9 · [Abilities](#abilities) 5
+**21 items** — [Armor](#armor) 7 · [Utility](#utility) 9 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -19,6 +19,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="armor_hollow_helm" id="armor_hollow_helm"></a>**Hollow Helm**<br>You cannot be Charmed, Taunted or made to Cower.<br>`armor_hollow_helm` | Defense 2 → 12<br>Movement -1 | — | — | [Charm](Statuses#status_charm)<br>[Cowering](Statuses#status_cowering)<br>[Taunt](Statuses#status_taunt) | `helm` | 5 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | immune to [Charm](Statuses#status_charm), [Cowering](Statuses#status_cowering), [Taunt](Statuses#status_taunt) |
 | <a name="armor_braced_stance" id="armor_braced_stance"></a>**The Braced Stance**<br>Raises defense by 4. Lowers movement by 1.<br>`armor_braced_stance` | Defense 4<br>Movement -1 | — | — | — | `plate` | 12 | Found | [Knight](Bestiary-Humanoid#knight) | — |
 | <a name="armor_halting_rank" id="armor_halting_rank"></a>**The Halting Rank**<br>Inflicts Halt on adjacent foes.<br>`armor_halting_rank` | Defense 3 → 13<br>Movement -2<br>Resist impact 2<br>Resist physical 3 | Tile · reach 1 · square 1 · 8 stamina · 6 mana · speed 5 | — | [Halted](Statuses#status_halted) | `heavy` `plate` | 3 | Found | — | — |
+| <a name="armor_twofold_hauberk" id="armor_twofold_hauberk"></a>**Twofold Hauberk**<br>At the start of your turn, gain +3 defense for each foe within 2, up to 2.<br>`armor_twofold_hauberk` | Defense 4 → 14<br>Movement -1 | — | **Twofold Hauberk** — At the start of your turn, gain +3 defense for each foe within 2, up to 2. | — | `plate` | 12 | Rift only | [Faceless Colossus](Bestiary-Humanoid#faceless-colossus) | — |
 | <a name="armor_unyielding_harness" id="armor_unyielding_harness"></a>**Unyielding Harness**<br>Consume mana to shrug off any debuff the moment it lands. No cooldown.<br>`armor_unyielding_harness` | Defense 7 → 17<br>Magic Defense 3 → 13<br>Movement -2<br>Resist physical 3 | — | **Unyielding** — Spend mana to shrug off any debuff the moment it lands. No cooldown. Only the pool. | — | `heavy` `plate` | 6 | Found | — | — |
 
 ## Utility

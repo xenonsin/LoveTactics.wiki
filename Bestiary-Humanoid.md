@@ -6,6 +6,7 @@
 > **Asura** — Monks who turned their discipline to war. Their chi fills from pain, and it will not keep.
 > **Dwarf** — Stout folk of the counting-house keep. You cannot move one, and you cannot rob one.
 > **Elf** — Long-lived folk of the spire. Flawless until the first wound, and never again after it.
+> **Faceless** — Shapeless folk of the waste. Each one wears the body that best answers whoever stands nearest.
 > **Giant** — Bodies built on the scale of the old wars. The few left are in chains, or out of them.
 > **Goblin** — Wiry, thick-skulled folk of the flows. Hit one, and all of them come for you.
 > **Human** — The people of the city and the roads between them. They buy what they need.
@@ -15,13 +16,13 @@
 > **Oni** — Horned clan of the flows. Kill one, and the rest come for you.
 > **Orc** — Heavy, scarred folk of the flows. Every kill makes one stronger.
 
-**138 bodies**, 72 of them fielded by the rift. Shallowest tier first.
+**149 bodies**, 83 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Asura Acolyte](#asura-acolyte) · [Blood-Ghoul](#blood-ghoul) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Elf Retainer](#elf-retainer) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Herald](#herald) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Oni Student](#oni-student) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Reflection of the Morning](#reflection-of-the-morning) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Asura Adept](#asura-adept) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Elf Bladedancer](#elf-bladedancer) · [Elf Longbow](#elf-longbow) · [Elf Starcaller](#elf-starcaller) · [Exorcist](#exorcist) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Oni](#oni) · [Oni Greatblade](#oni-greatblade) · [Oni Priestess](#oni-priestess) · [Oni Shadow](#oni-shadow) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Seraph](#seraph) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Virtue](#virtue) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Druid](#druid) · [Elf Highborn](#elf-highborn) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Horned Twin](#horned-twin) · [Hornless Twin](#hornless-twin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Minotaur](#minotaur) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Oni General](#oni-general) · [Oni Swordmaster](#oni-swordmaster) · [Ophan](#ophan) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Summoner](#summoner) · [The Closed Mouth](#the-closed-mouth) · [The Elf-Lord](#the-elf-lord) · [The Hoard-Thane](#the-hoard-thane) · [The Open Mouth](#the-open-mouth) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Throne](#the-throne) · [The Undertow](#the-undertow) · [The Wishmaker](#the-wishmaker) · [Three-Faced Asura](#three-faced-asura) · [Titan](#titan) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Furor, the Thousand-Armed](#furor-the-thousand-armed) · [Livia, the Unborn](#livia-the-unborn) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Superbia, the Morning Star](#superbia-the-morning-star) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Asura Acolyte](#asura-acolyte) · [Blood-Ghoul](#blood-ghoul) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Elf Retainer](#elf-retainer) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Herald](#herald) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Oni Student](#oni-student) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Reflection of the Morning](#reflection-of-the-morning) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Asura Adept](#asura-adept) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Elf Bladedancer](#elf-bladedancer) · [Elf Longbow](#elf-longbow) · [Elf Starcaller](#elf-starcaller) · [Exorcist](#exorcist) · [Faceless](#faceless) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Oni](#oni) · [Oni Greatblade](#oni-greatblade) · [Oni Priestess](#oni-priestess) · [Oni Shadow](#oni-shadow) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Seraph](#seraph) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Virtue](#virtue) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Doppelganger](#doppelganger) · [Druid](#druid) · [Elf Highborn](#elf-highborn) · [Faceless Assassin](#faceless-assassin) · [Faceless Champion](#faceless-champion) · [Faceless Colossus](#faceless-colossus) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Horned Twin](#horned-twin) · [Hornless Twin](#hornless-twin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Minotaur](#minotaur) · [Mirror-Knight](#mirror-knight) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Oni General](#oni-general) · [Oni Swordmaster](#oni-swordmaster) · [Ophan](#ophan) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skin-Thief](#skin-thief) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Summoner](#summoner) · [The Closed Mouth](#the-closed-mouth) · [The Elf-Lord](#the-elf-lord) · [The Hoard-Thane](#the-hoard-thane) · [The Mask-Maker](#the-mask-maker) · [The Open Mouth](#the-open-mouth) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Throne](#the-throne) · [The Undertow](#the-undertow) · [The Water Mirror](#the-water-mirror) · [The Wishmaker](#the-wishmaker) · [Three-Faced Asura](#three-faced-asura) · [Titan](#titan) · [Totemist](#totemist) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Acedia, the Unrelieved](#acedia-the-unrelieved) · [Furor, the Thousand-Armed](#furor-the-thousand-armed) · [Medusa, the Gorgon](#medusa-the-gorgon) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Superbia, the Morning Star](#superbia-the-morning-star) · [The Kinslayer](#the-kinslayer) · [The Many Faced One](#the-many-faced-one) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -549,6 +550,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Censer](Items-Priest#weapon_censer) · [Banish](Items-Exorcist#ability_banish) *(opens with)* · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Dispel Illusions](Items-Exorcist#ability_dispel_illusions) · [Silence](Items-Exorcist#ability_silence) · [Cleansing Ward](Items-Exorcist#utility_cleansing_ward) · [Heal](Items-Priest#ability_heal) · [The Rite Unspoken](Items-Exorcist#utility_rite_unspoken) |
 | **Drops** | [Reliquary Mantle](Items-Priest#armor_reliquary_mantle) · [Intercessor's Staff](Items-Priest#weapon_intercessors_staff) · [Warding Chasuble](Items-Priest#armor_warding_chasuble) · [Drill Standard](Items-Paladin#utility_drill_standard) · [Second Utterance](Items-Theurge#utility_second_utterance) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Faceless
+
+`character_faceless` · Faceless · tier 2 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 22 | 3 | 9 | 0 | 3 | 3 | 5 | 3 | 4 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
+| **Drops** | [Borrowed Face](Items-Ninja#ability_borrowed_face) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The One Who Has Not Acted · Three Strangers · Your Own Face |
 
 ## Fen Lancer
 
@@ -1324,6 +1341,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Bared Head](Items-Battlemage#utility_bared_head) · [Resonant Grip](Items-Battlemage#utility_resonant_grip) · [Anvil of the Ninth](Items-Fighter#weapon_anvil_of_the_ninth) · [The Hollow Arc](Items-Fighter#weapon_hollow_arc) · [Brawler's Bandolier](Items-Warbrewer#utility_brawlers_bandolier) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Doppelganger
+
+`character_doppelganger` · Faceless · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 92 | 20 | 24 | 3 | 11 | 6 | 6 | 6 | 4 | 4 | 5 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Exact Copy](Items-Creature#utility_exact_copy) · [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) |
+| **Drops** | [Doppel-Step](Items-Ninja#ability_doppel_step) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Masked Company · Two Faces |
+
 ## Druid
 
 `character_druid` · Human · tier 3 · aggressive posture · [Hunter](Items-Hunter) shelf
@@ -1354,6 +1386,54 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Highborn Circlet](Items-Knight#utility_highborn_circlet) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Court |
+
+## Faceless Assassin
+
+`character_faceless_assassin` · Faceless · tier 3 · aggressive posture · [Rogue](Items-Rogue) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 82 | 0 | 26 | 4 | 12 | 0 | 3 | 4 | 5 | 5 | 7 | 6 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [A Face for Every Kill](Items-Creature#utility_a_face_for_every_kill) · [Shadow Step](Items-Rogue#ability_shadow_step) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Hall of Faces](Items-Assassin#utility_hall_of_faces) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The One Who Has Not Acted |
+
+## Faceless Champion
+
+`character_faceless_champion` · Faceless · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 86 | 0 | 26 | 4 | 12 | 0 | 4 | 4 | 5 | 4 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [The Rift's Champions](Items-Creature#utility_the_rifts_champions) · [Buckler](Items-Knight#armor_buckler) |
+| **Signature** | [Iron Sword](Items-Knight#weapon_iron_sword) |
+| **Drops** | [Mask of Champions](Items-Duelist#utility_mask_of_champions) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Your Own Face |
+
+## Faceless Colossus
+
+`character_faceless_colossus` · Faceless · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 148 | 20 | 26 | 3 | 14 | 6 | 8 | 6 | 4 | 1 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Two Faces](Items-Creature#utility_two_faces) · [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Twofold Hauberk](Items-Bulwark#armor_twofold_hauberk) |
+| **Drops** | [Twofold Hauberk](Items-Bulwark#armor_twofold_hauberk) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Two Faces |
+| **Notes** | stands on 2×2 tiles |
 
 ## Forsworn Captain
 
@@ -1494,6 +1574,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Labyrinth |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Mirror-Knight
+
+`character_mirror_knight` · Faceless · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 104 | 10 | 26 | 3 | 11 | 0 | 9 | 7 | 4 | 3 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Mirrored](Items-Creature#utility_mirrored) · [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Polished Shield](Items-Sentinel#armor_polished_shield) |
+| **Drops** | [Polished Shield](Items-Sentinel#armor_polished_shield) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Brazen Head · The Masked Company · Two Faces |
 
 ## Monk
 
@@ -1740,6 +1835,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Outrider's Harness](Items-Skirmisher#armor_outriders_harness) · [Skirmisher's Momentum](Items-Skirmisher#utility_skirmishers_momentum) · [Harrier's Bow](Items-Skirmisher#weapon_harriers_bow) · [Totem-Carver's Kit](Items-Totemist#utility_totem_carvers_kit) · [Swailing Brand](Items-Druid#utility_swailing_brand) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Skin-Thief
+
+`character_skin_thief` · Faceless · tier 3 · aggressive posture · [Rogue](Items-Rogue) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 81 | 0 | 26 | 4 | 11 | 0 | 3 | 4 | 5 | 4 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [The Flaying](Items-Creature#utility_the_flaying) · [Pickpocket](Items-Thief#ability_pickpocket) |
+| **Signature** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) |
+| **Drops** | [Flaying Knife](Items-Thief#weapon_flaying_knife) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Your Own Face |
+
 ## Skirmisher
 
 `character_skirmisher` · Human · tier 3 · skirmish posture · [Hunter](Items-Hunter) shelf
@@ -1850,6 +1961,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Stands in** | The Counting Hall |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
+## The Mask-Maker
+
+`character_mask_maker` · Faceless · tier 3 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 90 | 40 | 18 | 2 | 8 | 10 | 5 | 8 | 4 | 4 | 5 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [The Mask-Maker's Hand](Items-Creature#utility_mask_makers_hand) · [The Iron Crook](Items-Mage#weapon_iron_crook) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) |
+| **Drops** | [Faceless Retinue](Items-Summoner#ability_faceless_retinue) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Masked Company |
+
 ## The Open Mouth
 
 `character_asura_agyo` · Asura · tier 3 · aggressive posture · [Priest](Items-Priest) shelf
@@ -1925,6 +2051,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Arcane Conduit](Items-Battlemage#utility_arcane_conduit) · [Battle Casting](Items-Battlemage#utility_battle_casting) · [Spellstrike](Items-Battlemage#utility_spellstrike) · [The Yearling Pelt](Items-Warlord#utility_the_yearling_pelt) · [Field Still](Items-Warbrewer#utility_field_still) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Undertow |
+
+## The Water Mirror
+
+`character_the_water_mirror` · Faceless · tier 3 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 110 | 60 | 10 | 1 | 0 | 10 | 6 | 10 | 1 | 3 | 5 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [The Still Pool](Items-Creature#utility_still_pool) · [Water Ball](Items-Mage#ability_water_ball) *(opens with)* · [Still Water](Items-Summoner#ability_still_water) |
+| **Drops** | [Still Water](Items-Summoner#ability_still_water) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Water Mirror |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no natural weapon at all: it cannot strike |
 
 ## The Wishmaker
 
@@ -2066,19 +2208,20 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **on the stair** at [floor 8](The-Rift#floor-8--wrath) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
-## Livia, the Unborn
+## Medusa, the Gorgon
 
-`character_general_envy` · Human · tier 4
+`character_medusa` · Naga · tier 4 · aggressive posture
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 271 | 80 | 15 | 2 | 12 | 12 | 12 | 14 | 4 | 4 | 6 | 8 |
+| 170 | 0 | 30 | 4 | 14 | 0 | 6 | 9 | 4 | 5 | 7 | 5 |
 
 | | |
 |---|---|
-| **Carries** | [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Summon Homunculus](Items-Alchemist#ability_summon_homunculus) · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) *(opens with)* · [The Envious Glass](Items-Alchemist#utility_envious_glass) |
-| **As Envy's general, in queue order** | 1. [The Envious Glass](Items-Alchemist#utility_envious_glass) |
-| **Where** | **on the stair** at [floor 12](The-Rift#floor-12--envy) |
+| **Carries** | [Serpent Hair](Items-Creature#weapon_serpent_hair) *(opens with)* · [The Gorgon's Eyes](Items-Creature#utility_stone_gaze) |
+| **Drops** | [Gorgon's Gaze](Items-Shaman#ability_gorgons_gaze) · [Serpent Locks](Items-Poisoner#armor_serpent_locks) · [Hand-Mirror](Items-Artificer#utility_hand_mirror) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Medusa's Garden |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Nethrys, the Still Water
@@ -2112,6 +2255,37 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **As Pride's general, in queue order** | 1. [The Morning Star](Items-Mage#utility_the_morning_star) · 2. [Halo of the Morning](Items-Crusader#armor_halo_of_the_morning) · 3. [Perfect Plate](Items-Knight#armor_perfect_plate) · 4. [Mirror of the Morning](Items-Summoner#utility_mirror_of_the_morning) · 5. [Cocytus Wing](Items-Elementalist#ability_cocytus_wing) · 6. [Unravelling Habit](Items-Mage#armor_unravelling_habit) · 7. [The Overchannelled Staff](Items-Mage#weapon_overchannelled_staff) · 8. [The Unravelling Wand](Items-Mage#weapon_unravelling_wand) |
 | **Where** | **on the stair** at [floor 14](The-Rift#floor-14--pride) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## The Kinslayer
+
+`character_the_kinslayer` · Human · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 0 | 34 | 5 | 15 | 0 | 8 | 5 | 4 | 4 | 8 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [The Kinslayer's Grudge](Items-Creature#utility_kinslayers_grudge) |
+| **Drops** | [The Mark](Items-Duelist#utility_the_mark) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Kinslayer |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Many Faced One
+
+`character_general_envy` · Faceless · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 540 | 60 | 30 | 3 | 12 | 12 | 10 | 10 | 5 | 4 | 6 | 6 |
+
+| | |
+|---|---|
+| **Carries** | [Crown of a Thousand Faces](Items-Creature#utility_crown_of_a_thousand_faces) |
+| **As Envy's general, in queue order** | 1. [Pretender's Crown](Items-Alchemist#utility_pretenders_crown) · 2. [Splitting Image](Items-Ninja#ability_splitting_image) · 3. [Unmasking Powder](Items-Bombardier#consumable_unmasking_powder) |
+| **Where** | **on the stair** at [floor 12](The-Rift#floor-12--envy) |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 
 ## Warlord
 

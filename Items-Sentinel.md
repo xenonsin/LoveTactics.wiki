@@ -6,7 +6,7 @@ An **earned subclass**, opened by Knight 5.
 
 > Takes the hits meant for someone else. Attacks aimed at an adjacent ally are redirected onto you instead.
 
-**12 items** — [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 4
+**13 items** — [Armor](#armor) 3 · [Utility](#utility) 6 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -14,6 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_polished_shield" id="armor_polished_shield"></a>**Polished Shield**<br>A foe that strikes you in melee is Rattled.<br>`armor_polished_shield` | Defense 3 → 13<br>Brace 6 → 16<br>Movement -1 | — | **Polished Shield** — A foe that strikes you in melee is Rattled. | [Rattled](Statuses#status_rattled) | `shield` | 12 | Rift only | [Mirror-Knight](Bestiary-Humanoid#mirror-knight) |
 | <a name="armor_standing_debt" id="armor_standing_debt"></a>**The Standing Debt**<br>Grants bonus defense, and replaces Wait with Defend.<br>`armor_standing_debt` | Defense 3 → 13<br>Brace 5 → 15<br>Movement -1 | Yourself · 12 stamina · speed 5 | — | [Defending](Statuses#status_defending)<br>[Taunt](Statuses#status_taunt) | `signature` `shield` | 5 | Signature relic | — |
 | <a name="armor_wardens_oath" id="armor_wardens_oath"></a>**Warden's Oath**<br>Takes the first hit each turn on an adjacent ally in their place.<br>`armor_wardens_oath` | Defense 6 → 16<br>Movement -1<br>Resist physical 2 | — | **Oathward** — The first hit each turn on an adjacent ally is taken by you instead. | — | `plate` | 5 | Found | • [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard)<br>• [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) *(carried)* |
 

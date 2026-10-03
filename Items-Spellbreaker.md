@@ -6,9 +6,9 @@ An **earned crossing**, opened by Knight 13 and Mage 13.
 
 > Shuts casters down. A melee blow interrupts a spell being channelled, inflicts Silence, and negates the next cast made nearby.
 
-**13 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 4
+**14 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 7 · [Abilities](#abilities) 4
 
-Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
@@ -25,14 +25,15 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | --- | :--: | --- |
-| <a name="utility_dampening_oath" id="utility_dampening_oath"></a>**Dampening Oath**<br>Enemy spells cast within three tiles of you cost double mana.<br>`utility_dampening_oath` | Magic Defense 3 | — | **Dampening Oath** — Enemy spells cast within three tiles of you cost double mana. | — | `charm` | 13 | Found |
-| <a name="utility_empty_vessel" id="utility_empty_vessel"></a>**Empty Vessel**<br>Increase damage against enemies whose mana is spent.<br>`utility_empty_vessel` | Magic Defense 1 | — | **Empty Vessel** — Increase damage by 8 against a foe whose mana is 0. | — | `charm` | 13 | Found |
-| <a name="utility_spell_eater" id="utility_spell_eater"></a>**Spell Eater**<br>Magical blows land lighter on you, and refund you mana for the difference.<br>`utility_spell_eater` | Magic Defense 3 | — | **Spell Eater** — Magical blows land lighter on you, and the difference is refunded as mana. | — | `charm` `magical` | 13 | Found |
-| <a name="utility_bared_nerve" id="utility_bared_nerve"></a>**The Bared Nerve**<br>Raises magic defense by 5. Lowers defense by 4.<br>`utility_bared_nerve` | Defense -4<br>Magic Defense 5 | — | — | — | `charm` | 13 | Found |
-| <a name="utility_dry_word" id="utility_dry_word"></a>**The Dry Word**<br>Drains the mana of every silenced foe within 3, and hands it to you.<br>`utility_dry_word` | Magic Defense 2 | Centred on you · square 3 · 10 stamina · speed 5 | — | [Silenced](Statuses#status_silenced) | `signature` `arcane` | 13 | Signature relic |
-| <a name="utility_counter_magic" id="utility_counter_magic"></a>**Unraveller's Sigil**<br>Deflects one spell aimed at you, for mana. Then it goes on cooldown.<br>`utility_counter_magic` | Magic Defense 2 | — | **Counter Magic** — A single-target spell aimed at you is unravelled entirely, for mana. | — | `arcane` | 13 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_dampening_oath" id="utility_dampening_oath"></a>**Dampening Oath**<br>Enemy spells cast within three tiles of you cost double mana.<br>`utility_dampening_oath` | Magic Defense 3 | — | **Dampening Oath** — Enemy spells cast within three tiles of you cost double mana. | — | `charm` | 13 | Found | — |
+| <a name="utility_echoing_shell" id="utility_echoing_shell"></a>**Echoing Shell**<br>When a foe within 3 casts an ability, you become Idle.<br>`utility_echoing_shell` | — | — | **Echoing Shell** — When a foe within 3 casts an ability, you become Idle. | [Idle](Statuses#status_idle) | `charm` | 13 | Rift only | [Echo](Bestiary-Elemental#echo) |
+| <a name="utility_empty_vessel" id="utility_empty_vessel"></a>**Empty Vessel**<br>Increase damage against enemies whose mana is spent.<br>`utility_empty_vessel` | Magic Defense 1 | — | **Empty Vessel** — Increase damage by 8 against a foe whose mana is 0. | — | `charm` | 13 | Found | — |
+| <a name="utility_spell_eater" id="utility_spell_eater"></a>**Spell Eater**<br>Magical blows land lighter on you, and refund you mana for the difference.<br>`utility_spell_eater` | Magic Defense 3 | — | **Spell Eater** — Magical blows land lighter on you, and the difference is refunded as mana. | — | `charm` `magical` | 13 | Found | — |
+| <a name="utility_bared_nerve" id="utility_bared_nerve"></a>**The Bared Nerve**<br>Raises magic defense by 5. Lowers defense by 4.<br>`utility_bared_nerve` | Defense -4<br>Magic Defense 5 | — | — | — | `charm` | 13 | Found | — |
+| <a name="utility_dry_word" id="utility_dry_word"></a>**The Dry Word**<br>Drains the mana of every silenced foe within 3, and hands it to you.<br>`utility_dry_word` | Magic Defense 2 | Centred on you · square 3 · 10 stamina · speed 5 | — | [Silenced](Statuses#status_silenced) | `signature` `arcane` | 13 | Signature relic | — |
+| <a name="utility_counter_magic" id="utility_counter_magic"></a>**Unraveller's Sigil**<br>Deflects one spell aimed at you, for mana. Then it goes on cooldown.<br>`utility_counter_magic` | Magic Defense 2 | — | **Counter Magic** — A single-target spell aimed at you is unravelled entirely, for mana. | — | `arcane` | 13 | Found | — |
 
 ## Abilities
 

@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**25 bodies**, 21 of them fielded by the rift. Shallowest tier first.
+**28 bodies**, 24 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -153,6 +153,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Briarfloor](Items-Druid#ability_briarfloor) · [Thorn Whip](Items-Druid#ability_thorn_whip) · [Quickset](Items-Druid#ability_quickset) · [Mistlight](Items-Druid#ability_mistlight) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Rood Loft |
+
+## Evil Eye
+
+`character_evil_eye` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 40 | 0 | 20 | 3 | 0 | 10 | 3 | 6 | 4 | 4 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +2 · pierce −2 |
+| **Carries** | [Baleful Gaze](Items-Creature#weapon_baleful_gaze) *(opens with)* · [The Evil Eye](Items-Creature#utility_the_evil_eye) |
+| **Drops** | [Nazar](Items-Exorcist#utility_nazar) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Eyes in the Dark · The Evil Eye |
 
 ## Harpy
 
@@ -299,6 +315,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Coilwater · The Drowned Stair |
 
+## Green-Eyed Monster
+
+`character_green_eyed_monster` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 100 | 0 | 30 | 4 | 13 | 0 | 6 | 4 | 4 | 4 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · pierce +1 · slash +2 |
+| **Carries** | [Jealous Claws](Items-Creature#weapon_jealous_claws) *(opens with)* · [Green-Eyed Roar](Items-Creature#ability_green_eyed_roar) · [Which Doth Mock the Meat](Items-Creature#utility_mocks_the_meat) |
+| **Drops** | [Jealous Roar](Items-Barbarian#ability_jealous_roar) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Green-Eyed Monster |
+
 ## Hamadryad
 
 `character_hamadryad` · tier 3 · skirmish posture
@@ -379,6 +411,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Whip of Flame](Items-Knight#weapon_whip_of_flame) · [Shadow Mantle](Items-Assassin#utility_shadow_mantle) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | Too Deep |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 2×2 tiles |
+
+## Leviathan
+
+`character_leviathan` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 220 | 0 | 30 | 5 | 16 | 0 | 8 | 6 | 4 | 4 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · slash +2 |
+| **Carries** | [Leviathan's Jaws](Items-Creature#weapon_leviathan_jaws) *(opens with)* · [Under the Sand](Items-Creature#utility_under_the_sand) |
+| **Drops** | [Undertow](Items-Elementalist#ability_undertow) · [Leviathan's Wake](Items-Vanguard#armor_leviathans_wake) |
+| **As Envy's lieutenant, in queue order** | 1. [Undertow](Items-Elementalist#ability_undertow) · 2. [Leviathan's Wake](Items-Vanguard#armor_leviathans_wake) |
+| **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 2×2 tiles |
 
 ## Luxuria, Queen of the Succubi

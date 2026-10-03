@@ -6,15 +6,16 @@ An **earned crossing**, opened by Knight 12 and Rogue 12.
 
 > Opens a hole in the enemy line. Knockback strips guard and armor from the foe it pushes, leaving the gap for the rest of the party.
 
-**9 items** — [Armor](#armor) 1 · [Utility](#utility) 6 · [Abilities](#abilities) 2
+**10 items** — [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | :--: | --- | --- |
-| <a name="armor_breakers_harness" id="armor_breakers_harness"></a>**Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="armor_breakers_harness" id="armor_breakers_harness"></a>**Breaker's Harness**<br>Stuns any foe your shove slams into a wall or another body.<br>`armor_breakers_harness` | Defense 6 → 16<br>Movement -2 | **Breaker's Harness** — A shove that slams its victim into something Stuns them. | `heavy` | 12 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
+| <a name="armor_leviathans_wake" id="armor_leviathans_wake"></a>**Leviathan's Wake**<br>Tiles you leave become quicksand until your next turn.<br>`armor_leviathans_wake` | Defense 5 → 15<br>Movement -1 | — | `hide` | 12 | Rift only | **[Leviathan](Bestiary-Demon#leviathan)**<br>Envy lieutenant, #2 in the queue | cannot be stolen |
 
 ## Utility
 

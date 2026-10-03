@@ -4,13 +4,13 @@
 
 > **Construct** — Built to fight, and built by somebody. None of it chose to be here.
 
-**17 bodies**, 11 of them fielded by the rift. Shallowest tier first.
+**20 bodies**, 14 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus](#homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Earth Golem](#earth-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Tower-Giant](#tower-giant) · [Gold Golem](#gold-golem)
+[Reagent](#reagent) · [Gilded Page](#gilded-page) · [Homunculus (`character_homunculus`)](#homunculus-character_homunculus) · [Ordnance Sentry](#ordnance-sentry) · [Crucible Golem](#crucible-golem) · [Earth Golem](#earth-golem) · [Gilded Sworn](#gilded-sworn) · [Glass-Eater](#glass-eater) · [Mimic-of-Ash](#mimic-of-ash) · [Standard-Bearer](#standard-bearer) · [Stone Challenger](#stone-challenger) · [Brazen Head](#brazen-head) · [Homunculus (`character_red_homunculus`)](#homunculus-character_red_homunculus) · [Mimic](#mimic) · [The Breachward](#the-breachward) · [The Gallery](#the-gallery) · [The Second Self](#the-second-self) · [The Unwanted](#the-unwanted) · [Tower-Giant](#tower-giant) · [Gold Golem](#gold-golem)
 
 ## Reagent
 
@@ -39,7 +39,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | Gilt and Smoke · Gilt and Wing · Smoke and Gale · The Colours · The Display · The Gallery · The Rank · The Tide · *+2 more* |
 
-## Homunculus
+## Homunculus (`character_homunculus`)
 
 `character_homunculus` · tier 1
 
@@ -125,9 +125,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | impact −3 · slash +3 |
 | **Carries** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) *(opens with)* |
-| **As Envy's lieutenant, in queue order** | 1. [The Second Vessel](Items-Alchemist#utility_second_vessel) |
-| **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) · **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
-| **Stands in** | The Glass Field · The Unwanted |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Glass Field · The Lee of the Ridge · The Unwanted |
 
 ## Mimic-of-Ash
 
@@ -158,6 +157,53 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Gilded Standard](Items-Creature#utility_gilded_standard) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Gallery |
+
+## Stone Challenger
+
+`character_stone_challenger` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 60 | 0 | 20 | 3 | 10 | 0 | 7 | 3 | 3 | 4 | 5 | 2 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) *(opens with)* · [Turned to Stone](Items-Creature#utility_turned_to_stone) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Medusa's Garden |
+
+## Brazen Head
+
+`character_brazen_head` · tier 3 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 90 | 0 | 0 | 0 | 0 | 8 | 7 | 7 | 0 | 4 | 4 | 0 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Spoken: Time Is](Items-Creature#ability_time_is_spoken) *(opens with)* · [Spoken: Time Was](Items-Creature#ability_time_was_spoken) · [Spoken: Time Is Past](Items-Creature#ability_time_is_past_spoken) · [Brazen Voice](Items-Creature#utility_brazen_voice) |
+| **Drops** | [Time Was](Items-Theurge#ability_time_was) · [Time Is Past](Items-Artificer#utility_time_is_past) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Brazen Head |
+
+## Homunculus (`character_red_homunculus`)
+
+`character_red_homunculus` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 82 | 0 | 24 | 3 | 11 | 0 | 4 | 4 | 4 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | acid +2 · pierce +2 · slash −2 |
+| **Carries** | [Homunculus Fists](Items-Creature#weapon_homunculus_fists) *(opens with)* · [Red Stone Heart](Items-Creature#utility_red_stone_heart) |
+| **Drops** | [Stone Heart](Items-Apothecary#utility_stone_heart) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Brazen Head · The Red Stone |
 
 ## Mimic
 

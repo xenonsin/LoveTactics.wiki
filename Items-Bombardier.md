@@ -6,7 +6,7 @@ An **earned subclass**, opened by Alchemist 3.
 
 > Throws bombs at range. Each one leaves a hazard on the ground where it lands, and a blast sets off any other bomb near it.
 
-**12 items** — [Utility](#utility) 4 · [Abilities](#abilities) 4 · [Consumables](#consumables) 4
+**13 items** — [Utility](#utility) 4 · [Abilities](#abilities) 4 · [Consumables](#consumables) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -36,4 +36,5 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="consumable_ice_bomb" id="consumable_ice_bomb"></a>**Ice Bomb**<br>Inflicts Frozen in area.<br>`consumable_ice_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Frozen](Statuses#status_freeze) | 9 | `ice` | 15 | 295g | — |
 | <a name="consumable_lightning_bomb" id="consumable_lightning_bomb"></a>**Lightning Bomb**<br>Inflicts Stun in area.<br>`consumable_lightning_bomb` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Stun](Statuses#status_stun) | 9 | `lightning` | 11 | 225g | — |
 | <a name="consumable_puffball" id="consumable_puffball"></a>**Puffball**<br>Inflicts Swoon in area.<br>`consumable_puffball` | — | Tile · reach 3 · square 1 · 4 stamina · speed 4 | [Swoon](Statuses#status_swoon) | 9 | `poison` | 3 | Rift only | • [Swooncap Puffer](Bestiary-Demon#swooncap-puffer)<br>• [Swooncap Thurifer](Bestiary-Demon#swooncap-thurifer)<br>• [Swooncap Verger](Bestiary-Demon#swooncap-verger) |
+| <a name="consumable_unmasking_powder" id="consumable_unmasking_powder"></a>**Unmasking Powder**<br>Throw: every foe in a 3×3 is stripped of any shape it wears and Halted for a turn.<br>`consumable_unmasking_powder` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Halted](Statuses#status_halted) | 9 | — | 12 | Rift only | **[The Many Faced One](Bestiary-Humanoid#the-many-faced-one)**<br>Envy general, #3 in the queue |
 

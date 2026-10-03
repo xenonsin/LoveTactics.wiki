@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**25 bodies**, 14 of them fielded by the rift. Shallowest tier first.
+**28 bodies**, 17 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bone Wyrm](#bone-wyrm) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Miller's Ghost](#the-millers-ghost) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bone Wyrm](#bone-wyrm) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Sewn-Eyed Penitent](#sewn-eyed-penitent) · [Shade](#shade) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Miller's Ghost](#the-millers-ghost) · [The Patchwork](#the-patchwork) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -185,6 +185,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Masque · The Sire's Brood |
 
+## Sewn-Eyed Penitent
+
+`character_sewn_eyed_penitent` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 46 | 0 | 22 | 3 | 10 | 0 | 3 | 3 | 4 | 4 | 6 | 2 |
+
+| | |
+|---|---|
+| **Hide** | dark +2 · impact +2 · slash −2 |
+| **Carries** | [Penitent's Scourge](Items-Creature#weapon_penitents_scourge) *(opens with)* · [Sewn Eyes](Items-Creature#utility_sewn_eyes) |
+| **Drops** | [Iron Thread](Items-Inquisitor#utility_iron_thread) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Penitents · The Red Stone |
+
+## Shade
+
+`character_shade` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 36 | 0 | 20 | 3 | 0 | 9 | 2 | 6 | 5 | 5 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact −3 · pierce +1 · slash +2 |
+| **Carries** | [Shade's Touch](Items-Creature#weapon_shade_touch) *(opens with)* · [Cast by You](Items-Creature#utility_cast_by_you) |
+| **Drops** | [Shade Cloak](Items-Assassin#armor_shade_cloak) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Eyes in the Dark · The Lee of the Ridge · The Rippling Sand |
+
 ## Skeleton Archer
 
 `character_skeleton_archer` · Human · tier 2 · skirmish posture · [Hunter](Items-Hunter) shelf
@@ -321,6 +353,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Fireball](Items-Mage#ability_fireball) · [Grave-Cold](Items-Creature#utility_grave_cold) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Patchwork
+
+`character_patchwork` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 110 | 0 | 24 | 3 | 13 | 0 | 6 | 3 | 4 | 3 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact +3 · slash −3 |
+| **Carries** | [Sutured Arm](Items-Creature#weapon_sutured_arm) *(opens with)* · [Stitched to You](Items-Creature#utility_stitched_to_you) |
+| **Drops** | [Surgeon's Thread](Items-Apothecary#ability_surgeons_thread) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Patchwork |
 
 ## The Sire
 

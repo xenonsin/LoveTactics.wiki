@@ -5,13 +5,13 @@
 > **Djinn** — Spirits of the spire with no master in this world. They cast, and they will not stoop to fight.
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**16 bodies**, 11 of them fielded by the rift. Shallowest tier first.
+**18 bodies**, 13 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Djinni](#djinni) · [Earth Elemental](#earth-elemental) · [Ifrit](#ifrit) · [Wind Elemental](#wind-elemental) · [Great Djinn](#great-djinn) · [Marid](#marid) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
+[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Djinni](#djinni) · [Earth Elemental](#earth-elemental) · [Echo](#echo) · [Ifrit](#ifrit) · [Wind Elemental](#wind-elemental) · [Great Djinn](#great-djinn) · [Marid](#marid) · [Mirage](#mirage) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
 
 ## Fire Elemental
 
@@ -42,7 +42,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact −2 · slash +2 |
 | **Carries** | [Glass Shard](Items-Creature#weapon_glass_shard) *(opens with)* |
 | **Where** | **on the stair** at [floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy) · **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
-| **Stands in** | The Glass Field · The Second Self |
+| **Stands in** | Arachne's Loom · The Glass Field · The Kinslayer · The Patchwork · The Second Self |
 
 ## Ice Elemental
 
@@ -150,6 +150,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Echo
+
+`character_echo` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 40 | 30 | 10 | 2 | 0 | 9 | 2 | 6 | 4 | 5 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · pierce +1 · slash +2 · wind +2 |
+| **Carries** | [Borrowed Voice](Items-Creature#weapon_borrowed_voice) *(opens with)* · [Only Repeats](Items-Creature#utility_only_repeats) |
+| **Drops** | [Echoing Shell](Items-Spellbreaker#utility_echoing_shell) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Penitents |
+
 ## Ifrit
 
 `character_ifrit` · Djinn · tier 2 · skirmish posture
@@ -214,6 +230,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Tide |
 | **Notes** | no natural weapon at all: it cannot strike |
+
+## Mirage
+
+`character_mirage` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 0 | 30 | 4 | 0 | 14 | 5 | 7 | 4 | 4 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire +4 · ice −4 · impact −2 · slash +2 |
+| **Carries** | [Heat Shimmer](Items-Creature#weapon_heat_shimmer) *(opens with)* · [Which One Is Real](Items-Creature#utility_which_one_is_real) |
+| **Drops** | [Mirage Step](Items-Ninja#ability_mirage_step) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Mirage |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## The Long Winter
 

@@ -6,9 +6,15 @@ An **earned subclass**, opened by Rogue 3.
 
 > Steals with the strike. A blow takes an item, a buff or a stat off the target and gives it to you.
 
-**7 items** — [Utility](#utility) 3 · [Abilities](#abilities) 4
+**8 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Weapons
+
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_flaying_knife" id="weapon_flaying_knife"></a>**Flaying Knife**<br>Inflicts Bleed. A hit Halts the target for 1 turn, and you may cast one of its abilities this turn.<br>`weapon_flaying_knife` | Damage 13 → 23 | Enemy · reach 1 · 4 stamina · speed 2 | **Flaying Knife** — A hit lets you cast one of the target's abilities this turn. | [Bleed](Statuses#status_bleed)<br>[Halted](Statuses#status_halted) | `dagger` `pierce` `physical` `guile` `melee` | 12 | Rift only | [Skin-Thief](Bestiary-Humanoid#skin-thief) |
 
 ## Utility
 

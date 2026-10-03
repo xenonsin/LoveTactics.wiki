@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 11 and Hunter 11.
 
 > Strikes and moves on. Attacking frees a move afterwards, so you never end a turn standing where you swung.
 
-**24 items** — [Weapons](#weapons) 2 · [Armor](#armor) 2 · [Utility](#utility) 10 · [Abilities](#abilities) 10
+**25 items** — [Weapons](#weapons) 2 · [Armor](#armor) 3 · [Utility](#utility) 10 · [Abilities](#abilities) 10
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -19,10 +19,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | :--: | --- | --- |
-| <a name="armor_outriders_harness" id="armor_outriders_harness"></a>**Outrider's Harness**<br>If you have moved two tiles or more this turn, your attacks cannot be countered.<br>`armor_outriders_harness` | Defense 3 → 13<br>Movement -1 | **Outrider's Harness** — A blow you throw after covering two tiles or more cannot be answered. | `leather` | 11 | Found | — |
-| <a name="armor_plummet_cloak" id="armor_plummet_cloak"></a>**Plummet Cloak**<br>A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more.<br>`armor_plummet_cloak` | Defense 1 → 11<br>Resist wind 1 → 11<br>Movement -1 | **Plummet** — A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more. | `cloth` | 11 | Rift only | [Wyvern](Bestiary-Beast#wyvern) |
+| Item | Stats | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="armor_eel_skin_boots" id="armor_eel_skin_boots"></a>**Eel-Skin Boots**<br>Quicksand does not Mire you.<br>`armor_eel_skin_boots` | Defense 3 → 13<br>Movement -1 | — | [Mired](Statuses#status_mired) | `leather` | 11 | Rift only | [Sand-Eel](Bestiary-Beast#sand-eel) | immune to [Mired](Statuses#status_mired) |
+| <a name="armor_outriders_harness" id="armor_outriders_harness"></a>**Outrider's Harness**<br>If you have moved two tiles or more this turn, your attacks cannot be countered.<br>`armor_outriders_harness` | Defense 3 → 13<br>Movement -1 | **Outrider's Harness** — A blow you throw after covering two tiles or more cannot be answered. | — | `leather` | 11 | Found | — | — |
+| <a name="armor_plummet_cloak" id="armor_plummet_cloak"></a>**Plummet Cloak**<br>A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more.<br>`armor_plummet_cloak` | Defense 1 → 11<br>Resist wind 1 → 11<br>Movement -1 | **Plummet** — A blow thrown after covering three tiles or more this turn deals a quarter of your Damage more. | — | `cloth` | 11 | Rift only | [Wyvern](Bestiary-Beast#wyvern) | — |
 
 ## Utility
 

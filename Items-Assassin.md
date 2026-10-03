@@ -6,7 +6,7 @@ An **earned subclass**, opened by Rogue 5.
 
 > Kills one target and leaves. Blinks to a wounded foe, lands a strike that is certain to finish it, and returns to the tile you started on.
 
-**14 items** — [Weapons](#weapons) 2 · [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 4
+**16 items** — [Weapons](#weapons) 2 · [Armor](#armor) 2 · [Utility](#utility) 8 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -21,12 +21,14 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_shade_cloak" id="armor_shade_cloak"></a>**Shade Cloak**<br>While you stand beside a wall, you are Unseen.<br>`armor_shade_cloak` | Magic Defense 3 → 13<br>Movement -1 | **Shade Cloak** — While you stand beside a wall, you are Unseen. | `cloth` | 11 | Rift only | [Shade](Bestiary-Undead#shade) |
 | <a name="armor_stalkers_mantle" id="armor_stalkers_mantle"></a>**Stalker's Mantle**<br>The first blow you land in a fight, from a tile no foe can see, is a critical.<br>`armor_stalkers_mantle` | Defense 2 → 12<br>Movement -1 | **Stalker's Mantle** — The first blow you land in a fight, from a tile no foe can see, is a critical. | `leather` | 5 | Rift only | [Sabertooth](Bestiary-Beast#sabertooth) |
 
 ## Utility
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_hall_of_faces" id="utility_hall_of_faces"></a>**Hall of Faces**<br>Each foe you kill is a face. Spend one to become that foe for 2 turns; your health stays yours.<br>`utility_hall_of_faces` | — | Yourself · 6 stamina · speed 3 | **Faces of the Slain** — Each foe you kill leaves you its face for the rest of the fight. | [Stolen Face](Statuses#status_stolen_face) | `guile` `illusion` | 12 | Rift only | [Faceless Assassin](Bestiary-Humanoid#faceless-assassin) |
 | <a name="utility_shadow_mantle" id="utility_shadow_mantle"></a>**Shadow Mantle**<br>You cannot be targeted from more than 3 tiles away.<br>`utility_shadow_mantle` | — | — | **Shrouded** — Cannot be targeted from more than 3 tiles away. | — | `dark` | 7 | Rift only | [The Thing Under the Seam](Bestiary-Demon#the-thing-under-the-seam) |
 | <a name="utility_dipped_cap" id="utility_dipped_cap"></a>**The Dipped Cap**<br>A kill makes you Invisible until you act, and your next strike on a foe below half health is a certain critical.<br>`utility_dipped_cap` | — | — | **The Dipped Cap** — A kill makes you Invisible until you next act, and your next strike on a foe below half is a certain critical. | [Dipped](Statuses#status_dipped)<br>[Invisible](Statuses#status_invisible) | `trinket` | 8 | Rift only | [Redcap](Bestiary-Humanoid#redcap) |
 | <a name="utility_greyveil_cloak" id="utility_greyveil_cloak"></a>**The Greyveil Cloak**<br>Hides an ally from being targeted, and wards them against one magical blast.<br>`utility_greyveil_cloak` | Luck 2 | Ally · reach 4 · 12 mana · speed 2 | — | [Invisible](Statuses#status_invisible)<br>[Magical Barrier](Statuses#status_magical_barrier) | `dark` | 14 | Found | — |

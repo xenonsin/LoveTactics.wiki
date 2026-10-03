@@ -22,8 +22,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Furor, the Thousand-Armed | Unappeased |
 | **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
 | **10** | Sloth — her floor | Meltwater Reach | 32–35 | Acedia, the Unrelieved | the stair stands open |
-| **11** | Envy | Ribstone Waste | 35–38 | Glass-Eater | She wants what you are carrying |
-| **12** | Envy — her floor | Ribstone Waste | 38–41 | Livia, the Unborn | She wants what you are carrying |
+| **11** | Envy | Ribstone Waste | 35–38 | Leviathan | She wants what you are carrying |
+| **12** | Envy — her floor | Ribstone Waste | 38–41 | The Many Faced One | She wants what you are carrying |
 | **13** | Pride | Gallowglass Spire | 41–44 | Sublimitas, the Unequalled | She will not fight beneath herself |
 | **14** | Pride — her floor | Gallowglass Spire | 44–48 | Superbia, the Morning Star | She will not fight beneath herself |
 | **15** | The Hollow Crown | The Underworld | 48–50 | The Hollow Crown | — |
@@ -371,16 +371,25 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Ribstone Waste** (`desert`) · company level **35–38** · gate: She wants what you are carrying
 
-**Boss** — Glass-Eater: [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
+**Boss** — Leviathan: [Leviathan](Bestiary-Demon#leviathan), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
 
 **Who you meet**
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 100% | 87% | 2 |
-| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 100% | — | 5 |
-| [The Unwanted](Bestiary-Construct#the-unwanted) | Construct | — | 87% | 1 |
-| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 13% | 3 |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 29% | 10% | 2 |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 29% | — | 5 |
+| [Jackal Weigher](Bestiary-Beast#jackal-weigher) | Beast | 29% | — | 3 |
+| [Sand-Eel](Bestiary-Beast#sand-eel) | Beast | 29% | — | 3 |
+| [Shade](Bestiary-Undead#shade) | Undead | 29% | — | 2 |
+| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 14% | — | 1 |
+| [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) | Demon | 14% | — | 1 |
+| [The Patchwork](Bestiary-Undead#the-patchwork) | Undead | 14% | — | 1 |
+| [Medusa, the Gorgon](Bestiary-Humanoid#medusa-the-gorgon) | Humanoid | — | 69% | 1 |
+| [Stone Challenger](Bestiary-Construct#stone-challenger) | Construct | — | 69% | 3 |
+| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 10% | 3 |
+| [Mirage](Bestiary-Elemental#mirage) | Elemental | — | 10% | 1 |
+| [The Unwanted](Bestiary-Construct#the-unwanted) | Construct | — | 10% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
@@ -388,18 +397,39 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Ribstone Waste** (`desert`) · company level **38–41** · gate: She wants what you are carrying
 
-**Boss** — Livia, the Unborn: [Livia, the Unborn](Bestiary-Humanoid#livia-the-unborn), [Glass-Eater](Bestiary-Construct#glass-eater), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
+**Boss** — The Many Faced One: [The Many Faced One](Bestiary-Humanoid#the-many-faced-one), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
 
 **Who you meet**
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 100% | 87% | 5 |
-| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 100% | — | 1 |
-| [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash) | Construct | — | 87% | 1 |
-| [The Second Self](Bestiary-Construct#the-second-self) | Construct | — | 87% | 1 |
-| [Many-Faced King](Bestiary-Beast#many-faced-king) | Beast | — | 13% | 1 |
-| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 13% | 3 |
+| [Faceless](Bestiary-Humanoid#faceless) | Humanoid | 25% | — | 4 |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 24% | 19% | 5 |
+| [Doppelganger](Bestiary-Humanoid#doppelganger) | Humanoid | 16% | — | 1 |
+| [Sewn-Eyed Penitent](Bestiary-Undead#sewn-eyed-penitent) | Undead | 16% | — | 3 |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 16% | — | 1 |
+| [Shade](Bestiary-Undead#shade) | Undead | 12% | — | 2 |
+| [Echo](Bestiary-Elemental#echo) | Elemental | 11% | — | 1 |
+| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 10% | — | 1 |
+| [Mirror-Knight](Bestiary-Humanoid#mirror-knight) | Humanoid | 8% | 9% | 1 |
+| [Arachne](Bestiary-Beast#arachne) | Beast | 8% | — | 1 |
+| [Faceless Assassin](Bestiary-Humanoid#faceless-assassin) | Humanoid | 8% | — | 1 |
+| [Faceless Colossus](Bestiary-Humanoid#faceless-colossus) | Humanoid | 8% | — | 1 |
+| [The Mask-Maker](Bestiary-Humanoid#the-mask-maker) | Humanoid | 8% | — | 1 |
+| [Homunculus](Bestiary-Construct#homunculus-character_red_homunculus) | Construct | 5% | 9% | 2 |
+| [Faceless Champion](Bestiary-Humanoid#faceless-champion) | Humanoid | 5% | — | 1 |
+| [Skin-Thief](Bestiary-Humanoid#skin-thief) | Humanoid | 5% | — | 1 |
+| [Jackal Weigher](Bestiary-Beast#jackal-weigher) | Beast | 4% | — | 3 |
+| [Sand-Eel](Bestiary-Beast#sand-eel) | Beast | 4% | — | 3 |
+| [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) | Demon | 2% | — | 1 |
+| [The Patchwork](Bestiary-Undead#the-patchwork) | Undead | 2% | — | 1 |
+| [The Water Mirror](Bestiary-Humanoid#the-water-mirror) | Humanoid | — | 63% | 1 |
+| [Brazen Head](Bestiary-Construct#brazen-head) | Construct | — | 9% | 1 |
+| [Many-Faced King](Bestiary-Beast#many-faced-king) | Beast | — | 9% | 1 |
+| [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 9% | 3 |
+| [Mimic-of-Ash](Bestiary-Construct#mimic-of-ash) | Construct | — | 9% | 1 |
+| [The Kinslayer](Bestiary-Humanoid#the-kinslayer) | Humanoid | — | 9% | 1 |
+| [The Second Self](Bestiary-Construct#the-second-self) | Construct | — | 9% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 

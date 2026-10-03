@@ -6,7 +6,7 @@ An **earned subclass**, opened by Priest 3.
 
 > Undoes what the enemy has built. Banish removes a summon from the field outright, and rites strip enemy buffs and clear hazards.
 
-**10 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 6
+**11 items** — [Weapons](#weapons) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 6
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -18,11 +18,12 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | --- | :--: | --- |
-| <a name="utility_cleansing_ward" id="utility_cleansing_ward"></a>**Cleansing Ward**<br>Strips the first debuff to land on you, then goes on cooldown.<br>`utility_cleansing_ward` | Magic Defense 2 | — | **Cleansing Ward** — Shrugs off the first debuff to touch you, then goes on cooldown. | — | `ward` | 3 | Found |
-| <a name="utility_rite_unspoken" id="utility_rite_unspoken"></a>**The Rite Unspoken**<br>Banishes every summon within 3 and strips the ground of what was laid on it.<br>`utility_rite_unspoken` | Magic Defense 2 | Centred on you · square 3 · 15 mana · speed 6 | — | — | `signature` `holy` | 3 | Signature relic |
-| <a name="utility_stayed_hand" id="utility_stayed_hand"></a>**The Stayed Hand**<br>On dropping to 25% health: cleanse you and lift you out of reach.<br>`utility_stayed_hand` | Magic Defense 1 → 11 | — | **The Stayed Hand** — At the edge of death, cleanses its wearer and lifts them out of reach. | [Suspended](Statuses#status_suspended) | `holy` | 8 | Found |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="utility_cleansing_ward" id="utility_cleansing_ward"></a>**Cleansing Ward**<br>Strips the first debuff to land on you, then goes on cooldown.<br>`utility_cleansing_ward` | Magic Defense 2 | — | **Cleansing Ward** — Shrugs off the first debuff to touch you, then goes on cooldown. | — | `ward` | 3 | Found | — |
+| <a name="utility_nazar" id="utility_nazar"></a>**Nazar**<br>The first debuff or curse that would land on you each fight is turned aside.<br>`utility_nazar` | — | — | **Nazar** — The first debuff or curse that would land on you each fight is turned aside. | — | `ward` | 11 | Rift only | [Evil Eye](Bestiary-Demon#evil-eye) |
+| <a name="utility_rite_unspoken" id="utility_rite_unspoken"></a>**The Rite Unspoken**<br>Banishes every summon within 3 and strips the ground of what was laid on it.<br>`utility_rite_unspoken` | Magic Defense 2 | Centred on you · square 3 · 15 mana · speed 6 | — | — | `signature` `holy` | 3 | Signature relic | — |
+| <a name="utility_stayed_hand" id="utility_stayed_hand"></a>**The Stayed Hand**<br>On dropping to 25% health: cleanse you and lift you out of reach.<br>`utility_stayed_hand` | Magic Defense 1 → 11 | — | **The Stayed Hand** — At the edge of death, cleanses its wearer and lifts them out of reach. | [Suspended](Statuses#status_suspended) | `holy` | 8 | Found | — |
 
 ## Abilities
 

@@ -6,7 +6,7 @@ An **earned crossing**, opened by Mage 11 and Rogue 11.
 
 > Avoids the blow and answers it. Blinks out of reach, leaves a clone standing to take the hit, and stays unseen until the strike that kills.
 
-**11 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 5
+**15 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 9
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -28,11 +28,15 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="ability_mirror_image" id="ability_mirror_image"></a>**Mirror Image**<br>Plants a fragile double of you and turns you Invisible until your next turn.<br>`ability_mirror_image` | — | Tile · reach 1 · 8 mana · speed 4 | [Invisible](Statuses#status_invisible) | `illusion` `utility` | 14 | 695g | — |
-| <a name="ability_scatterlight" id="ability_scatterlight"></a>**Scatterlight**<br>Throws three doubles onto random nearby tiles, and swaps you into one of their places.<br>`ability_scatterlight` | — | Yourself · 14 mana · speed 5 | — | `illusion` `utility` | 12 | 610g | — |
-| <a name="ability_shadow_trade" id="ability_shadow_trade"></a>**Shadow Trade**<br>Trades places with one of your clones, at any distance.<br>`ability_shadow_trade` | — | Yourself · 6 mana · speed 2 | — | `illusion` `utility` | 11 | 300g | — |
-| <a name="ability_steel_thread" id="ability_steel_thread"></a>**Steel Thread**<br>Roots a foe within 4 and inflicts Mark.<br>`ability_steel_thread` | — | Enemy · reach 4 · 6 stamina · speed 3 | [Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `guile` `physical` | 11 | Rift only | [Oni Shadow](Bestiary-Humanoid#oni-shadow) |
-| <a name="ability_vanishing_strike" id="ability_vanishing_strike"></a>**Vanishing Strike**<br>Strikes a foe, slips back a tile, and turns you Invisible until your next turn.<br>`ability_vanishing_strike` | Damage 11 → 21 | Enemy · reach 1 · 7 stamina · speed 2 | [Invisible](Statuses#status_invisible) | `pierce` `physical` `guile` | 11 | 475g | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="ability_borrowed_face" id="ability_borrowed_face"></a>**Borrowed Face**<br>Once a fight, become the last foe you killed for 3 turns: its stats and kit replace yours. Your health stays yours.<br>`ability_borrowed_face` | — | Yourself · 6 stamina · speed 3 | **Faces of the Slain** — Each foe you kill leaves you its face for the rest of the fight. | [Stolen Face](Statuses#status_stolen_face) | `guile` `illusion` `utility` | 12 | Rift only | [Faceless](Bestiary-Humanoid#faceless) |
+| <a name="ability_doppel_step" id="ability_doppel_step"></a>**Doppel-Step**<br>Become an exact copy (stats and kit) of any body, ally or foe, until the end of your next turn. Your health stays yours.<br>`ability_doppel_step` | — | unit · reach 4 · 8 stamina · speed 3 | — | [Doppel-Step](Statuses#status_doppel_step) | `guile` `illusion` `utility` | 12 | Rift only | [Doppelganger](Bestiary-Humanoid#doppelganger) |
+| <a name="ability_mirage_step" id="ability_mirage_step"></a>**Mirage Step**<br>Leave an illusion on your tile and blink 3 tiles. A foe that targets the illusion wastes its action.<br>`ability_mirage_step` | — | Tile · reach 3 · 8 stamina · speed 3 | — | — | `illusion` `movement` | 11 | Rift only | [Mirage](Bestiary-Elemental#mirage) |
+| <a name="ability_mirror_image" id="ability_mirror_image"></a>**Mirror Image**<br>Plants a fragile double of you and turns you Invisible until your next turn.<br>`ability_mirror_image` | — | Tile · reach 1 · 8 mana · speed 4 | — | [Invisible](Statuses#status_invisible) | `illusion` `utility` | 14 | 695g | — |
+| <a name="ability_scatterlight" id="ability_scatterlight"></a>**Scatterlight**<br>Throws three doubles onto random nearby tiles, and swaps you into one of their places.<br>`ability_scatterlight` | — | Yourself · 14 mana · speed 5 | — | — | `illusion` `utility` | 12 | 610g | — |
+| <a name="ability_shadow_trade" id="ability_shadow_trade"></a>**Shadow Trade**<br>Trades places with one of your clones, at any distance.<br>`ability_shadow_trade` | — | Yourself · 6 mana · speed 2 | — | — | `illusion` `utility` | 11 | 300g | — |
+| <a name="ability_splitting_image" id="ability_splitting_image"></a>**Splitting Image**<br>Split into two of you for 2 turns, sharing one health pool. Both act.<br>`ability_splitting_image` | — | Tile · reach 1 · 12 mana · speed 4 | — | [Split](Statuses#status_split) | `illusion` `utility` | 12 | Rift only | **[The Many Faced One](Bestiary-Humanoid#the-many-faced-one)**<br>Envy general, #2 in the queue |
+| <a name="ability_steel_thread" id="ability_steel_thread"></a>**Steel Thread**<br>Roots a foe within 4 and inflicts Mark.<br>`ability_steel_thread` | — | Enemy · reach 4 · 6 stamina · speed 3 | — | [Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `guile` `physical` | 11 | Rift only | [Oni Shadow](Bestiary-Humanoid#oni-shadow) |
+| <a name="ability_vanishing_strike" id="ability_vanishing_strike"></a>**Vanishing Strike**<br>Strikes a foe, slips back a tile, and turns you Invisible until your next turn.<br>`ability_vanishing_strike` | Damage 11 → 21 | Enemy · reach 1 · 7 stamina · speed 2 | — | [Invisible](Statuses#status_invisible) | `pierce` `physical` `guile` | 11 | 475g | — |
 

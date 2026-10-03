@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 10 and Rogue 10.
 
 > Fights one foe at a time. A stance builds a bonus that grows for every turn you stay locked with the same opponent.
 
-**11 items** — [Weapons](#weapons) 3 · [Armor](#armor) 2 · [Utility](#utility) 3 · [Abilities](#abilities) 3
+**13 items** — [Weapons](#weapons) 3 · [Armor](#armor) 2 · [Utility](#utility) 5 · [Abilities](#abilities) 3
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -27,11 +27,13 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Utility
 
-| Item | Stats | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
-| <a name="utility_duelists_poise" id="utility_duelists_poise"></a>**Duelist's Poise**<br>While exactly one foe stands adjacent to you, your blows deal extra damage.<br>`utility_duelists_poise` | Skill 2 | **Duelist's Poise** — When you face exactly one adjacent foe, your blows deal extra damage. | — | `charm` | 11 | Found | [The Blood Countess](Bestiary-Undead#the-blood-countess) *(carried)* | — |
-| <a name="utility_duelists_spur" id="utility_duelists_spur"></a>**Duelist's Spur**<br>Start each battle Hasted.<br>`utility_duelists_spur` | — | — | [Hasted](Statuses#status_hasted) | `trinket` | 10 | Found | — | opens the fight with a boon |
-| <a name="utility_reading_the_blade" id="utility_reading_the_blade"></a>**Reading the Blade**<br>Increase damage by 1 per Tempo held. Blows on the foe you struck last bank Tempo; strike anyone else and it is gone.<br>`utility_reading_the_blade` | Speed 1 | **Watching the Shoulder** — Increase damage by 1 per point of Tempo held. | — | `charm` | 11 | Found | — | — |
+| Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_duelists_poise" id="utility_duelists_poise"></a>**Duelist's Poise**<br>While exactly one foe stands adjacent to you, your blows deal extra damage.<br>`utility_duelists_poise` | Skill 2 | — | **Duelist's Poise** — When you face exactly one adjacent foe, your blows deal extra damage. | — | `charm` | 11 | Found | [The Blood Countess](Bestiary-Undead#the-blood-countess) *(carried)* | — |
+| <a name="utility_duelists_spur" id="utility_duelists_spur"></a>**Duelist's Spur**<br>Start each battle Hasted.<br>`utility_duelists_spur` | — | — | — | [Hasted](Statuses#status_hasted) | `trinket` | 10 | Found | — | opens the fight with a boon |
+| <a name="utility_mask_of_champions" id="utility_mask_of_champions"></a>**Mask of Champions**<br>Carry three champions' reflexes: Untouchable, the Challenge, Answers Every Blow. Swap which one you wear once a turn.<br>`utility_mask_of_champions` | — | Yourself · speed 0 | **Mask of Champions** — Carry three champions' reflexes and wear one at a time. | [Answers Every Blow](Statuses#status_answers_every_blow)<br>[The Challenge](Statuses#status_the_challenge)<br>[Untouchable](Statuses#status_untouchable) | `guile` | 12 | Rift only | [Faceless Champion](Bestiary-Humanoid#faceless-champion) | — |
+| <a name="utility_reading_the_blade" id="utility_reading_the_blade"></a>**Reading the Blade**<br>Increase damage by 1 per Tempo held. Blows on the foe you struck last bank Tempo; strike anyone else and it is gone.<br>`utility_reading_the_blade` | Speed 1 | — | **Watching the Shoulder** — Increase damage by 1 per point of Tempo held. | — | `charm` | 11 | Found | — | — |
+| <a name="utility_the_mark" id="utility_the_mark"></a>**The Mark**<br>A foe that lands a killing blow on you takes 7 times that blow back.<br>`utility_the_mark` | — | — | **The Mark** — A foe that lands a killing blow on it takes 7 times a blow back. | — | `charm` | 12 | Rift only | [The Kinslayer](Bestiary-Humanoid#the-kinslayer) | — |
 
 ## Abilities
 

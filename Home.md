@@ -11,59 +11,59 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 302 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 67
-  - [Construct](Bestiary-Construct) — 17
-  - [Demon](Bestiary-Demon) — 25
-  - [Elemental](Bestiary-Elemental) — 16
-  - [Humanoid](Bestiary-Humanoid) — 138
+- **[Bestiary](Bestiary)** — all 328 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 71
+  - [Construct](Bestiary-Construct) — 20
+  - [Demon](Bestiary-Demon) — 28
+  - [Elemental](Bestiary-Elemental) — 18
+  - [Humanoid](Bestiary-Humanoid) — 149
   - [Object](Bestiary-Object) — 14
-  - [Undead](Bestiary-Undead) — 25
-- **[Statuses](Statuses)** — all 251 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1326 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 51
-  - [Apothecary](Items-Apothecary) — 8
-  - [Artificer](Items-Artificer) — 6
-  - [Assassin](Items-Assassin) — 14
-  - [Barbarian](Items-Barbarian) — 26
+  - [Undead](Bestiary-Undead) — 28
+- **[Statuses](Statuses)** — all 268 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1399 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 52
+  - [Apothecary](Items-Apothecary) — 10
+  - [Artificer](Items-Artificer) — 8
+  - [Assassin](Items-Assassin) — 16
+  - [Barbarian](Items-Barbarian) — 27
   - [Battlemage](Items-Battlemage) — 11
   - [Beastmaster](Items-Beastmaster) — 14
-  - [Bombardier](Items-Bombardier) — 12
-  - [Bulwark](Items-Bulwark) — 20
+  - [Bombardier](Items-Bombardier) — 13
+  - [Bulwark](Items-Bulwark) — 21
   - [Champion](Items-Champion) — 10
-  - [Creature](Items-Creature) — 363
+  - [Creature](Items-Creature) — 405
   - [Crusader](Items-Crusader) — 12
   - [Druid](Items-Druid) — 21
-  - [Duelist](Items-Duelist) — 11
-  - [Elementalist](Items-Elementalist) — 17
-  - [Exorcist](Items-Exorcist) — 10
+  - [Duelist](Items-Duelist) — 13
+  - [Elementalist](Items-Elementalist) — 18
+  - [Exorcist](Items-Exorcist) — 11
   - [Fighter](Items-Fighter) — 64
   - [Herbalist](Items-Herbalist) — 8
   - [Hunter](Items-Hunter) — 68
-  - [Inquisitor](Items-Inquisitor) — 11
+  - [Inquisitor](Items-Inquisitor) — 13
   - [Knight](Items-Knight) — 91
   - [Mage](Items-Mage) — 81
   - [Mammonite](Items-Mammonite) — 23
   - [Monk](Items-Monk) — 15
   - [Necromancer](Items-Necromancer) — 16
-  - [Ninja](Items-Ninja) — 11
+  - [Ninja](Items-Ninja) — 15
   - [Paladin](Items-Paladin) — 12
   - [Plague Knight](Items-Plague-Knight) — 8
   - [Poacher](Items-Poacher) — 12
-  - [Poisoner](Items-Poisoner) — 10
+  - [Poisoner](Items-Poisoner) — 11
   - [Priest](Items-Priest) — 62
   - [Rogue](Items-Rogue) — 46
   - [Saboteur](Items-Saboteur) — 10
-  - [Sentinel](Items-Sentinel) — 12
-  - [Shaman](Items-Shaman) — 23
-  - [Skirmisher](Items-Skirmisher) — 24
-  - [Spellbreaker](Items-Spellbreaker) — 13
-  - [Summoner](Items-Summoner) — 15
-  - [Theurge](Items-Theurge) — 12
-  - [Thief](Items-Thief) — 7
+  - [Sentinel](Items-Sentinel) — 13
+  - [Shaman](Items-Shaman) — 24
+  - [Skirmisher](Items-Skirmisher) — 25
+  - [Spellbreaker](Items-Spellbreaker) — 14
+  - [Summoner](Items-Summoner) — 17
+  - [Theurge](Items-Theurge) — 14
+  - [Thief](Items-Thief) — 8
   - [Totemist](Items-Totemist) — 6
   - [Trapper](Items-Trapper) — 13
-  - [Vanguard](Items-Vanguard) — 9
+  - [Vanguard](Items-Vanguard) — 10
   - [Warbrewer](Items-Warbrewer) — 8
   - [Warden](Items-Warden) — 11
   - [Warlord](Items-Warlord) — 19
