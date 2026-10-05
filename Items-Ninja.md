@@ -6,15 +6,16 @@ An **earned crossing**, opened by Mage 11 and Rogue 11.
 
 > Avoids the blow and answers it. Blinks out of reach, leaves a clone standing to take the hit, and stays unseen until the strike that kills.
 
-**15 items** — [Armor](#armor) 1 · [Utility](#utility) 5 · [Abilities](#abilities) 9
+**17 items** — [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 9
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="armor_smoke_mantle" id="armor_smoke_mantle"></a>**Smoke Mantle**<br>If you drew no blood last turn, you begin this one Invisible.<br>`armor_smoke_mantle` | Defense 3 → 13<br>Movement -1 | **Smoke Mantle** — Draw no blood on a turn and you open the next one Invisible. | `leather` `illusion` | 11 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_smoke_mantle" id="armor_smoke_mantle"></a>**Smoke Mantle**<br>If you drew no blood last turn, you begin this one Invisible.<br>`armor_smoke_mantle` | Defense 3 → 13<br>Movement -1 | **Smoke Mantle** — Draw no blood on a turn and you open the next one Invisible. | `leather` `illusion` | 11 | Found | — |
+| <a name="armor_whiteout_cloak" id="armor_whiteout_cloak"></a>**Whiteout Cloak**<br>Unseen to foes more than 2 tiles away.<br>`armor_whiteout_cloak` | Magic Defense 3 → 13<br>Movement -1 | **Whiteout** — Unseen to foes more than 2 tiles away. | `cloth` | 11 | Rift only | [The Dread of the Whiteout](Bestiary-Beast#the-dread-of-the-whiteout) |
 
 ## Utility
 
@@ -24,6 +25,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_decoy" id="utility_decoy"></a>**Decoy**<br>Plants a double and turns you Invisible until your next turn. A thief grabs this first.<br>`utility_decoy` | — | Tile · reach 1 · 8 stamina · speed 4 | — | [Invisible](Statuses#status_invisible) | `trick` `illusion` | 15 | Found | — | — |
 | <a name="utility_substitution" id="utility_substitution"></a>**Substitution**<br>Redirects a blow that would hit you onto a clone, swapping you to its tile.<br>`utility_substitution` | Luck 2 | — | **Substitution** — A blow that would land on you kills a standing clone instead, and the two of you trade places. | — | `charm` `illusion` | 11 | Found | — | — |
 | <a name="utility_fourth_shadow" id="utility_fourth_shadow"></a>**The Fourth Shadow**<br>Doubles your clones, then each one damages every foe beside it.<br>`utility_fourth_shadow` | Luck 2 | Yourself · 12 mana · speed 5 | — | — | `signature` `shadow` | 11 | Signature relic | — | — |
+| <a name="utility_the_hourglass" id="utility_the_hourglass"></a>**The Hourglass**<br>When a foe ends its turn beside you, reappear up to 4 tiles away. The tile you left sleeps whoever stops on it.<br>`utility_the_hourglass` | — | — | **Run Through the Glass** — When a foe ends its turn beside you, run out as sand and reform elsewhere. The tile you left sleeps whoever stops on it. | — | `charm` `earth` | 11 | Rift only | **[The Sandman](Bestiary-Elemental#the-sandman)**<br>Sloth lieutenant, #2 in the queue | cannot be stolen |
 | <a name="utility_quick_draw" id="utility_quick_draw"></a>**The Quick Draw**<br>Raises speed by 3. Every ability costs 2 more stamina.<br>`utility_quick_draw` | Speed 3 | — | — | — | `trinket` | 12 | Found | — | rewrites a rule: staminaSurcharge |
 
 ## Abilities

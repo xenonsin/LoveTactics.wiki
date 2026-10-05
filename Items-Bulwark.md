@@ -6,7 +6,7 @@ An **earned subclass**, opened by Knight 3.
 
 > Moves foes and holds ground. Knockback pushes a foe back and inflicts Halt where it lands, and your own stance makes you immovable.
 
-**21 items** — [Armor](#armor) 7 · [Utility](#utility) 9 · [Abilities](#abilities) 5
+**22 items** — [Armor](#armor) 8 · [Utility](#utility) 9 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -14,6 +14,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="armor_bailiffs_bar" id="armor_bailiffs_bar"></a>**Bailiff's Bar**<br>Defend also Braces every adjacent ally until your next turn.<br>`armor_bailiffs_bar` | Defense 3 → 13<br>Brace 8 → 18<br>Movement -1<br>Resist physical 2 | — | **The Barrier** — Its brace covers every ally beside it until its next turn. | — | `shield` | 10 | Rift only | [Bailiff](Bestiary-Demon#bailiff) | — |
 | <a name="armor_distended_girth" id="armor_distended_girth"></a>**Distended Girth**<br>Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff.<br>`armor_distended_girth` | Defense 2<br>Movement -1 | — | **Distended Girth** — Open with 3 meals (+2 defense, -1 movement each). Each quarter of health lost sheds one and a debuff. | [Full](Statuses#status_full) | `hide` | 4 | Rift only | — | — |
 | <a name="armor_emberwalk_greaves" id="armor_emberwalk_greaves"></a>**Emberwalk Greaves**<br>Fire and molten gold on the ground do not harm you.<br>`armor_emberwalk_greaves` | Defense 2 → 12<br>Movement -1 | — | **Emberwalk** — Fire and molten gold on the ground do not harm you. | — | `plate` | 6 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #5 in the queue | — |
 | <a name="armor_hollow_helm" id="armor_hollow_helm"></a>**Hollow Helm**<br>You cannot be Charmed, Taunted or made to Cower.<br>`armor_hollow_helm` | Defense 2 → 12<br>Movement -1 | — | — | [Charm](Statuses#status_charm)<br>[Cowering](Statuses#status_cowering)<br>[Taunt](Statuses#status_taunt) | `helm` | 5 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | immune to [Charm](Statuses#status_charm), [Cowering](Statuses#status_cowering), [Taunt](Statuses#status_taunt) |

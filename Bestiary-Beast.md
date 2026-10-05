@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**71 bodies**, 56 of them fielded by the rift. Shallowest tier first.
+**79 bodies**, 64 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Adder](#adder) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Raven](#raven) · [Sand-Eel](#sand-eel) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Jackal Weigher](#jackal-weigher) · [Lioness](#lioness) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Peacock-Basilisk](#peacock-basilisk) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Arachne](#arachne) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Griffin](#griffin) · [Lion](#lion) · [Meandering Stag](#meandering-stag) · [Ogre](#ogre) · [Phoenix](#phoenix) · [Sphinx](#sphinx) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Unicorn](#unicorn) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Adder](#adder) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Poppy-Moth](#poppy-moth) · [Raven](#raven) · [Sand-Eel](#sand-eel) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Ground Sloth](#ground-sloth) · [Jackal Weigher](#jackal-weigher) · [Lioness](#lioness) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Peacock-Basilisk](#peacock-basilisk) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Yeti](#yeti) · [Arachne](#arachne) · [Baku, the Dream-Eater](#baku-the-dream-eater) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Frost Worm](#frost-worm) · [Griffin](#griffin) · [Lion](#lion) · [Meandering Stag](#meandering-stag) · [Ogre (`character_ogre`)](#ogre-character_ogre) · [Ogre (`character_sloth_ogre`)](#ogre-character_sloth_ogre) · [Phoenix](#phoenix) · [Sphinx](#sphinx) · [The Dread of the Whiteout](#the-dread-of-the-whiteout) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Old Sloth](#the-old-sloth) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Unicorn](#unicorn) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -128,6 +128,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | acid +2 · ice −2 |
 | **Carries** | [Rejoin](Items-Creature#ability_rejoin) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Mossy Body](Items-Creature#utility_mossy_body) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Poppy-Moth
+
+`character_poppy_moth` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 16 | 3 | 3 | 0 | 1 | 3 | 5 | 4 | 4 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +2 |
+| **Carries** | [Moth Wings](Items-Creature#weapon_moth_wings) *(opens with)* · [Poppy Dust](Items-Creature#utility_poppy_dust) |
+| **Drops** | [Poppy Censer](Items-Apothecary#utility_poppy_censer) |
+| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Baku, the Dream-Eater · Poppy Fields · The Sleeping Wood |
 
 ## Raven
 
@@ -411,6 +427,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Gram](Items-Knight#weapon_gram) · [Aegishjalmur](Items-Warlord#armor_aegishjalmur) · [Wyrm's Venom](Items-Poisoner#ability_wyrms_venom) · [The Lindworm's Heart](Items-Hunter#utility_lindworm_heart) · [The Linden Leaf](Items-Bulwark#utility_linden_leaf) · [Every Hair Covered](Items-Mammonite#utility_every_hair_covered) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
+## Ground Sloth
+
+`character_ground_sloth` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 64 | 0 | 26 | 3 | 10 | 0 | 6 | 3 | 1 | 3 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · slash +2 |
+| **Carries** | [Ground Sloth Claws](Items-Creature#weapon_ground_sloth_claws) *(opens with)* · [Banked Turns](Items-Creature#utility_banked_turns) |
+| **Drops** | [Sleeper's Claws](Items-Monk#utility_sleepers_claws) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Can't Be Bothered · Glacier Grazers · The Old Sloth |
+
 ## Jackal Weigher
 
 `character_jackal_weigher` · tier 2 · aggressive posture
@@ -651,6 +683,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Flight · The High Glade · The Wyverns |
 
+## Yeti
+
+`character_yeti` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 56 | 0 | 24 | 3 | 11 | 0 | 5 | 4 | 4 | 4 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact +2 · pierce −2 |
+| **Carries** | [Yeti Claws](Items-Creature#weapon_yeti_claws) *(opens with)* · [Whiteout Roar](Items-Creature#utility_whiteout_roar) |
+| **Drops** | [Yeti-Hide Mantle](Items-Hunter#armor_yeti_hide_mantle) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Glacier Grazers · The Dread of the Whiteout · The White Road |
+
 ## Arachne
 
 `character_arachne` · tier 3 · aggressive posture
@@ -666,6 +714,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Weaver's Shuttle](Items-Theurge#utility_weavers_shuttle) |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
 | **Stands in** | Arachne's Loom |
+
+## Baku, the Dream-Eater
+
+`character_baku` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 0 | 26 | 4 | 12 | 0 | 7 | 8 | 4 | 5 | 6 | 5 |
+
+| | |
+|---|---|
+| **Hide** | dark +3 · impact +1 · pierce −3 · slash +2 |
+| **Carries** | [Baku's Tusks](Items-Creature#weapon_baku_tusks) *(opens with)* · [Dream-Eating](Items-Creature#utility_dream_eating) |
+| **Drops** | [Baku's Ward](Items-Exorcist#utility_bakus_ward) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Baku, the Dream-Eater |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Brood Queen
 
@@ -699,6 +764,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Scorched Glade |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Frost Worm
+
+`character_frost_worm` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 0 | 28 | 3 | 14 | 8 | 6 | 4 | 4 | 3 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | fire −4 · ice +4 · impact +2 · slash −2 |
+| **Carries** | [Frost Worm's Bite](Items-Creature#weapon_frost_worm_bite) *(opens with)* · [The Trill](Items-Creature#ability_the_trill) · [Rime Gut](Items-Creature#utility_rime_gut) |
+| **Drops** | [Worm's Trill](Items-Shaman#ability_worms_trill) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Deep Cold · The Trill |
 
 ## Griffin
 
@@ -750,7 +831,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Stands in** | The Meandering Stag |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles · no natural weapon at all: it cannot strike |
 
-## Ogre
+## Ogre (`character_ogre`)
 
 `character_ogre` · tier 3
 
@@ -763,6 +844,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | impact +4 · pierce −4 |
 | **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | stands on 2×2 tiles |
+
+## Ogre (`character_sloth_ogre`)
+
+`character_sloth_ogre` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 136 | 0 | 30 | 4 | 18 | 0 | 9 | 3 | 0 | 1 | 4 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact +4 · pierce −4 |
+| **Carries** | [Stone Fists](Items-Creature#weapon_stone_fists) *(opens with)* · [Can't Be Bothered](Items-Creature#ability_cant_be_bothered) |
+| **Drops** | [Ogre's Heave](Items-Barbarian#ability_ogres_heave) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Can't Be Bothered · The Heave |
 | **Notes** | stands on 2×2 tiles |
 
 ## Phoenix
@@ -798,6 +896,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Sphinx |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Dread of the Whiteout
+
+`character_dread_of_the_whiteout` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 104 | 0 | 32 | 4 | 13 | 0 | 6 | 5 | 4 | 5 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact +3 · pierce −3 |
+| **Carries** | [Yeti Claws](Items-Creature#weapon_yeti_claws) *(opens with)* · [The Whiteout](Items-Creature#utility_the_whiteout) · [Drag Into the White](Items-Creature#utility_drag_into_the_white) |
+| **Drops** | [Whiteout Cloak](Items-Ninja#armor_whiteout_cloak) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Dread of the Whiteout |
 
 ## The Godling
 
@@ -850,6 +964,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Larder |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## The Old Sloth
+
+`character_old_sloth` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 140 | 0 | 40 | 5 | 12 | 0 | 8 | 4 | 1 | 2 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · slash +3 |
+| **Carries** | [Megatherium Sweep](Items-Creature#weapon_megatherium_sweep) *(opens with)* · [Deep Bank](Items-Creature#utility_deep_bank) |
+| **Drops** | [Hibernal Hide](Items-Warden#armor_hibernal_hide) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Old Sloth |
+| **Notes** | stands on 2×2 tiles |
 
 ## The Sated
 

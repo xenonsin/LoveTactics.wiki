@@ -6,7 +6,7 @@ An **earned subclass**, opened by Rogue 7.
 
 > Spends gold as a combat resource. Coin buys damage, tempo and your own survival, and every blow you land banks more of it.
 
-**23 items** — [Armor](#armor) 1 · [Utility](#utility) 11 · [Abilities](#abilities) 11
+**25 items** — [Armor](#armor) 1 · [Utility](#utility) 13 · [Abilities](#abilities) 11
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -20,6 +20,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_bridge_tax" id="utility_bridge_tax"></a>**Bridge Tax**<br>A foe that uses an ability within 2 of you is struck first.<br>`utility_bridge_tax` | — | — | **Bridge Tax** — A foe that uses an ability within 2 of you is struck first, for a swing's stamina. | — | `charm` | 9 | Rift only | [Toll-Troll](Bestiary-Humanoid#toll-troll) | — |
 | <a name="utility_every_hair_covered" id="utility_every_hair_covered"></a>**Every Hair Covered**<br>Each heap of gold you loot increases your defense for the fight.<br>`utility_every_hair_covered` | — | — | **Every Hair Covered** — Each heap of gold you loot increases your defense for the fight. | — | `guile` | 7 | Rift only | — | — |
 | <a name="utility_gilded_belly" id="utility_gilded_belly"></a>**Gilded Belly**<br>Increase defense and magic defense by 2 per 100 gold held (up to 10). Winding up, lose it and take pierce as critical.<br>`utility_gilded_belly` | — | — | **Crusted in Gold** — Increase defense and magic defense by 2 per 100 gold held (up to 10). Winding up, lose it and take pierce as critical. | — | `relic` | 7 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #1 in the queue | cannot be stolen |
 | <a name="utility_gilt_plating" id="utility_gilt_plating"></a>**Gilt Plating**<br>Two gilt plates (+2 Defense each). An impact blow knocks one off as a coin heap; step on it to wear it again.<br>`utility_gilt_plating` | — | — | **Shed Plate** — Opens the fight plated. An impact blow knocks a plate off beside you. | [Gilt Plate](Statuses#status_gilt_plate) | `trinket` | 7 | Found | [Gold Golem](Bestiary-Construct#gold-golem) | — |
@@ -30,6 +31,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_spilled_purse" id="utility_spilled_purse"></a>**Spilled Purse**<br>A foe you kill leaves a coin heap where it fell.<br>`utility_spilled_purse` | — | — | **Spilled Purse** — A foe you kill leaves a coin heap where it fell. | — | `trinket` | 7 | Rift only | [Gold Golem](Bestiary-Construct#gold-golem) | — |
 | <a name="utility_still_hungry" id="utility_still_hungry"></a>**Still Hungry**<br>Bites an adjacent foe for more the more your company is carrying, and holds six finds more.<br>`utility_still_hungry` | — | Enemy · reach 1 · 8 stamina · speed 4 | — | — | `charm` | 7 | Rift only | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
 | <a name="utility_tally_stick" id="utility_tally_stick"></a>**The Tally Stick**<br>Increase damage by 1 per 250 gold your company holds, up to 10. Increase damage by 3 per item taken this battle.<br>`utility_tally_stick` | Defense 1 → 11 | — | **The Tally** — Increase damage by 1 per 250 gold your company holds, up to 10. Increase damage by 3 per item taken this battle. | — | `relic` | 7 | Rift only | **[Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king)**<br>Greed lieutenant, #1 in the queue | cannot be stolen |
+| <a name="utility_toll_ledger" id="utility_toll_ledger"></a>**Toll Ledger**<br>A foe that uses an ability within 3 of you is Rooted on its next turn.<br>`utility_toll_ledger` | — | — | **Toll of Hours** — An ability used within its reach costs its user its next move: Rooted on its next turn. | — | `charm` | 10 | Rift only | [Mora, the Tollkeeper](Bestiary-Demon#mora-the-tollkeeper) | — |
 | <a name="utility_with_interest" id="utility_with_interest"></a>**With Interest**<br>One blow for every coin you have spent this fight. The gold does not come back.<br>`utility_with_interest` | Damage 2 | Enemy · reach 4 · 8 stamina · speed 5 | — | — | `signature` `impact` | 7 | Signature relic | — | — |
 
 ## Abilities

@@ -6,7 +6,7 @@ An **earned crossing**, opened by Hunter 9 and Mage 9.
 
 > Binds spirits into things and makes them stay. Into the ground, where each one fights on its own -- or into a body's gear, where it becomes a curse.
 
-**24 items** — [Weapons](#weapons) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 13
+**25 items** — [Weapons](#weapons) 2 · [Utility](#utility) 9 · [Abilities](#abilities) 14
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -48,4 +48,5 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_rouse_the_binding" id="ability_rouse_the_binding"></a>**Rouse the Binding**<br>Wakes the caster's worst hex to strike: increase damage by 15% per point of depth.<br>`ability_rouse_the_binding` | Damage 12 → 22 | Enemy · reach 3 · 8 mana · speed 5 | — | `dark` `magical` | 10 | 520g | — |
 | <a name="ability_sink_the_anchor" id="ability_sink_the_anchor"></a>**Sink the Anchor**<br>Binds The Anchor into a foe's kit: that body cannot move at all.<br>`ability_sink_the_anchor` | — | Enemy · reach 2 · 16 mana · speed 10 | — | `dark` `magical` | 9 | 255g | — |
 | <a name="ability_speak_for_them" id="ability_speak_for_them"></a>**Speak for Them**<br>Silences every adjacent enemy for one turn per hex the caster carries.<br>`ability_speak_for_them` | — | Centred on you · square 1 · 9 mana · speed 6 | [Silenced](Statuses#status_silenced) | `dark` `magical` | 9 | 495g | — |
+| <a name="ability_worms_trill" id="ability_worms_trill"></a>**Worm's Trill**<br>Channeled: every foe in area falls Asleep.<br>`ability_worms_trill` | — | Centred on you · diamond 3 · 14 mana · speed 5 · wind-up 5 | [Sleep](Statuses#status_sleep) | `ice` `magical` | 9 | Rift only | [Frost Worm](Bestiary-Beast#frost-worm) |
 

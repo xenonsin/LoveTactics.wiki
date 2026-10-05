@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**28 bodies**, 24 of them fielded by the rift. Shallowest tier first.
+**34 bodies**, 29 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [Alraune Anchoress](#alraune-anchoress) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -268,6 +268,36 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Nave · The Ossuary |
 
+## The Due
+
+`character_the_due` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 32 | 0 | 20 | 4 | 8 | 0 | 2 | 2 | 6 | 8 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact −1 · slash +1 |
+| **Carries** | [Due's Claws](Items-Creature#weapon_dues_claws) *(opens with)* |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Toll-Collector
+
+`character_toll_collector` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 24 | 3 | 9 | 0 | 4 | 3 | 4 | 4 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +2 |
+| **Carries** | [Toll Pike](Items-Creature#weapon_toll_pike) *(opens with)* · [Exit Fee](Items-Creature#utility_exit_fee) |
+| **Drops** | [Collector's Pike](Items-Knight#weapon_collectors_pike) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Mora, the Tollkeeper · The Outriders · The Toll Wood · The Tollgate |
+
 ## Alraune Anchoress
 
 `character_alraune_anchoress` · tier 3 · guard posture
@@ -283,6 +313,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Pit Grows](Items-Druid#utility_the_pit_grows) · [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Censer of the Grasping Hollow](Items-Priest#weapon_censer_of_the_grasping_hollow) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Anchorhold |
+
+## Bailiff
+
+`character_bailiff` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 88 | 0 | 26 | 3 | 11 | 0 | 7 | 4 | 3 | 3 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact −4 · pierce +1 · slash +3 |
+| **Carries** | [Gate-Bar](Items-Creature#weapon_gate_bar) *(opens with)* · [The Barrier](Items-Creature#utility_the_barrier) · [Exit Fee](Items-Creature#utility_exit_fee) |
+| **Drops** | [Bailiff's Bar](Items-Bulwark#armor_bailiffs_bar) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Mora, the Tollkeeper · The Toll Wood · The Tollgate |
 
 ## Demon Champion
 
@@ -363,6 +409,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Eyrie |
 
+## Outrider
+
+`character_outrider` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 88 | 0 | 30 | 4 | 12 | 0 | 5 | 4 | 5 | 5 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +2 |
+| **Carries** | [Ride Past](Items-Creature#weapon_ride_past) *(opens with)* · [Exit Fee](Items-Creature#utility_exit_fee) |
+| **Drops** | [Passing Lance](Items-Vanguard#weapon_passing_lance) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Outriders |
+
 ## Succubus Abbess
 
 `character_succubus_abbess` · tier 3 · skirmish posture
@@ -395,6 +457,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Deaf Heart](Items-Priest#utility_deaf_heart) · [Held Note](Items-Priest#utility_held_note) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Lorelei's Rock |
+
+## The Noonday Demon
+
+`character_noonday_demon` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 0 | 24 | 3 | 12 | 0 | 4 | 6 | 4 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · ice −3 |
+| **Carries** | [Heat of the Day](Items-Creature#weapon_heat_of_the_day) *(opens with)* · [Noonday Haze](Items-Creature#utility_noonday_haze) |
+| **Drops** | [Meridian Charm](Items-Inquisitor#utility_meridian_charm) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Past Caring · The Long Afternoon |
 
 ## The Thing Under the Seam
 
@@ -445,6 +523,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **As Lust's general, in queue order** | 1. [Reliquary of the Unbidden](Items-Rogue#utility_reliquary_unbidden) · 2. [Changing Partners](Items-Skirmisher#ability_changing_partners) · 3. [Smelling Salts](Items-Alchemist#utility_smelling_salts) · 4. [The Saint's Chalice](Items-Priest#utility_saints_chalice) |
 | **Where** | **on the stair** at [floor 4](The-Rift#floor-4--lust) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Mora, the Tollkeeper
+
+`character_mora` · tier 4 · holdGround posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 180 | 0 | 20 | 2 | 0 | 0 | 9 | 8 | 2 | 3 | 4 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −4 · pierce +2 · slash +2 |
+| **Carries** | [Toll of Hours](Items-Creature#utility_toll_of_hours) · [Exit Fee](Items-Creature#utility_exit_fee) |
+| **Drops** | [Toll Ledger](Items-Mammonite#utility_toll_ledger) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Mora, the Tollkeeper |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles · no natural weapon at all: it cannot strike |
 
 ## The Hollow Crown
 

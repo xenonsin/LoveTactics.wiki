@@ -20,8 +20,8 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | **6** | Greed — her floor | Goldvein Deeps | 19–22 | Avaritia, the Unspent | the stair stands open |
 | **7** | Wrath | Cinderfall Flows | 22–25 | Oni General | Unappeased |
 | **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Furor, the Thousand-Armed | Unappeased |
-| **9** | Sloth | Meltwater Reach | 28–32 | The Long Winter | the stair stands open |
-| **10** | Sloth — her floor | Meltwater Reach | 32–35 | Acedia, the Unrelieved | the stair stands open |
+| **9** | Sloth | Meltwater Reach | 28–32 | The Sandman | the stair stands open |
+| **10** | Sloth — her floor | Meltwater Reach | 32–35 | Desidia, the Dreamer | the stair stands open |
 | **11** | Envy | Ribstone Waste | 35–38 | Leviathan | She wants what you are carrying |
 | **12** | Envy — her floor | Ribstone Waste | 38–41 | The Many Faced One | She wants what you are carrying |
 | **13** | Pride | Gallowglass Spire | 41–44 | Sublimitas, the Unequalled | She will not fight beneath herself |
@@ -337,15 +337,30 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Meltwater Reach** (`tundra`) · company level **28–32** · gate: the stair stands open
 
-**Boss** — The Long Winter: [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×6
+**Boss** — The Sandman: [The Sandman](Bestiary-Elemental#the-sandman), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×7
 
 **Who you meet**
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 100% | 1 |
-| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 100% | 1 |
-| [Snowdrift Slime](Bestiary-Beast#snowdrift-slime) | Beast | — | 100% | 2 |
+| [Bog Body](Bestiary-Undead#bog-body) | Undead | 38% | — | 3 |
+| [Ground Sloth](Bestiary-Beast#ground-sloth) | Beast | 25% | 10% | 2 |
+| [Yeti](Bestiary-Beast#yeti) | Beast | 25% | 10% | 2 |
+| [The Noonday Demon](Bestiary-Demon#the-noonday-demon) | Demon | 25% | — | 1 |
+| [Troll](Bestiary-Humanoid#troll) | Humanoid | 25% | — | 1 |
+| [Cairn-Keeper](Bestiary-Undead#cairn-keeper) | Undead | 13% | — | 1 |
+| [Frost Worm](Bestiary-Beast#frost-worm) | Beast | 13% | — | 1 |
+| [Ogre](Bestiary-Beast#ogre-character_sloth_ogre) | Beast | 13% | — | 1 |
+| [Toll-Troll](Bestiary-Humanoid#toll-troll) | Humanoid | 13% | — | 1 |
+| [Troll Scarlord](Bestiary-Humanoid#troll-scarlord) | Humanoid | 13% | — | 1 |
+| [Yuki-onna](Bestiary-Humanoid#yuki-onna) | Humanoid | 13% | — | 1 |
+| [Ice Elemental](Bestiary-Elemental#ice-elemental) | Elemental | — | 69% | 2 |
+| [The Snow Queen](Bestiary-Elemental#the-snow-queen) | Elemental | — | 69% | 1 |
+| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 10% | 1 |
+| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 10% | 1 |
+| [Snowdrift Slime](Bestiary-Beast#snowdrift-slime) | Beast | — | 10% | 2 |
+| [The Dread of the Whiteout](Bestiary-Beast#the-dread-of-the-whiteout) | Beast | — | 10% | 1 |
+| [The Old Sloth](Bestiary-Beast#the-old-sloth) | Beast | — | 10% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 
@@ -353,17 +368,36 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 > **Meltwater Reach** (`tundra`) · company level **32–35** · gate: the stair stands open
 
-**Boss** — Acedia, the Unrelieved: [Acedia, the Unrelieved](Bestiary-Humanoid#acedia-the-unrelieved), [The Long Winter](Bestiary-Elemental#the-long-winter), [Ice Elemental](Bestiary-Elemental#ice-elemental) ×5
+**Boss** — Desidia, the Dreamer: [Desidia, the Dreamer](Bestiary-Humanoid#desidia-the-dreamer), [The Mare](Bestiary-Undead#the-mare), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×5
 
 **Who you meet**
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Ice Elemental](Bestiary-Elemental#ice-elemental) | Elemental | — | 87% | 2 |
-| [The Long Winter](Bestiary-Elemental#the-long-winter) | Elemental | — | 87% | 1 |
-| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 13% | 1 |
-| [Glacier King](Bestiary-Beast#glacier-king) | Beast | — | 13% | 1 |
-| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 13% | 2 |
+| [Toll-Collector](Bestiary-Demon#toll-collector) | Demon | 33% | 69% | 3 |
+| [Bailiff](Bestiary-Demon#bailiff) | Demon | 22% | 69% | 1 |
+| [Ice Elemental](Bestiary-Elemental#ice-elemental) | Elemental | 22% | 10% | 2 |
+| [Poppy-Moth](Bestiary-Beast#poppy-moth) | Beast | 22% | 10% | 4 |
+| [The Mare](Bestiary-Undead#the-mare) | Undead | 22% | — | 1 |
+| [The Old Spruce](Bestiary-Elemental#the-old-spruce) | Elemental | 22% | — | 1 |
+| [Troll](Bestiary-Humanoid#troll) | Humanoid | 14% | — | 2 |
+| [Frost Worm](Bestiary-Beast#frost-worm) | Beast | 13% | — | 1 |
+| [Ogre](Bestiary-Beast#ogre-character_sloth_ogre) | Beast | 13% | — | 1 |
+| [Troll Scarlord](Bestiary-Humanoid#troll-scarlord) | Humanoid | 13% | — | 1 |
+| [Yuki-onna](Bestiary-Humanoid#yuki-onna) | Humanoid | 13% | — | 1 |
+| [Outrider](Bestiary-Demon#outrider) | Demon | 11% | — | 2 |
+| [Bog Body](Bestiary-Undead#bog-body) | Undead | 5% | — | 3 |
+| [Ground Sloth](Bestiary-Beast#ground-sloth) | Beast | 3% | — | 2 |
+| [The Noonday Demon](Bestiary-Demon#the-noonday-demon) | Demon | 3% | — | 1 |
+| [Yeti](Bestiary-Beast#yeti) | Beast | 3% | — | 2 |
+| [Cairn-Keeper](Bestiary-Undead#cairn-keeper) | Undead | 2% | — | 1 |
+| [Toll-Troll](Bestiary-Humanoid#toll-troll) | Humanoid | 2% | — | 1 |
+| [Mora, the Tollkeeper](Bestiary-Demon#mora-the-tollkeeper) | Demon | — | 69% | 1 |
+| [Baku, the Dream-Eater](Bestiary-Beast#baku-the-dream-eater) | Beast | — | 10% | 1 |
+| [Frost Slime](Bestiary-Beast#frost-slime) | Beast | — | 10% | 1 |
+| [Glacier King](Bestiary-Beast#glacier-king) | Beast | — | 10% | 1 |
+| [Rime Slime](Bestiary-Beast#rime-slime) | Beast | — | 10% | 2 |
+| [The Long Winter](Bestiary-Elemental#the-long-winter) | Elemental | — | 10% | 1 |
 
 _A share is how many of that kind of fight on this floor the body stands in, by the pool's weights._
 

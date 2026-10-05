@@ -6,7 +6,7 @@ An **earned subclass**, opened by Mage 3.
 
 > Lays sigils that change spells. A sigil tile reshapes any spell cast beside it, making it twinned, farther, faster or safer.
 
-**18 items** — [Utility](#utility) 11 · [Abilities](#abilities) 7
+**19 items** — [Utility](#utility) 12 · [Abilities](#abilities) 7
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -25,6 +25,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_overreach" id="utility_overreach"></a>**The Overreach**<br>Raises magic damage by 3. Every cast costs 3 more mana.<br>`utility_overreach` | Magic Damage 3 | — | — | — | `charm` | 12 | Found | — | rewrites a rule: manaSurcharge |
 | <a name="utility_tidewalker_boots" id="utility_tidewalker_boots"></a>**Tidewalker Boots**<br>Leaves Rain on every tile you step off; crossers are left Wet.<br>`utility_tidewalker_boots` | Movement 1 | — | — | — | `boots` `water` | 6 | Found | — | — |
 | <a name="utility_twinned_sigil" id="utility_twinned_sigil"></a>**Twinned Sigil**<br>Adjacent single-target magic also strikes one foe beside its target.<br>`utility_twinned_sigil` | Magic Damage 2 | — | — | — | `arcane` `sigil` | 7 | Found | — | — |
+| <a name="utility_white_silence" id="utility_white_silence"></a>**White Silence**<br>Foes within 3 that end a turn without moving gain Drowsy. At 3 Drowsy they fall Asleep.<br>`utility_white_silence` | — | — | **Snow-Sleep** — A foe that ends its turn within 3 without having moved gains Drowsy. At 3 Drowsy it falls Asleep. | [Drowsy](Statuses#status_drowsy) | `charm` `ice` | 9 | Rift only | [Yuki-onna](Bestiary-Humanoid#yuki-onna) | — |
 
 ## Abilities
 

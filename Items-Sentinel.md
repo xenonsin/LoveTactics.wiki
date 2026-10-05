@@ -6,9 +6,15 @@ An **earned subclass**, opened by Knight 5.
 
 > Takes the hits meant for someone else. Attacks aimed at an adjacent ally are redirected onto you instead.
 
-**13 items** — [Armor](#armor) 3 · [Utility](#utility) 6 · [Abilities](#abilities) 4
+**14 items** — [Weapons](#weapons) 1 · [Armor](#armor) 3 · [Utility](#utility) 6 · [Abilities](#abilities) 4
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Weapons
+
+| Item | Stats | Use | Traits | Hands | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_peat_black_spear" id="weapon_peat_black_spear"></a>**Peat-Black Spear**<br>Skewers the two tiles directly in front of you. A foe that ends its turn in your reach is struck.<br>`weapon_peat_black_spear` | Damage 12 → 22 | Tile · reach 1 · line 2 · 8 stamina · speed 3 | **Peat-Black Spear** — A foe that ends its turn in your reach is struck. | 2 | `spear` `pierce` `physical` `melee` | 9 | Rift only | [Bog Body](Bestiary-Undead#bog-body) |
 
 ## Armor
 

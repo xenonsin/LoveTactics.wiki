@@ -6,9 +6,15 @@ An **earned crossing**, opened by Knight 12 and Rogue 12.
 
 > Opens a hole in the enemy line. Knockback strips guard and armor from the foe it pushes, leaving the gap for the rest of the party.
 
-**10 items** — [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 2
+**11 items** — [Weapons](#weapons) 1 · [Armor](#armor) 2 · [Utility](#utility) 6 · [Abilities](#abilities) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Weapons
+
+| Item | Stats | Use | Hands | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | :--: | --- | :--: | --- | --- |
+| <a name="weapon_passing_lance" id="weapon_passing_lance"></a>**Passing Lance**<br>Charge up to 4 tiles in a line through foes, striking each, and end beyond them.<br>`weapon_passing_lance` | Damage 13 → 23 | Tile · reach 1 · line 4 · 10 stamina · speed 4 | 2 | `spear` `pierce` `physical` `melee` | 12 | Rift only | [Outrider](Bestiary-Demon#outrider) |
 
 ## Armor
 

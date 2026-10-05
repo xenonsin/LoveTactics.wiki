@@ -5,13 +5,13 @@
 > **Djinn** — Spirits of the spire with no master in this world. They cast, and they will not stoop to fight.
 > **Elemental** — An element with an outline around it. What it is made of is what answers it.
 
-**18 bodies**, 13 of them fielded by the rift. Shallowest tier first.
+**21 bodies**, 16 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Djinni](#djinni) · [Earth Elemental](#earth-elemental) · [Echo](#echo) · [Ifrit](#ifrit) · [Wind Elemental](#wind-elemental) · [Great Djinn](#great-djinn) · [Marid](#marid) · [Mirage](#mirage) · [The Long Winter](#the-long-winter) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental)
+[Fire Elemental](#fire-elemental) · [Glass-Mote](#glass-mote) · [Ice Elemental](#ice-elemental) · [Lightning Elemental](#lightning-elemental) · [Water Elemental](#water-elemental) · [Arc](#arc) · [Blaze](#blaze) · [Djinni](#djinni) · [Earth Elemental](#earth-elemental) · [Echo](#echo) · [Ifrit](#ifrit) · [Wind Elemental](#wind-elemental) · [Great Djinn](#great-djinn) · [Marid](#marid) · [Mirage](#mirage) · [The Long Winter](#the-long-winter) · [The Old Spruce](#the-old-spruce) · [Thunderhead](#thunderhead) · [Whirl Elemental](#whirl-elemental) · [The Sandman](#the-sandman) · [The Snow Queen](#the-snow-queen)
 
 ## Fire Elemental
 
@@ -56,8 +56,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −4 · ice +2 · impact −2 · slash +2 |
 | **Carries** | [Frost Fists](Items-Creature#weapon_frost_fists) |
-| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
-| **Stands in** | The Long Winter |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Ride by Night · The Deep Cold · The Long Winter · The Snow Queen |
 
 ## Lightning Elemental
 
@@ -260,10 +260,26 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | fire −8 · ice +4 · impact −4 · slash +4 |
 | **Carries** | [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) *(opens with)* · [The Long Dark](Items-Creature#utility_long_dark) |
-| **As Sloth's lieutenant, in queue order** | 1. [The Unblown Horn](Items-Knight#utility_unblown_horn) |
-| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | The Long Winter |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## The Old Spruce
+
+`character_old_spruce` · tier 3 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 140 | 0 | 0 | — | 0 | 0 | 6 | 6 | 0 | 3 | 1 | 0 |
+
+| | |
+|---|---|
+| **Hide** | fire −8 · impact −4 · slash +4 |
+| **Carries** | [Will Not Be Hurried](Items-Creature#utility_will_not_be_hurried) |
+| **Drops** | [Spruce Staff](Items-Druid#weapon_spruce_staff) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Sleeping Wood · The Toll Wood |
+| **Notes** | no downed window — it does not come back · no natural weapon at all: it cannot strike |
 
 ## Thunderhead
 
@@ -296,4 +312,39 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) · [Whirlwind](Items-Barbarian#ability_whirlwind) · [The Answered Wish](Items-Sentinel#utility_the_answered_wish) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Flue · The Wildfire |
+
+## The Sandman
+
+`character_the_sandman` · tier 4 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 190 | 0 | 30 | 5 | 8 | 14 | 6 | 12 | 4 | 4 | 5 | 6 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · slash +2 · water −4 |
+| **Carries** | [Sand from His Hands](Items-Creature#weapon_sand_from_his_hands) *(opens with)* · [Sand in the Eyes](Items-Creature#utility_sand_in_the_eyes) · [Run Through the Glass](Items-Creature#utility_run_through_the_glass) · [Bad Dreams](Items-Creature#utility_bad_dreams) |
+| **Drops** | [Sandman's Pouch](Items-Trapper#ability_sandmans_pouch) · [The Hourglass](Items-Ninja#utility_the_hourglass) |
+| **As Sloth's lieutenant, in queue order** | 1. [Sandman's Pouch](Items-Trapper#ability_sandmans_pouch) · 2. [The Hourglass](Items-Ninja#utility_the_hourglass) |
+| **Where** | **on the stair** at [floor 9](The-Rift#floor-9--sloth) |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## The Snow Queen
+
+`character_snow_queen` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 165 | 60 | 20 | 2 | 4 | 13 | 5 | 11 | 4 | 4 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire −8 · ice +5 · impact −2 · slash +2 |
+| **Carries** | [Shard-Bolt](Items-Creature#weapon_shard_bolt) *(opens with)* · [The Glass Palace](Items-Creature#utility_glass_palace) |
+| **Signature** | [Shard-Bolt](Items-Creature#weapon_shard_bolt) |
+| **Drops** | [Splinter of the Mirror](Items-Spellbreaker#ability_splinter_of_the_mirror) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Snow Queen |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 

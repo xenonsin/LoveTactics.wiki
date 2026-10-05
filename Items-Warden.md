@@ -6,9 +6,15 @@ An **earned crossing**, opened by Hunter 15 and Knight 15.
 
 > Marks a zone and holds it. Crossing the line inflicts Root or Halt on whoever walked in.
 
-**11 items** — [Utility](#utility) 7 · [Abilities](#abilities) 4
+**13 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
+
+## Armor
+
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_hibernal_hide" id="armor_hibernal_hide"></a>**Hibernal Hide**<br>Blows that wake you from Sleep deal half. Your first blow after waking deals 50% more.<br>`armor_hibernal_hide` | Defense 4 → 14<br>Movement -1 | **Hibernal Hide** — Blows that wake you from Sleep deal half. Your first blow after waking deals 50% more. | `hide` | 15 | Rift only | [The Old Sloth](Bestiary-Beast#the-old-sloth) |
 
 ## Utility
 
@@ -24,10 +30,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Abilities
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="ability_beat_the_bounds" id="ability_beat_the_bounds"></a>**Beat the Bounds**<br>Inflicts Root on every enemy standing in a hazard.<br>`ability_beat_the_bounds` | Damage 13 → 23 | Yourself · 9 stamina · speed 5 | [Root](Statuses#status_root) | `control` `physical` | 15 | 475g |
-| <a name="ability_march_wardens_standard" id="ability_march_wardens_standard"></a>**March-Warden's Standard**<br>Plants a standard whose 3x3 of ground inflicts Halt on any foe that crosses it. Cut it down to lift the zone.<br>`ability_march_wardens_standard` | — | Tile · reach 3 · 12 stamina · speed 5 | — | `summon` | 15 | 695g |
-| <a name="ability_grasping_hollow" id="ability_grasping_hollow"></a>**The Grasping Hollow**<br>Leaves Grasping Hollow in area.<br>`ability_grasping_hollow` | — | Tile · reach 4 · square 1 · 8 mana · 6 stamina · speed 4 | — | `earth` | 15 | 610g |
-| <a name="ability_warding_line" id="ability_warding_line"></a>**Warding Line**<br>Drives a snare stake into a tile; it inflicts Root on the foe that crosses it. Needs an adjacent bow.<br>`ability_warding_line` | — | Tile · reach 4 · 7 stamina · speed 4 | — | `utility` | 15 | 300g |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="ability_beat_the_bounds" id="ability_beat_the_bounds"></a>**Beat the Bounds**<br>Inflicts Root on every enemy standing in a hazard.<br>`ability_beat_the_bounds` | Damage 13 → 23 | Yourself · 9 stamina · speed 5 | [Root](Statuses#status_root) | `control` `physical` | 15 | 475g | — | — |
+| <a name="ability_lull" id="ability_lull"></a>**Lull**<br>At the end of the round, every foe that did not move falls Asleep.<br>`ability_lull` | — | Yourself · 14 mana · speed 5 | [Lull](Statuses#status_lull) | `arcane` `magical` | 15 | Rift only | **[Desidia, the Dreamer](Bestiary-Humanoid#desidia-the-dreamer)**<br>Sloth general, #2 in the queue | cannot be stolen |
+| <a name="ability_march_wardens_standard" id="ability_march_wardens_standard"></a>**March-Warden's Standard**<br>Plants a standard whose 3x3 of ground inflicts Halt on any foe that crosses it. Cut it down to lift the zone.<br>`ability_march_wardens_standard` | — | Tile · reach 3 · 12 stamina · speed 5 | — | `summon` | 15 | 695g | — | — |
+| <a name="ability_grasping_hollow" id="ability_grasping_hollow"></a>**The Grasping Hollow**<br>Leaves Grasping Hollow in area.<br>`ability_grasping_hollow` | — | Tile · reach 4 · square 1 · 8 mana · 6 stamina · speed 4 | — | `earth` | 15 | 610g | — | — |
+| <a name="ability_warding_line" id="ability_warding_line"></a>**Warding Line**<br>Drives a snare stake into a tile; it inflicts Root on the foe that crosses it. Needs an adjacent bow.<br>`ability_warding_line` | — | Tile · reach 4 · 7 stamina · speed 4 | — | `utility` | 15 | 300g | — | — |
 

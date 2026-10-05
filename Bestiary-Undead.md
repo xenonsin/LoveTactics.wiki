@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**28 bodies**, 17 of them fielded by the rift. Shallowest tier first.
+**31 bodies**, 20 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bone Wyrm](#bone-wyrm) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Sewn-Eyed Penitent](#sewn-eyed-penitent) · [Shade](#shade) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Miller's Ghost](#the-millers-ghost) · [The Patchwork](#the-patchwork) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bog Body](#bog-body) · [Bone Wyrm](#bone-wyrm) · [Cairn-Keeper](#cairn-keeper) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Sewn-Eyed Penitent](#sewn-eyed-penitent) · [Shade](#shade) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Mare](#the-mare) · [The Miller's Ghost](#the-millers-ghost) · [The Patchwork](#the-patchwork) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -105,6 +105,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Barrow · The Charnel |
 
+## Bog Body
+
+`character_bog_body` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 56 | 0 | 22 | 3 | 10 | 0 | 5 | 3 | 3 | 3 | 4 | 2 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Bog Spear](Items-Creature#weapon_bog_spear) *(opens with)* · [Bog-Bound](Items-Creature#utility_bog_bound) |
+| **Drops** | [Peat-Black Spear](Items-Sentinel#weapon_peat_black_spear) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Past Caring · The Peat Line · The Trill |
+
 ## Bone Wyrm
 
 `character_bone_wyrm` · Dragon · tier 2 · aggressive posture
@@ -120,6 +136,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Signature** | [Gilt Maw](Items-Creature#weapon_gilt_maw) |
 | **Drops** | [Gram](Items-Knight#weapon_gram) · [Aegishjalmur](Items-Warlord#armor_aegishjalmur) · [Wyrm's Venom](Items-Poisoner#ability_wyrms_venom) · [The Lindworm's Heart](Items-Hunter#utility_lindworm_heart) · [The Linden Leaf](Items-Bulwark#utility_linden_leaf) · [Every Hair Covered](Items-Mammonite#utility_every_hair_covered) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Cairn-Keeper
+
+`character_cairn_keeper` · tier 2 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 48 | 0 | 20 | 3 | 0 | 10 | 4 | 6 | 3 | 3 | 4 | 3 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact +2 · slash −2 |
+| **Carries** | [Grave-Cold](Items-Creature#weapon_grave_cold) *(opens with)* · [Bog-Bound](Items-Creature#utility_bog_bound) · [Deeper Peat](Items-Creature#utility_deeper_peat) |
+| **Drops** | [Cairn Stone](Items-Warlord#utility_cairn_stone) |
+| **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | The Peat Line |
 
 ## Communicant
 
@@ -338,6 +370,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | fire −6 · holy −6 |
 | **Carries** | [Grave-Chill](Items-Creature#ability_grave_chill) *(opens with)* · [Held in Trust](Items-Creature#utility_held_in_trust) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## The Mare
+
+`character_the_mare` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 86 | 0 | 22 | 3 | 10 | 0 | 3 | 6 | 5 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | holy −6 · impact −4 · pierce +2 · slash +2 |
+| **Carries** | [Hag's Weight](Items-Creature#weapon_hags_weight) *(opens with)* |
+| **Signature** | [Hag's Weight](Items-Creature#weapon_hags_weight) |
+| **Drops** | [The Mare's Bridle](Items-Assassin#utility_mares_bridle) |
+| **Where** | **on the stair** at [floor 10](The-Rift#floor-10--sloth) · **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
+| **Stands in** | Poppy Fields · Ride by Night |
 
 ## The Miller's Ghost
 

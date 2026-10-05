@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Sets a target up, then takes it. Marks, traps and crippling shots soften a foe, and most of the kit needs a bow sitting beside it in the grid.
 
-**68 items** — [Weapons](#weapons) 22 · [Armor](#armor) 12 · [Utility](#utility) 18 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
+**69 items** — [Weapons](#weapons) 22 · [Armor](#armor) 13 · [Utility](#utility) 18 · [Abilities](#abilities) 14 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -53,6 +53,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="armor_runners_hide" id="armor_runners_hide"></a>**Runner's Hide**<br>Increase Speed by 1. Turns blades. Costs a square of movement, like every coat.<br>`armor_runners_hide` | Defense 1 → 11<br>Movement -1<br>Speed 1<br>Resist slash 2 | — | — | `hide` | 2 | Rift only | • [Goblin Wolf-Rider](Bestiary-Humanoid#goblin-wolf-rider)<br>• [Wolf](Bestiary-Beast#wolf) |
 | <a name="armor_studied_hide" id="armor_studied_hide"></a>**Studied Hide**<br>Each hit grants resistance to its damage type, replacing the last.<br>`armor_studied_hide` | Defense 2 → 12<br>Movement -1 | **Studied** — Each hit grants resistance to its damage type, replacing the last. | — | `hide` | 2 | Rift only | **[Gula, the Unsated](Bestiary-Beast#gula-the-unsated)**<br>Gluttony general, #3 in the queue |
 | <a name="armor_winterhide" id="armor_winterhide"></a>**Winterhide**<br>Turns a point. There was never a great deal it could do about an edge.<br>`armor_winterhide` | Defense 3 → 14<br>Movement -1<br>Resist pierce 4 | — | — | `hide` | 3 | Rift only | [The Sow](Bestiary-Beast#the-sow) |
+| <a name="armor_yeti_hide_mantle" id="armor_yeti_hide_mantle"></a>**Yeti-Hide Mantle**<br>At the start of your turn, the nearest foe within 3 with no ally beside it is Rooted.<br>`armor_yeti_hide_mantle` | Defense 3 → 13<br>Movement -1 | **Whiteout Roar** — At the start of its turn, each foe within 4 with no ally beside it is Rooted. | — | `hide` | 9 | Rift only | [Yeti](Bestiary-Beast#yeti) |
 
 ## Utility
 
