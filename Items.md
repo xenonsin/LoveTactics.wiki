@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1477 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1483 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -58,11 +58,11 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Inquisitor](Items-Inquisitor)** | Marks a foe and executes it. | 1 | — | 7 | 6 | — | **14** |
 | **[Ninja](Items-Ninja)** | Avoids the blow and answers it. | — | 2 | 6 | 9 | — | **17** |
 | **[Paladin](Items-Paladin)** | Stands as a ward for the party. | — | 2 | 5 | 5 | — | **12** |
-| **[Plague Knight](Items-Plague-Knight)** | Carries the plague into melee. | 2 | — | 6 | — | 1 | **9** |
+| **[Plague Knight](Items-Plague-Knight)** | Carries the plague into melee. | 2 | — | 7 | — | 1 | **10** |
 | **[Poacher](Items-Poacher)** | Traps first, kills second. | 1 | 2 | 6 | 3 | — | **12** |
 | **[Saboteur](Items-Saboteur)** | Plants charges and picks the moment. | 1 | — | 3 | 5 | 1 | **10** |
 | **[Shaman](Items-Shaman)** | Binds spirits into things and makes them stay. | 2 | — | 9 | 14 | — | **25** |
-| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 2 | 3 | 10 | 10 | — | **25** |
+| **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 2 | 3 | 11 | 10 | — | **26** |
 | **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 7 | 5 | — | **15** |
 | **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 8 | 5 | — | **14** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
@@ -74,5 +74,5 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 137 | 2 | 227 | 88 | — | **454** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 139 | 2 | 229 | 88 | — | **458** |
 

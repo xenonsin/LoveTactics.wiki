@@ -11,16 +11,16 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 352 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+- **[Bestiary](Bestiary)** — all 354 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
   - [Beast](Bestiary-Beast) — 79
   - [Construct](Bestiary-Construct) — 20
-  - [Demon](Bestiary-Demon) — 34
+  - [Demon](Bestiary-Demon) — 36
   - [Elemental](Bestiary-Elemental) — 21
   - [Humanoid](Bestiary-Humanoid) — 153
   - [Object](Bestiary-Object) — 14
   - [Undead](Bestiary-Undead) — 31
 - **[Statuses](Statuses)** — all 282 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1477 items, by class and type.
+- **[Items](Items)** — all 1483 items, by class and type.
   - [Alchemist](Items-Alchemist) — 52
   - [Apothecary](Items-Apothecary) — 12
   - [Artificer](Items-Artificer) — 8
@@ -31,7 +31,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Bombardier](Items-Bombardier) — 13
   - [Bulwark](Items-Bulwark) — 22
   - [Champion](Items-Champion) — 10
-  - [Creature](Items-Creature) — 454
+  - [Creature](Items-Creature) — 458
   - [Crusader](Items-Crusader) — 12
   - [Druid](Items-Druid) — 22
   - [Duelist](Items-Duelist) — 13
@@ -48,7 +48,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Necromancer](Items-Necromancer) — 17
   - [Ninja](Items-Ninja) — 17
   - [Paladin](Items-Paladin) — 12
-  - [Plague Knight](Items-Plague-Knight) — 9
+  - [Plague Knight](Items-Plague-Knight) — 10
   - [Poacher](Items-Poacher) — 12
   - [Poisoner](Items-Poisoner) — 11
   - [Priest](Items-Priest) — 62
@@ -56,7 +56,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Saboteur](Items-Saboteur) — 10
   - [Sentinel](Items-Sentinel) — 14
   - [Shaman](Items-Shaman) — 25
-  - [Skirmisher](Items-Skirmisher) — 25
+  - [Skirmisher](Items-Skirmisher) — 26
   - [Spellbreaker](Items-Spellbreaker) — 15
   - [Summoner](Items-Summoner) — 17
   - [Theurge](Items-Theurge) — 14

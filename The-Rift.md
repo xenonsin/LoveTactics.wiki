@@ -411,14 +411,16 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 29% | 10% | 2 |
-| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 29% | — | 5 |
-| [Jackal Weigher](Bestiary-Beast#jackal-weigher) | Beast | 29% | — | 3 |
-| [Sand-Eel](Bestiary-Beast#sand-eel) | Beast | 29% | — | 3 |
-| [Shade](Bestiary-Undead#shade) | Undead | 29% | — | 2 |
-| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 14% | — | 1 |
-| [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) | Demon | 14% | — | 1 |
-| [The Patchwork](Bestiary-Undead#the-patchwork) | Undead | 14% | — | 1 |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 20% | 10% | 2 |
+| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 20% | — | 1 |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 20% | — | 5 |
+| [Jackal Weigher](Bestiary-Beast#jackal-weigher) | Beast | 20% | — | 3 |
+| [Sand-Eel](Bestiary-Beast#sand-eel) | Beast | 20% | — | 3 |
+| [Shade](Bestiary-Undead#shade) | Undead | 20% | — | 2 |
+| [The Pale Crone](Bestiary-Demon#the-pale-crone) | Demon | 20% | — | 1 |
+| [Wasting One](Bestiary-Demon#wasting-one) | Demon | 20% | — | 2 |
+| [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) | Demon | 10% | — | 1 |
+| [The Patchwork](Bestiary-Undead#the-patchwork) | Undead | 10% | — | 1 |
 | [Medusa, the Gorgon](Bestiary-Humanoid#medusa-the-gorgon) | Humanoid | — | 69% | 1 |
 | [Stone Challenger](Bestiary-Construct#stone-challenger) | Construct | — | 69% | 3 |
 | [Mimic Slime](Bestiary-Beast#mimic-slime) | Beast | — | 10% | 3 |
@@ -437,14 +439,14 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Faceless](Bestiary-Humanoid#faceless) | Humanoid | 25% | — | 4 |
-| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 24% | 19% | 5 |
-| [Doppelganger](Bestiary-Humanoid#doppelganger) | Humanoid | 16% | — | 1 |
-| [Sewn-Eyed Penitent](Bestiary-Undead#sewn-eyed-penitent) | Undead | 16% | — | 3 |
-| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 16% | — | 1 |
+| [Faceless](Bestiary-Humanoid#faceless) | Humanoid | 23% | — | 4 |
+| [Glass-Mote](Bestiary-Elemental#glass-mote) | Elemental | 23% | 19% | 5 |
+| [Doppelganger](Bestiary-Humanoid#doppelganger) | Humanoid | 15% | — | 1 |
+| [Sewn-Eyed Penitent](Bestiary-Undead#sewn-eyed-penitent) | Undead | 15% | — | 3 |
+| [Glass-Eater](Bestiary-Construct#glass-eater) | Construct | 15% | — | 1 |
+| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 12% | — | 1 |
 | [Shade](Bestiary-Undead#shade) | Undead | 12% | — | 2 |
-| [Echo](Bestiary-Elemental#echo) | Elemental | 11% | — | 1 |
-| [Evil Eye](Bestiary-Demon#evil-eye) | Demon | 10% | — | 1 |
+| [Echo](Bestiary-Elemental#echo) | Elemental | 10% | — | 1 |
 | [Mirror-Knight](Bestiary-Humanoid#mirror-knight) | Humanoid | 8% | 9% | 1 |
 | [Arachne](Bestiary-Beast#arachne) | Beast | 8% | — | 1 |
 | [Faceless Assassin](Bestiary-Humanoid#faceless-assassin) | Humanoid | 8% | — | 1 |
@@ -455,6 +457,8 @@ _A share is how many of that kind of fight on this floor the body stands in, by 
 | [Skin-Thief](Bestiary-Humanoid#skin-thief) | Humanoid | 5% | — | 1 |
 | [Jackal Weigher](Bestiary-Beast#jackal-weigher) | Beast | 4% | — | 3 |
 | [Sand-Eel](Bestiary-Beast#sand-eel) | Beast | 4% | — | 3 |
+| [The Pale Crone](Bestiary-Demon#the-pale-crone) | Demon | 4% | — | 1 |
+| [Wasting One](Bestiary-Demon#wasting-one) | Demon | 4% | — | 2 |
 | [Green-Eyed Monster](Bestiary-Demon#green-eyed-monster) | Demon | 2% | — | 1 |
 | [The Patchwork](Bestiary-Undead#the-patchwork) | Undead | 2% | — | 1 |
 | [The Water Mirror](Bestiary-Humanoid#the-water-mirror) | Humanoid | — | 63% | 1 |

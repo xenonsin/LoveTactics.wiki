@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**34 bodies**, 29 of them fielded by the rift. Shallowest tier first.
+**36 bodies**, 31 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Wasting One](#wasting-one) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Pale Crone](#the-pale-crone) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper) · [The Hollow Crown](#the-hollow-crown)
 
 ## Bomblet
 
@@ -168,7 +168,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Baleful Gaze](Items-Creature#weapon_baleful_gaze) *(opens with)* · [The Evil Eye](Items-Creature#utility_the_evil_eye) |
 | **Drops** | [Nazar](Items-Exorcist#utility_nazar) |
 | **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
-| **Stands in** | Eyes in the Dark · The Evil Eye |
+| **Stands in** | Begrudged · Eyes in the Dark · The Evil Eye |
 
 ## Harpy
 
@@ -297,6 +297,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Collector's Pike](Items-Knight#weapon_collectors_pike) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | Mora, the Tollkeeper · The Outriders · The Toll Wood · The Tollgate |
+
+## Wasting One
+
+`character_wasting_one` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 44 | 0 | 24 | 3 | 10 | 0 | 3 | 4 | 5 | 5 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | impact −3 · pierce +1 · slash +2 |
+| **Carries** | [Viper-Fed Bite](Items-Creature#weapon_viper_fed_bite) *(opens with)* · [Smiles at Your Pain](Items-Creature#utility_smiles_at_pain) |
+| **Drops** | [The Thin Smile](Items-Plague-Knight#utility_the_thin_smile) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | The Thin Smile · Where Envy Lives |
 
 ## Alraune Anchoress
 
@@ -473,6 +489,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Meridian Charm](Items-Inquisitor#utility_meridian_charm) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | Past Caring · The Long Afternoon |
+
+## The Pale Crone
+
+`character_pale_crone` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 96 | 0 | 30 | 4 | 13 | 0 | 5 | 6 | 4 | 4 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +2 |
+| **Carries** | [Withering Staff](Items-Creature#weapon_withering_staff) *(opens with)* · [Grief at Your Fortune](Items-Creature#utility_grief_at_fortune) |
+| **Drops** | [Thorned Staff](Items-Skirmisher#utility_thorned_staff) |
+| **Where** | **Envy** ([floor 11](The-Rift#floor-11--envy), [floor 12](The-Rift#floor-12--envy)) |
+| **Stands in** | Begrudged · Where Envy Lives |
 
 ## The Thing Under the Seam
 

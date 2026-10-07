@@ -6,7 +6,7 @@ An **earned crossing**, opened by Alchemist 9 and Knight 9.
 
 > Carries the plague into melee. Blows inflict Poison, and standing next to you poisons whoever is standing there.
 
-**9 items** — [Weapons](#weapons) 2 · [Utility](#utility) 6 · [Consumables](#consumables) 1
+**10 items** — [Weapons](#weapons) 2 · [Utility](#utility) 7 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -26,6 +26,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_miasmal_plate" id="utility_miasmal_plate"></a>**Miasmal Plate**<br>Inflicts Poison on adjacent foes.<br>`utility_miasmal_plate` | Incense 3 → 13<br>Defense 2 | — | — | — | `charm` `poison` | 9 | Found | — |
 | <a name="utility_rot_fume_gauntlet" id="utility_rot_fume_gauntlet"></a>**Rot-Fume Gauntlet**<br>Increase damage for each Poisoned body on the field, your own included.<br>`utility_rot_fume_gauntlet` | Defense 2 | — | **Rot-Fume** — Increase damage by 3 per poisoned body on the field. | [Poison](Statuses#status_poison) | `charm` `poison` | 11 | Found | — |
 | <a name="utility_sealed_bell" id="utility_sealed_bell"></a>**The Sealed Bell**<br>Copies every affliction on the target onto every other foe within 2 tiles.<br>`utility_sealed_bell` | Magic Damage 2 | Yourself · 11 stamina · speed 6 | — | — | `signature` `poison` | 9 | Signature relic | — |
+| <a name="utility_the_thin_smile" id="utility_the_thin_smile"></a>**The Thin Smile**<br>Heal 2 whenever a foe you can see takes a wound.<br>`utility_the_thin_smile` | — | — | **The Thin Smile** — Heals 2 whenever a foe it can see takes a wound. | — | `charm` `dark` | 11 | Rift only | [Wasting One](Bestiary-Demon#wasting-one) |
 | <a name="utility_the_wake" id="utility_the_wake"></a>**The Wake**<br>The tile you step off is cursed: it eats at whoever stands there, and they cannot be healed.<br>`utility_the_wake` | Movement 1 | — | — | — | `boots` `dark` | 9 | Rift only | [The Unseeing](Bestiary-Beast#the-unseeing) |
 
 ## Consumables
