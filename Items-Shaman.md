@@ -12,24 +12,24 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Weapons
 
-| Item | Stats | Use | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="weapon_hexbrand" id="weapon_hexbrand"></a>**The Hexbrand**<br>Replaces Wait with Focus, and every blow curses a piece of what it strikes.<br>`weapon_hexbrand` | Damage 9 → 20<br>Focus Mana 7 → 18 | Enemy · reach 1 · 5 stamina · speed 6 | `staff` `magical` `dark` `melee` | 9 | Found |
-| <a name="weapon_the_reckoning" id="weapon_the_reckoning"></a>**The Reckoning**<br>Replaces Wait with Focus. Increase damage by 25% per hex the bearer carries.<br>`weapon_the_reckoning` | Damage 8 → 18<br>Focus Mana 6 → 17 | Enemy · reach 1 · 5 stamina · speed 6 | `staff` `magical` `dark` `melee` | 9 | Found |
+| Item | Stats | Use | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_hexbrand" id="weapon_hexbrand"></a>**The Hexbrand**<br>Replaces Wait with Focus, and every blow curses a piece of what it strikes.<br>`weapon_hexbrand` | Damage 9 → 20<br>Focus Mana 7 → 18 | Enemy · reach 1 · 5 stamina · speed 6 | `staff` `magical` `dark` `melee` | 9 | Found | [Skeleton Archer](Bestiary-Undead#skeleton-archer) |
+| <a name="weapon_the_reckoning" id="weapon_the_reckoning"></a>**The Reckoning**<br>Replaces Wait with Focus. Increase damage by 25% per hex the bearer carries.<br>`weapon_the_reckoning` | Damage 8 → 18<br>Focus Mana 6 → 17 | Enemy · reach 1 · 5 stamina · speed 6 | `staff` `magical` `dark` `melee` | 9 | Found | — |
 
 ## Utility
 
-| Item | Stats | Use | Traits | Tags | Rank | Source | Notes |
-| --- | --- | --- | --- | --- | :--: | --- | --- |
-| <a name="utility_ancestor_mask" id="utility_ancestor_mask"></a>**Ancestor Mask**<br>Summoned creatures take no damage from hazards.<br>`utility_ancestor_mask` | Magic Defense 2 | — | **Ancestor Mask** — Hazards deal no damage to anything you summon. Their statuses still land. | `charm` `spirit` | 9 | Found | — |
-| <a name="utility_ghost_wind" id="utility_ghost_wind"></a>**Ghost-Wind**<br>Grants Haste to everything you summon.<br>`utility_ghost_wind` | Speed 2 | — | **Ghost-Wind** — Everything you summon arrives already Hasted. | `charm` `spirit` | 9 | Found | — |
-| <a name="utility_let_it_spread" id="utility_let_it_spread"></a>**Let It Spread**<br>After each fight, one of the bearer's hexes may creep into a neighbouring cell.<br>`utility_let_it_spread` | — | — | — | `charm` `dark` | 9 | Found | acts between fights |
-| <a name="utility_spirit_fetish" id="utility_spirit_fetish"></a>**Spirit Fetish**<br>Grants Inspiration to adjacent allies.<br>`utility_spirit_fetish` | Incense 2 → 12<br>Magic Defense 2 | — | — | `charm` `morale` | 9 | Found | — |
-| <a name="utility_common_burden" id="utility_common_burden"></a>**The Common Burden**<br>+1 defense and +1 magic defense to the whole line per hex the company carries.<br>`utility_common_burden` | — | — | **Common Burden** — Hardens the whole line for every hex the company is carrying. | `charm` `dark` `morale` | 9 | Found | — |
-| <a name="utility_gathered_weight" id="utility_gathered_weight"></a>**The Gathered Weight**<br>+2 attack and +2 magic damage for every hex the bearer is carrying.<br>`utility_gathered_weight` | — | — | **Gathered Weight** — Gains attack and magic damage for every hex the bearer is carrying. | `charm` `dark` | 10 | Found | — |
-| <a name="utility_hexbinders_cord" id="utility_hexbinders_cord"></a>**The Hexbinder's Cord**<br>+3 magic damage and +2 magic defense, and it can never be taken off.<br>`utility_hexbinders_cord` | Magic Defense 2<br>Magic Damage 3 | — | — | `charm` `dark` | 9 | Found | born cursed (`curse_the_clinging_hand`) |
-| <a name="utility_old_wind" id="utility_old_wind"></a>**The Old Wind**<br>Every hazard on the field stands up as a spirit under your command.<br>`utility_old_wind` | Magic Damage 2 | Yourself · 16 mana · speed 7 | — | `signature` `primal` | 9 | Signature relic | — |
-| <a name="utility_yoked_company" id="utility_yoked_company"></a>**The Yoked Company**<br>The whole company fights from one shared health pool, 15% larger than their maximums summed.<br>`utility_yoked_company` | — | — | — | `charm` | 14 | Found | rewrites a rule: sharedPool |
+| Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
+| --- | --- | --- | --- | --- | :--: | --- | --- | --- |
+| <a name="utility_ancestor_mask" id="utility_ancestor_mask"></a>**Ancestor Mask**<br>Summoned creatures take no damage from hazards.<br>`utility_ancestor_mask` | Magic Defense 2 | — | **Ancestor Mask** — Hazards deal no damage to anything you summon. Their statuses still land. | `charm` `spirit` | 9 | Found | — | — |
+| <a name="utility_ghost_wind" id="utility_ghost_wind"></a>**Ghost-Wind**<br>Grants Haste to everything you summon.<br>`utility_ghost_wind` | Speed 2 | — | **Ghost-Wind** — Everything you summon arrives already Hasted. | `charm` `spirit` | 9 | Found | [Naga Shaman](Adventurers#shaman) *(carried)* | — |
+| <a name="utility_let_it_spread" id="utility_let_it_spread"></a>**Let It Spread**<br>After each fight, one of the bearer's hexes may creep into a neighbouring cell.<br>`utility_let_it_spread` | — | — | — | `charm` `dark` | 9 | Found | — | acts between fights |
+| <a name="utility_spirit_fetish" id="utility_spirit_fetish"></a>**Spirit Fetish**<br>Grants Inspiration to adjacent allies.<br>`utility_spirit_fetish` | Incense 2 → 12<br>Magic Defense 2 | — | — | `charm` `morale` | 9 | Found | [Naga Shaman](Adventurers#shaman) *(carried)* | — |
+| <a name="utility_common_burden" id="utility_common_burden"></a>**The Common Burden**<br>+1 defense and +1 magic defense to the whole line per hex the company carries.<br>`utility_common_burden` | — | — | **Common Burden** — Hardens the whole line for every hex the company is carrying. | `charm` `dark` `morale` | 9 | Found | — | — |
+| <a name="utility_gathered_weight" id="utility_gathered_weight"></a>**The Gathered Weight**<br>+2 attack and +2 magic damage for every hex the bearer is carrying.<br>`utility_gathered_weight` | — | — | **Gathered Weight** — Gains attack and magic damage for every hex the bearer is carrying. | `charm` `dark` | 10 | Found | — | — |
+| <a name="utility_hexbinders_cord" id="utility_hexbinders_cord"></a>**The Hexbinder's Cord**<br>+3 magic damage and +2 magic defense, and it can never be taken off.<br>`utility_hexbinders_cord` | Magic Defense 2<br>Magic Damage 3 | — | — | `charm` `dark` | 9 | Found | — | born cursed (`curse_the_clinging_hand`) |
+| <a name="utility_old_wind" id="utility_old_wind"></a>**The Old Wind**<br>Every hazard on the field stands up as a spirit under your command.<br>`utility_old_wind` | Magic Damage 2 | Yourself · 16 mana · speed 7 | — | `signature` `primal` | 9 | Signature relic | — | — |
+| <a name="utility_yoked_company" id="utility_yoked_company"></a>**The Yoked Company**<br>The whole company fights from one shared health pool, 15% larger than their maximums summed.<br>`utility_yoked_company` | — | — | — | `charm` | 14 | Found | [Skeleton Archer](Bestiary-Undead#skeleton-archer) | rewrites a rule: sharedPool |
 
 ## Abilities
 

@@ -12,9 +12,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Weapons
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="weapon_poachers_kris" id="weapon_poachers_kris"></a>**Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | [Bleed](Statuses#status_bleed)<br>[Root](Statuses#status_root) | `dagger` `pierce` `physical` `melee` | 13 | Found |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_poachers_kris" id="weapon_poachers_kris"></a>**Poacher's Kris**<br>Inflicts Bleed. Deal 50% more damage to a Rooted foe.<br>`weapon_poachers_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | [Bleed](Statuses#status_bleed)<br>[Root](Statuses#status_root) | `dagger` `pierce` `physical` `melee` | 13 | Found | [Kobold Poacher](Adventurers#poacher) *(carried)* |
 
 ## Armor
 
@@ -32,7 +32,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_quarrys_due" id="utility_quarrys_due"></a>**Quarry's Due**<br>Anything caught in a trap you set is Marked.<br>`utility_quarrys_due` | Skill 2 | — | **Quarry's Due** — Anything caught in a trap you set is Marked. | — | `charm` | 8 | Found | — | — |
 | <a name="utility_quarrys_end" id="utility_quarrys_end"></a>**Quarry's End**<br>Inflicts Root and Mark on every foe on the field.<br>`utility_quarrys_end` | Skill 2 | Yourself · 11 stamina · speed 6 | — | [Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `signature` `primal` | 8 | Signature relic | — | — |
 | <a name="utility_the_long_wait" id="utility_the_long_wait"></a>**The Long Wait**<br>Attacks against a Rooted or Marked foe cannot be countered.<br>`utility_the_long_wait` | Skill 2 | — | **The Long Wait** — Your blows against a Rooted or Marked body cannot be answered. | — | `charm` `guile` | 8 | Found | — | — |
-| <a name="utility_thrill_of_the_hunt" id="utility_thrill_of_the_hunt"></a>**The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | [Bleed](Statuses#status_bleed)<br>[Cripple](Statuses#status_cripple)<br>[Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `charm` | 8 | Found | — | — |
+| <a name="utility_thrill_of_the_hunt" id="utility_thrill_of_the_hunt"></a>**The Thrill of the Hunt**<br>Returns your turn, once a turn, when you fell a Marked, Bleeding, Rooted or Crippled foe.<br>`utility_thrill_of_the_hunt` | Damage 1 → 11 | — | **Thrill of the Hunt** — Felling a foe you had Marked, Bled, Rooted or Crippled hands your turn back, once a turn. | [Bleed](Statuses#status_bleed)<br>[Cripple](Statuses#status_cripple)<br>[Mark](Statuses#status_mark)<br>[Root](Statuses#status_root) | `charm` | 8 | Found | [Kobold Poacher](Adventurers#poacher) *(carried)* | — |
 
 ## Abilities
 

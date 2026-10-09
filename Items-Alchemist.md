@@ -6,17 +6,17 @@ A **root** class: every body holds it from the first morning.
 
 > Fights with what it brews. Throws bombs and acid, drinks elixirs that raise a stat for a few turns, and coats blades in poison between swings.
 
-**52 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 17 · [Abilities](#abilities) 7 · [Consumables](#consumables) 15
+**53 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 18 · [Abilities](#abilities) 7 · [Consumables](#consumables) 15
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Weapons
 
-| Item | Stats | Use | Statuses | Tags | Rank | Source |
-| --- | --- | --- | --- | --- | :--: | --- |
-| <a name="weapon_apothecarys_lancet" id="weapon_apothecarys_lancet"></a>**Apothecary's Lancet**<br>Inflicts Poison.<br>`weapon_apothecarys_lancet` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 2 | [Poison](Statuses#status_poison) | `dagger` `pierce` `physical` `poison` `melee` | 0 | 80g |
-| <a name="weapon_envenomed_kris" id="weapon_envenomed_kris"></a>**Envenomed Kris**<br>Inflicts Bleed and Poison. Moving costs blood; standing still costs time.<br>`weapon_envenomed_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | [Bleed](Statuses#status_bleed)<br>[Poison](Statuses#status_poison) | `dagger` `pierce` `physical` `poison` `melee` | 14 | Found |
-| <a name="weapon_vitriol_wand" id="weapon_vitriol_wand"></a>**Vitriol Wand**<br>Inflicts Acid.<br>`weapon_vitriol_wand` | Damage 13 → 23 | Enemy · reach 3 · 5 mana · speed 3 | [Acid](Statuses#status_acid) | `wand` `magical` `acid` `ranged` | 13 | Found |
+| Item | Stats | Use | Statuses | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | --- | :--: | --- | --- |
+| <a name="weapon_apothecarys_lancet" id="weapon_apothecarys_lancet"></a>**Apothecary's Lancet**<br>Inflicts Poison.<br>`weapon_apothecarys_lancet` | Damage 5 → 15 | Enemy · reach 1 · 5 stamina · speed 2 | [Poison](Statuses#status_poison) | `dagger` `pierce` `physical` `poison` `melee` | 0 | 80g | — |
+| <a name="weapon_envenomed_kris" id="weapon_envenomed_kris"></a>**Envenomed Kris**<br>Inflicts Bleed and Poison. Moving costs blood; standing still costs time.<br>`weapon_envenomed_kris` | Damage 13 → 23 | Enemy · reach 1 · 5 stamina · speed 2 | [Bleed](Statuses#status_bleed)<br>[Poison](Statuses#status_poison) | `dagger` `pierce` `physical` `poison` `melee` | 14 | Found | — |
+| <a name="weapon_vitriol_wand" id="weapon_vitriol_wand"></a>**Vitriol Wand**<br>Inflicts Acid.<br>`weapon_vitriol_wand` | Damage 13 → 23 | Enemy · reach 3 · 5 mana · speed 3 | [Acid](Statuses#status_acid) | `wand` `magical` `acid` `ranged` | 13 | Found | [Goblin Bombardier](Adventurers#bombardier) *(carried)* |
 
 ## Armor
 
@@ -53,6 +53,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_envious_glass" id="utility_envious_glass"></a>**The Envious Glass**<br>At the opening bell, a copy of your strongest foe stands and fights at your side.<br>`utility_envious_glass` | Magic Defense 2 → 12 | — | **Covetous Reflection** — At the opening bell she takes the shape of the strongest foe on the field, and it fights for her. | — | `relic` | 8 | Rift only | — | cannot be stolen |
 | <a name="utility_second_vessel" id="utility_second_vessel"></a>**The Second Vessel**<br>Increase damage by 5 against a foe with more health than you, or against any foe while your copy stands.<br>`utility_second_vessel` | Magic Defense 1 → 11 | — | **Covetous Eye** — Increase damage by 5 against a foe with more health than you, or against any foe while your copy stands. | — | `relic` | 7 | Rift only | — | cannot be stolen |
 | <a name="utility_unbroken_surface" id="utility_unbroken_surface"></a>**The Unbroken Surface**<br>Open each battle proof against blades, points and blows.<br>`utility_unbroken_surface` | — | — | — | [Immune: Impact](Statuses#status_immune_impact)<br>[Immune: Pierce](Statuses#status_immune_pierce)<br>[Immune: Slash](Statuses#status_immune_slash) | `protective` | 2 | Rift only | [King Slime](Bestiary-Beast#king-slime) | opens the fight with a boon |
+| <a name="utility_well_stocked" id="utility_well_stocked"></a>**Well Stocked**<br>Your consumables have one more use each fight.<br>`utility_well_stocked` | — | — | **Well Stocked** — Your consumables have one more use each fight. | — | `pack` | 1 | Found | — | — |
 | <a name="utility_wellspring_sandals" id="utility_wellspring_sandals"></a>**Wellspring Sandals**<br>Every tile you leave fills with mana: the first ally to walk through it drinks 8 back.<br>`utility_wellspring_sandals` | Movement 1 | — | — | — | `boots` `arcane` | 0 | Rift only | [Meandering Stag](Bestiary-Beast#meandering-stag) | — |
 
 ## Abilities

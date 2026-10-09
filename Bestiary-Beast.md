@@ -5,13 +5,13 @@
 > **Beast** — Things that hunt without being taught to. A wolf is what a Beastmaster has.
 > **Dragon** — A young wyrm of the deep caves. Fire runs off it, and kobolds would die for it.
 
-**79 bodies**, 64 of them fielded by the rift. Shallowest tier first.
+**80 bodies**, 64 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Dire Bear](#dire-bear) · [Pig](#pig) · [Adder](#adder) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Poppy-Moth](#poppy-moth) · [Raven](#raven) · [Sand-Eel](#sand-eel) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Ground Sloth](#ground-sloth) · [Jackal Weigher](#jackal-weigher) · [Lioness](#lioness) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Peacock-Basilisk](#peacock-basilisk) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Yeti](#yeti) · [Arachne](#arachne) · [Baku, the Dream-Eater](#baku-the-dream-eater) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Frost Worm](#frost-worm) · [Griffin](#griffin) · [Lion](#lion) · [Meandering Stag](#meandering-stag) · [Ogre (`character_ogre`)](#ogre-character_ogre) · [Ogre (`character_sloth_ogre`)](#ogre-character_sloth_ogre) · [Phoenix](#phoenix) · [Sphinx](#sphinx) · [The Dread of the Whiteout](#the-dread-of-the-whiteout) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Old Sloth](#the-old-sloth) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Unicorn](#unicorn) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
+[Dire Bear](#dire-bear) · [Pig](#pig) · [Adder](#adder) · [Familiar](#familiar) · [Gilded Scarab](#gilded-scarab) · [Hawk (`character_falconers_hawk`)](#hawk-character_falconers_hawk) · [Hawk (`character_hawk`)](#hawk-character_hawk) · [Moss Sloughling](#moss-sloughling) · [Poppy-Moth](#poppy-moth) · [Raven](#raven) · [Sand-Eel](#sand-eel) · [Spiderling](#spiderling) · [Swarm Familiar](#swarm-familiar) · [Wolf](#wolf) · [Wyrmling](#wyrmling) · [Alpha Wolf](#alpha-wolf) · [Alpha Wyvern](#alpha-wyvern) · [Ancient Stag](#ancient-stag) · [Bear](#bear) · [Chimera's Goat](#chimeras-goat) · [Chimera's Serpent](#chimeras-serpent) · [Cinder Slime](#cinder-slime) · [Crystal Slime](#crystal-slime) · [Frost Slime](#frost-slime) · [Giant Spider](#giant-spider) · [Giant Toad](#giant-toad) · [Gilt Wyrm](#gilt-wyrm) · [Ground Sloth](#ground-sloth) · [Jackal Weigher](#jackal-weigher) · [Lioness](#lioness) · [Manticore](#manticore) · [Mimic Slime](#mimic-slime) · [Moss Slime](#moss-slime) · [Peacock-Basilisk](#peacock-basilisk) · [Rime Slime](#rime-slime) · [Rust Mite](#rust-mite) · [Sabertooth](#sabertooth) · [Slime](#slime) · [Snowdrift Slime](#snowdrift-slime) · [The Longfang](#the-longfang) · [Velvet Slime](#velvet-slime) · [Wild Boar](#wild-boar) · [Wyvern](#wyvern) · [Yeti](#yeti) · [Arachne](#arachne) · [Baku, the Dream-Eater](#baku-the-dream-eater) · [Brood Queen](#brood-queen) · [Chimera](#chimera) · [Frost Worm](#frost-worm) · [Griffin](#griffin) · [Lion](#lion) · [Meandering Stag](#meandering-stag) · [Ogre (`character_ogre`)](#ogre-character_ogre) · [Ogre (`character_sloth_ogre`)](#ogre-character_sloth_ogre) · [Phoenix](#phoenix) · [Sphinx](#sphinx) · [The Dread of the Whiteout](#the-dread-of-the-whiteout) · [The Godling](#the-godling) · [The Highwing](#the-highwing) · [The Larder Mother](#the-larder-mother) · [The Old Sloth](#the-old-sloth) · [The Sated](#the-sated) · [The Sow](#the-sow) · [The Turning](#the-turning) · [The Unseeing](#the-unseeing) · [The White Wolf](#the-white-wolf) · [Unicorn](#unicorn) · [Vengeful Spirit](#vengeful-spirit) · [War Ogre](#war-ogre) · [Wyrm](#wyrm) · [Apex Crystal](#apex-crystal) · [Avaritia, the Unspent](#avaritia-the-unspent) · [Caldera King](#caldera-king) · [Glacier King](#glacier-king) · [Gula, the Unsated](#gula-the-unsated) · [King Slime](#king-slime) · [Lernaean Hydra](#lernaean-hydra) · [Many-Faced King](#many-faced-king) · [Moss King](#moss-king) · [Velvet Queen](#velvet-queen)
 
 ## Dire Bear
 
@@ -1227,6 +1227,22 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The King Slime |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
+
+## Lernaean Hydra
+
+`character_lernaean_hydra` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 210 | 0 | 30 | 5 | 9 | 0 | 7 | 5 | 4 | 4 | 6 | 4 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · pierce +2 |
+| **Carries** | [Hydra's Jaws](Items-Creature#weapon_hydra_jaws) *(opens with)* · [Two for One](Items-Creature#utility_two_for_one) |
+| **Drops** | [Two Heads](Items-Barbarian#armor_two_heads) · [Cauterise](Items-Crusader#ability_cauterise) · [Hydra's Blood](Items-Poisoner#utility_hydras_blood) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
 
 ## Many-Faced King
 

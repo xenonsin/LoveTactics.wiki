@@ -3,6 +3,7 @@
 # Humanoid
 
 > **Angel** — The choir that never fell. Nothing from outside it lands on an angel, and it flies.
+> **Archon** — The court under the Crown. A fallen Archon's spirit walks back to its body to raise it.
 > **Asura** — Monks who turned their discipline to war. Their chi fills from pain, and it will not keep.
 > **Dwarf** — Stout folk of the counting-house keep. You cannot move one, and you cannot rob one.
 > **Elf** — Long-lived folk of the spire. Flawless until the first wound, and never again after it.
@@ -17,13 +18,13 @@
 > **Orc** — Heavy, scarred folk of the flows. Every kill makes one stronger.
 > **Troll** — Hulking folk of the meltwater bridges. They never dodge, and every wound regrows unless it burned.
 
-**153 bodies**, 87 of them fielded by the rift. Shallowest tier first.
+**160 bodies**, 90 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Asura Acolyte](#asura-acolyte) · [Blood-Ghoul](#blood-ghoul) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Elf Retainer](#elf-retainer) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Herald](#herald) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Oni Student](#oni-student) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Reflection of the Morning](#reflection-of-the-morning) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Asura Adept](#asura-adept) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Elf Bladedancer](#elf-bladedancer) · [Elf Longbow](#elf-longbow) · [Elf Starcaller](#elf-starcaller) · [Exorcist](#exorcist) · [Faceless](#faceless) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Oni](#oni) · [Oni Greatblade](#oni-greatblade) · [Oni Priestess](#oni-priestess) · [Oni Shadow](#oni-shadow) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Seraph](#seraph) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Troll](#troll) · [Virtue](#virtue) · [Xin](#xin) · [Ambusher](#ambusher) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Doppelganger](#doppelganger) · [Druid](#druid) · [Elf Highborn](#elf-highborn) · [Faceless Assassin](#faceless-assassin) · [Faceless Champion](#faceless-champion) · [Faceless Colossus](#faceless-colossus) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Horned Twin](#horned-twin) · [Hornless Twin](#hornless-twin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Minotaur](#minotaur) · [Mirror-Knight](#mirror-knight) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Oni General](#oni-general) · [Oni Swordmaster](#oni-swordmaster) · [Ophan](#ophan) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skin-Thief](#skin-thief) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Summoner](#summoner) · [The Closed Mouth](#the-closed-mouth) · [The Elf-Lord](#the-elf-lord) · [The Hoard-Thane](#the-hoard-thane) · [The Mask-Maker](#the-mask-maker) · [The Open Mouth](#the-open-mouth) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Throne](#the-throne) · [The Undertow](#the-undertow) · [The Water Mirror](#the-water-mirror) · [The Wishmaker](#the-wishmaker) · [Three-Faced Asura](#three-faced-asura) · [Titan](#titan) · [Toll-Troll](#toll-troll) · [Totemist](#totemist) · [Troll Scarlord](#troll-scarlord) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Yuki-onna](#yuki-onna) · [Desidia, the Dreamer](#desidia-the-dreamer) · [Furor, the Thousand-Armed](#furor-the-thousand-armed) · [Medusa, the Gorgon](#medusa-the-gorgon) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Superbia, the Morning Star](#superbia-the-morning-star) · [The Kinslayer](#the-kinslayer) · [The Many Faced One](#the-many-faced-one) · [Warlord](#warlord)
+[Caravan Master](#caravan-master) · [Survivor](#survivor) · [Archon's Wisp](#archons-wisp) · [Asura Acolyte](#asura-acolyte) · [Blood-Ghoul](#blood-ghoul) · [Dwarf Delver](#dwarf-delver) · [Dwarf Hornblower](#dwarf-hornblower) · [Elf Retainer](#elf-retainer) · [Goblin Cutter](#goblin-cutter) · [Goblin Firebrand](#goblin-firebrand) · [Goblin Sapper](#goblin-sapper) · [Herald](#herald) · [Kobold Devotee](#kobold-devotee) · [Kobold Skulker](#kobold-skulker) · [Kobold Trapwright](#kobold-trapwright) · [Lesser Archon](#lesser-archon) · [Oni Student](#oni-student) · [Orc Grunt](#orc-grunt) · [Orc Spear-Hurler](#orc-spear-hurler) · [Orc Veteran](#orc-veteran) · [Reflection of the Morning](#reflection-of-the-morning) · [Shoalkin](#shoalkin) · [Alchemist](#alchemist) · [Apothecary](#apothecary) · [Archer](#archer) · [Asura Adept](#asura-adept) · [Bandit](#bandit) · [Beastmaster](#beastmaster) · [Clem](#clem) · [Duelist](#duelist) · [Dwarf Goldsmith](#dwarf-goldsmith) · [Dwarf Hearthguard](#dwarf-hearthguard) · [Elementalist](#elementalist) · [Elf Bladedancer](#elf-bladedancer) · [Elf Longbow](#elf-longbow) · [Elf Starcaller](#elf-starcaller) · [Exorcist](#exorcist) · [Faceless](#faceless) · [Fen Lancer](#fen-lancer) · [Fighter](#fighter) · [Forsworn Knight](#forsworn-knight) · [Goblin Brute](#goblin-brute) · [Goblin Fanatic](#goblin-fanatic) · [Goblin Hexer](#goblin-hexer) · [Goblin Wolf-Rider](#goblin-wolf-rider) · [Greater Archon](#greater-archon) · [Gyeom](#gyeom) · [Herbalist](#herbalist) · [Kaya](#kaya) · [Knight](#knight) · [Knight in Grey](#knight-in-grey) · [Kobold Broodkeeper](#kobold-broodkeeper) · [Kobold Scale-Priest](#kobold-scale-priest) · [Mage](#mage) · [Oni](#oni) · [Oni Greatblade](#oni-greatblade) · [Oni Priestess](#oni-priestess) · [Oni Shadow](#oni-shadow) · [Orc Beast-Handler](#orc-beast-handler) · [Orc Berserker](#orc-berserker) · [Orc Blood-Caller](#orc-blood-caller) · [Orc War-Drummer](#orc-war-drummer) · [Poacher](#poacher) · [Priest](#priest) · [Ren](#ren) · [Road-Captain](#road-captain) · [Road-Knight](#road-knight) · [Rogue](#rogue) · [Rowan](#rowan) · [Saboteur](#saboteur) · [Seraph](#seraph) · [Stranger](#stranger) · [Sworn of the Bastion](#sworn-of-the-bastion) · [Theurge](#theurge) · [Thief](#thief) · [Tidecaller](#tidecaller) · [Trapper](#trapper) · [Troll](#troll) · [Virtue](#virtue) · [Xin](#xin) · [Ambusher](#ambusher) · [Archon Warden](#archon-warden) · [Artificer](#artificer) · [Assassin](#assassin) · [Bandit Chief](#bandit-chief) · [Barbarian](#barbarian) · [Battlemage](#battlemage) · [Bombardier](#bombardier) · [Bugbear](#bugbear) · [Bulwark](#bulwark) · [Champion](#champion) · [Crusader](#crusader) · [Doppelganger](#doppelganger) · [Druid](#druid) · [Elf Highborn](#elf-highborn) · [Faceless Assassin](#faceless-assassin) · [Faceless Champion](#faceless-champion) · [Faceless Colossus](#faceless-colossus) · [Forsworn Captain](#forsworn-captain) · [Goblin King](#goblin-king) · [Hobgoblin](#hobgoblin) · [Horned Twin](#horned-twin) · [Hornless Twin](#hornless-twin) · [Inquisitor](#inquisitor) · [Kaen](#kaen) · [Mammonite](#mammonite) · [Minotaur](#minotaur) · [Mirror-Knight](#mirror-knight) · [Monk](#monk) · [Necromancer](#necromancer) · [Ninja](#ninja) · [Oni General](#oni-general) · [Oni Swordmaster](#oni-swordmaster) · [Ophan](#ophan) · [Orc Pit-Fighter](#orc-pit-fighter) · [Orc Warchief](#orc-warchief) · [Paladin](#paladin) · [Plague Knight](#plague-knight) · [Poisoner](#poisoner) · [Redcap](#redcap) · [Saber (`character_saber`)](#saber-character_saber) · [Saber (`character_saber_bout`)](#saber-character_saber_bout) · [Sentinel](#sentinel) · [Shaman](#shaman) · [Skin-Thief](#skin-thief) · [Skirmisher](#skirmisher) · [Spellbreaker](#spellbreaker) · [Sublimitas, the Unequalled](#sublimitas-the-unequalled) · [Summoner](#summoner) · [The Closed Mouth](#the-closed-mouth) · [The Elf-Lord](#the-elf-lord) · [The Hoard-Thane](#the-hoard-thane) · [The Mask-Maker](#the-mask-maker) · [The Open Mouth](#the-open-mouth) · [The Paymaster](#the-paymaster) · [The Peerless](#the-peerless) · [The Throne](#the-throne) · [The Undertow](#the-undertow) · [The Water Mirror](#the-water-mirror) · [The Wishmaker](#the-wishmaker) · [Three-Faced Asura](#three-faced-asura) · [Titan](#titan) · [Toll-Troll](#toll-troll) · [Totemist](#totemist) · [Troll Scarlord](#troll-scarlord) · [Vanguard](#vanguard) · [Warbrewer](#warbrewer) · [Warden](#warden) · [Yuki-onna](#yuki-onna) · [Archon Duke](#archon-duke) · [Ascended Duke](#ascended-duke) · [Desidia, the Dreamer](#desidia-the-dreamer) · [Furor, the Thousand-Armed](#furor-the-thousand-armed) · [Medusa, the Gorgon](#medusa-the-gorgon) · [Nethrys, the Still Water](#nethrys-the-still-water) · [Superbia, the Morning Star](#superbia-the-morning-star) · [The Hollow Crown](#the-hollow-crown) · [The Kinslayer](#the-kinslayer) · [The Many Faced One](#the-many-faced-one) · [Warlord](#warlord)
 
 ## Caravan Master
 
@@ -48,6 +49,20 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Archon's Wisp
+
+`character_archon_wisp` · Archon · tier 1 · gather posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 14 | 0 | 10 | 2 | 0 | 0 | 0 | 4 | 2 | 4 | 0 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Homeward](Items-Creature#utility_wisp_homeward) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no downed window — it does not come back · no natural weapon at all: it cannot strike |
 
 ## Asura Acolyte
 
@@ -236,6 +251,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Deadfall](Items-Trapper#ability_deadfall) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Deadfall Run · The Warren |
+
+## Lesser Archon
+
+`character_lesser_archon` · Archon · tier 1 · aggressive posture · [Priest](Items-Priest) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 10 | 0 | 20 | 3 | 4 | 7 | 2 | 4 | 4 | 4 | 4 | 3 |
+
+| | |
+|---|---|
+| **Carries** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) *(opens with)* |
+| **Signature** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) |
+| **Drops** | [Mana Edge](Items-Battlemage#utility_mana_edge) |
+| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
 
 ## Oni Student
 
@@ -675,6 +705,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Endurance](Items-Hunter#utility_endurance) · [Runner's Hide](Items-Hunter#armor_runners_hide) |
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Fanatics |
+
+## Greater Archon
+
+`character_greater_archon` · Archon · tier 2 · aggressive posture · [Priest](Items-Priest) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 31 | 42 | 20 | 3 | 4 | 10 | 3 | 6 | 4 | 4 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) *(opens with)* · [Killing Magic](Items-Mage#ability_killing_magic) · [Ward of the Court](Items-Creature#utility_ward_of_the_court) |
+| **Signature** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) |
+| **Drops** | [Killing Magic](Items-Mage#ability_killing_magic) |
+| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
 
 ## Gyeom
 
@@ -1207,6 +1252,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
+## Archon Warden
+
+`character_archon_warden` · Archon · tier 3 · aggressive posture · [Fighter](Items-Fighter) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 81 | 0 | 30 | 4 | 12 | 0 | 4 | 6 | 4 | 3 | 5 | 4 |
+
+| | |
+|---|---|
+| **Carries** | [Gatekeeper's Glaive](Items-Creature#weapon_gatekeepers_glaive) *(opens with)* · [Hold the Gate](Items-Creature#utility_hold_the_gate) · [Iron Plate](Items-Fighter#armor_iron_plate) |
+| **Signature** | [Gatekeeper's Glaive](Items-Creature#weapon_gatekeepers_glaive) |
+| **Drops** | [Warden's Post](Items-Sentinel#utility_wardens_post) |
+| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
+
 ## Artificer
 
 `character_artificer` · Human · tier 3 · skirmish posture · [Mage](Items-Mage) shelf
@@ -1340,7 +1400,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) *(opens with)* · [Provoke](Items-Champion#ability_provoke) · [Defiant Stand](Items-Champion#ability_defiant_stand) · [Answering Blow](Items-Champion#ability_answering_blow) · [Reprisal](Items-Champion#utility_reprisal) · [Crowd's Favour](Items-Champion#utility_crowds_favour) · [Bulwark](Items-Knight#armor_bulwark_shield) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [The Crowd's Due](Items-Champion#armor_crowds_due) |
 | **Signature** | [Iron Greatsword](Items-Fighter#weapon_iron_greatsword) · [Provoke](Items-Champion#ability_provoke) |
-| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
 ## Crusader
@@ -2241,6 +2301,35 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | Ride by Night · The White Road |
 
+## Archon Duke
+
+`character_archon_duke` · Archon · tier 4 · aggressive posture · [Priest](Items-Priest) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 168 | 48 | 26 | 4 | 5 | 13 | 5 | 8 | 4 | 4 | 6 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) *(opens with)* · [Killing Magic](Items-Mage#ability_killing_magic) · [Ducal Ascension](Items-Creature#utility_ducal_ascension) · [Command](Items-Creature#utility_ducal_command) |
+| **Signature** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) |
+| **Drops** | [Ascension](Items-Champion#utility_ascension) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Ascended Duke
+
+`character_archon_duke_ascended` · Archon · tier 4 · aggressive posture · [Priest](Items-Priest) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 168 | 48 | 26 | 4 | 7 | 17 | 7 | 10 | 5 | 5 | 7 | 5 |
+
+| | |
+|---|---|
+| **Carries** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) *(opens with)* · [Killing Magic](Items-Mage#ability_killing_magic) · [Sentence of the Court](Items-Creature#ability_sentence_of_the_court) · [Command](Items-Creature#utility_ducal_command) |
+| **Signature** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
 ## Desidia, the Dreamer
 
 `character_general_sloth` · Giant · tier 4 · defensive posture
@@ -2321,6 +2410,23 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **As Pride's general, in queue order** | 1. [The Morning Star](Items-Mage#utility_the_morning_star) · 2. [Halo of the Morning](Items-Crusader#armor_halo_of_the_morning) · 3. [Perfect Plate](Items-Knight#armor_perfect_plate) · 4. [Mirror of the Morning](Items-Summoner#utility_mirror_of_the_morning) · 5. [Cocytus Wing](Items-Elementalist#ability_cocytus_wing) · 6. [Unravelling Habit](Items-Mage#armor_unravelling_habit) · 7. [The Overchannelled Staff](Items-Mage#weapon_overchannelled_staff) · 8. [The Unravelling Wand](Items-Mage#weapon_unravelling_wand) |
 | **Where** | **on the stair** at [floor 14](The-Rift#floor-14--pride) |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## The Hollow Crown
+
+`character_demon_lord` · Archon · tier 4
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 462 | 48 | 25 | — | 20 | 20 | 5 | 14 | 4 | 3 | 8 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −5 · slash +5 |
+| **Carries** | [Sentence of the Court](Items-Creature#ability_sentence_of_the_court) · [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) *(opens with)* · [The First Archon](Items-Creature#utility_the_first_archon) |
+| **Signature** | [Mana-Cut Blade](Items-Creature#weapon_mana_cut_blade) |
+| **Drops** | [The Hollow Crown](Items-Warlord#armor_hollow_crown) · [Omen](Items-Theurge#utility_omen) · [The Floor Gives Way](Items-Bombardier#ability_the_floor_gives_way) · [Usurper](Items-Warlord#utility_usurper) · [Crown of Thorns](Items-Inquisitor#utility_crown_of_thorns) |
+| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 3×3 tiles |
 
 ## The Kinslayer
 

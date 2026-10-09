@@ -21,11 +21,11 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
-| <a name="utility_aegis_of_the_oath" id="utility_aegis_of_the_oath"></a>**Aegis of the Oath**<br>Grants Physical Barrier to adjacent allies.<br>`utility_aegis_of_the_oath` | Incense 1 → 11<br>Magic Defense 2 | — | — | `charm` `holy` | 11 | Found | — | — |
+| <a name="utility_aegis_of_the_oath" id="utility_aegis_of_the_oath"></a>**Aegis of the Oath**<br>Grants Physical Barrier to adjacent allies.<br>`utility_aegis_of_the_oath` | Incense 1 → 11<br>Magic Defense 2 | — | — | `charm` `holy` | 11 | Found | [Human Paladin](Adventurers#paladin) *(carried)* | — |
 | <a name="utility_drill_standard" id="utility_drill_standard"></a>**Drill Standard**<br>Increase defense for each ally flanking you at battle start.<br>`utility_drill_standard` | Magic Defense 2 | **Formation Fighter** — Gains defense for each ally standing beside it, as the line forms and as it breaks. | — | `banner` | 11 | Found | — | — |
 | <a name="utility_martyrs_icon" id="utility_martyrs_icon"></a>**Martyr's Icon**<br>Once per battle, take a mortal blow meant for an ally beside you.<br>`utility_martyrs_icon` | Defense 2 | **Martyr's Vow** — Once per battle, take a lethal blow meant for an adjacent ally. | — | `holy` | 11 | Found | — | — |
 | <a name="utility_sated_charm" id="utility_sated_charm"></a>**Sated**<br>At full health, heals meant for you go to the most hurt ally beside you.<br>`utility_sated_charm` | — | **Sated** — At full health, heals meant for you go to the most hurt ally beside you. | — | `charm` `holy` | 11 | Rift only | — | — |
-| <a name="utility_warding_icon" id="utility_warding_icon"></a>**Warding Icon**<br>Start each battle behind a barrier soaking 8 damage.<br>`utility_warding_icon` | — | — | [Physical Barrier](Statuses#status_physical_barrier) | `charm` | 11 | Found | [Knight](Bestiary-Humanoid#knight) | opens the fight with a boon |
+| <a name="utility_warding_icon" id="utility_warding_icon"></a>**Warding Icon**<br>Start each battle behind a barrier soaking 8 damage.<br>`utility_warding_icon` | — | — | [Physical Barrier](Statuses#status_physical_barrier) | `charm` | 11 | Found | • [Knight](Bestiary-Humanoid#knight)<br>• [Skeleton Knight](Bestiary-Undead#skeleton-knight) | opens the fight with a boon |
 
 ## Abilities
 

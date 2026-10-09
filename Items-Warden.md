@@ -6,7 +6,7 @@ An **earned crossing**, opened by Hunter 15 and Knight 15.
 
 > Marks a zone and holds it. Crossing the line inflicts Root or Halt on whoever walked in.
 
-**13 items** — [Armor](#armor) 1 · [Utility](#utility) 7 · [Abilities](#abilities) 5
+**14 items** — [Armor](#armor) 1 · [Utility](#utility) 8 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -21,8 +21,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Statuses | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
 | <a name="utility_constrictors_due" id="utility_constrictors_due"></a>**Constrictor's Due**<br>Increase damage against anything that cannot leave.<br>`utility_constrictors_due` | — | — | **Constrictor's Due** — Increase damage against anything that cannot leave. | [Coiled](Statuses#status_coiled)<br>[Mired](Statuses#status_mired)<br>[Root](Statuses#status_root) | `charm` `dark` | 15 | Found | [Elder Lamia](Bestiary-Demon#elder-lamia) | — |
+| <a name="utility_cup_of_lethe" id="utility_cup_of_lethe"></a>**Cup of Lethe**<br>Foes within 2 of you can't use the same ability two turns running.<br>`utility_cup_of_lethe` | — | — | **Cup of Lethe** — Foes within 2 of you can't use the same ability two turns running. | — | `charm` | 15 | Rift only | — | — |
 | <a name="utility_eruption_stone" id="utility_eruption_stone"></a>**Eruption Stone**<br>The first time you drop to a third of your health, every tile beside you turns to lava.<br>`utility_eruption_stone` | — | — | **Eruption Stone** — The first time you drop to a third of your health, every tile beside you turns to lava. | — | `fire` | 15 | Rift only | — | — |
-| <a name="utility_marchstone" id="utility_marchstone"></a>**Marchstone**<br>Inflicts Halt on adjacent foes.<br>`utility_marchstone` | Defense 2 | — | — | — | `charm` `control` | 15 | Found | — | — |
+| <a name="utility_marchstone" id="utility_marchstone"></a>**Marchstone**<br>Inflicts Halt on adjacent foes.<br>`utility_marchstone` | Defense 2 | — | — | — | `charm` `control` | 15 | Found | [Orc Warden](Adventurers#warden) *(carried)* | — |
 | <a name="utility_bound_mile" id="utility_bound_mile"></a>**The Bound Mile**<br>Inflicts Root and Halt again on every foe already held, and damages each.<br>`utility_bound_mile` | Defense 2 | Yourself · 12 stamina · speed 6 | — | [Halted](Statuses#status_halted)<br>[Root](Statuses#status_root) | `signature` `primal` | 15 | Signature relic | — | — |
 | <a name="utility_rooted_oath" id="utility_rooted_oath"></a>**The Rooted Oath**<br>You cannot move. Every ability reaches 3 tiles further, and deals 50% more damage.<br>`utility_rooted_oath` | — | — | — | — | `trinket` | 15 | Found | — | rewrites a rule: noMove, abilityRange, damageMultiplier |
 | <a name="utility_surveyors_chain" id="utility_surveyors_chain"></a>**The Surveyor's Chain**<br>Allies crossing a tile beside you pay open-field cost for it, whatever the ground is.<br>`utility_surveyors_chain` | Movement 1 | — | — | — | `charm` | 15 | Found | — | — |

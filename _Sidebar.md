@@ -10,6 +10,7 @@
   - [Humanoid](Bestiary-Humanoid)
   - [Object](Bestiary-Object)
   - [Undead](Bestiary-Undead)
+- [Adventurers](Adventurers)
 - [Statuses](Statuses)
 - [Items](Items)
   - [Alchemist](Items-Alchemist)

@@ -6,15 +6,15 @@ An **earned subclass**, opened by Rogue 7.
 
 > Spends gold as a combat resource. Coin buys damage, tempo and your own survival, and every blow you land banks more of it.
 
-**25 items** — [Armor](#armor) 1 · [Utility](#utility) 13 · [Abilities](#abilities) 11
+**26 items** — [Armor](#armor) 1 · [Utility](#utility) 14 · [Abilities](#abilities) 11
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="armor_cutpurse_coat" id="armor_cutpurse_coat"></a>**Cutpurse's Coat**<br>On damage dealt: gain gold.<br>`armor_cutpurse_coat` | Defense 3 → 13<br>Movement -1 | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `leather` | 7 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_cutpurse_coat" id="armor_cutpurse_coat"></a>**Cutpurse's Coat**<br>On damage dealt: gain gold.<br>`armor_cutpurse_coat` | Defense 3 → 13<br>Movement -1 | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | `leather` | 7 | Found | [Dwarf Mammonite](Adventurers#mammonite) *(carried)* |
 
 ## Utility
 
@@ -27,6 +27,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="utility_gluttons_purse" id="utility_gluttons_purse"></a>**Glutton's Purse**<br>Doubles the gold from every fight you clear on an expedition, and pays at least 6.<br>`utility_gluttons_purse` | Max Stamina -4 | — | — | — | `pack` | 9 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | acts between fights |
 | <a name="utility_heart_of_gold" id="utility_heart_of_gold"></a>**Heart of Gold**<br>Taking gold or goods from a foe (a coin heap, a theft) heals you 15% of your health, once a turn.<br>`utility_heart_of_gold` | — | — | **Heart of Gold** — Taking gold or goods from a foe heals you 15% of your health, once a turn. | — | `trinket` | 7 | Found | [Gold Golem](Bestiary-Construct#gold-golem) | — |
 | <a name="utility_hoard_ledger" id="utility_hoard_ledger"></a>**Hoard-Ledger**<br>Increase damage by 2 per 100 gold the company holds (up to 10).<br>`utility_hoard_ledger` | — | — | **Hoard-Ledger** — Increase damage by 2 per 100 gold the company holds (up to 10). | — | `guile` | 7 | Rift only | **[Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent)**<br>Greed general, #7 in the queue | — |
+| <a name="utility_hoardkeeper" id="utility_hoardkeeper"></a>**Hoardkeeper**<br>Gold you have banked cannot be stolen. Picking up loose gold banks it twice.<br>`utility_hoardkeeper` | — | — | **Hoardkeeper** — Gold you have banked cannot be stolen. Picking up loose gold banks it twice. | — | `trinket` | 7 | Found | [Dwarf Mammonite](Adventurers#mammonite) *(carried)* | — |
 | <a name="utility_skimmers_cut" id="utility_skimmers_cut"></a>**Skimmer's Cut**<br>On damage dealt: gain gold.<br>`utility_skimmers_cut` | Luck 2 | — | **Skimmer's Cut** — Every blow the bearer lands on a living foe lifts a little coin, paid out with the spoils. | — | `charm` | 7 | Found | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |
 | <a name="utility_spilled_purse" id="utility_spilled_purse"></a>**Spilled Purse**<br>A foe you kill leaves a coin heap where it fell.<br>`utility_spilled_purse` | — | — | **Spilled Purse** — A foe you kill leaves a coin heap where it fell. | — | `trinket` | 7 | Rift only | [Gold Golem](Bestiary-Construct#gold-golem) | — |
 | <a name="utility_still_hungry" id="utility_still_hungry"></a>**Still Hungry**<br>Bites an adjacent foe for more the more your company is carrying, and holds six finds more.<br>`utility_still_hungry` | — | Enemy · reach 1 · 8 stamina · speed 4 | — | — | `charm` | 7 | Rift only | [Shoalkin](Bestiary-Humanoid#shoalkin) | — |

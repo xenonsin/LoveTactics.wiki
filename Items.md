@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1483 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1554 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -14,11 +14,11 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 17 | 7 | 15 | **52** |
+| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 18 | 7 | 15 | **53** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 32 | 7 | 8 | 17 | 1 | **65** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 22 | 13 | 18 | 14 | 2 | **69** |
-| **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 22 | 7 | 2 | **94** |
-| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 17 | 38 | — | **81** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 22 | 13 | 19 | 14 | 2 | **70** |
+| **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 23 | 7 | 2 | **95** |
+| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 17 | 39 | — | **82** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 18 | 19 | 2 | **62** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 10 | 4 | **46** |
 
@@ -26,53 +26,53 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 2 | 2 | 9 | 4 | — | **17** |
-| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | 5 | 1 | 10 | 11 | 1 | **28** |
-| **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 9 | 5 | — | **14** |
-| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 4 | 4 | 5 | **13** |
-| **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 8 | 9 | 5 | — | **22** |
+| **[Assassin](Items-Assassin)** | Kills one target and leaves. | 2 | 2 | 10 | 5 | — | **19** |
+| **[Barbarian](Items-Barbarian)** | Hits harder the worse you are hurt. | 5 | 2 | 11 | 11 | 1 | **30** |
+| **[Beastmaster](Items-Beastmaster)** | Keeps a beast on the field. | — | — | 11 | 5 | — | **16** |
+| **[Bombardier](Items-Bombardier)** | Throws bombs at range. | — | — | 5 | 5 | 5 | **15** |
+| **[Bulwark](Items-Bulwark)** | Moves foes and holds ground. | — | 8 | 10 | 5 | — | **23** |
 | **[Druid](Items-Druid)** | Changes shape mid-fight. | 1 | 1 | 5 | 15 | — | **22** |
 | **[Elementalist](Items-Elementalist)** | Lays sigils that change spells. | — | — | 12 | 7 | — | **19** |
 | **[Exorcist](Items-Exorcist)** | Undoes what the enemy has built. | 1 | — | 5 | 6 | — | **12** |
-| **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 13 | 11 | — | **25** |
-| **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 11 | 5 | — | **16** |
+| **[Mammonite](Items-Mammonite)** | Spends gold as a combat resource. | — | 1 | 14 | 11 | — | **26** |
+| **[Monk](Items-Monk)** | Fights unarmed and banks the hits. | — | — | 12 | 5 | — | **17** |
 | **[Necromancer](Items-Necromancer)** | Raises the dead. | 1 | — | 7 | 9 | — | **17** |
-| **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | 1 | 4 | 1 | 5 | **11** |
-| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | 1 | 3 | 6 | 4 | — | **14** |
+| **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | 1 | 5 | 1 | 5 | **12** |
+| **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | 1 | 4 | 7 | 4 | — | **16** |
 | **[Summoner](Items-Summoner)** | Fields elementals instead of spells. | — | — | 5 | 12 | — | **17** |
-| **[Thief](Items-Thief)** | Steals with the strike. | 1 | — | 3 | 4 | — | **8** |
-| **[Trapper](Items-Trapper)** | Prepares the ground before the fight reaches it. | — | — | 6 | 7 | 1 | **14** |
-| **[Warlord](Items-Warlord)** | Commands from inside the formation. | 1 | 2 | 11 | 5 | 1 | **20** |
+| **[Thief](Items-Thief)** | Steals with the strike. | 1 | — | 4 | 4 | — | **9** |
+| **[Trapper](Items-Trapper)** | Prepares the ground before the fight reaches it. | — | — | 7 | 8 | 1 | **16** |
+| **[Warlord](Items-Warlord)** | Commands from inside the formation. | 1 | 3 | 13 | 6 | 1 | **24** |
 
 ## Crossings
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 6 | 2 | 4 | **12** |
+| **[Apothecary](Items-Apothecary)** | Treats the party with doses. | — | — | 7 | 2 | 4 | **13** |
 | **[Artificer](Items-Artificer)** | Builds machines that fight for you. | — | — | 4 | 4 | — | **8** |
-| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 9 | 2 | — | **11** |
-| **[Champion](Items-Champion)** | Draws the whole field onto you. | — | 2 | 5 | 3 | — | **10** |
-| **[Crusader](Items-Crusader)** | Strikes with holy damage. | — | 4 | 5 | 3 | — | **12** |
-| **[Duelist](Items-Duelist)** | Fights one foe at a time. | 3 | 2 | 5 | 3 | — | **13** |
+| **[Battlemage](Items-Battlemage)** | Casts with the swing. | — | — | 10 | 2 | — | **12** |
+| **[Champion](Items-Champion)** | Draws the whole field onto you. | — | 2 | 6 | 3 | — | **11** |
+| **[Crusader](Items-Crusader)** | Strikes with holy damage. | — | 4 | 5 | 4 | — | **13** |
+| **[Duelist](Items-Duelist)** | Fights one foe at a time. | 3 | 2 | 6 | 3 | — | **14** |
 | **[Herbalist](Items-Herbalist)** | Brews from the ground it stands on. | — | — | 3 | 2 | 3 | **8** |
-| **[Inquisitor](Items-Inquisitor)** | Marks a foe and executes it. | 1 | — | 7 | 6 | — | **14** |
+| **[Inquisitor](Items-Inquisitor)** | Marks a foe and executes it. | 1 | — | 8 | 7 | — | **16** |
 | **[Ninja](Items-Ninja)** | Avoids the blow and answers it. | — | 2 | 6 | 9 | — | **17** |
 | **[Paladin](Items-Paladin)** | Stands as a ward for the party. | — | 2 | 5 | 5 | — | **12** |
-| **[Plague Knight](Items-Plague-Knight)** | Carries the plague into melee. | 2 | — | 7 | — | 1 | **10** |
+| **[Plague Knight](Items-Plague-Knight)** | Carries the plague into melee. | 2 | — | 8 | 1 | 1 | **12** |
 | **[Poacher](Items-Poacher)** | Traps first, kills second. | 1 | 2 | 6 | 3 | — | **12** |
-| **[Saboteur](Items-Saboteur)** | Plants charges and picks the moment. | 1 | — | 3 | 5 | 1 | **10** |
+| **[Saboteur](Items-Saboteur)** | Plants charges and picks the moment. | 1 | — | 4 | 5 | 1 | **11** |
 | **[Shaman](Items-Shaman)** | Binds spirits into things and makes them stay. | 2 | — | 9 | 14 | — | **25** |
 | **[Skirmisher](Items-Skirmisher)** | Strikes and moves on. | 2 | 3 | 11 | 10 | — | **26** |
-| **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 7 | 5 | — | **15** |
-| **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 8 | 5 | — | **14** |
+| **[Spellbreaker](Items-Spellbreaker)** | Shuts casters down. | 1 | 2 | 8 | 5 | — | **16** |
+| **[Theurge](Items-Theurge)** | Holds a holy spell and lets it grow. | 1 | — | 9 | 5 | — | **15** |
 | **[Totemist](Items-Totemist)** | Plants totems that work on their own. | — | — | 2 | 4 | — | **6** |
-| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | 1 | 2 | 6 | 2 | — | **11** |
+| **[Vanguard](Items-Vanguard)** | Opens a hole in the enemy line. | 1 | 2 | 6 | 3 | — | **12** |
 | **[Warbrewer](Items-Warbrewer)** | Drinks in the middle of the swing. | — | — | 6 | — | 2 | **8** |
-| **[Warden](Items-Warden)** | Marks a zone and holds it. | — | 1 | 7 | 5 | — | **13** |
+| **[Warden](Items-Warden)** | Marks a zone and holds it. | — | 1 | 8 | 5 | — | **14** |
 
 ## Not a career
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Creature](Items-Creature)** | Gear rather than a career. | 139 | 2 | 229 | 88 | — | **458** |
+| **[Creature](Items-Creature)** | Gear rather than a career. | 151 | 1 | 247 | 91 | — | **490** |
 

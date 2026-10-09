@@ -4,13 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**36 bodies**, 31 of them fielded by the rift. Shallowest tier first.
+**43 bodies**, 30 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Wasting One](#wasting-one) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Pale Crone](#the-pale-crone) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper) · [The Hollow Crown](#the-hollow-crown)
+[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Pit Imp](#pit-imp) · [Pit Locust](#pit-locust) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cerberus's Head](#cerberuss-head) · [Chain Fiend](#chain-fiend) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Hellhound](#hellhound) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Wasting One](#wasting-one) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Erinys](#erinys) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Pale Crone](#the-pale-crone) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Balor](#balor) · [Cerberus](#cerberus) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper)
 
 ## Bomblet
 
@@ -90,6 +90,36 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Churchyard Yew · The Rood Loft · The Rookery |
 
+## Pit Imp
+
+`character_pit_imp` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 26 | 0 | 16 | 3 | 8 | 0 | 2 | 4 | 5 | 6 | 5 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire +2 · pierce −2 · slash +2 |
+| **Carries** | [The Offer](Items-Creature#weapon_the_offer) *(opens with)* |
+| **Drops** | [Signed in Blood](Items-Warlord#ability_signed_in_blood) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Pit Locust
+
+`character_pit_locust` · tier 1 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 20 | 0 | 18 | 3 | 6 | 0 | 1 | 2 | 5 | 6 | 6 | 5 |
+
+| | |
+|---|---|
+| **Hide** | impact −2 · slash +2 |
+| **Carries** | [Pit Locust Sting](Items-Creature#weapon_pit_locust_sting) *(opens with)* · [Seek Death](Items-Creature#utility_seek_death) |
+| **Drops** | [Torment](Items-Plague-Knight#ability_torment) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
 ## Swooncap Puffer
 
 `character_swooncap_puffer` · tier 1 · aggressive posture
@@ -122,6 +152,36 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [Gallows Seed](Items-Druid#ability_gallows_seed) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Mandrake Sprout](Items-Druid#ability_mandrake_sprout) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Mandrake Bed · The Pit Garth |
+
+## Cerberus's Head
+
+`character_cerberus_head` · tier 2 · defensive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 60 | 0 | 10 | 0 | 0 | 0 | 6 | 6 | 0 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Honey-Cake](Items-Creature#utility_honey_cake) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no natural weapon at all: it cannot strike |
+
+## Chain Fiend
+
+`character_chain_fiend` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 58 | 0 | 22 | 3 | 12 | 0 | 5 | 4 | 4 | 4 | 6 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −3 · slash +3 |
+| **Carries** | [Drag Below](Items-Creature#weapon_drag_below) *(opens with)* |
+| **Drops** | [Hook and Drag](Items-Trapper#ability_hook_and_drag) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Demon Grunt
 
@@ -185,6 +245,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Drops** | [The Updraught](Items-Skirmisher#utility_the_updraught) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Eyrie · The Open Roof · The Rood Loft · The Rookery |
+
+## Hellhound
+
+`character_hellhound` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 52 | 0 | 26 | 3 | 10 | 6 | 3 | 4 | 5 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Hellhound Bite](Items-Creature#weapon_hellhound_bite) *(opens with)* · [Hellfire Breath](Items-Creature#ability_hellfire_breath) · [Hearth-Born](Items-Creature#utility_hearth_born) |
+| **Drops** | [Hellhound Collar](Items-Beastmaster#utility_hellhound_collar) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Lamia
 
@@ -377,6 +452,21 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |
 | **Stands in** | The Coilwater · The Drowned Stair |
 
+## Erinys
+
+`character_erinys` · tier 3 · skirmish posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 90 | 0 | 26 | 4 | 13 | 0 | 5 | 7 | 5 | 6 | 8 | 6 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · pierce −3 · slash +3 |
+| **Carries** | [Fit the Crime](Items-Creature#weapon_fit_the_crime) *(opens with)* · [Wings](Items-Creature#utility_manticore_wings) |
+| **Drops** | [Fury's Verdict](Items-Inquisitor#ability_furys_verdict) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
 ## Green-Eyed Monster
 
 `character_green_eyed_monster` · tier 3 · aggressive posture
@@ -523,6 +613,38 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Stands in** | Too Deep |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back · stands on 2×2 tiles |
 
+## Balor
+
+`character_balor` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 170 | 0 | 34 | 4 | 16 | 10 | 8 | 6 | 3 | 4 | 5 | 3 |
+
+| | |
+|---|---|
+| **Hide** | fire +5 · ice −4 · impact −3 · pierce +3 |
+| **Carries** | [Flame Lash](Items-Creature#weapon_flame_lash) *(opens with)* · [Hellfire Ring](Items-Creature#ability_hellfire_ring) · [Death Throes](Items-Creature#utility_balor_throes) |
+| **Drops** | [Last Breath](Items-Bombardier#utility_last_breath) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
+## Cerberus
+
+`character_cerberus` · tier 4 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 180 | 0 | 30 | 5 | 13 | 0 | 6 | 6 | 4 | 5 | 5 | 4 |
+
+| | |
+|---|---|
+| **Hide** | fire +3 · impact −2 · pierce +1 · slash +1 |
+| **Carries** | [Three Mouths](Items-Creature#weapon_three_mouths) *(opens with)* · [Cerberus's Head](Items-Creature#utility_cerberus_head) · [Cerberus's Head](Items-Creature#utility_cerberus_head) · [Cerberus's Head](Items-Creature#utility_cerberus_head) · [Each Head a Third](Items-Creature#utility_each_head_a_third) |
+| **Drops** | [Three Heads](Items-Vanguard#ability_three_heads) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles |
+
 ## Leviathan
 
 `character_leviathan` · tier 4 · aggressive posture
@@ -572,19 +694,4 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | Mora, the Tollkeeper |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · stands on 2×2 tiles · no natural weapon at all: it cannot strike |
-
-## The Hollow Crown
-
-`character_demon_lord` · tier 4
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 462 | 0 | 25 | — | 20 | 20 | 5 | 14 | 4 | 3 | 8 | 5 |
-
-| | |
-|---|---|
-| **Hide** | impact −5 · slash +5 |
-| **Carries** | [The Hollow Crown](Items-Creature#armor_hollow_crown) · [Demonic Essence](Items-Creature#utility_demonic_essence) |
-| **Where** | **on the stair** at [floor 15](The-Rift#floor-15--the-hollow-crown) |
-| **Notes** | a **boss**: no execute lands on it and no Charm takes it · no downed window — it does not come back |
 

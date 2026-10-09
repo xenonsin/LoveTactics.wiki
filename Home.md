@@ -11,59 +11,60 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 354 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 79
+- **[Bestiary](Bestiary)** — all 373 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 80
   - [Construct](Bestiary-Construct) — 20
-  - [Demon](Bestiary-Demon) — 36
+  - [Demon](Bestiary-Demon) — 43
   - [Elemental](Bestiary-Elemental) — 21
-  - [Humanoid](Bestiary-Humanoid) — 153
+  - [Humanoid](Bestiary-Humanoid) — 160
   - [Object](Bestiary-Object) — 14
-  - [Undead](Bestiary-Undead) — 31
-- **[Statuses](Statuses)** — all 282 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1483 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 52
-  - [Apothecary](Items-Apothecary) — 12
+  - [Undead](Bestiary-Undead) — 35
+- **[Adventurers](Adventurers)** — the 24 rival parties met on every floor, and the 45 bodies they are made of, apart from the circles' own creatures.
+- **[Statuses](Statuses)** — all 297 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1554 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 53
+  - [Apothecary](Items-Apothecary) — 13
   - [Artificer](Items-Artificer) — 8
-  - [Assassin](Items-Assassin) — 17
-  - [Barbarian](Items-Barbarian) — 28
-  - [Battlemage](Items-Battlemage) — 11
-  - [Beastmaster](Items-Beastmaster) — 14
-  - [Bombardier](Items-Bombardier) — 13
-  - [Bulwark](Items-Bulwark) — 22
-  - [Champion](Items-Champion) — 10
-  - [Creature](Items-Creature) — 458
-  - [Crusader](Items-Crusader) — 12
+  - [Assassin](Items-Assassin) — 19
+  - [Barbarian](Items-Barbarian) — 30
+  - [Battlemage](Items-Battlemage) — 12
+  - [Beastmaster](Items-Beastmaster) — 16
+  - [Bombardier](Items-Bombardier) — 15
+  - [Bulwark](Items-Bulwark) — 23
+  - [Champion](Items-Champion) — 11
+  - [Creature](Items-Creature) — 490
+  - [Crusader](Items-Crusader) — 13
   - [Druid](Items-Druid) — 22
-  - [Duelist](Items-Duelist) — 13
+  - [Duelist](Items-Duelist) — 14
   - [Elementalist](Items-Elementalist) — 19
   - [Exorcist](Items-Exorcist) — 12
   - [Fighter](Items-Fighter) — 65
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 69
-  - [Inquisitor](Items-Inquisitor) — 14
-  - [Knight](Items-Knight) — 94
-  - [Mage](Items-Mage) — 81
-  - [Mammonite](Items-Mammonite) — 25
-  - [Monk](Items-Monk) — 16
+  - [Hunter](Items-Hunter) — 70
+  - [Inquisitor](Items-Inquisitor) — 16
+  - [Knight](Items-Knight) — 95
+  - [Mage](Items-Mage) — 82
+  - [Mammonite](Items-Mammonite) — 26
+  - [Monk](Items-Monk) — 17
   - [Necromancer](Items-Necromancer) — 17
   - [Ninja](Items-Ninja) — 17
   - [Paladin](Items-Paladin) — 12
-  - [Plague Knight](Items-Plague-Knight) — 10
+  - [Plague Knight](Items-Plague-Knight) — 12
   - [Poacher](Items-Poacher) — 12
-  - [Poisoner](Items-Poisoner) — 11
+  - [Poisoner](Items-Poisoner) — 12
   - [Priest](Items-Priest) — 62
   - [Rogue](Items-Rogue) — 46
-  - [Saboteur](Items-Saboteur) — 10
-  - [Sentinel](Items-Sentinel) — 14
+  - [Saboteur](Items-Saboteur) — 11
+  - [Sentinel](Items-Sentinel) — 16
   - [Shaman](Items-Shaman) — 25
   - [Skirmisher](Items-Skirmisher) — 26
-  - [Spellbreaker](Items-Spellbreaker) — 15
+  - [Spellbreaker](Items-Spellbreaker) — 16
   - [Summoner](Items-Summoner) — 17
-  - [Theurge](Items-Theurge) — 14
-  - [Thief](Items-Thief) — 8
+  - [Theurge](Items-Theurge) — 15
+  - [Thief](Items-Thief) — 9
   - [Totemist](Items-Totemist) — 6
-  - [Trapper](Items-Trapper) — 14
-  - [Vanguard](Items-Vanguard) — 11
+  - [Trapper](Items-Trapper) — 16
+  - [Vanguard](Items-Vanguard) — 12
   - [Warbrewer](Items-Warbrewer) — 8
-  - [Warden](Items-Warden) — 13
-  - [Warlord](Items-Warlord) — 20
+  - [Warden](Items-Warden) — 14
+  - [Warlord](Items-Warlord) — 24

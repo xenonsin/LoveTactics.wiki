@@ -18,9 +18,9 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 ## Armor
 
-| Item | Stats | Traits | Tags | Rank | Source |
-| --- | --- | --- | --- | :--: | --- |
-| <a name="armor_stalkers_pelt" id="armor_stalkers_pelt"></a>**Stalker's Pelt**<br>On being attacked: strike first; a kill stops the blow before it lands.<br>`armor_stalkers_pelt` | Defense 4 → 14<br>Movement -1<br>Resist physical 1 | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `hide` | 9 | Found |
+| Item | Stats | Traits | Tags | Rank | Source | Dropped by |
+| --- | --- | --- | --- | :--: | --- | --- |
+| <a name="armor_stalkers_pelt" id="armor_stalkers_pelt"></a>**Stalker's Pelt**<br>On being attacked: strike first; a kill stops the blow before it lands.<br>`armor_stalkers_pelt` | Defense 4 → 14<br>Movement -1<br>Resist physical 1 | **Keen Senses** — You feel the attack coming and strike first, spending a swing's stamina. Kill them and the blow never lands. | `hide` | 9 | Found | • [Elf Druid](Adventurers#druid) *(carried)*<br>• [Skeleton Archer](Bestiary-Undead#skeleton-archer) |
 
 ## Utility
 

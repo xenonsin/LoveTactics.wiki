@@ -6,7 +6,7 @@ An **earned crossing**, opened by Alchemist 14 and Rogue 14.
 
 > Plants charges and picks the moment. Explosives are placed on tiles unseen and set off on your own signal rather than on a timer.
 
-**10 items** — [Weapons](#weapons) 1 · [Utility](#utility) 3 · [Abilities](#abilities) 5 · [Consumables](#consumables) 1
+**11 items** — [Weapons](#weapons) 1 · [Utility](#utility) 4 · [Abilities](#abilities) 5 · [Consumables](#consumables) 1
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -21,6 +21,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Traits | Tags | Rank | Source | Dropped by | Notes |
 | --- | --- | --- | --- | --- | :--: | --- | --- | --- |
 | <a name="utility_skull_lantern" id="utility_skull_lantern"></a>**Delver's Skull-Lantern**<br>Foes within 2 of you are Limned.<br>`utility_skull_lantern` | — | — | **Skull-Lantern** — Foes within 2 of you are Limned. | `light` | 14 | Rift only | [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | — |
+| <a name="utility_never_alone" id="utility_never_alone"></a>**Never Alone**<br>Your hidden charges count as goblins, so you do not Cower beside one.<br>`utility_never_alone` | — | — | **Never Alone** — Your hidden charges count as goblins, so you do not Cower beside one. | `trinket` | 14 | Found | [Goblin Saboteur](Adventurers#saboteur) *(carried)* | — |
 | <a name="utility_long_wait" id="utility_long_wait"></a>**The Long Wait**<br>Take 2 actions on your turn. Every turn costs twice the initiative.<br>`utility_long_wait` | — | — | — | `charm` | 14 | Found | — | rewrites a rule: burstActions, initiativeCost |
 | <a name="utility_the_signal" id="utility_the_signal"></a>**The Signal**<br>Detonates every charge you planted and leaves Quicksand where each stood.<br>`utility_the_signal` | Damage 2 | Yourself · 8 stamina · speed 5 | — | `signature` `impact` | 14 | Signature relic | — | — |
 

@@ -4,13 +4,13 @@
 
 > **Undead** — Bodies that did not stop. Some were raised; some simply never lay down.
 
-**31 bodies**, 20 of them fielded by the rift. Shallowest tier first.
+**35 bodies**, 24 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bog Body](#bog-body) · [Bone Wyrm](#bone-wyrm) · [Cairn-Keeper](#cairn-keeper) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Sewn-Eyed Penitent](#sewn-eyed-penitent) · [Shade](#shade) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Mare](#the-mare) · [The Miller's Ghost](#the-millers-ghost) · [The Patchwork](#the-patchwork) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
+[Blightstake](#blightstake) · [Dwarf Skeleton](#dwarf-skeleton) · [Ghoul](#ghoul) · [Kobold Skeleton](#kobold-skeleton) · [Zombie](#zombie) · [Barrow-Wight](#barrow-wight) · [Bog Body](#bog-body) · [Bone Wyrm](#bone-wyrm) · [Cairn-Keeper](#cairn-keeper) · [Communicant](#communicant) · [Fledgling](#fledgling) · [Goblin Fledgling](#goblin-fledgling) · [Hemomancer](#hemomancer) · [Hungry Ghost](#hungry-ghost) · [Lethe-Drinker](#lethe-drinker) · [Sewn-Eyed Penitent](#sewn-eyed-penitent) · [Shade](#shade) · [Skeleton Archer](#skeleton-archer) · [Skeleton Knight](#skeleton-knight) · [Vampire Duelist](#vampire-duelist) · [Wolfsong Spirit](#wolfsong-spirit) · [Barrow Lord](#barrow-lord) · [Death Knight](#death-knight) · [Reaper](#reaper) · [The Blood Countess](#the-blood-countess) · [The Gilded King](#the-gilded-king) · [The Lure](#the-lure) · [The Mare](#the-mare) · [The Miller's Ghost](#the-millers-ghost) · [The Patchwork](#the-patchwork) · [The Sire](#the-sire) · [The Thousand-Winged](#the-thousand-winged) · [Vesh, the Hollow King](#vesh-the-hollow-king) · [The Gorged](#the-gorged) · [The Skeleton King](#the-skeleton-king)
 
 ## Blightstake
 
@@ -217,6 +217,37 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Masque · The Sire's Brood |
 
+## Hungry Ghost
+
+`character_hungry_ghost` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 36 | 0 | 20 | 3 | 0 | 9 | 2 | 6 | 5 | 5 | 6 | 6 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact −3 · pierce +1 · slash +2 |
+| **Carries** | [Hungry Grasp](Items-Creature#weapon_hungry_grasp) *(opens with)* · [Never Full](Items-Creature#utility_never_full) |
+| **Drops** | [Pinhole Mouth](Items-Spellbreaker#utility_pinhole_mouth) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Lethe-Drinker
+
+`character_lethe_drinker` · tier 2 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 52 | 0 | 20 | 3 | 0 | 0 | 4 | 6 | 4 | 4 | 0 | 4 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact −2 · pierce +2 |
+| **Carries** | [Lethe Haze](Items-Creature#utility_lethe_haze) |
+| **Drops** | [Cup of Lethe](Items-Warden#utility_cup_of_lethe) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Notes** | no natural weapon at all: it cannot strike |
+
 ## Sewn-Eyed Penitent
 
 `character_sewn_eyed_penitent` · tier 2 · aggressive posture
@@ -262,7 +293,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Spike Trap](Items-Poacher#ability_spike_trap) · [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) |
 | **Drops** | [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [The Unravelling Shaft](Items-Hunter#weapon_unravelling_shaft) · [The Hexbrand](Items-Shaman#weapon_hexbrand) · [The Yoked Company](Items-Shaman#utility_yoked_company) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Bone Orchard · The Skeleton King |
 
 ## Skeleton Knight
 
@@ -277,7 +309,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Runed Plate](Items-Knight#armor_runed_plate) · [The Braced Stance](Items-Bulwark#armor_braced_stance) · [The Held Line](Items-Sentinel#utility_held_line) · [Warding Icon](Items-Paladin#utility_warding_icon) · [Marching Standard](Items-Knight#weapon_marching_standard) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Barrow Lord · The Bone Orchard · The Skeleton King |
 
 ## Vampire Duelist
 
@@ -322,6 +355,36 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Barrow Binding](Items-Creature#utility_barrow_binding) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Marrowlight](Items-Necromancer#utility_marrowlight) · [The Turned Year](Items-Creature#utility_the_turned_year) |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Barrow Lord |
+
+## Death Knight
+
+`character_death_knight` · Human · tier 3 · aggressive posture · [Knight](Items-Knight) shelf
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 118 | 0 | 18 | 2 | 15 | 4 | 11 | 6 | 4 | 3 | 6 | 2 |
+
+| | |
+|---|---|
+| **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) · [Bulwark of the Fallen](Items-Creature#utility_bulwark_of_the_fallen) |
+| **Drops** | [Oathbound Plate](Items-Sentinel#armor_oathbound_plate) |
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Reaper
+
+`character_reaper` · tier 3 · aggressive posture
+
+| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 112 | 0 | 32 | 4 | 12 | 0 | 5 | 6 | 4 | 4 | 7 | 4 |
+
+| | |
+|---|---|
+| **Hide** | holy −3 · impact −2 · pierce +2 |
+| **Carries** | [Reaper's Scythe](Items-Creature#weapon_reapers_scythe) *(opens with)* · [The Line](Items-Creature#utility_the_line) · [Grave-Cold](Items-Creature#utility_grave_cold) |
+| **Drops** | [The Harvest](Items-Assassin#ability_the_harvest) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## The Blood Countess
@@ -495,6 +558,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Hide** | holy −4 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Call the Court](Items-Creature#ability_call_the_court) · [The King's Reach](Items-Creature#weapon_the_kings_reach) *(opens with)* · [The Barrow Crown](Items-Creature#utility_the_barrow_crown) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Drops** | [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Iron Plate](Items-Fighter#armor_iron_plate) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+| **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
+| **Stands in** | The Skeleton King |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it |
 
