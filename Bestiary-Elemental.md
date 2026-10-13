@@ -315,7 +315,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 ## The Sandman
 
-`character_the_sandman` · tier 4 · defensive posture
+`character_the_sandman` · tier 4 · aggressive posture
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

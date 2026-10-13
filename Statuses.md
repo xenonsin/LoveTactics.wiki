@@ -990,7 +990,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Barbed Dart](Items-Hunter#ability_barbed_dart) · [Exposing Pike](Items-Knight#weapon_exposing_pike) · [Stillshade](Items-Assassin#ability_stillshade) · Ground: Coveted Blood · Ground: Muster · Ground: Spoil Heap |
+| **Applied by** | [Barbed Dart](Items-Hunter#ability_barbed_dart) · [Exposing Pike](Items-Knight#weapon_exposing_pike) · [Stillshade](Items-Assassin#ability_stillshade) · Ground: Coveted Blood · Ground: Muster · Ground: Open Span · Ground: Spoil Heap |
 | **Plays off it** | [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) |
 | **Rules** | damage taken pierce +8 |
 
@@ -3400,7 +3400,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 `status_stir` · badge **Stir** · not a debuff · lasts until lifted · magnitude 1
 
-> Stir: every attack or ability on the board adds one. At 10, she wakes.
+> Stir: every attack or ability her foes use adds one. At 10, she wakes.
 
 | | |
 |---|---|
