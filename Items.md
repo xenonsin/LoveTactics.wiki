@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1554 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1556 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -14,11 +14,11 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 18 | 7 | 15 | **53** |
+| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 3 | 10 | 18 | 8 | 15 | **54** |
 | **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 32 | 7 | 8 | 17 | 1 | **65** |
 | **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 22 | 13 | 19 | 14 | 2 | **70** |
-| **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 23 | 7 | 2 | **95** |
-| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 17 | 39 | — | **82** |
+| **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 23 | 8 | 2 | **96** |
+| **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 17 | 40 | — | **83** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 18 | 19 | 2 | **62** |
 | **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 10 | 4 | **46** |
 
@@ -39,7 +39,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Necromancer](Items-Necromancer)** | Raises the dead. | 1 | — | 7 | 9 | — | **17** |
 | **[Poisoner](Items-Poisoner)** | Coats the blade before the swing. | — | 1 | 5 | 1 | 5 | **12** |
 | **[Sentinel](Items-Sentinel)** | Takes the hits meant for someone else. | 1 | 4 | 7 | 4 | — | **16** |
-| **[Summoner](Items-Summoner)** | Fields elementals instead of spells. | — | — | 5 | 12 | — | **17** |
+| **[Summoner](Items-Summoner)** | Fields elementals instead of spells. | — | — | 5 | 11 | — | **16** |
 | **[Thief](Items-Thief)** | Steals with the strike. | 1 | — | 4 | 4 | — | **9** |
 | **[Trapper](Items-Trapper)** | Prepares the ground before the fight reaches it. | — | — | 7 | 8 | 1 | **16** |
 | **[Warlord](Items-Warlord)** | Commands from inside the formation. | 1 | 3 | 13 | 6 | 1 | **24** |

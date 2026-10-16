@@ -1460,9 +1460,9 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Oathkeeper's Litany](Items-Paladin#ability_oathkeepers_litany) · [Provoke](Items-Champion#ability_provoke) · [Relief Horn](Items-Knight#utility_relief_horn) · [Safeguard](Items-Sentinel#ability_safeguard) · [The Court Kept Waiting](Items-Summoner#utility_court_kept_waiting) · [The Crowd's Due](Items-Champion#armor_crowds_due) · [The Second Leash](Items-Beastmaster#utility_second_leash) · [The Standing Debt](Items-Sentinel#armor_standing_debt) · [The Warden's Tongue](Items-Knight#weapon_wardens_tongue) *(Warden's Parry)* · [Unkept Watch](Items-Creature#utility_unkept_watch) · [Watchpost Draught](Items-Knight#consumable_watchpost_draught) |
+| **Applied by** | [Brace](Items-Knight#ability_brace) · [Oathkeeper's Litany](Items-Paladin#ability_oathkeepers_litany) · [Provoke](Items-Champion#ability_provoke) · [Relief Horn](Items-Knight#utility_relief_horn) · [Safeguard](Items-Sentinel#ability_safeguard) · [The Court Kept Waiting](Items-Summoner#utility_court_kept_waiting) · [The Crowd's Due](Items-Champion#armor_crowds_due) · [The Second Leash](Items-Beastmaster#utility_second_leash) · [The Standing Debt](Items-Sentinel#armor_standing_debt) · [The Warden's Tongue](Items-Knight#weapon_wardens_tongue) *(Warden's Parry)* · [Unkept Watch](Items-Creature#utility_unkept_watch) · [Watchpost Draught](Items-Knight#consumable_watchpost_draught) |
 | **Removed by** | [Tinker's Maul](Items-Fighter#weapon_tinkers_maul) |
-| **Plays off it** | [Shield Bash](Items-Knight#utility_shield_bash) |
+| **Plays off it** | [Brace](Items-Knight#ability_brace) · [Shield Bash](Items-Knight#utility_shield_bash) |
 
 <a name="status_dipped" id="status_dipped"></a>
 

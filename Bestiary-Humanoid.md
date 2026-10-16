@@ -838,7 +838,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Minor Shock](Items-Mage#ability_minor_shock) · [Silk Robes](Items-Mage#armor_silk_robes) · [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) *(opens with)* · [Fire Stone](Items-Alchemist#consumable_fire_stone) · [Rain](Items-Mage#ability_rain) · [Summon Fire Elemental](Items-Summoner#ability_summon_fire_elemental) |
+| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Minor Shock](Items-Mage#ability_minor_shock) · [Silk Robes](Items-Mage#armor_silk_robes) · [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) *(opens with)* · [Fire Stone](Items-Alchemist#consumable_fire_stone) · [Rain](Items-Mage#ability_rain) · [Summon Fire Elemental](Items-Mage#ability_summon_fire_elemental) |
 | **Signature** | [Parasitic Staff](Items-Mage#weapon_parasitic_staff) · [Fireball](Items-Mage#ability_fireball) |
 | **Drops** | [Gaunt Vigil Plate](Items-Mage#armor_gaunt_vigil_plate) · [The Pale Vesture](Items-Mage#utility_pale_vesture) · [Wand of the Sealed Ward](Items-Mage#weapon_sealed_ward_wand) · [The Last Sounder](Items-Necromancer#utility_the_last_sounder) · [Vigil Beads](Items-Theurge#utility_vigil_beads) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
@@ -1106,7 +1106,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 ## Stranger
 
-`character_avatar` · Human · tier 2
+`character_avatar` · Human · tier 2 · Novice (no shelf)
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |

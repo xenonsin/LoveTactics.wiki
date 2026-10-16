@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Casts the elements and remakes the ground. Spells are channelled over a turn or two, hazards are laid on tiles, and sigils reshape whatever is cast beside them.
 
-**82 items** — [Weapons](#weapons) 16 · [Armor](#armor) 10 · [Utility](#utility) 17 · [Abilities](#abilities) 39
+**83 items** — [Weapons](#weapons) 16 · [Armor](#armor) 10 · [Utility](#utility) 17 · [Abilities](#abilities) 40
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -106,6 +106,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="ability_second_utterance" id="ability_second_utterance"></a>**Second Utterance**<br>Resolves an ally's channeled spell at once. If they hold none, grants them Second Utterance instead.<br>`ability_second_utterance` | — | Ally · reach 2 · 22 mana · speed 8 | [Second Utterance](Statuses#status_second_utterance) | `arcane` `protective` | 5 | 300g | — | — |
 | <a name="ability_sleep" id="ability_sleep"></a>**Sleep**<br>Inflicts Sleep.<br>`ability_sleep` | — | Enemy · reach 4 · 14 mana · speed 5 | [Sleep](Statuses#status_sleep) | `arcane` `magical` `utility` | 3 | 210g | — | — |
 | <a name="ability_stormwake" id="ability_stormwake"></a>**Stormwake**<br>A charge through the water. Arcs into every wet or conducting tile it touches.<br>`ability_stormwake` | Damage 8 → 20 | Enemy · reach 4 · 10 mana · speed 5 | — | `lightning` `magical` | 3 | Found | [Tidecaller](Bestiary-Humanoid#tidecaller) *(carried)* | never in a starting kit |
+| <a name="ability_summon_fire_elemental" id="ability_summon_fire_elemental"></a>**Summon Fire Elemental**<br>Summons a fire elemental. One at a time; reserves a quarter of your max mana.<br>`ability_summon_fire_elemental` | — | Tile · reach 2 · speed 6 · wind-up 4 | — | `summon` `fire` | 6 | 345g | — | — |
 | <a name="ability_tangling_roots" id="ability_tangling_roots"></a>**Tangling Roots**<br>Inflicts Root.<br>`ability_tangling_roots` | Damage 14 → 24 | Enemy · reach 3 · 12 mana · speed 4 | [Root](Statuses#status_root) | `nature` `magical` | 11 | 565g | — | — |
 | <a name="ability_stilled_hour" id="ability_stilled_hour"></a>**The Stilled Hour**<br>Stops an hour over a wide patch: nothing standing in it may take an action.<br>`ability_stilled_hour` | — | Tile · reach 4 · square 1 · 30 mana · speed 6 · wind-up 5 | — | `arcane` `magical` | 5 | 300g | — | — |
 | <a name="ability_updraft" id="ability_updraft"></a>**Updraft**<br>Inflicts Suspended on one body.<br>`ability_updraft` | — | Tile · reach 4 · 12 mana · speed 3 | [Suspended](Statuses#status_suspended) | `arcane` `magical` | 12 | 610g | — | — |

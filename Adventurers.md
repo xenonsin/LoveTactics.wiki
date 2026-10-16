@@ -809,8 +809,8 @@ Each body's stats are printed as its usual people. Stat columns: **HP** health �
 | | |
 |---|---|
 | **Usually** | Kobold — half the time; any people otherwise |
-| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Summon Fire Elemental](Items-Summoner#ability_summon_fire_elemental) · [Summon Earth Elemental](Items-Summoner#ability_summon_earth_elemental) · [Summon Ice Elemental](Items-Summoner#ability_summon_ice_elemental) · [Mana Wellspring](Items-Summoner#utility_mana_wellspring) · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
-| **Signature** | [Staff](Items-Mage#weapon_staff) · [Summon Fire Elemental](Items-Summoner#ability_summon_fire_elemental) |
+| **Carries** | [Staff](Items-Mage#weapon_staff) *(opens with)* · [Summon Fire Elemental](Items-Mage#ability_summon_fire_elemental) · [Summon Earth Elemental](Items-Summoner#ability_summon_earth_elemental) · [Summon Ice Elemental](Items-Summoner#ability_summon_ice_elemental) · [Mana Wellspring](Items-Summoner#utility_mana_wellspring) · [Silk Robes](Items-Mage#armor_silk_robes) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Signature** | [Staff](Items-Mage#weapon_staff) · [Summon Fire Elemental](Items-Mage#ability_summon_fire_elemental) |
 | **Drops from** | [Mage](Items-Mage) 50% · [Summoner](Items-Summoner) 50% |
 | **Stands in** | [The Sigil Choir](#the-sigil-choir) · [The Summoning](#the-summoning) · [The Bait](#the-bait) |
 

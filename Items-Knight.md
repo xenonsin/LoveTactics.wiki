@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Decides where the enemy stands. Taunts pull attacks onto you, Knockback and Halt move foes off their tiles, and a guard takes an ally's hit onto your own plate.
 
-**95 items** — [Weapons](#weapons) 37 · [Armor](#armor) 26 · [Utility](#utility) 23 · [Abilities](#abilities) 7 · [Consumables](#consumables) 2
+**96 items** — [Weapons](#weapons) 37 · [Armor](#armor) 26 · [Utility](#utility) 23 · [Abilities](#abilities) 8 · [Consumables](#consumables) 2
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -115,6 +115,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 
 | Item | Stats | Use | Statuses | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
+| <a name="ability_brace" id="ability_brace"></a>**Brace**<br>You and an adjacent ally take the Defending stance until your next turn.<br>`ability_brace` | — | Ally · reach 1 · 10 stamina · speed 2 | [Defending](Statuses#status_defending) | `protective` | 1 | 125g |
 | <a name="ability_crack_the_guard" id="ability_crack_the_guard"></a>**Crack the Guard**<br>Inflicts Vulnerable: Impact.<br>`ability_crack_the_guard` | Damage 10 → 20 | Enemy · reach 1 · 10 stamina · speed 4 | [Vulnerable: Impact](Statuses#status_vulnerable_impact) | `impact` `physical` `melee` | 6 | 345g |
 | <a name="ability_seal_ice" id="ability_seal_ice"></a>**Immunity: Ice**<br>Wards yourself or an ally with Immune: Ice.<br>`ability_seal_ice` | — | Ally · reach 2 · 14 mana · speed 3 | [Immune: Ice](Statuses#status_immune_ice) | `protective` | 4 | 255g |
 | <a name="ability_seal_slash" id="ability_seal_slash"></a>**Immunity: Slash**<br>Wards yourself or an ally with Immune: Slash.<br>`ability_seal_slash` | — | Ally · reach 2 · 14 mana · speed 3 | [Immune: Slash](Statuses#status_immune_slash) | `protective` | 4 | 255g |

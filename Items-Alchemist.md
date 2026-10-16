@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Fights with what it brews. Throws bombs and acid, drinks elixirs that raise a stat for a few turns, and coats blades in poison between swings.
 
-**53 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 18 · [Abilities](#abilities) 7 · [Consumables](#consumables) 15
+**54 items** — [Weapons](#weapons) 3 · [Armor](#armor) 10 · [Utility](#utility) 18 · [Abilities](#abilities) 8 · [Consumables](#consumables) 15
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -62,6 +62,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | --- | :--: | --- |
 | <a name="ability_assayers_eye" id="ability_assayers_eye"></a>**Assayer's Eye**<br>Lays a foe's whole kit open this battle: press K over the foe to read every item it carries.<br>`ability_assayers_eye` | — | Enemy · reach 4 · 8 mana · speed 3 | — | `arcane` | 2 | 170g |
 | <a name="ability_seal_poison" id="ability_seal_poison"></a>**Immunity: Poison**<br>Wards yourself or an ally with Immune: Poison.<br>`ability_seal_poison` | — | Ally · reach 2 · 14 mana · speed 3 | [Immune: Poison](Statuses#status_immune_poison) | `protective` | 4 | 255g |
+| <a name="ability_quick_brew" id="ability_quick_brew"></a>**Quick Brew**<br>Once per battle, brews a Healing Potion into your grid.<br>`ability_quick_brew` | — | Yourself · 10 mana · speed 3 | — | `restorative` | 1 | 125g |
 | <a name="ability_ward_poison" id="ability_ward_poison"></a>**Resistant: Poison**<br>Wards yourself or an ally with Resistant: Poison.<br>`ability_ward_poison` | — | Ally · reach 3 · 8 mana · speed 3 | [Resistant: Poison](Statuses#status_resistant_poison) | `protective` | 1 | 125g |
 | <a name="ability_summon_golem" id="ability_summon_golem"></a>**Summon Golem**<br>Summons a heavy clay golem that guards whoever stands beside it. Reserves a third of your max mana.<br>`ability_summon_golem` | — | Tile · reach 2 · speed 7 | — | `summon` | 13 | 650g |
 | <a name="ability_summon_homunculus" id="ability_summon_homunculus"></a>**Summon Homunculus**<br>Summons a frail homunculus. One at a time; reserves a fifth of your max mana.<br>`ability_summon_homunculus` | — | Tile · reach 2 · speed 6 | — | `summon` `poison` | 14 | 695g |
@@ -83,7 +84,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | <a name="consumable_mana_potion" id="consumable_mana_potion"></a>**Mana Potion**<br>Restores mana.<br>`consumable_mana_potion` | Restore 12 → 24 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
 | <a name="consumable_oil_flask" id="consumable_oil_flask"></a>**Oil Flask**<br>Inflicts Vulnerable: Fire in area.<br>`consumable_oil_flask` | — | Tile · reach 3 · square 1 · 5 stamina · speed 4 | [Vulnerable: Fire](Statuses#status_vulnerable_fire) | 9 | `oil` | 3 | 85g | — |
 | <a name="consumable_panacea" id="consumable_panacea"></a>**Panacea**<br>Removes every debuff from an ally.<br>`consumable_panacea` | — | Ally · reach 1 · speed 3 | — | 9 | `potion` `restorative` | 0 | 30g | — |
-| <a name="consumable_reviving_salts" id="consumable_reviving_salts"></a>**Reviving Salts**<br>Revives an adjacent fallen ally at low health, while its body can still be saved.<br>`consumable_reviving_salts` | Revive 25 → 45 | Tile · reach 1 · speed 3 | — | 9 | `salts` `restorative` | 11 | 225g | — |
+| <a name="consumable_reviving_salts" id="consumable_reviving_salts"></a>**Reviving Salts**<br>Revives an adjacent fallen ally at low health, while its body can still be saved.<br>`consumable_reviving_salts` | Revive 25 → 45 | Tile · reach 1 · speed 3 | — | 9 | `salts` `restorative` | 0 | 225g | — |
 | <a name="consumable_stamina_potion" id="consumable_stamina_potion"></a>**Stamina Potion**<br>Restores stamina.<br>`consumable_stamina_potion` | Restore 25 → 45 | Ally · reach 1 · speed 2 | — | 9 | `potion` `restorative` | 0 | 30g | — |
 | <a name="consumable_vitae" id="consumable_vitae"></a>**Vitae**<br>Heal 60% of your max health and increase damage by 3 for 3 turns. Then you carry the Thirst for 3 turns.<br>`consumable_vitae` | — | Yourself · speed 3 | [Vitae](Statuses#status_vitae) | 3 | `restorative` `blood` | 7 | Rift only | [Blood-Ghoul](Bestiary-Humanoid#blood-ghoul) |
 | <a name="consumable_witchlight_flare" id="consumable_witchlight_flare"></a>**Witchlight Flare**<br>Throws a hard light: nothing standing in it can hide from being targeted.<br>`consumable_witchlight_flare` | — | Tile · reach 4 · square 1 · speed 2 | — | 3 | `light` | 0 | 30g | — |

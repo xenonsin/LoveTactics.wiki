@@ -21,8 +21,8 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Undead](Bestiary-Undead) — 35
 - **[Adventurers](Adventurers)** — the 24 rival parties met on every floor, and the 45 bodies they are made of, apart from the circles' own creatures.
 - **[Statuses](Statuses)** — all 297 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1554 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 53
+- **[Items](Items)** — all 1556 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 54
   - [Apothecary](Items-Apothecary) — 13
   - [Artificer](Items-Artificer) — 8
   - [Assassin](Items-Assassin) — 19
@@ -42,8 +42,8 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Herbalist](Items-Herbalist) — 8
   - [Hunter](Items-Hunter) — 70
   - [Inquisitor](Items-Inquisitor) — 16
-  - [Knight](Items-Knight) — 95
-  - [Mage](Items-Mage) — 82
+  - [Knight](Items-Knight) — 96
+  - [Mage](Items-Mage) — 83
   - [Mammonite](Items-Mammonite) — 26
   - [Monk](Items-Monk) — 17
   - [Necromancer](Items-Necromancer) — 17
@@ -59,7 +59,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Shaman](Items-Shaman) — 25
   - [Skirmisher](Items-Skirmisher) — 26
   - [Spellbreaker](Items-Spellbreaker) — 16
-  - [Summoner](Items-Summoner) — 17
+  - [Summoner](Items-Summoner) — 16
   - [Theurge](Items-Theurge) — 15
   - [Thief](Items-Thief) — 9
   - [Totemist](Items-Totemist) — 6
