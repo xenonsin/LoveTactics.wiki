@@ -10,7 +10,7 @@
 
 Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed. A stat no body on this page carries is left off the table.
 
-[Banner](#banner) · [Blood Basin](#blood-basin) · [Caravan Driver](#caravan-driver) · [Dragon Egg](#dragon-egg) · [Ember](#ember) · [Gaunt Vigil](#gaunt-vigil) · [Heartwood Tree](#heartwood-tree) · [Larder Husk](#larder-husk) · [March Standard](#march-standard) · [Sapling](#sapling) · [Scarab Egg](#scarab-egg) · [Straw Sentry](#straw-sentry) · [The Lamp](#the-lamp) · [Totem](#totem)
+[Banner](#banner) · [Blood Basin](#blood-basin) · [Dragon Egg](#dragon-egg) · [Ember](#ember) · [Gaunt Vigil](#gaunt-vigil) · [Heartwood Tree](#heartwood-tree) · [Larder Husk](#larder-husk) · [March Standard](#march-standard) · [Sapling](#sapling) · [Scarab Egg](#scarab-egg) · [Straw Sentry](#straw-sentry) · [The Lamp](#the-lamp) · [Totem](#totem) · [Wounded Delver](#wounded-delver)
 
 ## Banner
 
@@ -38,18 +38,6 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | **Where** | **Wrath** ([floor 7](The-Rift#floor-7--wrath), [floor 8](The-Rift#floor-8--wrath)) |
 | **Stands in** | The Blood Countess |
 | **Notes** | **blueprint-exact**: it never grows with the company · stands on 2×2 tiles |
-
-## Caravan Driver
-
-`character_caravan_driver` · tier 0 · escort posture
-
-| HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 38 | 8 | 1 | 4 | 3 | 2 | 2 | 2 |
-
-| | |
-|---|---|
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 
 ## Dragon Egg
 
@@ -188,6 +176,18 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 | HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 24 | 0 | — | 0 | 4 | 6 | 0 | 0 |
+
+| | |
+|---|---|
+| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
+
+## Wounded Delver
+
+`character_caravan_driver` · tier 0 · escort posture
+
+| HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 38 | 8 | 1 | 4 | 3 | 2 | 2 | 2 |
 
 | | |
 |---|---|

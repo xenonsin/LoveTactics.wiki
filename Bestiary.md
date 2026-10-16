@@ -12,9 +12,9 @@ Split by **kind** (`models/race.lua`), which is the coarse axis every rule in th
 
 | Kind | Races | What it is | Bodies | Fielded |
 | --- | --- | --- | :--: | :--: |
-| **[Beast](Bestiary-Beast)** | Beast, Dragon | Things that hunt without being taught to.<br>A young wyrm of the deep caves. | 80 | 64 |
+| **[Beast](Bestiary-Beast)** | Beast, Dragon | Things that hunt without being taught to.<br>A young wyrm of the deep caves. | 83 | 64 |
 | **[Construct](Bestiary-Construct)** | Construct | Built to fight, and built by somebody. | 20 | 14 |
-| **[Demon](Bestiary-Demon)** | Demon | The Host. | 43 | 30 |
+| **[Demon](Bestiary-Demon)** | Demon | The Host. | 40 | 30 |
 | **[Elemental](Bestiary-Elemental)** | Djinn, Elemental | Spirits of the spire with no master in this world.<br>An element with an outline around it. | 21 | 16 |
 | **[Humanoid](Bestiary-Humanoid)** | Angel, Archon, Asura, Dwarf, Elf, Faceless, Giant, Goblin, Human, Kobold, Minotaur, Naga, Oni, Orc, Troll | The choir that never fell.<br>The court under the Crown.<br>Monks who turned their discipline to war.<br>Stout folk of the counting-house keep.<br>Long-lived folk of the spire.<br>Shapeless folk of the waste.<br>Bodies built on the scale of the old wars.<br>Wiry, thick-skulled folk of the flows.<br>The people of the city and the roads between them.<br>Small, quick, dog-faced folk who worship dragons.<br>A man's body under a bull's head, alone at the heart of its maze.<br>Serpent-folk of the fen.<br>Horned clan of the flows.<br>Heavy, scarred folk of the flows.<br>Hulking folk of the meltwater bridges. | 160 | 90 |
 | **[Object](Bestiary-Object)** | Object | A thing on the board that is not a body. | 14 | 3 |

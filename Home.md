@@ -12,16 +12,16 @@ The design documents — why the game is shaped this way — live in the reposit
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
 - **[Bestiary](Bestiary)** — all 373 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 80
+  - [Beast](Bestiary-Beast) — 83
   - [Construct](Bestiary-Construct) — 20
-  - [Demon](Bestiary-Demon) — 43
+  - [Demon](Bestiary-Demon) — 40
   - [Elemental](Bestiary-Elemental) — 21
   - [Humanoid](Bestiary-Humanoid) — 160
   - [Object](Bestiary-Object) — 14
   - [Undead](Bestiary-Undead) — 35
 - **[Adventurers](Adventurers)** — the 24 rival parties met on every floor, and the 45 bodies they are made of, apart from the circles' own creatures.
 - **[Statuses](Statuses)** — all 297 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1556 items, by class and type.
+- **[Items](Items)** — all 1557 items, by class and type.
   - [Alchemist](Items-Alchemist) — 54
   - [Apothecary](Items-Apothecary) — 13
   - [Artificer](Items-Artificer) — 8
@@ -40,7 +40,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Exorcist](Items-Exorcist) — 12
   - [Fighter](Items-Fighter) — 65
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 70
+  - [Hunter](Items-Hunter) — 71
   - [Inquisitor](Items-Inquisitor) — 16
   - [Knight](Items-Knight) — 96
   - [Mage](Items-Mage) — 83

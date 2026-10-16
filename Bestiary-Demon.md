@@ -4,43 +4,13 @@
 
 > **Demon** — The Host. They burn what they touch, and they do not come back.
 
-**43 bodies**, 30 of them fielded by the rift. Shallowest tier first.
+**40 bodies**, 30 of them fielded by the rift. Shallowest tier first.
 
 *Carries* is the nine-cell grid the body walks in with — take it off the corpse and it is yours. *Drops* is what it is **known** for, which is the list you can go and farm. *Where* is measured, not authored: a body is listed on a floor only if some encounter that floor draws from really seats it, or the floor seats it on its stair. Every item links to its shelf; see [The Rift](The-Rift) for the floors and [Items](Items) for the catalogue.
 
 Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stamina regen · **Dmg** damage · **MDmg** magic damage · **Def** defense · **MDef** magic defense · **Mov** movement · **Spd** speed · **Skl** skill · **Lck** luck. A stat no body on this page carries is left off the table.
 
-[Bomblet](#bomblet) · [Imp](#imp) · [Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Pit Imp](#pit-imp) · [Pit Locust](#pit-locust) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cerberus's Head](#cerberuss-head) · [Chain Fiend](#chain-fiend) · [Demon Grunt](#demon-grunt) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Hellhound](#hellhound) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Wasting One](#wasting-one) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Erinys](#erinys) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Pale Crone](#the-pale-crone) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Balor](#balor) · [Cerberus](#cerberus) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper)
-
-## Bomblet
-
-`character_demon_bomblet_tutorial` · tier 1 · aggressive posture
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 10 | 0 | 0 | — | 0 | 0 | 1 | 1 | 4 | 2 | 5 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire −4 · holy −4 · impact −2 · pierce +2 |
-| **Carries** | [Self-Destruct](Items-Creature#ability_self_destruct) · [Volatile Core](Items-Creature#utility_volatile_core) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company · no natural weapon at all: it cannot strike |
-
-## Imp
-
-`character_demon_imp_tutorial` · tier 1
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 | 30 | 8 | 2 | 4 | 10 | 2 | 2 | 4 | 2 | 5 | 5 |
-
-| | |
-|---|---|
-| **Hide** | fire +2 · holy −4 · pierce −2 · slash +2 |
-| **Carries** | [Cinder Spit](Items-Creature#weapon_cinder_spit) *(opens with)* |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company |
+[Lesser Succubus](#lesser-succubus) · [Mandrake](#mandrake) · [Nymph](#nymph) · [Pit Imp](#pit-imp) · [Pit Locust](#pit-locust) · [Swooncap Puffer](#swooncap-puffer) · [Alraune](#alraune) · [Cerberus's Head](#cerberuss-head) · [Chain Fiend](#chain-fiend) · [Dryad](#dryad) · [Evil Eye](#evil-eye) · [Harpy](#harpy) · [Hellhound](#hellhound) · [Lamia](#lamia) · [Siren](#siren) · [Succubus](#succubus) · [Swooncap Thurifer](#swooncap-thurifer) · [Swooncap Verger](#swooncap-verger) · [The Due](#the-due) · [Toll-Collector](#toll-collector) · [Wasting One](#wasting-one) · [Alraune Anchoress](#alraune-anchoress) · [Bailiff](#bailiff) · [Demon Champion](#demon-champion) · [Elder Lamia](#elder-lamia) · [Erinys](#erinys) · [Green-Eyed Monster](#green-eyed-monster) · [Hamadryad](#hamadryad) · [Harpy Matriarch](#harpy-matriarch) · [Outrider](#outrider) · [Succubus Abbess](#succubus-abbess) · [The Lorelei](#the-lorelei) · [The Noonday Demon](#the-noonday-demon) · [The Pale Crone](#the-pale-crone) · [The Thing Under the Seam](#the-thing-under-the-seam) · [Balor](#balor) · [Cerberus](#cerberus) · [Leviathan](#leviathan) · [Luxuria, Queen of the Succubi](#luxuria-queen-of-the-succubi) · [Mora, the Tollkeeper](#mora-the-tollkeeper)
 
 ## Lesser Succubus
 
@@ -182,21 +152,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | **Carries** | [Drag Below](Items-Creature#weapon_drag_below) *(opens with)* |
 | **Drops** | [Hook and Drag](Items-Trapper#ability_hook_and_drag) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-
-## Demon Grunt
-
-`character_demon_grunt_tutorial` · tier 2
-
-| HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 80 | 24 | 15 | 2 | 8 | 6 | 4 | 2 | 4 | 2 | 6 | 5 |
-
-| | |
-|---|---|
-| **Hide** | holy −6 |
-| **Carries** | [Rending Claws](Items-Creature#weapon_rending_claws) *(opens with)* · [Brimstone](Items-Creature#ability_demon_brimstone) |
-| **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | no downed window — it does not come back · **blueprint-exact**: it never grows with the company |
 
 ## Dryad
 
