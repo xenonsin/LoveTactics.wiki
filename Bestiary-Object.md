@@ -30,7 +30,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 | HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 70 | 0 | — | 0 | 6 | 6 | 0 | 0 |
+| 320 | 0 | — | 0 | 6 | 6 | 0 | 0 |
 
 | | |
 |---|---|
@@ -86,7 +86,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 | HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 60 | 0 | — | 0 | 4 | 12 | 0 | 0 |
+| 200 | 0 | — | 0 | 4 | 12 | 0 | 0 |
 
 | | |
 |---|---|
@@ -160,7 +160,7 @@ Stat columns: **HP** health · **Stam** stamina · **Regen** stamina regen · **
 
 | HP | Stam | Regen | Dmg | Def | MDef | Mov | Spd |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 40 | 0 | — | 0 | 4 | 6 | 0 | 0 |
+| 300 | 0 | — | 0 | 4 | 6 | 0 | 0 |
 
 | | |
 |---|---|
