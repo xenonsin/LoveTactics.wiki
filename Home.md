@@ -11,8 +11,8 @@ The design documents — why the game is shaped this way — live in the reposit
 ## Pages
 
 - **[The Rift](The-Rift)** — the fifteen floors: ground, the level the company is expected to be, what walks there, and what is standing on each stair.
-- **[Bestiary](Bestiary)** — all 374 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
-  - [Beast](Bestiary-Beast) — 83
+- **[Bestiary](Bestiary)** — all 377 bodies, by kind: what each one carries, what it drops, and which floors it stands on.
+  - [Beast](Bestiary-Beast) — 86
   - [Construct](Bestiary-Construct) — 20
   - [Demon](Bestiary-Demon) — 40
   - [Elemental](Bestiary-Elemental) — 21

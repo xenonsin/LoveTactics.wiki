@@ -38,15 +38,17 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Wolf](Bestiary-Beast#wolf) | Beast | 26% | 63% | 3 |
-| [Wild Boar](Bestiary-Beast#wild-boar) | Beast | 14% | 9% | 3 |
-| [Alpha Wolf](Bestiary-Beast#alpha-wolf) | Beast | 12% | — | 1 |
-| [Sabertooth](Bestiary-Beast#sabertooth) | Beast | 12% | — | 2 |
-| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 9% | 9% | 2 |
-| [Ancient Stag](Bestiary-Beast#ancient-stag) | Beast | 7% | — | 3 |
-| [Bear](Bestiary-Beast#bear) | Beast | 7% | — | 2 |
-| [Hawk](Bestiary-Beast#hawk-character_hawk) | Beast | 5% | 9% | 3 |
-| [The Longfang](Bestiary-Beast#the-longfang) | Beast | 5% | — | 1 |
+| [Wolf](Bestiary-Beast#wolf) | Beast | 21% | 63% | 3 |
+| [Ember Newt](Bestiary-Beast#ember-newt-character_ember_newt) | Beast | 14% | — | 3 |
+| [Wild Boar](Bestiary-Beast#wild-boar) | Beast | 12% | 9% | 3 |
+| [Alpha Wolf](Bestiary-Beast#alpha-wolf) | Beast | 10% | — | 1 |
+| [Sabertooth](Bestiary-Beast#sabertooth) | Beast | 10% | — | 2 |
+| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 8% | 9% | 2 |
+| [Ancient Stag](Bestiary-Beast#ancient-stag) | Beast | 6% | — | 3 |
+| [Bear](Bestiary-Beast#bear) | Beast | 6% | — | 2 |
+| [Cinder Boar](Bestiary-Beast#cinder-boar-character_cinder_boar) | Beast | 6% | — | 1 |
+| [Hawk](Bestiary-Beast#hawk-character_hawk) | Beast | 4% | 9% | 3 |
+| [The Longfang](Bestiary-Beast#the-longfang) | Beast | 4% | — | 1 |
 | [The White Wolf](Bestiary-Beast#the-white-wolf) | Beast | — | 63% | 1 |
 | [Giant Spider](Bestiary-Beast#giant-spider) | Beast | — | 9% | 2 |
 | [Griffin](Bestiary-Beast#griffin) | Beast | — | 9% | 2 |
@@ -76,18 +78,20 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 23% | — | 2 |
+| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 22% | — | 2 |
 | [Wyvern](Bestiary-Beast#wyvern) | Beast | 20% | 10% | 2 |
-| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | 12% | — | 2 |
-| [Giant Toad](Bestiary-Beast#giant-toad) | Beast | 12% | — | 1 |
-| [Manticore](Bestiary-Beast#manticore) | Beast | 12% | — | 2 |
-| [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) | Beast | 9% | — | 1 |
+| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | 11% | — | 2 |
+| [Giant Toad](Bestiary-Beast#giant-toad) | Beast | 11% | — | 1 |
+| [Manticore](Bestiary-Beast#manticore) | Beast | 11% | — | 2 |
+| [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) | Beast | 8% | — | 1 |
 | [Wolf](Bestiary-Beast#wolf) | Beast | 5% | 10% | 3 |
+| [Ember Newt](Bestiary-Beast#ember-newt-character_ember_newt) | Beast | 3% | — | 3 |
 | [Wild Boar](Bestiary-Beast#wild-boar) | Beast | 3% | 10% | 3 |
 | [Alpha Wolf](Bestiary-Beast#alpha-wolf) | Beast | 2% | — | 1 |
 | [Sabertooth](Bestiary-Beast#sabertooth) | Beast | 2% | — | 2 |
 | [Bear](Bestiary-Beast#bear) | Beast | 1% | 10% | 3 |
 | [Ancient Stag](Bestiary-Beast#ancient-stag) | Beast | 1% | — | 3 |
+| [Cinder Boar](Bestiary-Beast#cinder-boar-character_cinder_boar) | Beast | 1% | — | 1 |
 | [Hawk](Bestiary-Beast#hawk-character_hawk) | Beast | 1% | — | 3 |
 | [The Longfang](Bestiary-Beast#the-longfang) | Beast | 1% | — | 1 |
 | [Chimera](Bestiary-Beast#chimera) | Beast | — | 69% | 1 |
