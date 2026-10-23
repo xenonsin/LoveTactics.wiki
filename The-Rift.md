@@ -32,7 +32,7 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 > **Thornveil Wood** (`forest`) · company level **2–5** · gate: Nothing may be left alive on this floor
 
-**Boss** — The Sated: [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk-character_hawk) ×6
+**Boss** — The Sated: [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk-character_hawk) ×5
 
 **Who you meet**
 
@@ -469,7 +469,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 > **Meltwater Reach** (`tundra`) · company level **28–32** · gate: the stair stands open
 
-**Boss** — The Sandman: [The Sandman](Bestiary-Elemental#the-sandman), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×7
+**Boss** — The Sandman: [The Sandman](Bestiary-Elemental#the-sandman), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×6
 
 **Who you meet**
 
