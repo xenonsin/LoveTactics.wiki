@@ -12,25 +12,25 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 
 | Floor | Circle | Ground | Company | On the stair | The gate |
 | :--: | --- | --- | :--: | --- | --- |
-| **1** | Gluttony | Thornveil Wood | 2–5 | The Sated | Nothing may be left alive on this floor |
-| **2** | Gluttony — her floor | Thornveil Wood | 5–9 | Gula, the Unsated | Nothing may be left alive on this floor |
-| **3** | Lust | Drowned Fen | 9–12 | Lamia | The ward holds |
-| **4** | Lust — her floor | Drowned Fen | 12–15 | Luxuria, Queen of the Succubi | The ward holds |
-| **5** | Greed | Goldvein Deeps | 15–19 | Vesh, the Hollow King | the stair stands open |
-| **6** | Greed — her floor | Goldvein Deeps | 19–22 | Avaritia, the Unspent | the stair stands open |
-| **7** | Wrath | Cinderfall Flows | 22–25 | Oni General | Unappeased |
-| **8** | Wrath — her floor | Cinderfall Flows | 25–28 | Furor, the Thousand-Armed | Unappeased |
-| **9** | Sloth | Meltwater Reach | 28–32 | The Sandman | the stair stands open |
-| **10** | Sloth — her floor | Meltwater Reach | 32–35 | Desidia, the Dreamer | the stair stands open |
-| **11** | Envy | Ribstone Waste | 35–38 | Leviathan | She wants what you are carrying |
-| **12** | Envy — her floor | Ribstone Waste | 38–41 | The Many Faced One | She wants what you are carrying |
-| **13** | Pride | Gallowglass Spire | 41–44 | Sublimitas, the Unequalled | She will not fight beneath herself |
-| **14** | Pride — her floor | Gallowglass Spire | 44–48 | Superbia, the Morning Star | She will not fight beneath herself |
-| **15** | The Hollow Crown | The Underworld | 48–50 | The Hollow Crown | — |
+| **1** | Gluttony | Thornveil Wood | 2–7 | The Sated | Nothing may be left alive on this floor |
+| **2** | Gluttony — her floor | Thornveil Wood | 7–10 | Gula, the Unsated | Nothing may be left alive on this floor |
+| **3** | Lust | Drowned Fen | 10–14 | Lamia | The ward holds |
+| **4** | Lust — her floor | Drowned Fen | 14–17 | Luxuria, Queen of the Succubi | The ward holds |
+| **5** | Greed | Goldvein Deeps | 17–21 | Vesh, the Hollow King | the stair stands open |
+| **6** | Greed — her floor | Goldvein Deeps | 21–24 | Avaritia, the Unspent | the stair stands open |
+| **7** | Wrath | Cinderfall Flows | 24–27 | Oni General | Unappeased |
+| **8** | Wrath — her floor | Cinderfall Flows | 27–30 | Furor, the Thousand-Armed | Unappeased |
+| **9** | Sloth | Meltwater Reach | 30–34 | The Sandman | the stair stands open |
+| **10** | Sloth — her floor | Meltwater Reach | 34–37 | Desidia, the Dreamer | the stair stands open |
+| **11** | Envy | Ribstone Waste | 37–40 | Leviathan | She wants what you are carrying |
+| **12** | Envy — her floor | Ribstone Waste | 40–43 | The Many Faced One | She wants what you are carrying |
+| **13** | Pride | Gallowglass Spire | 43–46 | Sublimitas, the Unequalled | She will not fight beneath herself |
+| **14** | Pride — her floor | Gallowglass Spire | 46–50 | Superbia, the Morning Star | She will not fight beneath herself |
+| **15** | The Hollow Crown | The Underworld | 50–50 | The Hollow Crown | — |
 
 ## Floor 1 — Gluttony
 
-> **Thornveil Wood** (`forest`) · company level **2–5** · gate: Nothing may be left alive on this floor
+> **Thornveil Wood** (`forest`) · company level **2–7** · gate: Nothing may be left alive on this floor
 
 **Boss** — The Sated: [The Sated](Bestiary-Beast#the-sated), [Hawk](Bestiary-Beast#hawk-character_hawk) ×5
 
@@ -70,7 +70,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 2 — Gluttony
 
-> **Thornveil Wood** (`forest`) · company level **5–9** · gate: Nothing may be left alive on this floor
+> **Thornveil Wood** (`forest`) · company level **7–10** · gate: Nothing may be left alive on this floor
 
 **Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Beast#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
 
@@ -113,7 +113,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 3 — Lust
 
-> **Drowned Fen** (`swamp`) · company level **9–12** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **10–14** · gate: The ward holds
 
 **Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×7
 
@@ -161,7 +161,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 4 — Lust
 
-> **Drowned Fen** (`swamp`) · company level **12–15** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **14–17** · gate: The ward holds
 
 **Boss** — Luxuria, Queen of the Succubi: [Luxuria, Queen of the Succubi](Bestiary-Demon#luxuria-queen-of-the-succubi), [Knight](Bestiary-Humanoid#knight), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
 
@@ -218,7 +218,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 5 — Greed
 
-> **Goldvein Deeps** (`cave`) · company level **15–19** · gate: the stair stands open
+> **Goldvein Deeps** (`cave`) · company level **17–21** · gate: the stair stands open
 
 **Boss** — Vesh, the Hollow King: [Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king), [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton), [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×4
 
@@ -268,7 +268,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 6 — Greed
 
-> **Goldvein Deeps** (`cave`) · company level **19–22** · gate: the stair stands open
+> **Goldvein Deeps** (`cave`) · company level **21–24** · gate: the stair stands open
 
 **Boss** — Avaritia, the Unspent: [Avaritia, the Unspent](Bestiary-Beast#avaritia-the-unspent), [Kobold Scale-Priest](Bestiary-Humanoid#kobold-scale-priest) ×4, [Dragon Egg](Bestiary-Object#dragon-egg) ×2
 
@@ -323,7 +323,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 7 — Wrath
 
-> **Cinderfall Flows** (`volcanic`) · company level **22–25** · gate: Unappeased
+> **Cinderfall Flows** (`volcanic`) · company level **24–27** · gate: Unappeased
 
 **Boss** — Oni General: [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×6
 
@@ -390,7 +390,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 8 — Wrath
 
-> **Cinderfall Flows** (`volcanic`) · company level **25–28** · gate: Unappeased
+> **Cinderfall Flows** (`volcanic`) · company level **27–30** · gate: Unappeased
 
 **Boss** — Furor, the Thousand-Armed: [Furor, the Thousand-Armed](Bestiary-Humanoid#furor-the-thousand-armed), [Asura Adept](Bestiary-Humanoid#asura-adept), [Oni Student](Bestiary-Humanoid#oni-student) ×5
 
@@ -467,7 +467,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 9 — Sloth
 
-> **Meltwater Reach** (`tundra`) · company level **28–32** · gate: the stair stands open
+> **Meltwater Reach** (`tundra`) · company level **30–34** · gate: the stair stands open
 
 **Boss** — The Sandman: [The Sandman](Bestiary-Elemental#the-sandman), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×6
 
@@ -521,7 +521,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 10 — Sloth
 
-> **Meltwater Reach** (`tundra`) · company level **32–35** · gate: the stair stands open
+> **Meltwater Reach** (`tundra`) · company level **34–37** · gate: the stair stands open
 
 **Boss** — Desidia, the Dreamer: [Desidia, the Dreamer](Bestiary-Humanoid#desidia-the-dreamer), [The Mare](Bestiary-Undead#the-mare), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×5
 
@@ -582,7 +582,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 11 — Envy
 
-> **Ribstone Waste** (`desert`) · company level **35–38** · gate: She wants what you are carrying
+> **Ribstone Waste** (`desert`) · company level **37–40** · gate: She wants what you are carrying
 
 **Boss** — Leviathan: [Leviathan](Bestiary-Demon#leviathan), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
 
@@ -635,7 +635,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 12 — Envy
 
-> **Ribstone Waste** (`desert`) · company level **38–41** · gate: She wants what you are carrying
+> **Ribstone Waste** (`desert`) · company level **40–43** · gate: She wants what you are carrying
 
 **Boss** — The Many Faced One: [The Many Faced One](Bestiary-Humanoid#the-many-faced-one), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
 
@@ -705,7 +705,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 13 — Pride
 
-> **Gallowglass Spire** (`spire`) · company level **41–44** · gate: She will not fight beneath herself
+> **Gallowglass Spire** (`spire`) · company level **43–46** · gate: She will not fight beneath herself
 
 **Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
 
@@ -766,7 +766,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 14 — Pride
 
-> **Gallowglass Spire** (`spire`) · company level **44–48** · gate: She will not fight beneath herself
+> **Gallowglass Spire** (`spire`) · company level **46–50** · gate: She will not fight beneath herself
 
 **Boss** — Superbia, the Morning Star: [Superbia, the Morning Star](Bestiary-Humanoid#superbia-the-morning-star), [Seraph](Bestiary-Humanoid#seraph), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
 
@@ -834,7 +834,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 15 — The Hollow Crown
 
-> **The Underworld** (`underworld`) · company level **48–50** · gate: —
+> **The Underworld** (`underworld`) · company level **50–50** · gate: —
 
 **Boss** — The Hollow Crown: [The Hollow Crown](Bestiary-Humanoid#the-hollow-crown), [Archon Warden](Bestiary-Humanoid#archon-warden) ×2, [Greater Archon](Bestiary-Humanoid#greater-archon) ×2, [Lesser Archon](Bestiary-Humanoid#lesser-archon) ×4
 

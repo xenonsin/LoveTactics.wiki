@@ -6,7 +6,7 @@ A **root** class: every body holds it from the first morning.
 
 > Takes the opening and the purse. A strike that meets its condition hits for a multiple, blinks return you to where you stood, and blows bleed, disarm or steal.
 
-**46 items** — [Weapons](#weapons) 12 · [Armor](#armor) 6 · [Utility](#utility) 14 · [Abilities](#abilities) 10 · [Consumables](#consumables) 4
+**47 items** — [Weapons](#weapons) 12 · [Armor](#armor) 6 · [Utility](#utility) 14 · [Abilities](#abilities) 10 · [Consumables](#consumables) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -78,6 +78,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | --- | --- | --- | --- | :--: | --- | :--: | --- |
 | <a name="consumable_ball_bearings" id="consumable_ball_bearings"></a>**Ball Bearings**<br>Inflicts Cripple in area.<br>`consumable_ball_bearings` | Tile · reach 3 · square 1 · 4 stamina · speed 4 | — | [Cripple](Statuses#status_cripple) | 9 | `snare` | 0 | 30g |
 | <a name="consumable_flash_bomb" id="consumable_flash_bomb"></a>**Flash Bomb**<br>Inflicts Blind in area.<br>`consumable_flash_bomb` | Tile · reach 3 · square 1 · 4 stamina · speed 4 | — | [Blind](Statuses#status_blind) | 9 | `flash` | 11 | 225g |
+| <a name="consumable_smoke" id="consumable_smoke"></a>**Smoke**<br>Ends the fight and slips the company back onto the map. Anyone down stays injured. Not on a stair.<br>`consumable_smoke` | Yourself · speed 2 | — | — | 9 | `smoke` | 0 | 25g |
 | <a name="consumable_smoke_bomb" id="consumable_smoke_bomb"></a>**Smoke Bomb**<br>Deflects the next attack that would hit you and slips you two tiles clear.<br>`consumable_smoke_bomb` | — | **Smoke Screen** — An attack that would hit you is lost in smoke, and you blink two tiles clear. | — | 9 | `smoke` | 1 | 50g |
 | <a name="consumable_spiteful_caltrops" id="consumable_spiteful_caltrops"></a>**Spiteful Caltrops**<br>Inflicts Bleed in area.<br>`consumable_spiteful_caltrops` | Tile · reach 3 · square 1 · 5 stamina · speed 4 | — | [Bleed](Statuses#status_bleed) | 9 | `caltrop` | 11 | 225g |
 

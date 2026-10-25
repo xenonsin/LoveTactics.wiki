@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1557 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1558 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -20,7 +20,7 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 23 | 8 | 2 | **96** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 17 | 40 | — | **83** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 8 | 18 | 19 | 2 | **62** |
-| **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 10 | 4 | **46** |
+| **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 10 | 5 | **47** |
 
 ## Subclasses
 
