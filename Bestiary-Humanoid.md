@@ -1116,7 +1116,6 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Carries** | [Iron Sword](Items-Knight#weapon_iron_sword) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
-| **Notes** | keeps +2 stamina a level in any class |
 
 ## Stray Delver
 
