@@ -430,7 +430,7 @@ Each body's stats are printed as its usual people. Stat columns: **HP** health �
 | | |
 |---|---|
 | **Usually** | Kobold — half the time; any people otherwise |
-| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) *(opens with)* · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) · [Elixir of the Giant](Items-Alchemist#consumable_elixir_of_the_giant) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Elixir of Heroism](Items-Alchemist#consumable_elixir_of_heroism) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
+| **Carries** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) *(opens with)* · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) · [Elixir of the Adept](Items-Alchemist#consumable_elixir_of_the_adept) · [Leather Armor](Items-Rogue#armor_leather_armor) · [Elixir of Heroism](Items-Alchemist#consumable_elixir_of_heroism) · [Healing Potion](Items-Alchemist#consumable_healing_potion) |
 | **Signature** | [Apothecary's Lancet](Items-Alchemist#weapon_apothecarys_lancet) · [Fire Bomb](Items-Alchemist#consumable_fire_bomb) |
 | **Race item** | as human: [Well Stocked](Items-Alchemist#utility_well_stocked) |
 | **Drops from** | [Alchemist](Items-Alchemist) 100% |

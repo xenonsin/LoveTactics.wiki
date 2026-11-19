@@ -6,7 +6,7 @@ An **earned crossing**, opened by Fighter 6 and Priest 6.
 
 > Strikes with holy damage. Blows land for extra damage against demons and undead, and a killing blow heals the one who dealt it.
 
-**13 items** — [Armor](#armor) 4 · [Utility](#utility) 5 · [Abilities](#abilities) 4
+**14 items** — [Armor](#armor) 4 · [Utility](#utility) 5 · [Abilities](#abilities) 5
 
 Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how far up the class it is sold. Stats read *forge 0 → fully forged*. **Dropped by** names the body you can go and take one off — follow it to that body's own entry for the rest of what it carries; blank means no body is known for it and it comes out of the rift's depth-banded draw instead. **Statuses** names every status the piece applies, ends, wards or plays off — follow one to [Statuses](Statuses) for what it does and everything else that touches it. See [Items](Items) for the whole catalogue and [Bestiary](Bestiary) for the bodies.
 
@@ -34,6 +34,7 @@ Rank is the 0–15 ladder a piece sits on: how deep in the rift it falls, or how
 | Item | Stats | Use | Statuses | Tags | Rank | Source |
 | --- | --- | --- | --- | --- | :--: | --- |
 | <a name="ability_cauterise" id="ability_cauterise"></a>**Cauterise**<br>Burn a foe: for 2 turns it can't be healed, regenerate, or stand back up.<br>`ability_cauterise` | — | Enemy · reach 3 · 12 mana · speed 4 | [Burn](Statuses#status_burn)<br>[Unclosing Wound](Statuses#status_unclosing_wound) | `fire` | 15 | Rift only |
+| <a name="ability_judgement" id="ability_judgement"></a>**Judgement**<br>Consumes all Radiance. Deals that much raw holy damage, and half again.<br>`ability_judgement` | — | Enemy · reach 3 · 10 mana · speed 4 | — | `holy` `magical` | 8 | 420g |
 | <a name="ability_reckoning" id="ability_reckoning"></a>**Reckoning**<br>Consume all Zeal: +3 damage per point, healing adjacent allies as much as it dealt.<br>`ability_reckoning` | Damage 10 → 20 | Enemy · reach 1 · 8 stamina · speed 5 | — | `holy` `impact` | 6 | 345g |
 | <a name="ability_smite" id="ability_smite"></a>**Smite**<br>Leaves Sanctuary where it lands.<br>`ability_smite` | Damage 13 → 23 | Enemy · reach 1 · 10 mana · speed 4 | — | `holy` `impact` | 14 | 695g |
 | <a name="ability_zealous_charge" id="ability_zealous_charge"></a>**Zealous Charge**<br>On damage dealt: heal, more for each adjacent enemy.<br>`ability_zealous_charge` | Damage 12 → 22<br>Healing 4 → 14 | Enemy · reach 1 · 9 stamina · speed 4 | — | `holy` `slash` | 11 | 565g |

@@ -34,8 +34,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | pierce −2 · slash +2 |
-| **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
+| **Hide** | impact −2 · slash +2 |
+| **Carries** | [Gilded Hook](Items-Creature#weapon_gilded_hook) *(opens with)* · [Rank and File](Items-Creature#utility_rank_and_file) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | Gilt and Smoke · Gilt and Wing · Smoke and Gale · The Colours · The Display · The Gallery · The Rank · The Tide · *+2 more* |
 
@@ -153,7 +153,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | pierce −3 · slash +3 |
+| **Hide** | pierce +3 · slash −3 |
 | **Carries** | [Gilded Pike](Items-Creature#weapon_gilded_pike) *(opens with)* · [Gilded Standard](Items-Creature#utility_gilded_standard) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
 | **Stands in** | The Colours · The Gallery |

@@ -290,7 +290,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Spike Trap](Items-Poacher#ability_spike_trap) · [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Carries** | [Spike Trap](Items-Poacher#ability_spike_trap) · [Iron Bow](Items-Hunter#weapon_iron_bow) *(opens with)* · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) · [Trap Sense Charm](Items-Trapper#utility_trap_sense) · [Bare Bones](Items-Creature#utility_bare_bones) · [Company Bones](Items-Creature#utility_company_bones) |
 | **Signature** | [Iron Bow](Items-Hunter#weapon_iron_bow) · [Rain of Arrows](Items-Hunter#ability_rain_of_arrows) |
 | **Drops** | [Stalker's Pelt](Items-Druid#armor_stalkers_pelt) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [The Unravelling Shaft](Items-Hunter#weapon_unravelling_shaft) · [The Hexbrand](Items-Shaman#weapon_hexbrand) · [The Yoked Company](Items-Shaman#utility_yoked_company) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
@@ -306,7 +306,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Bare Bones](Items-Creature#utility_bare_bones) |
+| **Carries** | [Iron Spear](Items-Knight#weapon_iron_spear) *(opens with)* · [Iron Sword](Items-Knight#weapon_iron_sword) · [Bare Bones](Items-Creature#utility_bare_bones) · [Company Bones](Items-Creature#utility_company_bones) |
 | **Signature** | [Iron Spear](Items-Knight#weapon_iron_spear) · [Buckler](Items-Knight#armor_buckler) |
 | **Drops** | [Runed Plate](Items-Knight#armor_runed_plate) · [The Braced Stance](Items-Bulwark#armor_braced_stance) · [The Held Line](Items-Sentinel#utility_held_line) · [Warding Icon](Items-Paladin#utility_warding_icon) · [Marching Standard](Items-Knight#weapon_marching_standard) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
@@ -555,7 +555,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | holy −4 · impact −4 · pierce +2 · slash +2 |
+| **Hide** | holy −4 · impact −10 · pierce +5 · slash +5 |
 | **Carries** | [Call the Court](Items-Creature#ability_call_the_court) · [The King's Reach](Items-Creature#weapon_the_kings_reach) *(opens with)* · [The Barrow Crown](Items-Creature#utility_the_barrow_crown) · [Grave-Cold](Items-Creature#utility_grave_cold) · [Bare Bones](Items-Creature#utility_bare_bones) |
 | **Drops** | [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Iron Plate](Items-Fighter#armor_iron_plate) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |

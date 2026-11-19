@@ -2,13 +2,13 @@
 
 # Statuses
 
-Every one of the **308 statuses** a body can wear in a fight — 75 debuffs and 233 others. A duration is measured in **ticks** of the initiative clock, 5 to a typical turn, so a slow body sits through more of one between its turns than a fast one does.
+Every one of the **321 statuses** a body can wear in a fight — 81 debuffs and 240 others. A duration is measured in **ticks** of the initiative clock, 5 to a typical turn, so a slow body sits through more of one between its turns than a fast one does.
 
 Each entry names every piece that touches it, **read off the blueprints themselves**: *Applied by* puts it on a body, *Removed by* ends it, *Warded by* keeps it off the bearer, and *Plays off it* is a piece that does something more to a body already wearing it. A piece that does it through a trait names the trait beside it. Every item links to its shelf; see [Items](Items) for the catalogue.
 
 ## Debuffs
 
-[Acid](Statuses#status_acid) · [Bleed](Statuses#status_bleed) · [Blighted](Statuses#status_blighted) · [Blind](Statuses#status_blind) · [Blood Debt](Statuses#status_blood_debt) · [Blood Feud](Statuses#status_blood_feud) · [Bloodlust](Statuses#status_bloodlust) · [Brood](Statuses#status_brood_sting) · [Burn](Statuses#status_burn) · [Cauterised](Statuses#status_cauterised) · [Charm](Statuses#status_charm) · [Coiled](Statuses#status_coiled) · [Cold-Hearted](Statuses#status_cold_hearted) · [Conjoined](Statuses#status_conjoined) · [Corroding](Statuses#status_corroding) · [Cowering](Statuses#status_cowering) · [Cripple](Statuses#status_cripple) · [Cursed](Statuses#status_cursed) · [Digesting](Statuses#status_digesting) · [Disarmed](Statuses#status_disarmed) · [Doused](Statuses#status_doused) · [Drowsy](Statuses#status_drowsy) · [Duelbound](Statuses#status_duelbound) · [Fire Trail](Statuses#status_fire_trail) · [Forsaken](Statuses#status_forsaken) · [Frozen](Statuses#status_freeze) · [Fury Swipes](Statuses#status_fury_swipes) · [Gallows Seed](Statuses#status_gallows_seed) · [Given Guard](Statuses#status_given_guard) · [Gold Fever](Statuses#status_gold_fever) · [Halted](Statuses#status_halted) · [Harried](Statuses#status_harried) · [In Molten Gold](Statuses#status_in_molten_gold) · [Interred](Statuses#status_interred) · [Knell](Statuses#status_knell) · [Limned](Statuses#status_limned) · [Listless](Statuses#status_listless) · [Longing](Statuses#status_longing) · [Mark](Statuses#status_mark) · [Mired](Statuses#status_mired) · [Mistlit](Statuses#status_mistlit) · [Numbed](Statuses#status_numbed) · [Owed](Statuses#status_owed) · [Petrified](Statuses#status_petrified) · [Poison](Statuses#status_poison) · [Polymorph](Statuses#status_polymorph) · [Quilled](Statuses#status_quilled) · [Reckless](Statuses#status_reckless) · [Rimebitten](Statuses#status_rimebitten) · [Root](Statuses#status_root) · [Sapped](Statuses#status_sapped) · [Sealed Hand](Statuses#status_sealed_hand) · [Seeing Red](Statuses#status_seeing_red) · [Sentenced](Statuses#status_sentenced) · [Silenced](Statuses#status_silenced) · [Sleep](Statuses#status_sleep) · [Stone](Statuses#status_stone) · [Struck Ledger](Statuses#status_struck_ledger) · [Stun](Statuses#status_stun) · [Sundered](Statuses#status_sundered) · [Suspended](Statuses#status_suspended) · [Swoon](Statuses#status_swoon) · [Taunt](Statuses#status_taunt) · [The Only Voice](Statuses#status_the_only_voice) · [Torment](Statuses#status_torment) · [Torpid](Statuses#status_torpid) · [Unclosing Wound](Statuses#status_unclosing_wound) · [Unravelled](Statuses#status_unravelled) · [Vulnerable: Dark](Statuses#status_vulnerable_dark) · [Vulnerable: Fire](Statuses#status_vulnerable_fire) · [Vulnerable: Holy](Statuses#status_vulnerable_holy) · [Vulnerable: Impact](Statuses#status_vulnerable_impact) · [Vulnerable: Pierce](Statuses#status_vulnerable_pierce) · [Vulnerable: Slash](Statuses#status_vulnerable_slash) · [Wet](Statuses#status_wet)
+[Acid](Statuses#status_acid) · [Bleed](Statuses#status_bleed) · [Blighted](Statuses#status_blighted) · [Blind](Statuses#status_blind) · [Blood Debt](Statuses#status_blood_debt) · [Blood Feud](Statuses#status_blood_feud) · [Bloodlust](Statuses#status_bloodlust) · [Brood](Statuses#status_brood_sting) · [Burn](Statuses#status_burn) · [Carrion Mark](Statuses#status_carrion_mark) · [Cauterised](Statuses#status_cauterised) · [Charm](Statuses#status_charm) · [Chilled](Statuses#status_chilled) · [Coiled](Statuses#status_coiled) · [Cold-Hearted](Statuses#status_cold_hearted) · [Conjoined](Statuses#status_conjoined) · [Corroding](Statuses#status_corroding) · [Cowering](Statuses#status_cowering) · [Cripple](Statuses#status_cripple) · [Cursed](Statuses#status_cursed) · [Digesting](Statuses#status_digesting) · [Disarmed](Statuses#status_disarmed) · [Doused](Statuses#status_doused) · [Drowsy](Statuses#status_drowsy) · [Duelbound](Statuses#status_duelbound) · [Fire Trail](Statuses#status_fire_trail) · [Forsaken](Statuses#status_forsaken) · [Frozen](Statuses#status_freeze) · [Fury Swipes](Statuses#status_fury_swipes) · [Gallows Seed](Statuses#status_gallows_seed) · [Given Guard](Statuses#status_given_guard) · [Gold Fever](Statuses#status_gold_fever) · [Halted](Statuses#status_halted) · [Harried](Statuses#status_harried) · [In Molten Gold](Statuses#status_in_molten_gold) · [Interred](Statuses#status_interred) · [Knell](Statuses#status_knell) · [Limned](Statuses#status_limned) · [Listless](Statuses#status_listless) · [Longing](Statuses#status_longing) · [Mark](Statuses#status_mark) · [Mired](Statuses#status_mired) · [Mistlit](Statuses#status_mistlit) · [Numbed](Statuses#status_numbed) · [Oiled](Statuses#status_oiled) · [Owed](Statuses#status_owed) · [Petrified](Statuses#status_petrified) · [Poison](Statuses#status_poison) · [Polymorph](Statuses#status_polymorph) · [Quilled](Statuses#status_quilled) · [Reckless](Statuses#status_reckless) · [Rimebitten](Statuses#status_rimebitten) · [Root](Statuses#status_root) · [Sapped](Statuses#status_sapped) · [Sealed Hand](Statuses#status_sealed_hand) · [Seam Open](Statuses#status_seam_open) · [Seeing Red](Statuses#status_seeing_red) · [Sentenced](Statuses#status_sentenced) · [Shattered](Statuses#status_shattered) · [Silenced](Statuses#status_silenced) · [Sleep](Statuses#status_sleep) · [Stone](Statuses#status_stone) · [Struck Ledger](Statuses#status_struck_ledger) · [Stun](Statuses#status_stun) · [Sundered](Statuses#status_sundered) · [Suspended](Statuses#status_suspended) · [Swoon](Statuses#status_swoon) · [Taunt](Statuses#status_taunt) · [The Only Voice](Statuses#status_the_only_voice) · [Torment](Statuses#status_torment) · [Torpid](Statuses#status_torpid) · [Unclosing Wound](Statuses#status_unclosing_wound) · [Unmasked](Statuses#status_unmasked) · [Unravelled](Statuses#status_unravelled) · [Vulnerable: Dark](Statuses#status_vulnerable_dark) · [Vulnerable: Fire](Statuses#status_vulnerable_fire) · [Vulnerable: Holy](Statuses#status_vulnerable_holy) · [Vulnerable: Impact](Statuses#status_vulnerable_impact) · [Vulnerable: Pierce](Statuses#status_vulnerable_pierce) · [Vulnerable: Slash](Statuses#status_vulnerable_slash) · [Wet](Statuses#status_wet)
 
 <a name="status_acid" id="status_acid"></a>
 
@@ -35,7 +35,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Bat Fangs](Items-Creature#weapon_bat_fangs) · [Beak and Claw](Items-Creature#weapon_beak_and_claw) · [Boiling Blood](Items-Mage#ability_boiling_blood) · [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [Countess's Hand](Items-Creature#weapon_countess_hand) · [Cutpurse Knife](Items-Rogue#weapon_cutpurse_knife) · [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) · [Fangs](Items-Creature#weapon_wolf_fangs) · [Flaying Knife](Items-Thief#weapon_flaying_knife) · [Hungering Fang](Items-Rogue#weapon_hungering_fang) · [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [Iron Maiden](Items-Knight#armor_iron_maiden) · [Kingsblood Dagger](Items-Rogue#weapon_kingsblood_dagger) · [Main-Gauche](Items-Duelist#weapon_main_gauche) · [Nightjar](Items-Rogue#weapon_nightjar) · [Open Veins](Items-Mage#ability_open_veins) · [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Quietus](Items-Assassin#weapon_quietus) · [Silt Knife](Items-Rogue#weapon_silt_knife) · [Slipknife](Items-Rogue#weapon_slipknife) · [Spiteful Caltrops](Items-Rogue#consumable_spiteful_caltrops) · [Swarm Form](Items-Skirmisher#ability_swarm_form) · [The Mired Kris](Items-Rogue#weapon_mired_kris) · [The Second Bite](Items-Rogue#weapon_the_second_bite) · [The Thin Place](Items-Rogue#weapon_thin_place) · [The Throughline](Items-Rogue#weapon_throughline) · [The White Wolf's Teeth](Items-Creature#weapon_white_wolf_fangs) · [Thrall](Items-Creature#utility_thrall) · Curse: The Hungry Edge |
+| **Applied by** | [Bat Fangs](Items-Creature#weapon_bat_fangs) · [Beak and Claw](Items-Creature#weapon_beak_and_claw) · [Boiling Blood](Items-Mage#ability_boiling_blood) · [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [Countess's Hand](Items-Creature#weapon_countess_hand) · [Cutpurse Knife](Items-Rogue#weapon_cutpurse_knife) · [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) · [Fangs](Items-Creature#weapon_wolf_fangs) · [Flaying Knife](Items-Thief#weapon_flaying_knife) · [Hungering Fang](Items-Rogue#weapon_hungering_fang) · [Iron Dagger](Items-Rogue#weapon_iron_dagger) · [Iron Maiden](Items-Knight#armor_iron_maiden) · [Kingsblood Dagger](Items-Rogue#weapon_kingsblood_dagger) · [Main-Gauche](Items-Duelist#weapon_main_gauche) · [Nightjar](Items-Rogue#weapon_nightjar) · [Open Veins](Items-Mage#ability_open_veins) · [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Quietus](Items-Assassin#weapon_quietus) · [Serrated Whetstone](Items-Rogue#utility_serrated_whetstone) · [Silt Knife](Items-Rogue#weapon_silt_knife) · [Slipknife](Items-Rogue#weapon_slipknife) · [Spiteful Caltrops](Items-Rogue#consumable_spiteful_caltrops) · [Swarm Form](Items-Skirmisher#ability_swarm_form) · [The Mired Kris](Items-Rogue#weapon_mired_kris) · [The Second Bite](Items-Rogue#weapon_the_second_bite) · [The Thin Place](Items-Rogue#weapon_thin_place) · [The Throughline](Items-Rogue#weapon_throughline) · [The White Wolf's Teeth](Items-Creature#weapon_white_wolf_fangs) · [Thrall](Items-Creature#utility_thrall) · Curse: The Hungry Edge |
 | **Removed by** | [Boiling Blood](Items-Mage#ability_boiling_blood) |
 | **Warded by** | [Bare Bones](Items-Creature#utility_bare_bones) · [Barrow Binding](Items-Creature#utility_barrow_binding) · [Marrowlight](Items-Necromancer#utility_marrowlight) |
 | **Plays off it** | [Boiling Blood](Items-Mage#ability_boiling_blood) · [Call the Blood](Items-Creature#ability_call_the_blood) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Kingsblood Dagger](Items-Rogue#weapon_kingsblood_dagger) · [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) *(Thrill of the Hunt)* · [The Waltz](Items-Duelist#ability_the_waltz) |
@@ -87,7 +87,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 `status_blood_feud` · badge **Feud** · debuff — a Cure lifts it · lasts 25 ticks (~5 turns)
 
-> Marked by the goblins: they deal 2 extra damage to it, and any that can reach it attacks nothing else.
+> Marked by the goblins: they deal 2 extra damage to it, and any that can reach it attacks nothing else. A Feud the Hobgoblin names is not moved by blows.
 
 | | |
 |---|---|
@@ -136,6 +136,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Plays off it** | [Chimney-Draw](Items-Creature#weapon_chimney_draw) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Detonate](Items-Mage#ability_detonate) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Hearth Hunger](Items-Battlemage#utility_hearth_hunger) · [Lion's Maw](Items-Creature#weapon_lions_maw) *(Hearth Hunger)* · [The Climbing Flame](Items-Bombardier#utility_the_climbing_flame) *(Climbing Flame)* · [Two for One](Items-Creature#utility_two_for_one) |
 | **Rules** | stays when the bearer leaves the ground that granted it |
 
+<a name="status_carrion_mark" id="status_carrion_mark"></a>
+
+### Carrion Mark
+
+`status_carrion_mark` · badge **Crn** · debuff — a Cure lifts it · lasts 10 ticks (~2 turns)
+
+> Marked for the kill: when it falls, whoever marked it is Quickened.
+
+| | |
+|---|---|
+| **Applied by** | [Carrion Mark](Items-Hunter#ability_carrion_mark) |
+
 <a name="status_cauterised" id="status_cauterised"></a>
 
 ### Cauterised
@@ -164,6 +176,20 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Plays off it** | [Borrowed Blood](Items-Creature#utility_borrowed_blood) · [Kept Suitors](Items-Priest#utility_kept_suitors) · [Reliquary of the Kept Trust](Items-Priest#utility_reliquary_kept_trust) *(Unbidden)* · [Reliquary of the Unbidden](Items-Rogue#utility_reliquary_unbidden) *(Her Court)* · [Robes Unbidden](Items-Priest#armor_robes_unbidden) *(Unbidden)* · [Smelling Salts](Items-Alchemist#utility_smelling_salts) · [The Blooded](Items-Creature#utility_the_blooded) · [The Court](Items-Creature#utility_the_court) |
 | **Rules** | stays when the bearer leaves the ground that granted it · a boss refuses it |
 
+<a name="status_chilled" id="status_chilled"></a>
+
+### Chilled
+
+`status_chilled` · badge **Chl** · debuff — a Cure lifts it · lasts 20 ticks (~4 turns)
+
+> Chilled: a hammer or axe blow shatters its armour to 0 for 2 turns.
+
+| | |
+|---|---|
+| **Applied by** | [Rime Draught](Items-Alchemist#consumable_elixir_of_the_giant) · Ground: Rime |
+| **Plays off it** | [Reactive Salts](Items-Bombardier#utility_reactive_salts) *(Reactive Blasts)* |
+| **Rules** | stays when the bearer leaves the ground that granted it |
+
 <a name="status_coiled" id="status_coiled"></a>
 
 ### Coiled
@@ -187,7 +213,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Shard-Bolt](Items-Creature#weapon_shard_bolt) · [Splinter of the Mirror](Items-Spellbreaker#ability_splinter_of_the_mirror) |
+| **Applied by** | [Frost Fists](Items-Creature#weapon_frost_fists) · [Shard-Bolt](Items-Creature#weapon_shard_bolt) · [Splinter of the Mirror](Items-Spellbreaker#ability_splinter_of_the_mirror) |
 
 <a name="status_conjoined" id="status_conjoined"></a>
 
@@ -224,8 +250,9 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Blood Feud](Items-Creature#utility_blood_feud) *(Mob Courage)* · [Howl](Items-Creature#ability_howl_lesser) · [Mother's Howl](Items-Hunter#ability_mothers_howl) · [The First Motion](Items-Fighter#weapon_first_motion) · [The White Wolf's Howl](Items-Creature#ability_howl) |
+| **Applied by** | [Blood Feud](Items-Creature#utility_blood_feud) *(Mob Courage)* · [Howl](Items-Creature#ability_howl_lesser) · [Mother's Howl](Items-Hunter#ability_mothers_howl) · [The First Motion](Items-Fighter#weapon_first_motion) · [The White Wolf's Howl](Items-Creature#ability_howl) · [Whiteout Roar](Items-Creature#utility_whiteout_roar) · [Yeti-Hide Mantle](Items-Hunter#armor_yeti_hide_mantle) *(Whiteout Roar)* |
 | **Warded by** | [Hollow Helm](Items-Bulwark#armor_hollow_helm) |
+| **Plays off it** | [Howl](Items-Creature#ability_howl_lesser) |
 | **Rules** | −2 movement |
 
 <a name="status_cripple" id="status_cripple"></a>
@@ -306,7 +333,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Snow-Sleep](Items-Creature#utility_snow_sleep) · [White Silence](Items-Elementalist#utility_white_silence) *(Snow-Sleep)* |
+| **Applied by** | [Snow Kiss](Items-Creature#weapon_snow_kiss) · [Snow-Sleep](Items-Creature#utility_snow_sleep) · [White Silence](Items-Elementalist#utility_white_silence) *(Snow-Sleep)* |
 | **Rules** | stacks |
 
 <a name="status_duelbound" id="status_duelbound"></a>
@@ -333,7 +360,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Ifrit's Flame](Items-Creature#ability_ifrits_flame) |
+| **Applied by** | [Caldera Heart](Items-Creature#utility_caldera_heart) *(Cinder Trail)* · [Cinder Body](Items-Creature#utility_cinder_body) *(Cinder Trail)* · [Ifrit's Flame](Items-Creature#ability_ifrits_flame) |
 
 <a name="status_forsaken" id="status_forsaken"></a>
 
@@ -358,7 +385,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Blizzard](Items-Elementalist#ability_blizzard) · [Frost Worm's Bite](Items-Creature#weapon_frost_worm_bite) · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) · [Ice Bolt](Items-Mage#ability_ice_bolt) · [Ice Bomb](Items-Bombardier#consumable_ice_bomb) · [Rime Gut](Items-Creature#utility_rime_gut) *(Death Throes)* · [Wand of the Turning Year](Items-Mage#weapon_turning_year) |
+| **Applied by** | [Blizzard](Items-Elementalist#ability_blizzard) · [Frost Body](Items-Creature#utility_frost_body) *(Frostbite)* · [Frostfall Hammer](Items-Fighter#weapon_frostfall_hammer) · [Glacier Heart](Items-Creature#utility_glacier_heart) *(Frostbite)* · [Hoarfrost Antlers](Items-Creature#weapon_hoarfrost_antlers) · [Ice Bolt](Items-Mage#ability_ice_bolt) · [Ice Bomb](Items-Bombardier#consumable_ice_bomb) · [Rime Gut](Items-Creature#utility_rime_gut) *(Death Throes)* · [The Trill](Items-Creature#ability_the_trill) · [Wand of the Turning Year](Items-Mage#weapon_turning_year) |
 | **Removed by** | [Shatter Strike](Items-Fighter#ability_shatter_strike) |
 | **Warded by** | [Wand of the Turning Year](Items-Mage#weapon_turning_year) |
 | **Plays off it** | [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Executioner's Eye](Items-Hunter#utility_executioners_eye) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Quarryhide](Items-Hunter#armor_quarryhide) *(Executioner's Eye)* · [Shatter Strike](Items-Fighter#ability_shatter_strike) |
@@ -532,7 +559,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Executioner's Eye](Items-Hunter#utility_executioners_eye) · [Falconer's Glove](Items-Beastmaster#utility_falconers_glove) *(Falconer's Hawk)* · [Mark Target](Items-Hunter#ability_mark_target) · [Mark of Heresy](Items-Inquisitor#ability_mark_of_heresy) · [Quarry's End](Items-Poacher#utility_quarrys_end) · [Quarryhide](Items-Hunter#armor_quarryhide) *(Executioner's Eye)* · [Scent Marker](Items-Hunter#consumable_scent_marker) · [Steel Thread](Items-Ninja#ability_steel_thread) · [Stillshade](Items-Assassin#ability_stillshade) · [The Written Charge](Items-Inquisitor#utility_written_charge) · Ground: Web |
+| **Applied by** | [Company Bones](Items-Creature#utility_company_bones) *(The Old Company)* · [Executioner's Eye](Items-Hunter#utility_executioners_eye) · [Falconer's Glove](Items-Beastmaster#utility_falconers_glove) *(Falconer's Hawk)* · [Mark Target](Items-Hunter#ability_mark_target) · [Mark of Heresy](Items-Inquisitor#ability_mark_of_heresy) · [Quarry's End](Items-Poacher#utility_quarrys_end) · [Quarryhide](Items-Hunter#armor_quarryhide) *(Executioner's Eye)* · [Scent Marker](Items-Hunter#consumable_scent_marker) · [Steel Thread](Items-Ninja#ability_steel_thread) · [Stillshade](Items-Assassin#ability_stillshade) · [The Written Charge](Items-Inquisitor#utility_written_charge) · Ground: Web |
 | **Removed by** | [Stillshade](Items-Assassin#ability_stillshade) |
 | **Plays off it** | [Called Shot](Items-Hunter#ability_called_shot) · [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Dragline](Items-Skirmisher#ability_dragline) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Marksman's Lens](Items-Hunter#utility_marksmans_lens) · [Sentence](Items-Inquisitor#ability_sentence) · [Stillshade](Items-Assassin#ability_stillshade) · [The Pyre](Items-Inquisitor#ability_the_pyre) · [The Question](Items-Inquisitor#ability_the_question) · [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) *(Thrill of the Hunt)* · [The Written Charge](Items-Inquisitor#utility_written_charge) |
 | **Rules** | −5 defense · −4 luck · −5 magicDefense |
@@ -575,8 +602,22 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Frost Body](Items-Creature#utility_frost_body) *(Numb)* · [Glacier Heart](Items-Creature#utility_glacier_heart) *(Numb)* · [Heavy Lids](Items-Knight#utility_heavy_lids) *(Numb)* |
+| **Applied by** | [Heavy Lids](Items-Knight#utility_heavy_lids) *(Numb)* |
 | **Rules** | stacks |
+
+<a name="status_oiled" id="status_oiled"></a>
+
+### Oiled
+
+`status_oiled` · badge **Oil** · debuff — a Cure lifts it · lasts 25 ticks (~5 turns)
+
+> Oiled: the next fire that touches it explodes, burning everything within 2 tiles.
+
+| | |
+|---|---|
+| **Applied by** | [Oil Flask](Items-Alchemist#consumable_oil_flask) · Ground: Oil Slick |
+| **Plays off it** | [Reactive Salts](Items-Bombardier#utility_reactive_salts) *(Reactive Blasts)* |
+| **Rules** | stays when the bearer leaves the ground that granted it |
 
 <a name="status_owed" id="status_owed"></a>
 
@@ -682,9 +723,9 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Beat the Bounds](Items-Warden#ability_beat_the_bounds) · [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) · [Boar Spear](Items-Knight#weapon_boar_spear) · [Bolas](Items-Poacher#ability_bolas) · [Constrict](Items-Plague-Knight#utility_constrict) · [Crawler Mucus](Items-Poisoner#consumable_crawler_mucus) · [Deadfall](Items-Creature#weapon_deadfall) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [Hold the Quarry](Items-Hunter#utility_hold_the_quarry) · [Net](Items-Hunter#consumable_net) · [Pinning Shot](Items-Hunter#ability_pinning_shot) · [Quarry's End](Items-Poacher#utility_quarrys_end) · [Silk Shot](Items-Creature#ability_silk_shot) · [Steel Thread](Items-Ninja#ability_steel_thread) · [Strangleknot](Items-Creature#weapon_strangleknot) · [Tangling Roots](Items-Mage#ability_tangling_roots) · [Taproot](Items-Creature#weapon_taproot) · [The Bound Mile](Items-Warden#utility_bound_mile) · [The King Eats First](Items-Creature#utility_the_king_eats_first) · [Tower Shield](Items-Knight#armor_tower_shield) · [Underbite](Items-Creature#weapon_underbite) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) · Ground: Grasping Hollow · Ground: Web · Status: [High Wind](Statuses#status_high_wind) · Trap: Bear Trap · Trap: Snare Stake · Trap: Snare Trap · Trap: The Floor Gives Way |
+| **Applied by** | [Beat the Bounds](Items-Warden#ability_beat_the_bounds) · [Black-Flame Dome](Items-Warlord#ability_black_flame_dome) · [Boar Spear](Items-Knight#weapon_boar_spear) · [Bolas](Items-Poacher#ability_bolas) · [Constrict](Items-Plague-Knight#utility_constrict) · [Crawler Mucus](Items-Poisoner#consumable_crawler_mucus) · [Deadfall](Items-Creature#weapon_deadfall) · [Deadfall Bow](Items-Hunter#weapon_deadfall_bow) · [Entrench](Items-Knight#ability_entrench) · [Hold the Quarry](Items-Hunter#utility_hold_the_quarry) · [Net](Items-Hunter#consumable_net) · [Pinning Shot](Items-Hunter#ability_pinning_shot) · [Quarry's End](Items-Poacher#utility_quarrys_end) · [Silk Shot](Items-Creature#ability_silk_shot) · [Steel Thread](Items-Ninja#ability_steel_thread) · [Strangleknot](Items-Creature#weapon_strangleknot) · [Tangling Roots](Items-Mage#ability_tangling_roots) · [Taproot](Items-Creature#weapon_taproot) · [The Bound Mile](Items-Warden#utility_bound_mile) · [The King Eats First](Items-Creature#utility_the_king_eats_first) · [Tower Shield](Items-Knight#armor_tower_shield) · [Underbite](Items-Creature#weapon_underbite) · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) *(The Strongest Leads)* · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) · [Yeti-Hide Mantle](Items-Hunter#armor_yeti_hide_mantle) · Ground: Grasping Hollow · Ground: Web · Status: [High Wind](Statuses#status_high_wind) · Trap: Bear Trap · Trap: Snare Stake · Trap: Snare Trap · Trap: The Floor Gives Way |
 | **Warded by** | [Slipchain Charm](Items-Rogue#utility_slipchain_charm) |
-| **Plays off it** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Dragline](Items-Skirmisher#ability_dragline) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Larder Fangs](Items-Creature#weapon_larder_fangs) · [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Silk Shot](Items-Creature#ability_silk_shot) · [Spider Fangs](Items-Creature#weapon_spider_fangs) · [The Bound Mile](Items-Warden#utility_bound_mile) · [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) *(Thrill of the Hunt)* · [Throatcut](Items-Poacher#ability_throatcut) |
+| **Plays off it** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Dragline](Items-Skirmisher#ability_dragline) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Larder Fangs](Items-Creature#weapon_larder_fangs) · [Poacher's Kris](Items-Poacher#weapon_poachers_kris) · [Silk Shot](Items-Creature#ability_silk_shot) · [Spider Fangs](Items-Creature#weapon_spider_fangs) · [The Bound Mile](Items-Warden#utility_bound_mile) · [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) *(Thrill of the Hunt)* · [Throatcut](Items-Poacher#ability_throatcut) · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) *(The Strongest Leads)* |
 | **Rules** | cannot move on its own turn · cannot be shoved, thrown or dragged · a walk that gains it stops there |
 
 <a name="status_sapped" id="status_sapped"></a>
@@ -711,6 +752,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Sealed Hand](Items-Mage#ability_sealed_hand) |
 
+<a name="status_seam_open" id="status_seam_open"></a>
+
+### Seam Open
+
+`status_seam_open` · badge **Seam** · debuff — a Cure lifts it · lasts until lifted
+
+> Seam Open: it just used its second face's kit. The next blow that lands on it tears that kit off for the rest of the fight.
+
+| | |
+|---|---|
+| **Applied by** | [Two Faces](Items-Creature#utility_two_faces) |
+
 <a name="status_seeing_red" id="status_seeing_red"></a>
 
 ### Seeing Red
@@ -730,6 +783,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 `status_sentenced` · badge **Sent** · debuff — a Cure lifts it · lasts 15 ticks (~3 turns) · magnitude 8
 
 > Chained to another: ending a turn more than 2 tiles from them hurts you both.
+
+| | |
+|---|---|
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
+
+<a name="status_shattered" id="status_shattered"></a>
+
+### Shattered
+
+`status_shattered` · badge **Shd** · debuff — a Cure lifts it · lasts 10 ticks (~2 turns)
+
+> Shattered: its defense is 0.
 
 | | |
 |---|---|
@@ -759,10 +824,10 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Baku's Ward](Items-Exorcist#utility_bakus_ward) · [Barrow Touch](Items-Shaman#ability_barrow_touch) · [Barrow-Touch](Items-Creature#ability_wight_touch) · [Drowsing Air](Items-Hunter#ability_drowsing_air) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Sandman's Pouch](Items-Trapper#ability_sandmans_pouch) · [Sleep](Items-Mage#ability_sleep) · [Sleeper's Maul](Items-Fighter#weapon_sleepers_maul) · [The Trill](Items-Creature#ability_the_trill) · [Worm's Trill](Items-Shaman#ability_worms_trill) · Status: [Drowsy](Statuses#status_drowsy) · Status: [Honeyed](Statuses#status_honeyed) · Status: [Lull](Statuses#status_lull) |
+| **Applied by** | [Baku's Ward](Items-Exorcist#utility_bakus_ward) · [Barrow Touch](Items-Shaman#ability_barrow_touch) · [Barrow-Touch](Items-Creature#ability_wight_touch) · [Drowsing Air](Items-Hunter#ability_drowsing_air) · [Mandragora](Items-Apothecary#consumable_mandragora) · [Sandman's Pouch](Items-Trapper#ability_sandmans_pouch) · [Sleep](Items-Mage#ability_sleep) · [Sleeper's Maul](Items-Fighter#weapon_sleepers_maul) · [Worm's Trill](Items-Shaman#ability_worms_trill) · Status: [Drowsy](Statuses#status_drowsy) · Status: [Honeyed](Statuses#status_honeyed) · Status: [Lull](Statuses#status_lull) |
 | **Removed by** | [Restless Mail](Items-Knight#armor_restless_mail) *(Restless)* |
 | **Warded by** | [Untroubled Mind](Items-Priest#utility_untroubled_mind) |
-| **Plays off it** | [Frost Worm's Bite](Items-Creature#weapon_frost_worm_bite) · [Hag's Weight](Items-Creature#weapon_hags_weight) · [Hag's Weight](Items-Creature#weapon_hags_weight) *(Hag-Ridden)* · [Honey-Cake](Items-Creature#utility_honey_cake) · [Nightshade](Items-Creature#weapon_nightshade) · [Restless Mail](Items-Knight#armor_restless_mail) *(Restless)* · [Snow Kiss](Items-Creature#weapon_snow_kiss) |
+| **Plays off it** | [Hag's Weight](Items-Creature#weapon_hags_weight) · [Hag's Weight](Items-Creature#weapon_hags_weight) *(Hag-Ridden)* · [Honey-Cake](Items-Creature#utility_honey_cake) · [Nightshade](Items-Creature#weapon_nightshade) · [Restless Mail](Items-Knight#armor_restless_mail) *(Restless)* |
 | **Rules** | resisted by magic defense · cannot react · breaks a channel |
 
 <a name="status_stone" id="status_stone"></a>
@@ -801,7 +866,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Anvil of the Ninth](Items-Fighter#weapon_anvil_of_the_ninth) · [Bellfounder's Hammer](Items-Fighter#weapon_bellfounders_hammer) · [Compline](Items-Creature#weapon_compline) · [From Hiding](Items-Creature#ability_from_hiding) · [Ghoul Claws](Items-Creature#weapon_ghoul_claws) · [Ghoul's Bite](Items-Barbarian#ability_ghouls_bite) · [Ghoul-Nail Paste](Items-Poisoner#consumable_ghoul_nail_paste) · [Gore](Items-Creature#ability_gore) · [Griffin's Wings](Items-Creature#utility_griffin_wings) *(On the Wing)* · [Iron Hammer](Items-Fighter#weapon_iron_hammer) · [Jolt](Items-Mage#ability_jolt) · [Lightning Bomb](Items-Bombardier#consumable_lightning_bomb) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) *(The Shriek)* · [Minor Shock](Items-Mage#ability_minor_shock) · [Peacock's Train](Items-Rogue#utility_peacocks_train) *(The Gaze That Is Admired)* · [Power Strike](Items-Fighter#ability_power_strike) · [Shield Bash](Items-Knight#utility_shield_bash) · [Spoken: Time Is Past](Items-Creature#ability_time_is_past_spoken) · [The Gaze That Is Admired](Items-Creature#utility_the_admired_gaze) · [The Mired Maul](Items-Fighter#weapon_mired_maul) · [The Slow Verdict](Items-Fighter#weapon_slow_verdict) · [The Unspent Blow](Items-Fighter#weapon_unspent_blow) · [Thunder Storm](Items-Elementalist#ability_thunder_storm) · [Time Is Past](Items-Artificer#utility_time_is_past) · [Tinker's Maul](Items-Fighter#weapon_tinkers_maul) · Ground: Falling Roof |
+| **Applied by** | [Anvil of the Ninth](Items-Fighter#weapon_anvil_of_the_ninth) · [Bellfounder's Hammer](Items-Fighter#weapon_bellfounders_hammer) · [Compline](Items-Creature#weapon_compline) · [From Hiding](Items-Creature#ability_from_hiding) · [Ghoul Claws](Items-Creature#weapon_ghoul_claws) · [Ghoul's Bite](Items-Barbarian#ability_ghouls_bite) · [Ghoul-Nail Paste](Items-Poisoner#consumable_ghoul_nail_paste) · [Gore](Items-Creature#ability_gore) · [Griffin's Wings](Items-Creature#utility_griffin_wings) *(On the Wing)* · [Iron Hammer](Items-Fighter#weapon_iron_hammer) · [Lightning Bomb](Items-Bombardier#consumable_lightning_bomb) · [Mandrake Scream](Items-Creature#utility_mandrake_scream) *(The Shriek)* · [Minor Shock](Items-Mage#ability_minor_shock) · [Peacock's Train](Items-Rogue#utility_peacocks_train) *(The Gaze That Is Admired)* · [Power Strike](Items-Fighter#ability_power_strike) · [Shield Bash](Items-Knight#utility_shield_bash) · [Spoken: Time Is Past](Items-Creature#ability_time_is_past_spoken) · [The Gaze That Is Admired](Items-Creature#utility_the_admired_gaze) · [The Mired Maul](Items-Fighter#weapon_mired_maul) · [The Slow Verdict](Items-Fighter#weapon_slow_verdict) · [The Unspent Blow](Items-Fighter#weapon_unspent_blow) · [Thunder Storm](Items-Elementalist#ability_thunder_storm) · [Time Is Past](Items-Artificer#utility_time_is_past) · [Tinker's Maul](Items-Fighter#weapon_tinkers_maul) · Ground: Falling Roof |
 | **Removed by** | [Shatter Strike](Items-Fighter#ability_shatter_strike) |
 | **Warded by** | [Rooted Stance](Items-Bulwark#utility_rooted_stance) · [Unhurried Coat](Items-Knight#armor_unhurried_coat) · [Unmoved](Items-Creature#utility_unmoved) |
 | **Plays off it** | [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Executioner's Eye](Items-Hunter#utility_executioners_eye) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Quarryhide](Items-Hunter#armor_quarryhide) *(Executioner's Eye)* · [Shatter Strike](Items-Fighter#ability_shatter_strike) · [Swallow](Items-Creature#ability_swallow) *(Gullet)* · [The First Archon](Items-Creature#utility_the_first_archon) *(Gullet)* · [The Gullet](Items-Barbarian#ability_the_gullet) *(Gullet)* |
@@ -898,7 +963,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Glacier Heart](Items-Creature#utility_glacier_heart) *(Torpid Touch)* · [Rime Body](Items-Creature#utility_rime_body) *(Torpid Touch)* · [The Slow Hour](Items-Knight#utility_the_slow_hour) |
+| **Applied by** | [Glacier Heart](Items-Creature#utility_glacier_heart) *(Torpid Touch)* · [The Slow Hour](Items-Knight#utility_the_slow_hour) |
 | **Warded by** | [Unhurried Coat](Items-Knight#armor_unhurried_coat) · [Unmoved](Items-Creature#utility_unmoved) |
 | **Rules** | −1 movement |
 
@@ -914,6 +979,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Cauterise](Items-Crusader#ability_cauterise) · [Scarlord's Club](Items-Creature#weapon_scarlords_club) · [Scarring Club](Items-Fighter#weapon_scarring_club) · [The Unclosing Edge](Items-Knight#weapon_unclosing_edge) *(Unclosing Parry)* · [Thinblood Rime](Items-Poisoner#consumable_thinblood_rime) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) · [Writhing Mass](Items-Creature#weapon_writhing_mass) |
 | **Rules** | resisted by defense · cannot be healed |
+
+<a name="status_unmasked" id="status_unmasked"></a>
+
+### Unmasked
+
+`status_unmasked` · badge **Unmk** · debuff — a Cure lifts it · lasts until lifted
+
+> Unmasked: knocked out of its face. It cannot put on a face until its turn ends.
+
+| | |
+|---|---|
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
 
 <a name="status_unravelled" id="status_unravelled"></a>
 
@@ -951,7 +1028,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Oil Flask](Items-Alchemist#consumable_oil_flask) |
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
 | **Rules** | damage taken fire +10 |
 
 <a name="status_vulnerable_holy" id="status_vulnerable_holy"></a>
@@ -1019,12 +1096,12 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Brackish Lance](Items-Knight#weapon_brackish_lance) · [Brine Bolt](Items-Mage#ability_brine_bolt) · [Marid's Flood](Items-Creature#ability_marids_flood) · [Marid's Tide](Items-Druid#ability_marids_tide) · [Tide Fists](Items-Creature#weapon_tide_fists) · [Tidesbreak](Items-Knight#weapon_tidesbreak) · [Wetstone Mace](Items-Knight#weapon_wetstone_mace) · Ground: Rain · Ground: Shallows · Status: [Swallowed](Statuses#status_swallowed) |
 | **Warded by** | [Coils](Items-Creature#utility_naga_coils) · [Siren's Tail](Items-Creature#utility_sirens_tail) |
-| **Plays off it** | [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Marid's Flood](Items-Creature#ability_marids_flood) · [Marid's Tide](Items-Druid#ability_marids_tide) · [Silt Knife](Items-Rogue#weapon_silt_knife) · [The Conductor](Items-Mage#weapon_conductor) |
+| **Plays off it** | [Arc Rod](Items-Alchemist#weapon_arc_rod) · [Brackish Lance](Items-Knight#weapon_brackish_lance) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Marid's Flood](Items-Creature#ability_marids_flood) · [Marid's Tide](Items-Druid#ability_marids_tide) · [Reactive Salts](Items-Bombardier#utility_reactive_salts) *(Reactive Blasts)* · [Silt Knife](Items-Rogue#weapon_silt_knife) · [The Conductor](Items-Mage#weapon_conductor) |
 | **Rules** | damage taken fire −6 · ice +6 · lightning +6 · stays when the bearer leaves the ground that granted it |
 
 ## Boons and conditions
 
-[Above Reproach](Statuses#status_above_reproach) · [Aegis](Statuses#status_aegis) · [Aloft](Statuses#status_aloft) · [Already Known](Statuses#status_already_known) · [Ambition](Statuses#status_ambition) · [Answered](Statuses#status_riddle_answered) · [Answers Every Blow](Statuses#status_answers_every_blow) · [Arcane Cultivation](Statuses#status_arcane_cultivation) · [Armored](Statuses#status_affix_armored) · [Ballast Worn](Statuses#status_ballast_worn) · [Banked](Statuses#status_banked) · [Bath Drawn](Statuses#status_bath_drawn) · [Bathed](Statuses#status_bathed) · [Bear Shape](Statuses#status_wild_shape_bear) · [Bestowed](Statuses#status_bestowed) · [Blessing](Statuses#status_blessing) · [Blood Up](Statuses#status_blood_up) · [Blood in the Basin](Statuses#status_basin_blood) · [Bloodsong](Statuses#status_bloodsong) · [Borrowed Horn](Statuses#status_borrowed_horn) · [Borrowed Thirst](Statuses#status_borrowed_thirst) · [Bottled Rage](Statuses#status_bottled_rage) · [Brood](Statuses#status_brood) · [Burst Lung](Statuses#status_burst_lung) · [Bursting](Statuses#status_bursting) · [Cast by You](Statuses#status_cast_by_you) · [Cave-In](Statuses#status_cave_in) · [Challenger](Statuses#status_challenger) · [Channeling](Statuses#status_channeling) · [Composed](Statuses#status_composed) · [Consort](Statuses#status_consort) · [Covered in Gold](Statuses#status_every_hair_covered) · [Cracked Ribs](Statuses#status_cracked_ribs) · [Dead Man's Hand](Statuses#status_dead_mans_hand) · [Deeper](Statuses#status_deeper) · [Defending](Statuses#status_defending) · [Dipped](Statuses#status_dipped) · [Djinn Form](Statuses#status_djinn_form) · [Doppel-Step](Statuses#status_doppel_step) · [Dormant](Statuses#status_dormant) · [Downed](Statuses#status_downed) · [Dragon-Sickness](Statuses#status_dragon_sickness) · [Dragonscale](Statuses#status_dragonscale) · [Dream-Fed](Statuses#status_dream_fed) · [Drift](Statuses#status_drift) · [Drumbeat](Statuses#status_drumbeat) · [Drunk](Statuses#status_drunk) · [Empowered](Statuses#status_empowered) · [Enraged](Statuses#status_enraged) · [Enthroned](Statuses#status_enthroned) · [Every Coin Counted](Statuses#status_every_coin_counted) · [Evil Eye](Statuses#status_evil_eye) · [Faceless](Statuses#status_faceless) · [Familiar Returning](Statuses#status_familiar_returning) · [Favoured](Statuses#status_favoured) · [Fervor](Statuses#status_fervor) · [Full](Statuses#status_full) · [Full Horn Out](Statuses#status_full_horn_out) · [Fury](Statuses#status_fury) · [Gathering](Statuses#status_gathering) · [Giant's Vigour](Statuses#status_giants_vigour) · [Gilded](Statuses#status_gilded) · [Gilt Plate](Statuses#status_gilt_plate) · [Glut](Statuses#status_glut) · [Gold Calls to Gold](Statuses#status_gold_calls) · [Gold Plate](Statuses#status_gold_plate) · [Gorged](Statuses#status_gorged) · [Grave Mist](Statuses#status_grave_mist) · [Graven](Statuses#status_graven) · [Grounded](Statuses#status_grounded) · [Hag-Ridden](Statuses#status_hag_ridden) · [Hasted](Statuses#status_hasted) · [Hatching](Statuses#status_scarab_hatch) · [Head Down](Statuses#status_head_down) · [Heads](Statuses#status_hydra_heads) · [Heart Fed](Statuses#status_heart_fed) · [Heartbound](Statuses#status_heartbound) · [Heroism](Statuses#status_heroism) · [Hexing](Statuses#status_affix_hexing) · [High Wind](Statuses#status_high_wind) · [Hoard](Statuses#status_hoard) · [Hollowed](Statuses#status_hollowed) · [Honeyed](Statuses#status_honeyed) · [Horn Call](Statuses#status_horn_call) · [Horn Out](Statuses#status_horn_out) · [Horn Snapped](Statuses#status_horn_snapped) · [Hungering](Statuses#status_hungering) · [Idle](Statuses#status_idle) · [Immune: Acid](Statuses#status_immune_acid) · [Immune: Dark](Statuses#status_immune_dark) · [Immune: Fire](Statuses#status_immune_fire) · [Immune: Holy](Statuses#status_immune_holy) · [Immune: Ice](Statuses#status_immune_ice) · [Immune: Impact](Statuses#status_immune_impact) · [Immune: Lightning](Statuses#status_immune_lightning) · [Immune: Pierce](Statuses#status_immune_pierce) · [Immune: Poison](Statuses#status_immune_poison) · [Immune: Slash](Statuses#status_immune_slash) · [Immune: Water](Statuses#status_immune_water) · [Indifferent](Statuses#status_indifferent) · [Inheritance](Statuses#status_inheritance) · [Inspiration](Statuses#status_inspiration) · [Intercession](Statuses#status_intercession) · [Interest](Statuses#status_interest) · [Invisible](Statuses#status_invisible) · [Kept Wound](Statuses#status_kept_wound) · [Lamp-Bound](Statuses#status_lamp_bound) · [Laurels](Statuses#status_laurels) · [Lent Guard](Statuses#status_lent_guard) · [Lodestone](Statuses#status_lodestone) · [Lull](Statuses#status_lull) · [Magic Denied](Statuses#status_magic_denied) · [Magical Barrier](Statuses#status_magical_barrier) · [Mantled](Statuses#status_mantled) · [Mantling](Statuses#status_mantling) · [Many Faces](Statuses#status_many_faced) · [Not Yet](Statuses#status_not_yet) · [Omen: Envy](Statuses#status_omen_envy) · [Omen: Gluttony](Statuses#status_omen_gluttony) · [Omen: Greed](Statuses#status_omen_greed) · [Omen: Lust](Statuses#status_omen_lust) · [Omen: Pride](Statuses#status_omen_pride) · [Omen: Sloth](Statuses#status_omen_sloth) · [Omen: Wrath](Statuses#status_omen_wrath) · [On Account](Statuses#status_open_account) · [On the Web](Statuses#status_on_the_web) · [On the Wing](Statuses#status_on_the_wing) · [Over the Deeps](Statuses#status_over_the_deeps) · [Overpowered](Statuses#status_overpowered) · [Past Feeling](Statuses#status_past_feeling) · [Patient](Statuses#status_patient) · [Pay Out](Statuses#status_pay_out) · [Physical Barrier](Statuses#status_physical_barrier) · [Poised Tail](Statuses#status_tail_poised) · [Primed](Statuses#status_primed) · [Proven](Statuses#status_proven) · [Rallying](Statuses#status_affix_rallying) · [Rattled](Statuses#status_rattled) · [Raven Shape](Statuses#status_wild_shape_raven) · [Reborn](Statuses#status_reborn) · [Red Stone](Statuses#status_red_stone) · [Reflect Magic](Statuses#status_reflect_magic) · [Reflect Steel](Statuses#status_reflect_physical) · [Regeneration](Statuses#status_regen) · [Rekindling](Statuses#status_rekindling) · [Renown](Statuses#status_renown) · [Resistant: Acid](Statuses#status_resistant_acid) · [Resistant: Dark](Statuses#status_resistant_dark) · [Resistant: Fire](Statuses#status_resistant_fire) · [Resistant: Holy](Statuses#status_resistant_holy) · [Resistant: Ice](Statuses#status_resistant_ice) · [Resistant: Impact](Statuses#status_resistant_impact) · [Resistant: Lightning](Statuses#status_resistant_lightning) · [Resistant: Pierce](Statuses#status_resistant_pierce) · [Resistant: Poison](Statuses#status_resistant_poison) · [Resistant: Slash](Statuses#status_resistant_slash) · [Resistant: Water](Statuses#status_resistant_water) · [Resistant: Wind](Statuses#status_resistant_wind) · [Riddle: Alone](Statuses#status_riddle_alone) · [Riddle: Distance](Statuses#status_riddle_distance) · [Riddle: Fire](Statuses#status_riddle_fire) · [Riddle: Stillness](Statuses#status_riddle_stillness) · [Riddle: Together](Statuses#status_riddle_together) · [Riding](Statuses#status_riding) · [Roaring](Statuses#status_roaring) · [Rude Awakening](Statuses#status_rude_awakening) · [Ruptured Font](Statuses#status_ruptured_font) · [Scattered](Statuses#status_scattered) · [Sealed Hour](Statuses#status_sealed_hour) · [Sealed Ward](Statuses#status_sealed_ward) · [Second Utterance](Statuses#status_second_utterance) · [Seething](Statuses#status_seething) · [Shale Plate](Statuses#status_shale_plate) · [Shamed](Statuses#status_shamed) · [Shared Burden](Statuses#status_shared_burden) · [Shattered Leg](Statuses#status_shattered_leg) · [Simmering](Statuses#status_simmering) · [Singing](Statuses#status_singing) · [Single Combat](Statuses#status_single_combat) · [Snowbank](Statuses#status_snowbank) · [Spared](Statuses#status_spared) · [Spectating](Statuses#status_spectating) · [Spent](Statuses#status_spent) · [Split](Statuses#status_split) · [Splitglass](Statuses#status_splitglass) · [Splitting](Statuses#status_affix_splitting) · [Starving](Statuses#status_starving) · [Static](Statuses#status_static) · [Steadfast](Statuses#status_affix_steadfast) · [Still Hunt](Statuses#status_still_hunt) · [Stillwater](Statuses#status_stillwater) · [Stir](Statuses#status_stir) · [Stolen Face](Statuses#status_stolen_face) · [Stolen Strength](Statuses#status_stolen_strength) · [Stone Plate](Statuses#status_stone_plate) · [Succession](Statuses#status_succession) · [Surfaced](Statuses#status_surfaced) · [Surfeit](Statuses#status_surfeit) · [Swallowed](Statuses#status_swallowed) · [Swift](Statuses#status_affix_swift) · [Sworn](Statuses#status_sworn) · [Taken Up](Statuses#status_taken_up) · [Tarnished](Statuses#status_tarnished) · [The Challenge](Statuses#status_the_challenge) · [The Court](Statuses#status_the_court) · [The Last Hour](Statuses#status_last_hour) · [The Mountain Burns](Statuses#status_the_mountain_burns) · [The Red Thirst](Statuses#status_red_thirst) · [Thirst](Statuses#status_thirst) · [Thorned](Statuses#status_affix_thorned) · [Three Heads](Statuses#status_three_heads) · [Torn Shoulder](Statuses#status_torn_shoulder) · [Troll Blood](Statuses#status_troll_blood) · [Two Heads](Statuses#status_two_heads) · [Unblemished](Statuses#status_unblemished) · [Unbroken](Statuses#status_unbroken) · [Unchained](Statuses#status_unchained) · [Under the Banner](Statuses#status_under_the_banner) · [Underground](Statuses#status_underground) · [Unheld](Statuses#status_unheld) · [Untouchable](Statuses#status_untouchable) · [Vampiric](Statuses#status_affix_vampiric) · [Veins Struck](Statuses#status_veins_struck) · [Vitae](Statuses#status_vitae) · [Volatile](Statuses#status_affix_volatile) · [Warded](Statuses#status_affix_warded) · [Weighed](Statuses#status_weighed) · [Weighing](Statuses#status_weighing) · [Wing Buffet](Statuses#status_wing_buffet) · [Wolf Shape](Statuses#status_wild_shape_wolf) · [Woven](Statuses#status_woven) · [Wrath](Statuses#status_wrath) · [Wyrm Shape](Statuses#status_wild_shape_wyrm)
+[Above Reproach](Statuses#status_above_reproach) · [Aegis](Statuses#status_aegis) · [Aloft](Statuses#status_aloft) · [Already Known](Statuses#status_already_known) · [Ambition](Statuses#status_ambition) · [Answered](Statuses#status_riddle_answered) · [Answers Every Blow](Statuses#status_answers_every_blow) · [Arcane Cultivation](Statuses#status_arcane_cultivation) · [Armored](Statuses#status_affix_armored) · [Ashen Echo](Statuses#status_ashen_echo) · [Ballast Worn](Statuses#status_ballast_worn) · [Banked](Statuses#status_banked) · [Bath Drawn](Statuses#status_bath_drawn) · [Bathed](Statuses#status_bathed) · [Bear Shape](Statuses#status_wild_shape_bear) · [Bestowed](Statuses#status_bestowed) · [Blessing](Statuses#status_blessing) · [Blood Up](Statuses#status_blood_up) · [Blood in the Basin](Statuses#status_basin_blood) · [Bloodsong](Statuses#status_bloodsong) · [Borrowed Horn](Statuses#status_borrowed_horn) · [Borrowed Thirst](Statuses#status_borrowed_thirst) · [Bottled Rage](Statuses#status_bottled_rage) · [Brood](Statuses#status_brood) · [Burst Lung](Statuses#status_burst_lung) · [Bursting](Statuses#status_bursting) · [Cast by You](Statuses#status_cast_by_you) · [Cave-In](Statuses#status_cave_in) · [Challenger](Statuses#status_challenger) · [Channeling](Statuses#status_channeling) · [Composed](Statuses#status_composed) · [Consort](Statuses#status_consort) · [Covered in Gold](Statuses#status_every_hair_covered) · [Cracked Ribs](Statuses#status_cracked_ribs) · [Dead Man's Hand](Statuses#status_dead_mans_hand) · [Deeper](Statuses#status_deeper) · [Defending](Statuses#status_defending) · [Dipped](Statuses#status_dipped) · [Djinn Form](Statuses#status_djinn_form) · [Doppel-Step](Statuses#status_doppel_step) · [Dormant](Statuses#status_dormant) · [Downed](Statuses#status_downed) · [Dragon-Sickness](Statuses#status_dragon_sickness) · [Dragonscale](Statuses#status_dragonscale) · [Dream-Fed](Statuses#status_dream_fed) · [Drift](Statuses#status_drift) · [Drumbeat](Statuses#status_drumbeat) · [Drunk](Statuses#status_drunk) · [Empowered](Statuses#status_empowered) · [Enraged](Statuses#status_enraged) · [Enthroned](Statuses#status_enthroned) · [Every Coin Counted](Statuses#status_every_coin_counted) · [Evil Eye](Statuses#status_evil_eye) · [Faceless](Statuses#status_faceless) · [Familiar Returning](Statuses#status_familiar_returning) · [Favoured](Statuses#status_favoured) · [Fervor](Statuses#status_fervor) · [Full](Statuses#status_full) · [Full Horn Out](Statuses#status_full_horn_out) · [Fury](Statuses#status_fury) · [Gathering](Statuses#status_gathering) · [Giant's Vigour](Statuses#status_giants_vigour) · [Gilded](Statuses#status_gilded) · [Gilt Plate](Statuses#status_gilt_plate) · [Glass-Fed](Statuses#status_glass_fed) · [Glut](Statuses#status_glut) · [Gold Calls to Gold](Statuses#status_gold_calls) · [Gold Plate](Statuses#status_gold_plate) · [Gorged](Statuses#status_gorged) · [Grave Mist](Statuses#status_grave_mist) · [Graven](Statuses#status_graven) · [Grounded](Statuses#status_grounded) · [Hag-Ridden](Statuses#status_hag_ridden) · [Hasted](Statuses#status_hasted) · [Hatching](Statuses#status_scarab_hatch) · [Head Down](Statuses#status_head_down) · [Heads](Statuses#status_hydra_heads) · [Heart Fed](Statuses#status_heart_fed) · [Heartbound](Statuses#status_heartbound) · [Heroism](Statuses#status_heroism) · [Hexing](Statuses#status_affix_hexing) · [High Wind](Statuses#status_high_wind) · [Hoard](Statuses#status_hoard) · [Hollowed](Statuses#status_hollowed) · [Honeyed](Statuses#status_honeyed) · [Horn Call](Statuses#status_horn_call) · [Horn Out](Statuses#status_horn_out) · [Horn Snapped](Statuses#status_horn_snapped) · [Hungering](Statuses#status_hungering) · [Idle](Statuses#status_idle) · [Immune: Acid](Statuses#status_immune_acid) · [Immune: Dark](Statuses#status_immune_dark) · [Immune: Fire](Statuses#status_immune_fire) · [Immune: Holy](Statuses#status_immune_holy) · [Immune: Ice](Statuses#status_immune_ice) · [Immune: Impact](Statuses#status_immune_impact) · [Immune: Lightning](Statuses#status_immune_lightning) · [Immune: Pierce](Statuses#status_immune_pierce) · [Immune: Poison](Statuses#status_immune_poison) · [Immune: Slash](Statuses#status_immune_slash) · [Immune: Water](Statuses#status_immune_water) · [Indifferent](Statuses#status_indifferent) · [Inheritance](Statuses#status_inheritance) · [Inspiration](Statuses#status_inspiration) · [Intercession](Statuses#status_intercession) · [Interest](Statuses#status_interest) · [Invisible](Statuses#status_invisible) · [Kept Wound](Statuses#status_kept_wound) · [Lamp-Bound](Statuses#status_lamp_bound) · [Laurels](Statuses#status_laurels) · [Lent Guard](Statuses#status_lent_guard) · [Lodestone](Statuses#status_lodestone) · [Lull](Statuses#status_lull) · [Magic Denied](Statuses#status_magic_denied) · [Magical Barrier](Statuses#status_magical_barrier) · [Mantled](Statuses#status_mantled) · [Mantling](Statuses#status_mantling) · [Many Faces](Statuses#status_many_faced) · [Next Face](Statuses#status_next_face) · [Not Yet](Statuses#status_not_yet) · [Omen: Envy](Statuses#status_omen_envy) · [Omen: Gluttony](Statuses#status_omen_gluttony) · [Omen: Greed](Statuses#status_omen_greed) · [Omen: Lust](Statuses#status_omen_lust) · [Omen: Pride](Statuses#status_omen_pride) · [Omen: Sloth](Statuses#status_omen_sloth) · [Omen: Wrath](Statuses#status_omen_wrath) · [On Account](Statuses#status_open_account) · [On the Web](Statuses#status_on_the_web) · [On the Wing](Statuses#status_on_the_wing) · [Over the Deeps](Statuses#status_over_the_deeps) · [Overpowered](Statuses#status_overpowered) · [Past Feeling](Statuses#status_past_feeling) · [Patient](Statuses#status_patient) · [Pay Out](Statuses#status_pay_out) · [Physical Barrier](Statuses#status_physical_barrier) · [Poised Tail](Statuses#status_tail_poised) · [Primed](Statuses#status_primed) · [Proven](Statuses#status_proven) · [Quickened](Statuses#status_quickened) · [Rallying](Statuses#status_affix_rallying) · [Rattled](Statuses#status_rattled) · [Raven Shape](Statuses#status_wild_shape_raven) · [Reaper's Stride](Statuses#status_reapers_stride) · [Reborn](Statuses#status_reborn) · [Red Stone](Statuses#status_red_stone) · [Reflect Magic](Statuses#status_reflect_magic) · [Reflect Steel](Statuses#status_reflect_physical) · [Regeneration](Statuses#status_regen) · [Rekindling](Statuses#status_rekindling) · [Renown](Statuses#status_renown) · [Resistant: Acid](Statuses#status_resistant_acid) · [Resistant: Dark](Statuses#status_resistant_dark) · [Resistant: Fire](Statuses#status_resistant_fire) · [Resistant: Holy](Statuses#status_resistant_holy) · [Resistant: Ice](Statuses#status_resistant_ice) · [Resistant: Impact](Statuses#status_resistant_impact) · [Resistant: Lightning](Statuses#status_resistant_lightning) · [Resistant: Pierce](Statuses#status_resistant_pierce) · [Resistant: Poison](Statuses#status_resistant_poison) · [Resistant: Slash](Statuses#status_resistant_slash) · [Resistant: Water](Statuses#status_resistant_water) · [Resistant: Wind](Statuses#status_resistant_wind) · [Retained](Statuses#status_retained) · [Riddle: Alone](Statuses#status_riddle_alone) · [Riddle: Distance](Statuses#status_riddle_distance) · [Riddle: Fire](Statuses#status_riddle_fire) · [Riddle: Stillness](Statuses#status_riddle_stillness) · [Riddle: Together](Statuses#status_riddle_together) · [Riding](Statuses#status_riding) · [Roaring](Statuses#status_roaring) · [Rude Awakening](Statuses#status_rude_awakening) · [Ruptured Font](Statuses#status_ruptured_font) · [Scattered](Statuses#status_scattered) · [Sealed Hour](Statuses#status_sealed_hour) · [Sealed Ward](Statuses#status_sealed_ward) · [Second Utterance](Statuses#status_second_utterance) · [Seething](Statuses#status_seething) · [Shale Plate](Statuses#status_shale_plate) · [Shamed](Statuses#status_shamed) · [Shared Burden](Statuses#status_shared_burden) · [Shattered Leg](Statuses#status_shattered_leg) · [Shielded](Statuses#status_shielded) · [Simmering](Statuses#status_simmering) · [Singing](Statuses#status_singing) · [Single Combat](Statuses#status_single_combat) · [Snowbank](Statuses#status_snowbank) · [Spared](Statuses#status_spared) · [Spectating](Statuses#status_spectating) · [Spent](Statuses#status_spent) · [Split](Statuses#status_split) · [Splitglass](Statuses#status_splitglass) · [Splitting](Statuses#status_affix_splitting) · [Starving](Statuses#status_starving) · [Static](Statuses#status_static) · [Steadfast](Statuses#status_affix_steadfast) · [Still Hunt](Statuses#status_still_hunt) · [Stillwater](Statuses#status_stillwater) · [Stir](Statuses#status_stir) · [Stolen Face](Statuses#status_stolen_face) · [Stolen Strength](Statuses#status_stolen_strength) · [Stone Plate](Statuses#status_stone_plate) · [Succession](Statuses#status_succession) · [Surfaced](Statuses#status_surfaced) · [Surfeit](Statuses#status_surfeit) · [Swallowed](Statuses#status_swallowed) · [Swift](Statuses#status_affix_swift) · [Sworn](Statuses#status_sworn) · [Taken Up](Statuses#status_taken_up) · [Tarnished](Statuses#status_tarnished) · [The Challenge](Statuses#status_the_challenge) · [The Court](Statuses#status_the_court) · [The Last Hour](Statuses#status_last_hour) · [The Mountain Burns](Statuses#status_the_mountain_burns) · [The Red Thirst](Statuses#status_red_thirst) · [Thirst](Statuses#status_thirst) · [Thorned](Statuses#status_affix_thorned) · [Three Heads](Statuses#status_three_heads) · [Torn Shoulder](Statuses#status_torn_shoulder) · [Troll Blood](Statuses#status_troll_blood) · [Two Heads](Statuses#status_two_heads) · [Unblemished](Statuses#status_unblemished) · [Unbroken](Statuses#status_unbroken) · [Unchained](Statuses#status_unchained) · [Under the Banner](Statuses#status_under_the_banner) · [Underground](Statuses#status_underground) · [Unheld](Statuses#status_unheld) · [Untouchable](Statuses#status_untouchable) · [Vampiric](Statuses#status_affix_vampiric) · [Veins Struck](Statuses#status_veins_struck) · [Vitae](Statuses#status_vitae) · [Volatile](Statuses#status_affix_volatile) · [Warded](Statuses#status_affix_warded) · [Weighed](Statuses#status_weighed) · [Weighing](Statuses#status_weighing) · [Wing Buffet](Statuses#status_wing_buffet) · [Wolf Shape](Statuses#status_wild_shape_wolf) · [Woven](Statuses#status_woven) · [Wrath](Statuses#status_wrath) · [Wyrm Shape](Statuses#status_wild_shape_wyrm)
 
 <a name="status_above_reproach" id="status_above_reproach"></a>
 
@@ -1140,6 +1217,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
+
+<a name="status_ashen_echo" id="status_ashen_echo"></a>
+
+### Ashen Echo
+
+`status_ashen_echo` · badge **Echo** · not a debuff · lasts until lifted
+
+> Ashen Echo: its weapon strikes carry the element it was last struck with. A plain blow clears it.
+
+| | |
+|---|---|
+| **Applied by** | [Ashen Echo](Items-Creature#weapon_ashen_echo) |
+| **Removed by** | [Ashen Echo](Items-Creature#weapon_ashen_echo) |
 
 <a name="status_ballast_worn" id="status_ballast_worn"></a>
 
@@ -1655,7 +1745,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Ascendant Sigil](Items-Creature#utility_demon_sigil) *(Demon Ascendant)* · [Cold Forge](Items-Creature#utility_cold_forge) *(Demon Ascendant)* · [Egg Sac](Items-Creature#ability_egg_sac) *(Demon Ascendant)* · [Fracture Line](Items-Creature#utility_fracture_line) *(Demon Ascendant)* · [Gralloch Hook](Items-Creature#utility_gralloch_hook) *(Demon Ascendant)* · [Marginal Note](Items-Creature#utility_marginal_note) *(Demon Ascendant)* · [Offered Nothing](Items-Creature#utility_offered_nothing) *(Demon Ascendant)* · [The Gallery](Items-Creature#utility_the_gallery) *(Demon Ascendant)* · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) *(Demon Ascendant)* · [The Hoard](Items-Creature#utility_the_hoard) *(Demon Ascendant)* · [The Iron in Him](Items-Creature#utility_the_iron_in_him) *(Demon Ascendant)* · [The Long Dark](Items-Creature#utility_long_dark) *(Demon Ascendant)* · [The Reckoning](Items-Creature#utility_the_reckoning) *(Demon Ascendant)* · [The Year Behind Her](Items-Creature#utility_the_year_behind_her) *(Bereaved)* · [Unkept Watch](Items-Creature#utility_unkept_watch) *(Demon Ascendant)* · [What Was Sleeping](Items-Creature#utility_what_was_sleeping) *(Demon Ascendant)* · [What the Wood Owes It](Items-Creature#utility_what_the_wood_owes_it) *(Demon Ascendant)* |
+| **Applied by** | [Ascendant Sigil](Items-Creature#utility_demon_sigil) *(Demon Ascendant)* · [Cold Forge](Items-Creature#utility_cold_forge) *(Demon Ascendant)* · [Egg Sac](Items-Creature#ability_egg_sac) *(Demon Ascendant)* · [Gralloch Hook](Items-Creature#utility_gralloch_hook) *(Demon Ascendant)* · [Marginal Note](Items-Creature#utility_marginal_note) *(Demon Ascendant)* · [Offered Nothing](Items-Creature#utility_offered_nothing) *(Demon Ascendant)* · [The Gallery](Items-Creature#utility_the_gallery) *(Demon Ascendant)* · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) *(Demon Ascendant)* · [The Hoard](Items-Creature#utility_the_hoard) *(Demon Ascendant)* · [The Iron in Him](Items-Creature#utility_the_iron_in_him) *(Demon Ascendant)* · [The Long Dark](Items-Creature#utility_long_dark) *(Demon Ascendant)* · [The Reckoning](Items-Creature#utility_the_reckoning) *(Demon Ascendant)* · [The Year Behind Her](Items-Creature#utility_the_year_behind_her) *(Bereaved)* · [Unkept Watch](Items-Creature#utility_unkept_watch) *(Demon Ascendant)* · [What Was Sleeping](Items-Creature#utility_what_was_sleeping) *(Demon Ascendant)* · [What the Wood Owes It](Items-Creature#utility_what_the_wood_owes_it) *(Demon Ascendant)* |
 
 <a name="status_enthroned" id="status_enthroned"></a>
 
@@ -1689,7 +1779,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 `status_evil_eye` · badge **Eye** · not a debuff · lasts until lifted
 
-> Evil Eye: at the start of its turn it sours one blessing of the Fairest it can see into Rattled.
+> Evil Eye: at the start of its turn it sours one blessing of the Fairest it can see into Rattled, or Rattles it if it holds none.
 
 | | |
 |---|---|
@@ -1807,7 +1897,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Elixir of the Giant](Items-Alchemist#consumable_elixir_of_the_giant) · [The Standing Order](Items-Artificer#utility_standing_order) |
+| **Applied by** | [The Standing Order](Items-Artificer#utility_standing_order) |
 | **Rules** | +10 damage |
 
 <a name="status_gilded" id="status_gilded"></a>
@@ -1837,6 +1927,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Gilt Plating](Items-Mammonite#utility_gilt_plating) · Ground: Coin Heap |
 | **Rules** | +2 defense · stacks |
+
+<a name="status_glass_fed" id="status_glass_fed"></a>
+
+### Glass-Fed
+
+`status_glass_fed` · badge **Fed** · not a debuff · lasts until lifted · magnitude 1
+
+> Glass-Fed: +2 damage for each blessing it has stripped, up to 6.
+
+| | |
+|---|---|
+| **Applied by** | [Vitreous Bite](Items-Creature#weapon_vitreous_bite) |
+| **Rules** | +2 damage · stacks |
 
 <a name="status_glut" id="status_glut"></a>
 
@@ -1873,7 +1976,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Gilded Flesh](Items-Creature#utility_gilded_flesh) · [Living Gold](Items-Creature#utility_living_gold) |
+| **Applied by** | [Gilded Flesh](Items-Creature#utility_gilded_flesh) · [Gilded Flesh](Items-Creature#utility_gilded_flesh) *(The Gold Comes Back)* · [Living Gold](Items-Creature#utility_living_gold) |
 | **Rules** | +2 defense · stacks |
 
 <a name="status_gorged" id="status_gorged"></a>
@@ -1949,7 +2052,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Ascendant Sigil](Items-Creature#utility_demon_sigil) · [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Brawler's Bandolier](Items-Warbrewer#utility_brawlers_bandolier) · [Demon's Roar](Items-Creature#ability_demon_roar) · [Duelist's Spur](Items-Duelist#utility_duelists_spur) · [Grease Palms](Items-Mammonite#ability_grease_palms) · [Haste](Items-Mage#ability_haste) · [Hunting Horn](Items-Beastmaster#utility_hunting_horn) · [Omen](Items-Theurge#utility_omen) · [Opportunist's Charm](Items-Rogue#utility_opportunists_charm) *(Opportunist)* · [Opportunist's Harness](Items-Rogue#armor_opportunists_harness) *(Opportunist)* · [Overcharge](Items-Artificer#ability_overcharge) · [Spoken: Time Is](Items-Creature#ability_time_is_spoken) · [Springwater](Items-Creature#weapon_springwater) · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) |
+| **Applied by** | [Ascendant Sigil](Items-Creature#utility_demon_sigil) · [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Brawler's Bandolier](Items-Warbrewer#utility_brawlers_bandolier) · [Demon's Roar](Items-Creature#ability_demon_roar) · [Duelist's Spur](Items-Duelist#utility_duelists_spur) · [Grease Palms](Items-Mammonite#ability_grease_palms) · [Haste](Items-Mage#ability_haste) · [Hunting Horn](Items-Beastmaster#utility_hunting_horn) · [Omen](Items-Theurge#utility_omen) · [Opportunist's Harness](Items-Rogue#armor_opportunists_harness) *(Opportunist)* · [Overcharge](Items-Artificer#ability_overcharge) · [Spoken: Time Is](Items-Creature#ability_time_is_spoken) · [Springwater](Items-Creature#weapon_springwater) · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) |
 
 <a name="status_scarab_hatch" id="status_scarab_hatch"></a>
 
@@ -2370,7 +2473,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [Ambusher's Hood](Items-Poacher#utility_ambushers_hood) · [Castoff Coat](Items-Poacher#armor_castoff_coat) *(Castoff)* · [Decoy](Items-Ninja#utility_decoy) · [Guttering Lamp](Items-Rogue#utility_vanishing_act) *(Vanishing Act)* · [Mirror Image](Items-Ninja#ability_mirror_image) · [Nightjar](Items-Rogue#weapon_nightjar) · [Stillshade](Items-Assassin#ability_stillshade) · [The Dipped Cap](Items-Assassin#utility_dipped_cap) · [The Greyveil Cloak](Items-Assassin#utility_greyveil_cloak) · [The Held Breath](Items-Hunter#weapon_held_breath) · [The Unlit Hood](Items-Rogue#armor_unlit_hood) *(Vanishing Act)* · [Vanishing Strike](Items-Ninja#ability_vanishing_strike) · Status: [Mark](Statuses#status_mark) |
 | **Removed by** | [Pounce](Items-Creature#weapon_pounce) · [Stillshade](Items-Assassin#ability_stillshade) |
-| **Plays off it** | [Borrowed Eyes](Items-Elementalist#utility_borrowed_eyes) · [Guttering Lamp](Items-Rogue#utility_vanishing_act) *(Vanishing Act)* · [Pounce](Items-Creature#weapon_pounce) · [Stillshade](Items-Assassin#ability_stillshade) · [The Longfang's Hunt](Items-Creature#utility_the_longfangs_hunt) *(The Unbroken Stalk)* · [The Unbroken Stalk](Items-Assassin#utility_the_unbroken_stalk) · [The Unlit Hood](Items-Rogue#armor_unlit_hood) *(Vanishing Act)* |
+| **Plays off it** | [Borrowed Eyes](Items-Elementalist#utility_borrowed_eyes) · [Guttering Lamp](Items-Rogue#utility_vanishing_act) *(Vanishing Act)* · [Pounce](Items-Creature#weapon_pounce) · [Stillshade](Items-Assassin#ability_stillshade) · [The Longfang's Hunt](Items-Creature#utility_the_longfangs_hunt) · [The Unbroken Stalk](Items-Assassin#utility_the_unbroken_stalk) · [The Unlit Hood](Items-Rogue#armor_unlit_hood) *(Vanishing Act)* |
 | **Rules** | cannot be targeted |
 
 <a name="status_kept_wound" id="status_kept_wound"></a>
@@ -2506,6 +2609,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 `status_many_faced` · badge **Many** · not a debuff · lasts until lifted
 
 > Many Faces: wears each general in turn, one share of its health apiece, then splits into the company.
+
+| | |
+|---|---|
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
+
+<a name="status_next_face" id="status_next_face"></a>
+
+### Next Face
+
+`status_next_face` · badge **Next** · not a debuff · lasts until lifted
+
+> Next Face: the champion's face it will wear at the start of its next turn.
 
 | | |
 |---|---|
@@ -2723,7 +2838,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Barkskin](Items-Creature#weapon_barkskin) · [Last Stand Plate](Items-Fighter#armor_last_stand_plate) *(Last Stand)* · [Physical Barrier](Items-Priest#ability_physical_barrier) · [Veteran's Resolve](Items-Warlord#utility_veterans_resolve) *(Last Stand)* · [Warding Chasuble](Items-Priest#armor_warding_chasuble) *(Guardian's Blessing)* · [Warding Icon](Items-Paladin#utility_warding_icon) · Ground: Shared Bulwark |
+| **Applied by** | [Barkskin](Items-Creature#weapon_barkskin) · [Last Stand Plate](Items-Fighter#armor_last_stand_plate) *(Last Stand)* · [Physical Barrier](Items-Priest#ability_physical_barrier) · [Veteran's Resolve](Items-Warlord#utility_veterans_resolve) *(Last Stand)* · [Warding Icon](Items-Paladin#utility_warding_icon) · Ground: Shared Bulwark |
 | **Removed by** | [Tinker's Maul](Items-Fighter#weapon_tinkers_maul) |
 | **Plays off it** | [Barkskin](Items-Creature#weapon_barkskin) |
 
@@ -2752,7 +2867,6 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | [Pent Up](Items-Creature#utility_pent_up) |
-| **Plays off it** | [Pent Up](Items-Creature#utility_pent_up) |
 
 <a name="status_proven" id="status_proven"></a>
 
@@ -2764,8 +2878,20 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Blood Offering](Items-Shaman#ability_blood_offering) · [Old Scars](Items-Creature#utility_old_scars) · [Orc Scars](Items-Fighter#utility_orc_scars) *(Proven)* · [Proven](Items-Creature#utility_proven) · [Trophy Banner](Items-Warlord#utility_trophy_banner) · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) *(The Strongest Leads)* |
+| **Applied by** | [Blood Offering](Items-Shaman#ability_blood_offering) · [Old Scars](Items-Creature#utility_old_scars) · [Old Scars](Items-Creature#utility_old_scars) *(Passed Scars)* · [Orc Scars](Items-Fighter#utility_orc_scars) *(Proven)* · [Proven](Items-Creature#utility_proven) · [Trophy Banner](Items-Warlord#utility_trophy_banner) · [Warchief's Presence](Items-Creature#utility_warchiefs_presence) *(The Strongest Leads)* |
 | **Rules** | +2 damage · +2 defense · stacks |
+
+<a name="status_quickened" id="status_quickened"></a>
+
+### Quickened
+
+`status_quickened` · badge **Qk** · not a debuff · lasts 15 ticks (~3 turns) · magnitude 2
+
+> Quickened: its next action costs 2 less time.
+
+| | |
+|---|---|
+| **Applied by** | [Overflowing Cup](Items-Monk#utility_overflowing_cup) |
 
 <a name="status_affix_rallying" id="status_affix_rallying"></a>
 
@@ -2803,6 +2929,19 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | [Wild Shape: Raven](Items-Druid#ability_wild_shape_raven) |
+
+<a name="status_reapers_stride" id="status_reapers_stride"></a>
+
+### Reaper's Stride
+
+`status_reapers_stride` · badge **Str** · not a debuff · lasts 15 ticks (~3 turns)
+
+> Reaper's Stride: +2 movement until the end of its next turn.
+
+| | |
+|---|---|
+| **Applied by** | [Reaper's Ledger](Items-Hunter#utility_reapers_ledger) |
+| **Rules** | +2 movement |
 
 <a name="status_reborn" id="status_reborn"></a>
 
@@ -3047,6 +3186,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
 | **Rules** | damage taken wind −4 |
 
+<a name="status_retained" id="status_retained"></a>
+
+### Retained
+
+`status_retained` · badge **Ret** · not a debuff · lasts until lifted
+
+> Retained: a Retainer beside it takes the blows meant for it.
+
+| | |
+|---|---|
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
+
 <a name="status_riddle_alone" id="status_riddle_alone"></a>
 
 ### Riddle: Alone
@@ -3217,9 +3368,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 
 | | |
 |---|---|
-| **Applied by** | [Caldera Heart](Items-Creature#utility_caldera_heart) · [Caldera Heart](Items-Creature#utility_caldera_heart) *(Boil Over)* · [Cinder Body](Items-Creature#utility_cinder_body) *(Boil Over)* · [Pent Up](Items-Creature#utility_pent_up) |
-| **Removed by** | [Caldera Heart](Items-Creature#utility_caldera_heart) *(Boil Over)* · [Cinder Body](Items-Creature#utility_cinder_body) *(Boil Over)* |
-| **Plays off it** | [Caldera Heart](Items-Creature#utility_caldera_heart) *(Boil Over)* · [Cinder Body](Items-Creature#utility_cinder_body) *(Boil Over)* · [Pent Up](Items-Creature#utility_pent_up) |
+| **Applied by** | *no blueprint names it* — the combat rules put it on a body themselves, or nothing does yet. |
 
 <a name="status_shale_plate" id="status_shale_plate"></a>
 
@@ -3272,6 +3421,18 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | Injury: Shattered Leg |
 | **Rules** | −2 movement |
+
+<a name="status_shielded" id="status_shielded"></a>
+
+### Shielded
+
+`status_shielded` · badge **Shd** · not a debuff · lasts until lifted
+
+> Shielded: takes half damage while a Skeleton Knight of its company stands.
+
+| | |
+|---|---|
+| **Applied by** | [Company Bones](Items-Creature#utility_company_bones) *(The Old Company)* |
 
 <a name="status_simmering" id="status_simmering"></a>
 
@@ -3349,7 +3510,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 |---|---|
 | **Applied by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
 | **Removed by** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
-| **Plays off it** | [The Blood Ring](Items-Creature#utility_the_blood_ring) |
+| **Plays off it** | [Shouldering](Items-Creature#utility_shouldering) · [The Blood Ring](Items-Creature#utility_the_blood_ring) |
 
 <a name="status_spent" id="status_spent"></a>
 

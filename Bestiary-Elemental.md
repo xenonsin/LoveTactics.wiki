@@ -54,7 +54,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire −4 · ice +2 · impact −2 · slash +2 |
+| **Hide** | ice +2 · impact −4 · pierce +2 · slash +2 |
 | **Carries** | [Frost Fists](Items-Creature#weapon_frost_fists) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
 | **Stands in** | Ride by Night · The Deep Cold · The Long Winter · The Snow Queen |

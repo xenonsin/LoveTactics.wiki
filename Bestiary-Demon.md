@@ -226,7 +226,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire +3 · holy −6 · impact −3 · slash +3 |
+| **Hide** | fire +3 · ice −6 · impact −3 · slash +3 |
 | **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) |
 | **Drops** | [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
 | **As Lust's lieutenant, in queue order** | 1. [Beggar's Bowl](Items-Inquisitor#utility_beggars_bowl) |
@@ -401,7 +401,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire +4 · holy −8 · impact −4 · slash +4 |
+| **Hide** | fire +4 · ice −8 · impact −4 · slash +4 |
 | **Carries** | [Strangleknot](Items-Creature#weapon_strangleknot) *(opens with)* · [Lunging Fang](Items-Creature#weapon_lunging_fang) · [Serpent's Length](Items-Creature#utility_serpents_length) |
 | **Drops** | [Constrictor's Due](Items-Warden#utility_constrictors_due) · [The Slow Circle](Items-Sentinel#utility_the_slow_circle) |
 | **Where** | **Lust** ([floor 3](The-Rift#floor-3--lust), [floor 4](The-Rift#floor-4--lust)) |

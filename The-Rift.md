@@ -13,19 +13,19 @@ Laid out in the order a **first descent** walks (`Descent.INFERNO`). Once the Cr
 | Floor | Circle | Ground | Company | On the stair | The gate |
 | :--: | --- | --- | :--: | --- | --- |
 | **1** | Gluttony | Thornveil Wood | 2–7 | The Sated | Nothing may be left alive on this floor |
-| **2** | Gluttony — her floor | Thornveil Wood | 7–10 | Gula, the Unsated | Nothing may be left alive on this floor |
-| **3** | Lust | Drowned Fen | 10–14 | Lamia | The ward holds |
-| **4** | Lust — her floor | Drowned Fen | 14–17 | Luxuria, Queen of the Succubi | The ward holds |
-| **5** | Greed | Goldvein Deeps | 17–21 | Vesh, the Hollow King | the stair stands open |
+| **2** | Gluttony — her floor | Thornveil Wood | 7–11 | Gula, the Unsated | Nothing may be left alive on this floor |
+| **3** | Lust | Drowned Fen | 11–15 | Lamia | The ward holds |
+| **4** | Lust — her floor | Drowned Fen | 15–18 | Luxuria, Queen of the Succubi | The ward holds |
+| **5** | Greed | Goldvein Deeps | 18–21 | Vesh, the Hollow King | the stair stands open |
 | **6** | Greed — her floor | Goldvein Deeps | 21–24 | Avaritia, the Unspent | the stair stands open |
-| **7** | Wrath | Cinderfall Flows | 24–27 | Oni General | Unappeased |
-| **8** | Wrath — her floor | Cinderfall Flows | 27–30 | Furor, the Thousand-Armed | Unappeased |
-| **9** | Sloth | Meltwater Reach | 30–34 | The Sandman | the stair stands open |
-| **10** | Sloth — her floor | Meltwater Reach | 34–37 | Desidia, the Dreamer | the stair stands open |
-| **11** | Envy | Ribstone Waste | 37–40 | Leviathan | She wants what you are carrying |
-| **12** | Envy — her floor | Ribstone Waste | 40–43 | The Many Faced One | She wants what you are carrying |
-| **13** | Pride | Gallowglass Spire | 43–46 | Sublimitas, the Unequalled | She will not fight beneath herself |
-| **14** | Pride — her floor | Gallowglass Spire | 46–50 | Superbia, the Morning Star | She will not fight beneath herself |
+| **7** | Wrath | Cinderfall Flows | 24–28 | Oni General | Unappeased |
+| **8** | Wrath — her floor | Cinderfall Flows | 28–31 | Furor, the Thousand-Armed | Unappeased |
+| **9** | Sloth | Meltwater Reach | 31–34 | The Sandman | the stair stands open |
+| **10** | Sloth — her floor | Meltwater Reach | 34–38 | Desidia, the Dreamer | the stair stands open |
+| **11** | Envy | Ribstone Waste | 38–41 | Leviathan | She wants what you are carrying |
+| **12** | Envy — her floor | Ribstone Waste | 41–44 | The Many Faced One | She wants what you are carrying |
+| **13** | Pride | Gallowglass Spire | 44–47 | Sublimitas, the Unequalled | She will not fight beneath herself |
+| **14** | Pride — her floor | Gallowglass Spire | 47–50 | Superbia, the Morning Star | She will not fight beneath herself |
 | **15** | The Hollow Crown | The Underworld | 50–50 | The Hollow Crown | — |
 
 ## Floor 1 — Gluttony
@@ -70,19 +70,19 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 2 — Gluttony
 
-> **Thornveil Wood** (`forest`) · company level **7–10** · gate: Nothing may be left alive on this floor
+> **Thornveil Wood** (`forest`) · company level **7–11** · gate: Nothing may be left alive on this floor
 
-**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Beast#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×3
+**Boss** — Gula, the Unsated: [Gula, the Unsated](Bestiary-Beast#gula-the-unsated), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Hawk](Bestiary-Beast#hawk-character_hawk) ×2
 
 **Who you meet**
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 22% | — | 2 |
-| [Wyvern](Bestiary-Beast#wyvern) | Beast | 20% | 10% | 2 |
-| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | 11% | — | 2 |
+| [Moss Slime](Bestiary-Beast#moss-slime) | Beast | 22% | — | 3 |
+| [Wyvern](Bestiary-Beast#wyvern) | Beast | 20% | 10% | 3 |
+| [Giant Spider](Bestiary-Beast#giant-spider) | Beast | 11% | — | 3 |
 | [Giant Toad](Bestiary-Beast#giant-toad) | Beast | 11% | — | 1 |
-| [Manticore](Bestiary-Beast#manticore) | Beast | 11% | — | 2 |
+| [Manticore](Bestiary-Beast#manticore) | Beast | 11% | — | 3 |
 | [Alpha Wyvern](Bestiary-Beast#alpha-wyvern) | Beast | 8% | — | 1 |
 | [Wolf](Bestiary-Beast#wolf) | Beast | 5% | 10% | 3 |
 | [Ember Newt](Bestiary-Beast#ember-newt-character_ember_newt) | Beast | 3% | — | 3 |
@@ -113,9 +113,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 3 — Lust
 
-> **Drowned Fen** (`swamp`) · company level **10–14** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **11–15** · gate: The ward holds
 
-**Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×7
+**Boss** — Lamia: [Lamia](Bestiary-Demon#lamia), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×5
 
 **Who you meet**
 
@@ -126,7 +126,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 | [Lamia](Bestiary-Demon#lamia) | Demon | 13% | 63% | 2 |
 | [Harpy](Bestiary-Demon#harpy) | Demon | 13% | — | 3 |
 | [Lesser Succubus](Bestiary-Demon#lesser-succubus) | Demon | 13% | — | 1 |
-| [Knight](Bestiary-Humanoid#knight) | Humanoid | 8% | — | 2 |
+| [Blooded Knight](Bestiary-Humanoid#blooded-knight) | Humanoid | 8% | — | 2 |
 | [Wind Elemental](Bestiary-Elemental#wind-elemental) | Elemental | 8% | — | 3 |
 | [Mandrake](Bestiary-Demon#mandrake) | Demon | 7% | 9% | 2 |
 | [Alraune](Bestiary-Demon#alraune) | Demon | 7% | — | 1 |
@@ -161,7 +161,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 4 — Lust
 
-> **Drowned Fen** (`swamp`) · company level **14–17** · gate: The ward holds
+> **Drowned Fen** (`swamp`) · company level **15–18** · gate: The ward holds
 
 **Boss** — Luxuria, Queen of the Succubi: [Luxuria, Queen of the Succubi](Bestiary-Demon#luxuria-queen-of-the-succubi), [Knight](Bestiary-Humanoid#knight), [Swooncap Puffer](Bestiary-Demon#swooncap-puffer) ×3
 
@@ -180,7 +180,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 | [Fen Lancer](Bestiary-Humanoid#fen-lancer) | Humanoid | 13% | 17% | 2 |
 | [Harpy](Bestiary-Demon#harpy) | Demon | 9% | 57% | 3 |
 | [Lesser Succubus](Bestiary-Demon#lesser-succubus) | Demon | 9% | — | 1 |
-| [Knight](Bestiary-Humanoid#knight) | Humanoid | 8% | 9% | 2 |
+| [Blooded Knight](Bestiary-Humanoid#blooded-knight) | Humanoid | 8% | 9% | 2 |
 | [Alraune](Bestiary-Demon#alraune) | Demon | 8% | — | 2 |
 | [Mandrake](Bestiary-Demon#mandrake) | Demon | 8% | — | 2 |
 | [Nymph](Bestiary-Demon#nymph) | Demon | 8% | 9% | 2 |
@@ -218,7 +218,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 5 — Greed
 
-> **Goldvein Deeps** (`cave`) · company level **17–21** · gate: the stair stands open
+> **Goldvein Deeps** (`cave`) · company level **18–21** · gate: the stair stands open
 
 **Boss** — Vesh, the Hollow King: [Vesh, the Hollow King](Bestiary-Undead#vesh-the-hollow-king), [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton), [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) ×4
 
@@ -226,21 +226,21 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 | Body | Kind | Ordinary fights | Elite fights | Most at once |
 | --- | --- | :--: | :--: | :--: |
-| [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | Humanoid | 28% | 9% | 2 |
-| [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) | Humanoid | 15% | 9% | 1 |
-| [Gilded Scarab](Bestiary-Beast#gilded-scarab) | Beast | 13% | 9% | 3 |
-| [Barrow-Wight](Bestiary-Undead#barrow-wight) | Undead | 13% | — | 2 |
-| [Dragon Egg](Bestiary-Object#dragon-egg) | Object | 13% | — | 2 |
-| [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) | Undead | 13% | — | 3 |
-| [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | Humanoid | 13% | — | 2 |
-| [Rust Mite](Bestiary-Beast#rust-mite) | Beast | 13% | — | 1 |
-| [Earth Golem](Bestiary-Construct#earth-golem) | Construct | 6% | 9% | 2 |
-| [Skeleton Knight](Bestiary-Undead#skeleton-knight) | Undead | 6% | 9% | 2 |
-| [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard) | Humanoid | 6% | — | 1 |
-| [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | Undead | 6% | — | 2 |
-| [Ghoul](Bestiary-Undead#ghoul) | Undead | 6% | — | 3 |
-| [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) | Humanoid | 6% | — | 1 |
-| [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) | Humanoid | 6% | — | 1 |
+| [Dwarf Delver](Bestiary-Humanoid#dwarf-delver) | Humanoid | 24% | 9% | 2 |
+| [Dwarf Hornblower](Bestiary-Humanoid#dwarf-hornblower) | Humanoid | 16% | 9% | 1 |
+| [Gilded Scarab](Bestiary-Beast#gilded-scarab) | Beast | 14% | 9% | 3 |
+| [Barrow-Wight](Bestiary-Undead#barrow-wight) | Undead | 14% | — | 2 |
+| [Dragon Egg](Bestiary-Object#dragon-egg) | Object | 14% | — | 2 |
+| [Kobold Skeleton](Bestiary-Undead#kobold-skeleton) | Undead | 14% | — | 3 |
+| [Kobold Skulker](Bestiary-Humanoid#kobold-skulker) | Humanoid | 14% | — | 2 |
+| [Earth Golem](Bestiary-Construct#earth-golem) | Construct | 7% | 9% | 2 |
+| [Skeleton Knight](Bestiary-Undead#skeleton-knight) | Undead | 7% | 9% | 2 |
+| [Dwarf Hearthguard](Bestiary-Humanoid#dwarf-hearthguard) | Humanoid | 7% | — | 1 |
+| [Dwarf Skeleton](Bestiary-Undead#dwarf-skeleton) | Undead | 7% | — | 2 |
+| [Ghoul](Bestiary-Undead#ghoul) | Undead | 7% | — | 3 |
+| [Kobold Broodkeeper](Bestiary-Humanoid#kobold-broodkeeper) | Humanoid | 7% | — | 1 |
+| [Kobold Trapwright](Bestiary-Humanoid#kobold-trapwright) | Humanoid | 7% | — | 1 |
+| [Rust Mite](Bestiary-Beast#rust-mite) | Beast | 7% | — | 1 |
 | [Slime](Bestiary-Beast#slime) | Beast | — | 63% | 3 |
 | [Barrow Lord](Bestiary-Undead#barrow-lord) | Undead | — | 9% | 1 |
 | [Brood Queen](Bestiary-Beast#brood-queen) | Beast | — | 9% | 1 |
@@ -323,9 +323,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 7 — Wrath
 
-> **Cinderfall Flows** (`volcanic`) · company level **24–27** · gate: Unappeased
+> **Cinderfall Flows** (`volcanic`) · company level **24–28** · gate: Unappeased
 
-**Boss** — Oni General: [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×6
+**Boss** — Oni General: [Oni General](Bestiary-Humanoid#oni-general), [Oni Student](Bestiary-Humanoid#oni-student) ×5
 
 **Who you meet**
 
@@ -390,9 +390,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 8 — Wrath
 
-> **Cinderfall Flows** (`volcanic`) · company level **27–30** · gate: Unappeased
+> **Cinderfall Flows** (`volcanic`) · company level **28–31** · gate: Unappeased
 
-**Boss** — Furor, the Thousand-Armed: [Furor, the Thousand-Armed](Bestiary-Humanoid#furor-the-thousand-armed), [Asura Adept](Bestiary-Humanoid#asura-adept), [Oni Student](Bestiary-Humanoid#oni-student) ×5
+**Boss** — Furor, the Thousand-Armed: [Furor, the Thousand-Armed](Bestiary-Humanoid#furor-the-thousand-armed), [Asura Adept](Bestiary-Humanoid#asura-adept), [Oni Student](Bestiary-Humanoid#oni-student) ×4
 
 **Who you meet**
 
@@ -467,7 +467,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 9 — Sloth
 
-> **Meltwater Reach** (`tundra`) · company level **30–34** · gate: the stair stands open
+> **Meltwater Reach** (`tundra`) · company level **31–34** · gate: the stair stands open
 
 **Boss** — The Sandman: [The Sandman](Bestiary-Elemental#the-sandman), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×6
 
@@ -521,9 +521,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 10 — Sloth
 
-> **Meltwater Reach** (`tundra`) · company level **34–37** · gate: the stair stands open
+> **Meltwater Reach** (`tundra`) · company level **34–38** · gate: the stair stands open
 
-**Boss** — Desidia, the Dreamer: [Desidia, the Dreamer](Bestiary-Humanoid#desidia-the-dreamer), [The Mare](Bestiary-Undead#the-mare), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×5
+**Boss** — Desidia, the Dreamer: [Desidia, the Dreamer](Bestiary-Humanoid#desidia-the-dreamer), [The Mare](Bestiary-Undead#the-mare), [Poppy-Moth](Bestiary-Beast#poppy-moth) ×4
 
 **Who you meet**
 
@@ -582,9 +582,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 11 — Envy
 
-> **Ribstone Waste** (`desert`) · company level **37–40** · gate: She wants what you are carrying
+> **Ribstone Waste** (`desert`) · company level **38–41** · gate: She wants what you are carrying
 
-**Boss** — Leviathan: [Leviathan](Bestiary-Demon#leviathan), [Glass-Mote](Bestiary-Elemental#glass-mote) ×7
+**Boss** — Leviathan: [Leviathan](Bestiary-Demon#leviathan), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
 
 **Who you meet**
 
@@ -635,9 +635,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 12 — Envy
 
-> **Ribstone Waste** (`desert`) · company level **40–43** · gate: She wants what you are carrying
+> **Ribstone Waste** (`desert`) · company level **41–44** · gate: She wants what you are carrying
 
-**Boss** — The Many Faced One: [The Many Faced One](Bestiary-Humanoid#the-many-faced-one), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Glass-Mote](Bestiary-Elemental#glass-mote) ×6
+**Boss** — The Many Faced One: [The Many Faced One](Bestiary-Humanoid#the-many-faced-one), [Alpha Wolf](Bestiary-Beast#alpha-wolf), [Glass-Mote](Bestiary-Elemental#glass-mote) ×5
 
 **Who you meet**
 
@@ -705,7 +705,7 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 13 — Pride
 
-> **Gallowglass Spire** (`spire`) · company level **43–46** · gate: She will not fight beneath herself
+> **Gallowglass Spire** (`spire`) · company level **44–47** · gate: She will not fight beneath herself
 
 **Boss** — Sublimitas, the Unequalled: [Sublimitas, the Unequalled](Bestiary-Humanoid#sublimitas-the-unequalled), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
 
@@ -766,9 +766,9 @@ _Each body's race is rolled when the party is fielded. See [Adventurers](Adventu
 
 ## Floor 14 — Pride
 
-> **Gallowglass Spire** (`spire`) · company level **46–50** · gate: She will not fight beneath herself
+> **Gallowglass Spire** (`spire`) · company level **47–50** · gate: She will not fight beneath herself
 
-**Boss** — Superbia, the Morning Star: [Superbia, the Morning Star](Bestiary-Humanoid#superbia-the-morning-star), [Seraph](Bestiary-Humanoid#seraph), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×7
+**Boss** — Superbia, the Morning Star: [Superbia, the Morning Star](Bestiary-Humanoid#superbia-the-morning-star), [Seraph](Bestiary-Humanoid#seraph), [Elf Retainer](Bestiary-Humanoid#elf-retainer) ×6
 
 **Who you meet**
 

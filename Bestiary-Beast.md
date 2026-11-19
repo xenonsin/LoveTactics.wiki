@@ -74,7 +74,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 14 | 30 | 8 | 2 | 4 | 10 | 2 | 2 | 4 | 2 | 5 | 5 |
+| 28 | 30 | 8 | 2 | 4 | 14 | 2 | 2 | 5 | 5 | 5 | 5 |
 
 | | |
 |---|---|
@@ -325,7 +325,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | impact −3 · slash +3 · wind +3 |
+| **Hide** | pierce −3 · slash +3 · wind +3 |
 | **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [Tailwind](Items-Creature#utility_tailwind) · [Lead the Wind](Items-Creature#utility_lead_the_wind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Tailwind Charm](Items-Skirmisher#utility_tailwind_charm) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
@@ -465,7 +465,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire −3 · ice +3 |
+| **Hide** | ice +3 · lightning −3 |
 | **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Frost Body](Items-Creature#utility_frost_body) |
 | **Drops** | [Idle Hands](Items-Knight#utility_idle_hands) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
@@ -673,8 +673,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | impact −3 · slash +3 |
-| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [Tawny Hide](Items-Creature#utility_tawny_hide) · [Wood-Walker](Items-Creature#utility_wood_walker) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Hide** | impact +3 · slash −3 |
+| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [Tawny Hide](Items-Creature#utility_tawny_hide) · [Wood-Walker](Items-Creature#utility_wood_walker) |
 | **Drops** | [Stalker's Mantle](Items-Assassin#armor_stalkers_mantle) · [Ambush Charm](Items-Ninja#utility_ambush_charm) · [Trophy Cord](Items-Hunter#utility_trophy_cord) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Pride · The Sabertooths |
@@ -691,7 +691,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 |---|---|
 | **Hide** | acid +3 · ice −3 |
 | **Carries** | [Corrosive Touch](Items-Creature#ability_corrosive_touch) · [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Amorphous Body](Items-Creature#utility_amorphous_body) |
-| **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Resonance Prism](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) · [Ledger Coin](Items-Rogue#utility_ledger_coin) |
+| **Drops** | [Salamander Hide](Items-Alchemist#armor_salamander_hide) · [Rimecloth](Items-Alchemist#armor_rimecloth) · [Stormcloth](Items-Alchemist#armor_stormcloth) · [Storm Vessel](Items-Mage#utility_resonance_prism) · [Spike Mail](Items-Fighter#armor_spike_mail) · [Ledger Coin](Items-Rogue#utility_ledger_coin) |
 | **Where** | **Greed** ([floor 5](The-Rift#floor-5--greed), [floor 6](The-Rift#floor-6--greed)) |
 | **Stands in** | The Fen Ooze · The King Slime |
 
@@ -705,7 +705,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire −3 · ice +3 |
+| **Hide** | ice +3 · water −3 |
 | **Carries** | [Pseudopod](Items-Creature#weapon_pseudopod) *(opens with)* · [Snowdrift Body](Items-Creature#utility_snowdrift_body) |
 | **Drops** | [Snowbank](Items-Knight#utility_snowbank) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
@@ -721,8 +721,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | impact −3 · slash +3 |
-| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [Tawny Hide](Items-Creature#utility_tawny_hide) · [Wood-Walker](Items-Creature#utility_wood_walker) · [Feral Instinct](Items-Creature#utility_feral_instinct) · [The Longfang's Hunt](Items-Creature#utility_the_longfangs_hunt) |
+| **Hide** | impact +3 · slash −3 |
+| **Carries** | [Pounce](Items-Creature#weapon_pounce) *(opens with)* · [The Longfang's Hunt](Items-Creature#utility_the_longfangs_hunt) · [Wood-Walker](Items-Creature#utility_wood_walker) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [The Unbroken Stalk](Items-Assassin#utility_the_unbroken_stalk) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Pride |
@@ -754,7 +754,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Hide** | impact −3 · slash +3 |
-| **Carries** | [Tusks](Items-Creature#weapon_tusks) *(opens with)* · [Gore](Items-Creature#ability_gore) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
+| **Carries** | [Tusks](Items-Creature#weapon_tusks) · [Gore](Items-Creature#ability_gore) *(opens with)* · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Bristlehide](Items-Hunter#armor_bristlehide) · [Unclosing Spear](Items-Plague-Knight#weapon_unclosing_spear) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
 | **Stands in** | The Meandering Stag · The Unseeing · Wild Boar |
@@ -769,7 +769,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | impact −3 · slash +3 · wind +3 |
+| **Hide** | pierce −3 · slash +3 · wind +3 |
 | **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [Tailwind](Items-Creature#utility_tailwind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Plummet Cloak](Items-Skirmisher#armor_plummet_cloak) · [Gale Cut](Items-Hunter#ability_gale_cut) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
@@ -867,7 +867,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | fire −4 · ice +4 · impact +2 · slash −2 |
+| **Hide** | ice +4 · impact +3 · slash −3 |
 | **Carries** | [Frost Worm's Bite](Items-Creature#weapon_frost_worm_bite) *(opens with)* · [The Trill](Items-Creature#ability_the_trill) · [Rime Gut](Items-Creature#utility_rime_gut) |
 | **Drops** | [Worm's Trill](Items-Shaman#ability_worms_trill) |
 | **Where** | **Sloth** ([floor 9](The-Rift#floor-9--sloth), [floor 10](The-Rift#floor-10--sloth)) |
@@ -900,7 +900,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | pierce −3 · slash +3 |
+| **Hide** | impact −3 · slash +3 |
 | **Carries** | [Rending Maw](Items-Creature#weapon_rending_maw) *(opens with)* · [The Lion's Share](Items-Creature#utility_the_lions_share) |
 | **Drops** | [Golden Mane](Items-Knight#armor_golden_mane) |
 | **Where** | **Pride** ([floor 13](The-Rift#floor-13--pride), [floor 14](The-Rift#floor-14--pride)) |
@@ -1033,7 +1033,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Hide** | impact −4 · slash +4 · wind +4 |
+| **Hide** | pierce −4 · slash +4 · wind +4 |
 | **Carries** | [Wind Shear](Items-Creature#weapon_wind_shear) *(opens with)* · [Take Wing](Items-Creature#ability_take_wing) · [High Wind](Items-Creature#ability_high_wind) · [Stoop](Items-Creature#ability_stoop) · [Tailwind](Items-Creature#utility_tailwind) · [Lead the Wind](Items-Creature#utility_lead_the_wind) · [Wings](Items-Creature#utility_manticore_wings) · [Feral Instinct](Items-Creature#utility_feral_instinct) |
 | **Drops** | [Skyward](Items-Skirmisher#ability_skyward) · [Bear Away](Items-Skirmisher#ability_bear_away) |
 | **Where** | **Gluttony** ([floor 1](The-Rift#floor-1--gluttony), [floor 2](The-Rift#floor-2--gluttony)) |
@@ -1080,7 +1080,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 152 | 0 | 30 | 3 | 9 | 0 | 4 | 5 | 4 | 5 | 4 | 5 |
+| 152 | 0 | 30 | 3 | 9 | 0 | 4 | 5 | 6 | 5 | 4 | 5 |
 
 | | |
 |---|---|
@@ -1293,7 +1293,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | HP | MP | Stam | Regen | Dmg | MDmg | Def | MDef | Mov | Spd | Skl | Lck |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 240 | 0 | 30 | 4 | 22 | 0 | 13 | 5 | 3 | 3 | 6 | 3 |
+| 320 | 0 | 30 | 4 | 28 | 0 | 13 | 5 | 3 | 5 | 6 | 3 |
 
 | | |
 |---|---|
