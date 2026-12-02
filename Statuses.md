@@ -560,7 +560,7 @@ Each entry names every piece that touches it, **read off the blueprints themselv
 | | |
 |---|---|
 | **Applied by** | [Company Bones](Items-Creature#utility_company_bones) *(The Old Company)* · [Executioner's Eye](Items-Hunter#utility_executioners_eye) · [Falconer's Glove](Items-Beastmaster#utility_falconers_glove) *(Falconer's Hawk)* · [Mark Target](Items-Hunter#ability_mark_target) · [Mark of Heresy](Items-Inquisitor#ability_mark_of_heresy) · [Quarry's End](Items-Poacher#utility_quarrys_end) · [Quarryhide](Items-Hunter#armor_quarryhide) *(Executioner's Eye)* · [Scent Marker](Items-Hunter#consumable_scent_marker) · [Steel Thread](Items-Ninja#ability_steel_thread) · [Stillshade](Items-Assassin#ability_stillshade) · [The Written Charge](Items-Inquisitor#utility_written_charge) · Ground: Web |
-| **Removed by** | [Stillshade](Items-Assassin#ability_stillshade) |
+| **Removed by** | [Called Shot](Items-Hunter#ability_called_shot) · [Stillshade](Items-Assassin#ability_stillshade) |
 | **Plays off it** | [Called Shot](Items-Hunter#ability_called_shot) · [Confessor's Needle](Items-Inquisitor#weapon_confessors_needle) · [Cutpurse's Tally](Items-Thief#utility_cutpurse_tally) · [Dragline](Items-Skirmisher#ability_dragline) · [Exploit Weakness](Items-Rogue#ability_exploit) · [Marksman's Lens](Items-Hunter#utility_marksmans_lens) · [Sentence](Items-Inquisitor#ability_sentence) · [Stillshade](Items-Assassin#ability_stillshade) · [The Pyre](Items-Inquisitor#ability_the_pyre) · [The Question](Items-Inquisitor#ability_the_question) · [The Thrill of the Hunt](Items-Poacher#utility_thrill_of_the_hunt) *(Thrill of the Hunt)* · [The Written Charge](Items-Inquisitor#utility_written_charge) |
 | **Rules** | −5 defense · −4 luck · −5 magicDefense |
 
