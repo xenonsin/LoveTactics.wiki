@@ -2,7 +2,7 @@
 
 # Items
 
-Every one of the **1585 items** in the game, split by the class that owns it and then by what kind of thing it is.
+Every one of the **1589 items** in the game, split by the class that owns it and then by what kind of thing it is.
 
 A class is the **vendor shelf** a piece sits on and never an equip gate — anyone can carry anything. That is what lets a player build a bespoke class by mixing shelves.
 
@@ -14,13 +14,13 @@ A class is the **vendor shelf** a piece sits on and never an equip gate — anyo
 
 | Class | What it does | Weapons | Armor | Utility | Abilities | Consumables | Total |
 | --- | --- | :--: | :--: | :--: | :--: | :--: | :--: |
-| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 4 | 10 | 18 | 8 | 15 | **55** |
-| **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 32 | 7 | 10 | 17 | 1 | **67** |
-| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 22 | 13 | 21 | 15 | 2 | **73** |
+| **[Alchemist](Items-Alchemist)** | Fights with what it brews. | 5 | 10 | 18 | 8 | 15 | **56** |
+| **[Fighter](Items-Fighter)** | Trades health and tempo for damage. | 32 | 7 | 10 | 18 | 1 | **68** |
+| **[Hunter](Items-Hunter)** | Sets a target up, then takes it. | 22 | 13 | 21 | 16 | 2 | **74** |
 | **[Knight](Items-Knight)** | Decides where the enemy stands. | 37 | 26 | 22 | 10 | 2 | **97** |
 | **[Mage](Items-Mage)** | Casts the elements and remakes the ground. | 16 | 10 | 18 | 40 | — | **84** |
 | **[Priest](Items-Priest)** | Holds ground open and closes it to others. | 15 | 7 | 19 | 19 | 2 | **62** |
-| **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 12 | 5 | **49** |
+| **[Rogue](Items-Rogue)** | Takes the opening and the purse. | 12 | 6 | 14 | 13 | 5 | **50** |
 
 ## Subclasses
 

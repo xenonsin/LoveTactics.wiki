@@ -20,9 +20,9 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Object](Bestiary-Object) — 14
   - [Undead](Bestiary-Undead) — 35
 - **[Adventurers](Adventurers)** — the 24 rival parties met on every floor, and the 45 bodies they are made of, apart from the circles' own creatures.
-- **[Statuses](Statuses)** — all 321 statuses: what each one does, and every piece that applies, ends or wards it.
-- **[Items](Items)** — all 1585 items, by class and type.
-  - [Alchemist](Items-Alchemist) — 55
+- **[Statuses](Statuses)** — all 322 statuses: what each one does, and every piece that applies, ends or wards it.
+- **[Items](Items)** — all 1589 items, by class and type.
+  - [Alchemist](Items-Alchemist) — 56
   - [Apothecary](Items-Apothecary) — 13
   - [Artificer](Items-Artificer) — 8
   - [Assassin](Items-Assassin) — 19
@@ -38,9 +38,9 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Duelist](Items-Duelist) — 14
   - [Elementalist](Items-Elementalist) — 18
   - [Exorcist](Items-Exorcist) — 12
-  - [Fighter](Items-Fighter) — 67
+  - [Fighter](Items-Fighter) — 68
   - [Herbalist](Items-Herbalist) — 8
-  - [Hunter](Items-Hunter) — 73
+  - [Hunter](Items-Hunter) — 74
   - [Inquisitor](Items-Inquisitor) — 16
   - [Knight](Items-Knight) — 97
   - [Mage](Items-Mage) — 84
@@ -53,7 +53,7 @@ The design documents — why the game is shaped this way — live in the reposit
   - [Poacher](Items-Poacher) — 13
   - [Poisoner](Items-Poisoner) — 12
   - [Priest](Items-Priest) — 62
-  - [Rogue](Items-Rogue) — 49
+  - [Rogue](Items-Rogue) — 50
   - [Saboteur](Items-Saboteur) — 11
   - [Sentinel](Items-Sentinel) — 16
   - [Shaman](Items-Shaman) — 25

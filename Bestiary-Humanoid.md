@@ -470,8 +470,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Envenomed Kris](Items-Alchemist#weapon_envenomed_kris) *(opens with)* · [Shadow Strike](Items-Assassin#ability_shadow_strike) · [Smoke Bomb](Items-Rogue#consumable_smoke_bomb) · [Shadow Step](Items-Rogue#ability_shadow_step) · [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Feather Boots](Items-Rogue#utility_feather_boots) |
-| **Signature** | [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Shadow Strike](Items-Assassin#ability_shadow_strike) |
+| **Carries** | [Iron Dagger](Items-Rogue#weapon_iron_dagger) *(opens with)* · [Stalker's Mantle](Items-Assassin#armor_stalkers_mantle) · [Smoke Bomb](Items-Rogue#consumable_smoke_bomb) · [Cheap Shot](Items-Rogue#ability_cheap_shot) · [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Feather Boots](Items-Rogue#utility_feather_boots) |
+| **Signature** | [Borrowed Time](Items-Rogue#weapon_borrowed_time) · [Stalker's Mantle](Items-Assassin#armor_stalkers_mantle) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 damage, +1 stamina a level in any class |
 
@@ -777,7 +777,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) *(opens with)* · [Pinning Shot](Items-Hunter#ability_pinning_shot) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) |
+| **Carries** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) *(opens with)* · [Snare](Items-Hunter#ability_snare) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) |
 | **Signature** | [Iron Longbow](Items-Hunter#weapon_iron_longbow) · [Wolfsong Horn](Items-Hunter#utility_wolfsong_horn) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +2 damage a level in any class |
@@ -1027,8 +1027,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Heal](Items-Priest#ability_heal) *(opens with)* · [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Panacea](Items-Alchemist#consumable_panacea) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
-| **Signature** | [Vitriol Wand](Items-Alchemist#weapon_vitriol_wand) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
+| **Carries** | [Heal](Items-Priest#ability_heal) *(opens with)* · [Solvent Rod](Items-Alchemist#weapon_solvent_rod) · [Panacea](Items-Alchemist#consumable_panacea) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
+| **Signature** | [Solvent Rod](Items-Alchemist#weapon_solvent_rod) · [Aqua Vitae](Items-Alchemist#utility_aqua_vitae) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +2 mana a level in any class |
 
@@ -1084,7 +1084,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [Chainmail](Items-Knight#armor_chainmail) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Torch](Items-Hunter#utility_torch) · [Sworn Aegis](Items-Knight#armor_sworn_aegis) |
+| **Carries** | [Iron Mace](Items-Knight#weapon_iron_mace) *(opens with)* · [Leather Armor](Items-Rogue#armor_leather_armor) · [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Torch](Items-Hunter#utility_torch) · [Sworn Aegis](Items-Knight#armor_sworn_aegis) |
 | **Signature** | [Iron Mace](Items-Knight#weapon_iron_mace) · [Sworn Aegis](Items-Knight#armor_sworn_aegis) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +1 defense, +1 health a level in any class |
@@ -1889,8 +1889,8 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 
 | | |
 |---|---|
-| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Bolas](Items-Poacher#ability_bolas) · [The First Motion](Items-Fighter#weapon_first_motion) *(opens with)* |
-| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Bolas](Items-Poacher#ability_bolas) |
+| **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Steady Breath](Items-Fighter#ability_steady_breath) · [The First Motion](Items-Fighter#weapon_first_motion) *(opens with)* |
+| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Steady Breath](Items-Fighter#ability_steady_breath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | keeps +1 damage, +1 health a level in any class |
 
@@ -1905,7 +1905,7 @@ Stat columns: **HP** health · **MP** mana · **Stam** stamina · **Regen** stam
 | | |
 |---|---|
 | **Carries** | [Healing Potion](Items-Alchemist#consumable_healing_potion) · [Bolas](Items-Poacher#ability_bolas) · [The First Motion](Items-Fighter#weapon_first_motion) *(opens with)* · [The Gatekeeper's Measure](Items-Creature#utility_gatekeepers_measure) |
-| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Bolas](Items-Poacher#ability_bolas) |
+| **Signature** | [The First Motion](Items-Fighter#weapon_first_motion) · [Steady Breath](Items-Fighter#ability_steady_breath) |
 | **Where** | *the rift never fields it.* Nothing a floor can roll seats this body and no stair is held by it, so nothing it carries or is known for is reachable down there. |
 | **Notes** | a **boss**: no execute lands on it and no Charm takes it · keeps +1 damage, +1 health a level in any class |
 
